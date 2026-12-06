@@ -1,0 +1,4 @@
+@pl_gora|51.5|16.4|pl|Góra
+Hotel Góra|h|||Wincentego Witosa 7|56-200||1dm|11e|o
+Opus 99|mh|||Tadeusza Kościuszki 9|56-200||1a8|13h|o
+Parkowa bis|h||||||195|13x|o

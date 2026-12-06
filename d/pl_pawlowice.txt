@@ -1,0 +1,4 @@
+@pl_pawlowice|50.8|18.2|pl|Pawłowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pałac Pawłowice|h|3|38|Pawłowice 58|46-310||1je|1fx||1
+Koniczynka|h|2|10|Zjednoczenia 16B|43-250|||||1

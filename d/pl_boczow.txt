@@ -1,0 +1,3 @@
+@pl_boczow|0|0|pl|Boczów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Boczów|mo|2|30|Boczów|66-230|||||1

@@ -1,0 +1,6 @@
+@pl_sobienieszlacheckie|51.8|21.2|pl|Sobienie Szlacheckie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Sobienie Królewskie|h|4|64|6|08-443||11q|zb||1
+Maison d'hôtes (nom non renseigné)|mh|||63a|08-443||120|yz|mo
+Maison d'hôtes (nom non renseigné)|mh|||208|08-443||156|16o|mo
+Maison d'hôtes (nom non renseigné)|mh|||216|08-443||158|17i|mo

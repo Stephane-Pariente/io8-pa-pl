@@ -1,0 +1,6 @@
+@pl_bialeblota|52.9|17.7|pl|Białe Błota
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Best Inn|h|3|70|Łochowska 69|85-395||1qh|1jl|o
+Euro-hotel|h|2|25|Szubińska 93|86-005||1h8|1hu||1
+"sylwana"|h|2|13|Szubińska 87a|86-005|||||1
+Motel Złota Karczma|mo|2|1|kruszyńska 3|86-005|||||1

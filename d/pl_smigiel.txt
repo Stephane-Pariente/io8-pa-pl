@@ -1,0 +1,4 @@
+@pl_smigiel|51.9|16.4|pl|Śmigiel
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Poemat|h||5|Leszczyńska 22B|64-030||sw|z4|o
+Marta|h|1||Al. Bohaterów 11|64–030|||||1

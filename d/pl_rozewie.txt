@@ -1,0 +1,7 @@
+@pl_rozewie|54.7|18.2|pl|Rozewie
+Apartamenty Kajan|h|||Garnizonowa 2A|||za|121|o
+Caloroczne Domki Sosnowa Przystań|mh|||Jastrzębia 32|||yo|10n|o
+Grand Okulski Rozewie|h|||Garnizonowa 40|84-104||x1|12h|o
+Hostel Okulski Rozewie|ah|||Garnizonowa 40A|||x2|12b|o
+Rosevia Resort & SPA|h||||||z9|133|o
+Willa Octavia|mh|||Jastrzębia 36|84-104||yk|10n|o

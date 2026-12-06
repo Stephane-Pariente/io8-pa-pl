@@ -1,0 +1,8 @@
+@pl_krzeszow|50.3|15.9|pl|Krzeszów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Babilon|h|||Polna 9|||s7|1dqe|o
+Dom Gości - Sióstr Benedyktynek|mh|||Plac Jana Pawła II 5|58-405||3c0|1au|o
+Gościniec Betlejem|mh|||Betlejemska 68|58-405||3dy|144|o
+Na Szlaku|mh||||||3d0|1ao|o
+Schronisko Pttk Na Leskowcu|x||7|Krzeszów|34-206||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||tp|1dqf|mo

@@ -1,0 +1,10 @@
+@pl_otwock|52.0|21.1|pl|Otwock
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Z-Hotel Business & Spa|h|4|73|Wczasowa 25|05-404|||||1
+Dom Pracy Twórczej Polskiej Akademii Nauk "Mądralin"|h|||Mlądzka 1|05-400||14j|1gm|o
+Glass Residence|h|||Wspaniała 47f|05-400||132|1z0|o
+Hotelik Milla|h|||Samorządowa 39|05-400||wf|1da|o
+Ośrodek konferencyjno-szkoleniowy Straży Granicznej|h||||||12b|1aq|o
+Z-Hotel|h||||||v7|106|o
+Śródborowianka|mh|||Literacka 6|05-400||s9|1jr|o
+Hôtel (nom non renseigné)|h|4||Wczasowa 25|05-400||v7|109|mo

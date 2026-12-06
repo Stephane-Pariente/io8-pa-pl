@@ -1,0 +1,13 @@
+@pl_zuromino|54.1|17.8|pl|Żuromino
+ADLER Medical Spa|h||||||15o|1gv|o
+Auberge de jeunesse (nom non renseigné)|ah||||||188|1j9|mo
+Chalet (nom non renseigné)|ch||||||153|1i0|mo
+Chalet (nom non renseigné)|ch||||||15i|1hd|mo
+Chalet (nom non renseigné)|ch||||||181|1iy|mo
+Chalet (nom non renseigné)|ch||||||18d|1jh|mo
+Chalet (nom non renseigné)|ch||||||15h|1i8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||152|1hs|mo
+Maison d'hôtes (nom non renseigné)|mh||||||158|1h5|mo
+Ośrodek Wypoczynkowy Sosnówka|ch||||||154|1hr|mo
+Ośrodek Wypoczynkowy Stoczni Remontowej|ch||||||x7|199|mo
+Ślusarnia - domek z sauną|ch|||166b|83-323||11l|195|mo

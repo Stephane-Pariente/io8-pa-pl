@@ -1,0 +1,5 @@
+@pl_starejablonki|53.5|19.9|pl|Stare Jabłonki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Anders|h|4|83|Spacerowa 2|14-133||1g8|1jb||1
+Stanica Wodna Stare Jabłonki|mh||||||1g9|1ew|o
+Maison d'hôtes (nom non renseigné)|mh||||||1gb|1eu|mo

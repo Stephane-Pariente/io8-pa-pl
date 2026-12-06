@@ -1,0 +1,49 @@
+@pl_kazimierzdolny|51.2|21.8|pl|Kazimierz Dolny
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Król Kazimierz|h|4|115|Puławska 86|24-120||10j|18h||1
+Zajazd Piastowski|h|3|62|Słoneczna 4|24-120||ud|155||1
+Berberys|h|3|33|Szkolna 29|24-120|||||1
+Willa Agnieszka|h|3|27|Krakowska 41|24-120||xe|12u|o
+Kazimierzówka|h|3|23|Góry 10|24-120||ya|17d||1
+Dwa Księżyce|h|3|20|Sadowa 15|24-120||yq|159||1
+Villa Bohema|h|3|17|Juliusza Małachowskiego 12|24-120||xa|14v||1
+Spichlerz pod Żurawiem|h||16|Puławska 116|24-120||119|19q|o
+Wenus|h|2|14|Tyszkiewicza 25A|24-120|||||1
+Lochy Podgórna 6|mh||9|Podgórna 6|24-120||xp|14j|o
+Pokoje gościnne · Małgorzata Dąbek|mh||5|Krakowska 29|24-120||xg|136|o
+Arkadia|h||||||x0|176|o
+Balia Spa & Wellness|h|||Droga Akacjowa 4|24-120||wv|1bk|o
+Dom Dziennikarza|h||||||wh|15l|o
+Dom Góreckich|mh|||Krakowska 23|24-120||xj|13f|o
+Dom Poety|mh|||Góry 38a|24-120||yp|1ad|o
+Dom na Skarpie|mh||||||vw|124|o
+Hodie & Cras|mh|||Krakowska 15|24-120||xk|13q|o
+Hotel Vincent|h|||Krakowska 11|24-120||xm|13u|o
+Kamienica Biała|mh||||||y0|14a|o
+Leśne Echo|mh|||Nadrzeczna 48c|24-120||wu|163|o
+Morelówka|mh|||Plebanka 19|24-120||wq|13w|o
+Na Górach|mh|||Góry 2G|24-120||y1|170|o
+Noce i Dnie|mh|||Nadrzeczna 48a|24-120||x1|169|o
+Pensjonat Casablanca|ah|||Czerniawy 59e|24-120||u0|15r|o
+Pod Siedmioma Aniołkami|mh||||||10e|19j|o
+Pod Świerkami|mh|||Nadrzeczna 48c|24-120||wy|16d|o
+Rajchertówka - Dom Pracy Twórczej KUL|mh||||||10r|18s|o
+Schronisko pod Wianuszkami|ah|||Puławska 80|||10d|17v|o
+Sophia Studio|mh||||||y4|14o|o
+Wiatrakowo|mh|||Cholewianka 60|24-120||un|18n|o
+Willa Ahava|mh||||||xd|16f|o
+Willa IMA|mh|||Czerniawy 33|24-120||vz|16k|o
+Willa Irys|mh||||||sv|163|o
+Willa Kazimiera|h||||||tb|15o|o
+Willa Kazimierz Dolny|mh|||Krakowska 4C|24-120||xr|145|o
+Willa Murka|mh|||Krakowska 59|24-120||x0|113|o
+Za Dębem - pokoje gościnne|mh|||Dębowe Góry 2a|24-120||wd|116|o
+Pensjonat Kazimierski|x|4|25|Tyszkiewicza 38|24-120||z0|167|m|1
+Folwark Walencja|x|3|13|Góry 16|24-120||y7|182|m|1
+Restauracja Pod Wietrzną Górą|x|2|9|Krakowska 1|24-120||||m|1
+4 pokoje KD|ap||||||ye|14x|mo
+Camping Pielaka|x|1||Puławska 82|24-120||10f|184|m|1
+Chalet (nom non renseigné)|ch||||||wo|16z|mo
+Dom u Profesora|ap|||Krakowska 53|24-120||x5|11p|mo
+Pod Aniołem|ap||||||107|17v|mo
+W Starym Dworku|ap|||Krakowska 36a|24-120||xf|12e|mo

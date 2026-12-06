@@ -1,0 +1,7 @@
+@pl_gietrzwald|53.5|20.1|pl|Gietrzwałd
+Dom Pielgrzyma|h|||Kościelna 6|||1x1|11c|o
+Domus Mariae|h|||Klasztorna 2|||1x4|11t|o
+Hôtel (nom non renseigné)|h|||Źródlana 10|||1x8|12a|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1wu|175|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kościelna 5|||1wu|11e|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1g6|vt|mo

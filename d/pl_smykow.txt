@@ -1,0 +1,6 @@
+@pl_smykow|50.5|20.7|pl|Smyków
+Agroturystyka "Gratka"|mh||5||||1h3|1o6|o
+Korzyna|mh||5||||1l9|1vr|o
+U Zielarki|mh||5||||1p9|1ds|o
+Pyzówka|mh||4||||1cn|1r8|o
+Smykówka|mh||3|7|26-035||1mv|1gp|o

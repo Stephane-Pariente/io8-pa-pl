@@ -1,0 +1,21 @@
+@pl_czaplinek|51.0|15.8|pl|Czaplinek
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Agroturystyka "Nad jeziorkiem"|mh||||||j9t|3gy|o
+Dworek Szczere Pole|mh||||||izo|2j2|o
+Hotel Elekt|h||||||jrd|3bw|o
+Kapitańskie Gniazdo|mh||||||k40|3lj|o
+Machliny|h||||||j4y|48o|o
+Pałac Siemczyno|h||||||jq3|2kj|o
+Pokoje Pelikan|mh||||||jor|3c2|o
+Pomorska Zajazd Restauracja|h||||||jri|3bh|o
+Przystanek Czapla|h|||Drahimska 83|78-550||jv3|3au|o
+Psie Głowy|mh||||||ja1|3gi|o
+Qubus|h|||Plac Władysława Reymonta 7|59-500||xo|vp|o
+Ranczo u Stacha|mh||||||jb8|3vu|o
+Stary Zajazd|mh||||||k44|3ja|o
+Szkolne Młodziezowe Schronisko "Zacisze"|ah||||||jti|3b8|o
+Szkolne Schronisko Młodzieżowe "ZACISZE"|x||15|Parkowa 2|78-550||z0|vh|m|1
+Drawtur|x|2||Pięciu Pomostów 1|78-440||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||jh3|2vu|mo
+Maison d'hôtes (nom non renseigné)|mh||||||jqr|3bk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||jw1|37e|mo

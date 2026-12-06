@@ -1,0 +1,4 @@
+@pl_pieknagora|53.9|21.6|pl|Piękna Góra
+Ośrodek Wypoczynkowy Gwarek|h|||7|11-500||zg|yh|o
+Ośrodek Wypoczynkowy Łabędzi Ostrów|h||||11-500||110|x7|o
+Chalet (nom non renseigné)|ch||||||11i|wt|mo

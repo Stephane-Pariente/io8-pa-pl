@@ -1,0 +1,12 @@
+@pl_podzamcze|50.3|18.8|pl|Podzamcze
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Poziom 511 Design Hotel  & Spa|h|4|42|Bonerów 33|42-440|||||1
+Da Vinci|h|3|23|Podzamcze 45|26-060|||||1
+Pod Figurą|h|3|19|1b|42-440||16m|5qc||1
+Biały Dwór|h|||36a|82-500||r0a|yv|o
+Folwark pod Bukowcem|mh||||||19w|5zp|o
+Gościniec Pod Lilijką|ah|||Wojska Polskiego 21|42-440||16x|5rx|o
+Kaktus|h||||||16e|5rs|o
+POZIOM 511 Jura Wellness Hotel & Spa|h|4||Bonerów 33|42-440||15v|5t4|o
+Skalny|ah||||||17z|5su|o
+Chalet (nom non renseigné)|ch|||Bonerów 35|42-440||15i|5t3|mo

@@ -1,0 +1,20 @@
+@pl_tomaszowlubelski|50.3|23.2|pl|Tomaszów Lubelski
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Ibis Styles|h||51||||162|1oi|o
+Ibis Styles Tomaszów Lubelski|h|3|50|Lwowska 32|22-600|||||1
+Hotel Antoni|h|3|28|Kol. Łaszczówka 85|22-600||x0|1qz||1
+Hotel I Restauracja Staropolska|h|3|25|Lwowska 126|22-600|||||1
+Arkadia|h|2|19|Łaszczówka Kolonia 79|22-600|||||1
+Restauracja Hotel Avocado|h|2|16|Wyzwolenia 10|22-600|||||1
+Agroturystyka u Antka|h||||||1rp|3xn|o
+BP Motel|mo||||||zb|1pr|o
+Dom Pielgrzyma|ah||||||16c|1pr|o
+Dom Weselny Finezja|mh||||||1ri|2rj|o
+Hotel Sportowy|ah||||||159|1jv|o
+Restauracja & Hotel Staropolska|h|||Lwowska 126|22-600||11n|1ow|o
+Szkolne Schronisko Młodzieżowe przy II Liceum Ogólnokształcącym|ah|||Żwirki i Wigury 3|22-600||14q|1mp|o
+Valentino|mo||||||15x|1r2|o
+Zajazd Biesiada|h||||||17p|1bm|o
+Dworek Dąbrowa|x|3|7|Dąbrowa Tomaszowska 93|22-600||||m|1
+Hôtel (nom non renseigné)|h||||||148|1p1|mo
+Zagroda Łowiecka K.Ł. nr 61 Roztocze|ch||||||10t|17v|mo

@@ -1,0 +1,16 @@
+@pl_kolsko|51.8|15.8|pl|Kolsko
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Tanzanit|h|3|57|Jesionka 57|67-415||1i1|1cj||1
+Maison d'hôtes (nom non renseigné)|mh||||||1oc|1eh|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1nn|1bj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1q1|1b7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1lv|1ez|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1m0|1d9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1l6|1ev|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1l1|1fk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1m8|1eo|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1kp|1g0|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1mk|1e7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1lh|1f8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1mb|1do|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1q5|1co|mo

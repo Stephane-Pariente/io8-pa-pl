@@ -1,0 +1,4 @@
+@pl_siedmica|50.8|15.9|pl|Siedmica
+Kaskada|mh||||||1r2|1of|o
+Kwatera Myśliwska "Pod Czarnym Bocianem"|mh|||5|||1i1|1gl|o
+Chata "Pod lipą"|ch||||||1v7|1d1|mo

@@ -1,0 +1,41 @@
+@pl_dziwnowek|53.9|14.6|pl|Dziwnówek
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+"Contessa" - budynek A|mh|||Kamieńska 21|72-420||10z|1lm|o
+"Contessa" - budynek C|mh|||Kamieńska 17|72-420||115|1li|o
+Arkona|mh||||||119|1ls|o
+Astoria|mh||||||11r|1kn|o
+California|mh||||||116|1l0|o
+Coś innego|mh||||||121|1le|o
+Czarny Bursztyn|mh||||||11n|1ls|o
+Dom Gościnny Ania|mh||||||111|1l6|o
+Dom przy Plaży|mh||||||124|1l9|o
+Domki Finezja|mh||||||11s|1lw|o
+Domki Polarne|mh||||||11w|1lv|o
+Emi-Dom|mh||||||125|1lh|o
+Gray House Apartamenty|mh||||||113|1lb|o
+Jantar Medical SPA|h||||||11g|1kf|o
+Leń|mh||||||120|1ko|o
+Marcela|mh||||||117|1k7|o
+Maximus Spa|h|||Morska 20|72-420||121|1l5|o
+Nimfa|mh||||||11f|1lo|o
+ORW Zorza|mh||||||11w|1ll|o
+OW Familijni|mh|||Plażowa 2|72-420||11u|1kr|o
+OW Marevita|mh||||||11p|1l9|o
+OW Przystanek Alaska|mh|||Kamieńska 11|72-420||11h|1la|o
+OW Słoneczna Osada|mh||||||111|1ks|o
+Ość|mh||||||11z|1kq|o
+Przystań Dziwnówek|mh||||||10a|1lc|o
+U Karoliny|mh||||||10u|1l1|o
+Willa Karolinka|mh|||Wolności 2b|72-420||112|1k1|o
+Willa Mandala|mh||||||11q|1kp|o
+totu|mh||||||11z|1kh|o
+Świetlik|mh||||||11a|1ly|o
+Biały Dom|x|4||Kamieńska 12|72-420||11p|1k5|m|1
+Blue Sun|ap||||||11l|1m9|mo
+Camping WIKING|x|4||Wolności 3|72-420||11h|1jg|m|1
+Chalet (nom non renseigné)|ch||||||10c|1lb|mo
+Chalet (nom non renseigné)|ch||||||11a|1jp|mo
+Domy Nad Zalewem|ch||||||10m|1lh|mo
+Maison d'hôtes (nom non renseigné)|mh||||||116|1k0|mo
+Navy Blue|ap||||||11h|1m8|mo
+Willa Samana|ap|||Adama Mickiewicza 9|72-420||10z|1lz|mo

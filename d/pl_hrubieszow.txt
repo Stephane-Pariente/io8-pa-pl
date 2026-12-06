@@ -1,0 +1,9 @@
+@pl_hrubieszow|50.6|23.7|pl|Hrubieszów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Jagiełło|h|3|23|Grabowiecka 20|22-500||1mf|1al||1
+Gniecki Hotel&restaurant|h|3|22|Kolejowa 29|22-500|||||1
+Browar Sulewski|h|3|19|Dwernickiego 4D|22-500||1no|1fe||1
+Elf|mh|||Zamojska 12|22-500||1jo|1h4|o
+Gniecki|h|||Kolejowa 29|22-500||1j5|1ki|o
+Kasieńka|h|||Stanisława Staszica 6|22-500||1kh|1h6|o
+Szałas|h|||Wyzwolenia 46|22-500||1ln|1mu|o

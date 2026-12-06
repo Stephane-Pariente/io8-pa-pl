@@ -1,0 +1,5 @@
+@pl_alwernia|49.9|19.4|pl|Alwernia
+Antidotum|ah|||Karola Olszewskiego 34|||175|yg|o
+Cztery Pory Roku|h||||||18e|152|o
+Pokoje do wynajęcia|h|||Osiedle Kamionki 45|||192|12k|o
+Hôtel (nom non renseigné)|h|||Karola Olszewskiego 34|||175|yf|mo

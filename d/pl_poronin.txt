@@ -1,0 +1,36 @@
+@pl_poronin|49.2|19.8|pl|Poronin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Diamond Glamp|h||9|Suche 60C|34-520||10u|1gu|o
+Willa Karina - Ewa i Adam Bustryccy|mh||5|Tatrzańska 51c|34-520||10c|1r4|o
+Apartamenty Baciarskie|mh||2|Józefa Piłsudskiego 14A|34-520||12g|1le|o
+Dom Wypoczynkowy "Janina"|mh|||Jesionkówka 3A|34-520||zs|1om|o
+Domek Lilijka|mh|||Majerczykówka 1P|34-520||z4|1rw|o
+Folk Resort|mh|||Majerczykówka 11D|34-520||xz|1sl|o
+Gospodarstwo agroturystyczne Bustrycki|mh|||Tatrzańska 51b|34-520||10e|1r0|o
+Górska Grań|mh||||||z6|1s1|o
+Hosana|h||||||10h|1sb|o
+Mountain Glamp|h|||Suche 60C|34-520||118|1h6|o
+Orle Gniazdo|mh||||||yl|1to|o
+Ośrodek Wypoczynkowy Limba|mh|||Kośne Hamry 15a|34-520||zz|1uc|o
+Pensjonat Vena|h||||||11c|1ja|o
+Pokoje Gościnne Pawlikowsscy - "U Saszy"|mh|||Stasikówka 25|34-520||11f|1y3|o
+Pokoje Gościnne u Gosi|mh||||||11b|1xs|o
+Pokoje U Pawlikowskich|mh|||Majerczykówka 1L|34-520||z0|1ry|o
+Pokoje gościnne U Pyrnicki|mh|||Anieli Gut-Stapińskiej 20|34-520||13k|1lb|o
+Skalnity|mh|||Stasikówka 74c|34-520||11v|213|o
+Villa Gorsky|mh||||||yp|1s0|o
+Willa Majerczyk|mh|||Stasikówka 118|34-520||13g|240|o
+Willa Majerczyk|mh|||Tatrzańska 2c|34-520||11p|1l5|o
+Tatrzański Relax & Spa|x|3|22|Tatrzańska 19C|34-520||10o|1oj|m|1
+Litworówka|x|2|18|Tatrzańska K 3 B|34-520||||m|1
+Gromada|x|1|17|Kasprowicza 32A|34-520||||m|1
+Appartement touristique (nom non renseigné)|ap|||Stasikówka 74b|34-520||122|21k|mo
+CHAŁUPA - Pokoje Gościnne|ch||||||11r|1la|mo
+Górska Osada|ch|||Kośne Hamry 4C|34-520||108|1vg|mo
+Maison d'hôtes (nom non renseigné)|mh||||||yv|1t9|mo
+Maison d'hôtes (nom non renseigné)|mh|||Tatrzańska 4C|34-520||11t|1m4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||117|22w|mo
+Maison d'hôtes (nom non renseigné)|mh||||||109|1ug|mo
+Smrekowa Ostoja|ch|||Jesionkówka 17|34-520||yf|1om|mo
+U Pradziada|ap|||Stasikówka 74a|34-520||123|21c|mo
+Willa Pawlikowskich|ch||||||106|1vp|mo

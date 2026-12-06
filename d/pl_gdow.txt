@@ -1,0 +1,10 @@
+@pl_gdow|49.7|20.0|pl|Gdów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Oriza|h|3|20|Bocheńska 1311|32-420|||||1
+Babie Lato|h|2|14|Gdów 1353|32-420|||||1
+Chata Gieda|h|||171|32-420||1d4|1tg|o
+Dzikie Pola|mh||||||1lf|1g3|o
+Chalet (nom non renseigné)|ch|||Grzybowa 1344|32-420||1oh|19m|mo
+Chalet (nom non renseigné)|ch|||Obrytka 22|32-420||1kw|1md|mo
+Chalet (nom non renseigné)|ch||||||1mc|1yi|mo
+Hôtel (nom non renseigné)|h||||||1sc|1dm|mo

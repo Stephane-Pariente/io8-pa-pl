@@ -1,0 +1,3 @@
+@pl_sadry|0|0|pl|Sądry
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pensjonat "christel"|x|3|22|3|11-700||||m|1

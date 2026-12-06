@@ -1,0 +1,6 @@
+@pl_opalenica|52.1|16.2|pl|Opalenica
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Remes|h|4|58|Parkowa 48|64-330|||||1
+Kamienica|h||8||||1m1|1o1|o
+Hotel Remes • Sale Konferencyjne|h|||Parkowa 48|64-330||1od|1pg|o
+Hotel WODR|h||||||1he|1gn|o

@@ -1,0 +1,6 @@
+@pl_zawory|54.2|18.0|pl|Zawory
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+domek letniskowy zawory 1|mh|||Chmieleńska 22|83-333||v2|tw|o
+Chalet (nom non renseigné)|ch||||||xe|ww|mo
+Chalet (nom non renseigné)|ch||||||xb|yw|mo
+Tamowa|x|2||Zawory|83-333||xg|wu|m|1

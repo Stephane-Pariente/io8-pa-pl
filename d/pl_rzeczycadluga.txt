@@ -1,0 +1,3 @@
+@pl_rzeczycadluga|50.5|21.9|pl|Rzeczyca Długa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dwór Galicja|h|2|23|222|37-455||y5|19i||1

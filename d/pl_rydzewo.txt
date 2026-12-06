@@ -1,0 +1,4 @@
+@pl_rydzewo|0|0|pl|Rydzewo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Camping "echo"|x|3||Mazurska 48|11-513||||m|1
+Camping Rydzewo|x|1||Mazurska 50|11-513||||m|1

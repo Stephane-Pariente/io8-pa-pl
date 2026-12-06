@@ -1,0 +1,13 @@
+@pl_mielenko|54.1|15.9|pl|Mielenko
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Baltin Hotel & Spa|h|4|35|Akacjowa 31a|76-032||165|w5||1
+Asia Pokoje gościnne|mh|||Lipowa 43|76-032||152|uu|o
+Dom Wczasowy Chabrowe Wzgórze|mh|||Chabrów 13|76-032||15j|z5|o
+Domki Wczasowe Alicja|mh|||Unii Europejskiej 12|76-032||15s|zu|o
+Domki u Weroniki|mh|||Lazurowa 5|76-032||14m|vu|o
+Villa Dolores Mielenko|h||||||15q|v5|o
+Camping "ara" 107|x|3||Plażowa 9|76-032||||m|1
+Maison d'hôtes (nom non renseigné)|mh|||Poziomkowa 2|76-032||16t|ye|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15g|xz|mo
+Maison d'hôtes (nom non renseigné)|mh||||||157|th|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15t|yb|mo

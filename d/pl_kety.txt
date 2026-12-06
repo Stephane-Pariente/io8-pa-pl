@@ -1,0 +1,5 @@
+@pl_kety|49.7|19.1|pl|Kęty
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Relax|h|3|31|Młodzieży Polskiej 1|32-650||1en|ti||1
+Rycerska|h||23||||1f3|xy|o
+Piwnica Rycerska|h|3|22|Rynek 8|32-650|||||1

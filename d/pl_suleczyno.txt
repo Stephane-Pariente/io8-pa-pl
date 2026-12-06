@@ -1,0 +1,6 @@
+@pl_suleczyno|54.0|17.6|pl|Sulęczyno
+Leśny Dwór|h|4|30|Stefana Żeromskiego 15|83-320||1td|1e6|o
+Chata Baryła|mh||||||1iz|1jn|o
+Muchomorek|mh||||||1r6|1cy|o
+Zielony Raj|mh|||Słoneczna 18|83-320||1rb|1ck|o
+Pokoje nad jeziorem Węgorzyno|ch|||Żakowo 15|83-320||1w5|1ft|mo

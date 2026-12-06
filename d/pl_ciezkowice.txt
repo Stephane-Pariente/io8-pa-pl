@@ -1,0 +1,7 @@
+@pl_ciezkowice|49.6|20.8|pl|Ciężkowice
+Diecezjalny Dom Rekolekcyjny w Ciężkowicach|mh|||Rekolekcyjna 13|33-190||1cz|1c5|o
+Dom Gościnny "Retro"|mh|||Świętego Andrzeja 2|33-190||1fx|1c1|o
+Smakosz|mh|||Krynicka 33|33-190||1ew|1a0|o
+Szkolne Schronisko Młodzieżowe|ah|||Świętego Andrzeja|33-190||1fx|1bx|o
+Zajazd "Relax"|mh|||Jana Brońka 6|33-190||1fc|197|o
+Appartement touristique (nom non renseigné)|ap|||Rynek 28|33-190||1fp|1c3|mo

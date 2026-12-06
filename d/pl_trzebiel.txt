@@ -1,0 +1,9 @@
+@pl_trzebiel|51.5|14.6|pl|Trzebiel
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Intertank|mo|1|20|Królów|68-212||11o|20k||1
+Hotel & Restaurant Pałac Brühla|h||||||27g|1bq|o
+Hotel A18|h|||Jagłowice 28|68-212||150|1qy|o
+Pałacyk Tuplice|h||||||1cp|1rl|o
+Pokoje nad Nysą|mo||||||1ap|181|o
+Ptasi Ogród|mo||||||296|1az|o
+Auberge de jeunesse (nom non renseigné)|ah||||||16x|19s|mo

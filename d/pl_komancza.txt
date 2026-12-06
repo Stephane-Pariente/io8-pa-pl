@@ -1,0 +1,16 @@
+@pl_komancza|49.1|21.9|pl|Komańcza
+Pod Kominkiem|mh||20|133|38-543||1tm|1bn|o
+K85 Noclegi Komańcza|mh||5|85|38-543||1us|1ch|o
+Agroturystyka Być Roman|mh||||||1uc|19f|o
+Agroturystyka u Marii|mh|||18|38-543||1wm|1f0|o
+Daria i Stefan Boiwka|mh|||147|38-543||1sb|1ag|o
+Leśna Willa PTTK|ah|||26|38-543||1wv|1d8|o
+Leśny Dzban|mh|||2|38-543||1y7|1gq|o
+Ośrodek Rekolekcyjno-Wypoczynkowy Sarepta|ah||||||1ts|1a9|o
+Przystanek Letnisko|mh|||14a|38-543||1wb|1ev|o
+Stare Schronisko|mh|||Komańcza 100|||1t7|1eu|o
+Chalet (nom non renseigné)|ch||||||1zk|1x0|mo
+Domki letniskowe Niezapominajka|ch||||||1we|1ef|mo
+Domki nad Rzeką|ch|||140|38-543||1t7|1bf|mo
+Osada Szara Wadera|ch||||||225|1t8|mo
+Zakątek Łupkowski|ch|||54|38-543||14m|1fn|mo

@@ -1,0 +1,5 @@
+@pl_majdanwielki|50.3|23.1|pl|Majdan Wielki
+Domek wypoczynkowy "Borki"|mh|||Borki 12a|22-440||1qi|13c|o
+Siedlisko Saki|mh|||9|22-440||1sa|1hq|o
+Maison d'hôtes (nom non renseigné)|mh||||||1i6|19q|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1hn|1ai|mo

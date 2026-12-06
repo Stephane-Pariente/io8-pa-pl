@@ -1,0 +1,8 @@
+@pl_zabnica|49.4|19.0|pl|Żabnica
+Agroturytyka Corno Owca|mh|||Rowerowa 3|||1gl|113|o
+Bojcerówka|mh||||||14k|147|o
+Ośrodek Wypoczynkowy Wojtakówka|mh|||Wojtatówka 13|||17c|1cb|o
+Pod Halą Boraczą Agroturystyka|mh|||Boracza 15|||153|1b0|o
+Pokoje Przy Szlaku|mh|||Skalna 2|||1gd|115|o
+Wynajem pokoi Romanka|h|||Świerkowa 1|34-250||18e|1dz|o
+Górska stacja turystyczna "Matlakówka" im Bolka Gotowta|ch||||||1eb|1jv|mo

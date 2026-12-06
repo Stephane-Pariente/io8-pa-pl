@@ -1,0 +1,5 @@
+@pl_gaj|52.4|21.1|pl|Gaj
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Gościnny Gaj|mo|3|27|Wyszkowska 1|07-230||xr|2do||1
+Maison d'hôtes (nom non renseigné)|mh||||||11w|1kl|mo
+Maison d'hôtes (nom non renseigné)|mh||||||11a|1ja|mo

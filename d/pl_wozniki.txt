@@ -1,0 +1,3 @@
+@pl_wozniki|50.5|18.9|pl|Woźniki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pałac  Czarny  Las|h|4|50|Czarny Las 8|42-289||zb|1au||1

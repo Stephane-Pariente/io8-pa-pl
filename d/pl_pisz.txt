@@ -1,0 +1,18 @@
+@pl_pisz|53.5|21.6|pl|Pisz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Nad Pisą|h|3|103|Ratuszowa 13|12-200||zj|1m5||1
+Hotel Roś|h|2|27|Aleja Turystów 3|12-200||123|1o7||1
+Hotel Joseph Conrad|h|2|23|Turystów 11|12-200||12o|1q0||1
+Leśna Residence & SPA|mh||9|Leśna 22|||xt|1ig|o
+4 Asy|mh|||Kalinowa 2|12-200||116|1qf|o
+Chalet (nom non renseigné)|ch||||||192|2hg|mo
+Chalet (nom non renseigné)|ch||||||198|2i7|mo
+Chalet (nom non renseigné)|ch||||||18p|2h3|mo
+Chalet (nom non renseigné)|ch||||||18h|2eb|mo
+Chalet (nom non renseigné)|ch||||||18n|2ft|mo
+Chalet (nom non renseigné)|ch||||||18n|2f6|mo
+Chalet (nom non renseigné)|ch||||||15z|218|mo
+Domki Maldanin Mazury|ap||||||15b|1hu|mo
+Hôtel (nom non renseigné)|h||||||125|1po|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15g|1zr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||18k|2eu|mo

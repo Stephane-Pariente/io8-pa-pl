@@ -1,0 +1,24 @@
+@pl_nowawies|49.6|16.2|pl|Nowa Wieś
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Blue Diamond Hotel|h|4|51|414|36-001||3rw|193y||1
+Przystań Nad Sołą|h|3|21|Mostowa 17|32-651||2lx|n4q||1
+Hotel Karczma Łabędź|h|3|16|Marsa 2|14-200||uyk|qbu||1
+Fenix|h|3|15|246|36-001|||||1
+Agroturystyka Borek|mh|||147|36-100||50a|16eu|o
+Agroturystyka pod Lipą|mh|||154|36-100||4z0|16fl|o
+Agroturystyka z hucułkiem|mh|||156|36-100||4yq|16gb|o
+Dwór Hipolitów|mh||||||j1h|vr1|o
+Folwark Widniówka|mh|||82|23-465||990|1ff7|o
+Gospodarstwo agroturystyczne „Ranczo Windyki”|mh||||||v4k|qeo|o
+Gościniec Nowa Wioska|mh|||155|58-308||8za|17v|o
+Hotel Mistral|h|||Krakowska 5|42-262||8og|mtn|o
+Hotel Restauracja FENIX|h|||Nowa Wieś|||3ug|196d|o
+Mazurskie Centrum Aktywnego Wypoczynku Gerczak|h||||||vds|qen|o
+Nocleg Pod Cisowym Gajem|mh|||9|37-740||w4|1ces|o
+Nowinka|mh|||21|57-530||4md|47r|o
+Perła Gór|mh|||34|57-530||4kh|4cz|o
+Rudka|mh|||Jowisza 91|14-200||v15|q6s|o
+Santa Natura Resort & SPA|h|||31|96-315||j05|vde|o
+Skansen Pomezania|mh|||Kałduny 39a|14-204||utv|qpb|o
+Maison d'hôtes (nom non renseigné)|mh||||||8jl|mix|mo
+Maison d'hôtes (nom non renseigné)|mh||||||iys|uv8|mo

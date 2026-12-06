@@ -1,0 +1,5 @@
+@pl_karwienskieblotodrugie|54.7|18.0|pl|Karwieńskie Błoto Drugie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Batory|x|2|41|Północna 1|84-105||||m|1
+Maison d'hôtes (nom non renseigné)|mh|||Wczasowa 199|84-105||xt|16o|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wczasowa 163|84-105||xt|18i|mo

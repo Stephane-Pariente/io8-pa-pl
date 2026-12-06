@@ -1,0 +1,7 @@
+@pl_jerzmanowice|50.0|19.6|pl|Jerzmanowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Chochołowy Dwór|h|3|31|Jerzmanowice 54A|32-048||1lg|1cx||1
+Green Hotel|h|3|17|Sąspów 122|32-048|||||1
+Agroturystyka Jurajska|mh||||||1io|1au|o
+Gospodarstwo Agroturystyczne "Jan"|mh|||Krakowska 41|32-048||1po|13b|o
+Małgosia|x||6|Łazy 41|32-048||||m|1

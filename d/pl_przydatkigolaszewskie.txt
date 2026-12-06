@@ -1,0 +1,3 @@
+@pl_przydatkigolaszewskie|0|0|pl|Przydatki Gołaszewskie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+"podgrodzie"|h|2|14|Przydatki Gołaszewskie 3|87-820|||||1

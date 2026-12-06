@@ -1,0 +1,16 @@
+@pl_lubniewice|52.3|15.1|pl|Lubniewice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Woiński Spa|h|4|56|Ratuszowa 3|69-210||1mz|12u||1
+Agroturystyka Ranczo Frontczaka|mh|||Sulęcińska 13|69-210||1kn|10r|o
+Ośrodek Wypoczynkowy "Laguna"|mh||||||1jb|v3|o
+Ośrodek Wypoczynkowy "Pod Basztą"|mh|||Sosnowa 1|69-210||1ob|xh|o
+Szkolne Schronisko Młodzieżowe|x||7|Osiedle Słowiańskie 4|69-210||||m|1
+Chalet (nom non renseigné)|ch||||||1o4|12f|mo
+Chalet (nom non renseigné)|ch||||||1p0|12a|mo
+Chalet (nom non renseigné)|ch||||||1n8|108|mo
+Chalet (nom non renseigné)|ch||||||1ok|12a|mo
+Chalet (nom non renseigné)|ch||||||1j7|vl|mo
+Chalet (nom non renseigné)|ch||||||1jd|uy|mo
+Chalet (nom non renseigné)|ch||||||1gy|tt|mo
+Chalet (nom non renseigné)|ch||||||1gv|uf|mo
+Ośrodek Szkoleniowo-Wypoczynkowy LubSol|ch||||||1on|125|mo

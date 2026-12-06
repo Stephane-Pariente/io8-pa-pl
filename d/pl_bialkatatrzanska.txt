@@ -1,0 +1,62 @@
+@pl_bialkatatrzanska|49.2|19.9|pl|Białka Tatrzańska
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Bania Thermal & Ski|h|4|96|Środkowa 181|34-405|||||1
+Toporów|h|3|68|Środkowa 167A|34-405|||||1
+Bystra|h|3|48|Śrdokowa 180B|34-405|||||1
+Liptakówka|h|3|41|Środkowa 169|34-405||1fx|1kz||1
+Zawrat Ski Resort & Spa|h|3|40|Kaniówka 28 B|34-405||19q|1kt||1
+Carlina|h|3|22|Środkowa 75|34-405||1e2|1mf||1
+ApartHotel Diamond|h|||Środkowa 284D|34-405||1ik|1k3|o
+Aparthotel Góralski|h||||||1j4|1ka|o
+Aparthotel Rabiań-SKI|h|||Kaniówka 49R|34-405||1ag|1kw|o
+Babka i Panocek|h|||Kaniówka 46A|34-405||1b7|1n3|o
+Black Mountain Residece|h|||Środkowa 285F|34-405||1iw|1k9|o
+Chramiec|mh|||Środkowa 2B|34-405||1c6|1mm|o
+Czerwone Wierchy|mh|||Kaniówka 32A|34-405||1ae|1lz|o
+DW Maria|mh||||||1h6|1l7|o
+Dolina Białki|mh|||Kaniówka 13B|34-405||1a0|1mm|o
+Dom Wypoczynkowy STOKROTKA|h||||34-405||1fm|1lh|o
+Grand Tatry|h||||||1h5|1lb|o
+Helena Gał|mh|||Grapa 1c|34-405||1lm|1km|o
+Hotel Górski|h|||Środkowa 182K|34-405||1fi|1ix|o
+Hotel Na Brzyzku|h|||Środkowa 106C|34-405||1eb|1kw|o
+Hotel u Beaty i Tomka|h|||Kaniówka 67|34-405||1c4|1n6|o
+Hotel u Hanki|h|||Kaniówka 65|34-405||1c7|1ne|o
+Kaniówka Ski Resort|h|||Kaniówka 19/B|34-405||19v|1la|o
+Leśne Apartamenty|mh|||Środkowa 2A|34-405||1c9|1mt|o
+Magnat|mh|||Środkowa 140|34-405||1fb|1lf|o
+Magnolia|mh|||Środkowa 192|34-405||1h2|1l6|o
+Malgosja|h||||||1hh|1k6|o
+Pensjonat Burkaty|mh|||Środkowa 252a|34-405||1i5|1ld|o
+Pensjonat Dziubas|mh|||Środkowa 224|34-405||1hg|1kb|o
+Pensjonat Silverton|mh|||Kaniówka 28C|34-405||1ab|1mg|o
+Pensjonat pod Kotelnicą|mh|||Środkowa 207A|34-405||1h9|1jw|o
+Pesjonat  u Kseni|mh|||Grapa 55|34-405||1lm|1k5|o
+Pod Tatrami|mh|||Środkowa 49|34-405||1dg|1n0|o
+Pod Tatrami 2|mh|||Środkowa 59a|34-405||1do|1mf|o
+Pokoje gościnne "U Gieni"|mh|||Kaniówka 56|34-405||1bp|1nk|o
+Rezydencja Silverton|mh|||Kaniówka 28A|34-405||1an|1n9|o
+Toporów Premium|h||||||1fy|1lq|o
+Toporów Style|h||||||1fx|1li|o
+Trybsz Agroturystyka Maria Bartyczak,|mh||||||1lu|1tj|o
+U Ani|mh|||Środkowa 30a|34-405||1d6|1n9|o
+U Harnika|mh||||||1cw|1nk|o
+Willa Harnikówka|mh|||Kaniówka 39|34-405||1aw|1ms|o
+Willa Stożek|mh|||Środkowa 182b|34-405||1g5|1k0|o
+Willa nad Białką|mh||||||1f4|1lx|o
+Wypas Hills|mh||||||1nd|1m8|o
+Wypoczynek u Komperdów|mh||||||19r|1ms|o
+Zajazd Białczański|mh|||Środkowa 57a|34-405||1dm|1mf|o
+Bania|x|3|44|Środkowa 181|34-405||||m|1
+Dziubas|x|3|32|Środkowa 224a|34-405||||m|1
+Burkaty|x|3|25|Środkowa 252 A|34-405||||m|1
+Silverton|x|3|11|Kaniówka 28 c|34-405||||m|1
+Apartament Ruczaj Białka Tatrzańska|ap|||Grapa 29|34-405||1nj|1m6|mo
+Białka SPA & Resort|ap|||Środkowa 161C|34-405||1fe|1kp|mo
+Chalet (nom non renseigné)|ch||||||1h7|1ix|mo
+Domek Silverton|ch|||Kaniówka 28A|34-405||1am|1n7|mo
+Domki Wiocha|ch||||||1h6|1ir|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ky|1lv|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1bq|1p4|mo
+Sun&Ski Maciejówka|ch|||Kaniówka 29ABCD|34-405||1a8|1ly|mo
+Willa Joanna|ch|2|||||1h5|1kf|mo

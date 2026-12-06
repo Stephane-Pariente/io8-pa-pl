@@ -1,0 +1,11 @@
+@pl_werbkowice|50.6|23.6|pl|Werbkowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Agroturystyka|ah|||Generała Władysława Sikorskiego 21|22-550||17g|19r|o
+Agroturystyka Stokrotka|ah|||Polna 4|22-550||18g|194|o
+Dom weselny Karolina.|mh|||Zamojska 21|22-550||16q|15x|o
+Noclegi|mh|||Stanisława Buczyńskiego 5|22-550||16g|1bj|o
+Noclegi w "Karolinie"|mh||||||16q|15y|o
+Magnolia|x|1|8|Gozdów 164|22-550||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||167|1at|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16q|19t|mo
+Maison d'hôtes (nom non renseigné)|mh||||||18e|19h|mo

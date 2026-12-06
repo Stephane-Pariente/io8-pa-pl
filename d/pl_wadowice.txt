@@ -1,0 +1,9 @@
+@pl_wadowice|49.7|19.3|pl|Wadowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Młyn Jacka Hotel & Spa|h|4|67|Jaroszowice 234|34-100||16l|1m7||1
+Radocza Park Business Hotel|h|4|58|Parkowa 1|34-100|||||1
+Badura|h|3|24|Wenecja 4|34-100||1cn|1my||1
+Podhalanin|h|||Wojska Polskiego 17|34-100||1h1|1gq|o
+Villa Del Arte|mh|||Jana Iwańskiego 13|34-100||1ei|1g1|o
+Apartamenty w Wadowicach III|ap|||Spadzista 6|34-100||1em|1hr|mo
+Motel (nom non renseigné)|mo||||||1eu|1rc|mo

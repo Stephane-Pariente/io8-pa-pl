@@ -1,0 +1,9 @@
+@pl_kolesin|51.9|15.6|pl|Kolesin
+AgroSulek|h|||Stare Kramsko 54D|66-111||1mh|19s|o
+Dwór Kolesin|h|||15|66-111||1sq|186|o
+Pensjonat Pod Dębem|h|||Babimojska 13a|66-120||1cy|21g|o
+Via Villa|h|||Powstańców Wielkopolskich 7|66-111||1ud|19d|o
+Chalet (nom non renseigné)|ch||||||1l8|1s1|mo
+Hôtel (nom non renseigné)|h||||||1nu|vs|mo
+Hôtel (nom non renseigné)|h||||||1rq|13h|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1lt|1et|mo

@@ -1,0 +1,3 @@
+@pl_bolszewo|54.5|18.0|pl|Bolszewo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Victoria|h|3|75|zamostna 1|84-239||uv|1dz||1

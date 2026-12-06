@@ -1,0 +1,6 @@
+@pl_ostrzeszow|51.3|17.8|pl|Ostrzeszów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Sportowy - poz 46|h|1|25|Kąpielowa 5|63-500|||||1
+Zajazd Ostrzeszów|h|1|11|gen. sikorskiego|63-500|||||1
+Hotel Dworek|h|3|10|Kaliska 09-lip|62-500||zo|10x||1
+Hôtel (nom non renseigné)|h||||||w6|zi|mo

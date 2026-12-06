@@ -1,0 +1,9 @@
+@pl_obornikislaskie|51.1|16.7|pl|Oborniki Śląskie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Retro|h||||||1jq|1n9|o
+Pokoje gościnne|mh|||Władysława Sikorskiego 8|55-120||1lr|1ms|o
+Chalet (nom non renseigné)|ch||||||1kv|1lz|mo
+Chalet (nom non renseigné)|ch||||||1kk|1mf|mo
+Chalet (nom non renseigné)|ch||||||1dv|1c9|mo
+Pod Topolą|x|2||Zielona 4|55-035||||m|1
+Recepcja Campingu|ch||||||1kv|1mc|mo

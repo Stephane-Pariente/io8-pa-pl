@@ -1,0 +1,4 @@
+@pl_kalnica|49.0|22.3|pl|Kalnica
+Ośrodek Wypoczynkowy Bogdanka|h|3|30|5|38-608||1ia|ws|o
+Szkolne Schronisko Młodzieżowe w Kalnicy|ah|||21|38-608||1i7|ym|o
+U Oli|mh|||35|38-607||1hn|wl|o

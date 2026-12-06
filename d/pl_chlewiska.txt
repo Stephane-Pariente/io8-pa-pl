@@ -1,0 +1,4 @@
+@pl_chlewiska|51.1|20.6|pl|Chlewiska
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Manor House Spa|h|4|41|Czachowskiego 56|26-510||14m|17b||1
+Manor House Pałac Odrowążów|h|5|18|Czachowskiego 56|26-510||14w|17u||1

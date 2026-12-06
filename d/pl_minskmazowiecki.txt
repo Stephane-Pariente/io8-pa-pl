@@ -1,0 +1,7 @@
+@pl_minskmazowiecki|52.0|21.3|pl|Mińsk Mazowiecki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Partner|h|3|38|Konstytucji 3 Maja 7|05-300|||||1
+Hotel pracowniczy|h|||Kolejowa 29|05-300||1dh|1ue|o
+Stylowa|h|||Józefa Piłsudskiego 46|05-300||1d7|203|o
+Zajazd pod Różami|h|||Warszawska 185|05-300||1dp|246|o
+zajazd|h||||||1jh|1d5|o

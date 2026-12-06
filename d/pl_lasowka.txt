@@ -1,0 +1,9 @@
+@pl_lasowka|50.1|16.3|pl|Lasówka
+Doboszówka|mh|||27a|57-500||1o9|131|o
+Hotel Korona|h||||||1eg|1cm|o
+Leśny Domek|mh|||9|57-517||1pi|12m|o
+Orlicka Chata|mh|||5|57-517||1m5|15h|o
+Sudecka Chata|mh|||8|57-517||1je|183|o
+Wzgórze Owiec Sheep Hill|mh||||||1ef|1ds|o
+Zacisze|mh|||27|57-517||1o1|13q|o
+Strażnica pod Lasem|ap||3|62a|57-517||1kc|19f|mo

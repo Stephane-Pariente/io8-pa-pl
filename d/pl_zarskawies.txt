@@ -1,0 +1,8 @@
+@pl_zarskawies|51.0|14.9|pl|Żarska Wieś
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Picaro Żarska Wieś Południe|h||48|9a|59-900||1gv|1nj|o
+Picaro Żarska Wieś Północ|h||48|9a|59-900||1gf|1l5|o
+Picaro|h|3|47|ŻARSKA WIEŚ 9a|59-900|||||1
+Picaro|h|3|47|Południe 9|59-900|||||1
+Pałac w Lasowie|h||5||||1qz|102|o
+Motel Truckera|mo||||||1lm|1q0|o

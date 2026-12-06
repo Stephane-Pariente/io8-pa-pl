@@ -1,0 +1,4 @@
+@pl_zawidowice|51.8|17.7|pl|Zawidowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Karczma Stara Stajnia|h|||14a|||vt|196|o
+Stara Stajnia|h|3||Zawidowice 14g|63-300|||||1

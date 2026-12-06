@@ -1,0 +1,6 @@
+@pl_studzianki|51.4|19.7|pl|Studzianki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Fox|h|2|42|29|97-320||td|1g0||1
+Arboretum|h|2|13|19a|97-320||te|1id||1
+Pięć Dębów|h||||||e1g|ryv|o
+Chalet (nom non renseigné)|ch|||Uroczysko Pustelnia 2/1|16-030||e1x|s0a|mo

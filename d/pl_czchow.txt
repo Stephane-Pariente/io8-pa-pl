@@ -1,0 +1,4 @@
+@pl_czchow|49.7|20.5|pl|Czchów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Łaziska|h|2|19|Kolonia 4|32-860||uv|1c3||1
+Zacisze|x|2|12|Kwaśniówka 23|32-860||z6|18p|m|1

@@ -1,0 +1,36 @@
+@pl_czestochowa|50.6|18.8|pl|Częstochowa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+IBIS Częstochowa|h|2|125|Jaskrowska 22|42-200|||||1
+Hotel Mercure  Częstochowa Centrum|h|3|102|Ks J Popieluszki 2|42-200|||||1
+Arche Hotel Częstochowa|h|4|88|Oleńki 20|42-200|||||1
+Scout|h|3|55|Drogowców 12|42-200|||||1
+Arche Hotel Częstochowa City|h|3|38|Oleńki 20|42-200|||||1
+Wenecki|h|2|35|12|42-200||1nb|2iq||1
+Ha - Ga|h|1|32|Katedralna 9|42-200|||||1
+Sonex|h|3|31|45|42-200|||||1
+Browar Czenstochovia|h|3|18|Korczaka 14|42-200|||||1
+Constancja|h|3|16|Rydza Śmigłego 28|42-200||1eb|2hu||1
+Bonaparte|h|2|14|Osada Młyńska 3|42-200||1hz|1xa||1
+Sekwana|h|1|14|Wieluńska 24|42-200||1ny|2au||1
+Apartamenty Komfort|h||||||1o4|2ig|o
+Arche|h||||||1mk|28z|o
+Czenstochovia|h||||||1kk|2ej|o
+Dom rekolekcyjny św. Kaspra|ah|||Edwarda Mąkoszy 1|42-217||1nw|2cw|o
+Gościniec u Jana|ah|||Wrzosowa 2A|42-290||1kb|1j4|o
+Grand|h||||||1p3|2n1|o
+HaGa|h||||||1mb|2i9|o
+Hale Noclegowe|ah||||||1mm|29u|o
+Hostel 01|ah||||||1er|2ls|o
+Hostel 42-200|ah||||||1mt|2fb|o
+Ibis|h|2||Jaskrowska 22|42-202||1oe|2l1|o
+Park 17|h||||||1ls|2ae|o
+Pokoje Gościnne Polo|h||||||1mj|2hs|o
+Polonia|h||||||1mf|2hm|o
+Stacja Centrum|ah|||Giuseppe Garibaldiego 30|42-202||1nj|2hm|o
+Zajazd Joasia|mo|||Spółdzielczości 4a|42-280||1i7|1va|o
+Złote Arkady|h|||Tadeusza Boya-Żeleńskiego 12|42-217||1kq|2fg|o
+Apartamenty Nowa Kamienice|ap|||Karola Szymanowskiego 22A|42-217||1mr|2cz|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Koksowa 3|||1h8|2wz|mo
+Hôtel (nom non renseigné)|h||||||1n8|2co|mo
+Motel (nom non renseigné)|mo||||||1fh|2xr|mo
+Oleńka|x|1||Oleńki 22/30|42-200||||m|1

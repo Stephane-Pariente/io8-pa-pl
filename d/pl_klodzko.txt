@@ -1,0 +1,14 @@
+@pl_klodzko|50.3|16.5|pl|Kłodzko
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Metro|h|3|40|Boguszyn 79b|57-300|||||1
+Hotel Marhaba Restauracja Śnieżnik|h|2|20|Ignacego Daszyńskiego 16|57-300||11o|16r|o
+Korona|h|2|20|Noworudzka 1|57-300||132|14z||1
+Śnieżnik|h|2|20|Daszyńskiego 16|57-300|||||1
+Apartament Malinowa Dolina|mh||||||wy|1as|o
+Dom Wycieczkowy "Na stadionie"|ah|||Janusza Kusocińskiego 2|57-300||zs|166|o
+Przy Żelaznym Moście|mh||||||125|17o|o
+Willa "Kłodzko-Zacisze"|mh||||||130|1aq|o
+Dom Wycieczkowy|x||12|Kusocińskiego 1|57-300||dxz|qkn|m|1
+Apartamenty w Starym Browarze|ap||6|Śląska 4|57-300||12i|189|mo
+Aparnamenty Majówka|ap|||Rodzinna 53|57-300||11n|13t|mo
+Domy Słońca|ch||||||wm|1a9|mo

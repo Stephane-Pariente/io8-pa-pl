@@ -1,0 +1,5 @@
+@pl_jasionka|50.0|21.9|pl|Jasionka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Holiday Inn Express Rzeszów Airport|h|3|120|952|36-002||wo|yr||1
+Hotel Pałac|h|3|49|1d|36-002||vc|17q||1
+Dwór Ostoya|h|||1a|36-002||vc|18b|o

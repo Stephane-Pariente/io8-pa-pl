@@ -1,0 +1,10 @@
+@pl_pszczyna|49.8|18.8|pl|Pszczyna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Piaskowy|h|3|45|Piechurów 3|43-200|||||1
+Imperium|h|3|28|Bielska 54|43-200||18g|18s||1
+Pttk|h|1|23|Bogedaina 16|43-200|||||1
+U  Michalika|h|3|21|Dworcowa 11|43-200||1dg|14y||1
+Dom Turysty|h||||||1bp|11r|o
+Globus|h||||||1bo|17g|o
+Piano Nobile|h||||||1db|13h|o
+Retro|h||||||1d4|13q|o

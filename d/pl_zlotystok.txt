@@ -1,0 +1,9 @@
+@pl_zlotystok|50.3|16.7|pl|Złoty Stok
+Pensjonat Złoty Jar|mh||17|Złota 24|57-250||109|1bb|o
+Au Room|ah||10|Złota 7|57-250||12w|1cl|o
+Gold Stok|h||||||13u|1bu|o
+Na poddaszu|h|||3 Maja 10|||14m|1do|o
+ROD Radość|h|||3 Maja 33|||15k|1e1|o
+Sport-kompleks|h|||Chemików 8|||157|1d0|o
+Złotek|mh|||Bolesława Prusa 3|57-250||174|1ei|o
+Złoty Zakątek|h|||Romualda Traugutta 11|57-250||14l|1fq|o

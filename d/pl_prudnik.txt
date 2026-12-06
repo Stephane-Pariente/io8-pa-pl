@@ -1,0 +1,6 @@
+@pl_prudnik|50.2|17.4|pl|Prudnik
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Oaza|h|3|27|Zwycięstwa 2|48-200||ww|18e||1
+Szkolne Schronisko Młodzieżowe „Dąbrówka”|ah||23|Generała Henryka Dąbrowskiego 26|48-200||w4|1b1|o
+Olimp|h|3|11|Łucznicza 1|48-200||vr|1dj||1
+Noclegi|h|||Powstańców Śląskich 17|48-200||zc|1hv|o

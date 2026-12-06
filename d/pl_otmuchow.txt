@@ -1,0 +1,9 @@
+@pl_otmuchow|50.3|17.0|pl|Otmuchów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotelik|mo||||||19y|1g4|o
+Chalet (nom non renseigné)|ch||||||1cr|113|mo
+Chalet (nom non renseigné)|ch||||||1c9|13e|mo
+Chalet (nom non renseigné)|ch||||||1d0|10j|mo
+Chalet (nom non renseigné)|ch||||||1ce|12p|mo
+Hôtel (nom non renseigné)|h|||Tadeusza Kościuszki 6|48-385||19y|1co|mo
+Ośrodek PTTK|x|2||Plażowa 6|48-385||||m|1

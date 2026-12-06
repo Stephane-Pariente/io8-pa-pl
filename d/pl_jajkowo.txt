@@ -1,0 +1,4 @@
+@pl_jajkowo|53.1|19.3|pl|Jajkowo
+Restauracja & Hotel Cykada|h|3|25|51|87-313||1fl|1gc|o
+Pawilon hotelowy|mh||||||1gg|1cn|o
+Maison d'hôtes (nom non renseigné)|mh||||||1g7|1cp|mo

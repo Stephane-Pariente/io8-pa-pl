@@ -1,0 +1,6 @@
+@pl_rudka|50.8|21.2|pl|Rudka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Rudka|h|2|15|Rudka 4|27-415|||||1
+Gościniec Brański|h||||||f1j|ck9|o
+Hotel Restauracja Rudka|h|||4|27-415||15r|xa|o
+Chalet (nom non renseigné)|ch|||Olendzka 37|17-123||er6|bv4|mo

@@ -1,0 +1,10 @@
+@pl_czeladz|50.2|18.9|pl|Czeladź
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Szafran|h|4|115|Będzińska 82|41-250||we|1ll||1
+Rycerski|h|3|26|ul. Będzińska 53|41-250||xr|1id||1
+Pod Filarami|h|3|13|Dehnelów 12|41-250|||||1
+Hostel|ah||||||x8|1af|o
+Hotel MOSiR|h||||||w6|1am|o
+Pałac Saturna Termy Rzymskie|h||||||u2|1b4|o
+Restauracja i Hotel Pod Filarami|h|||Dehnelów 12|41-250||tz|1ae|o
+Simar Hostel|ah|||Sosnowa 27|41-250||tw|1cr|o

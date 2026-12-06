@@ -1,0 +1,5 @@
+@pl_mojesz|50.9|15.4|pl|Mojesz
+Dom Cukiernika|mh|||21|59-600||1go|1i1|o
+Lawendowa Stajnia|mh|||15|59-600||1hl|1hx|o
+Pod Lipami|mh|||17|59-600||1ha|1hv|o
+Srebrna Dolina|mh|||20|59-600||1gy|1hy|o

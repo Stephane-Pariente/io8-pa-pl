@@ -1,0 +1,25 @@
+@pl_kroscienkonaddunajcem|49.3|20.3|pl|Krościenko nad Dunajcem
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Agroturystyka u Zbyszka|mh||||||1cj|yf|o
+Dom Babci Alinki|mh||||||12n|zm|o
+Dom Wczasowy Hanka|mh||||||12t|yu|o
+Galicyjskie Gospodarstwo Agroturystyczne|mh|||Zdrojowa 156|34-450||15l|z5|o
+Kwatera u Mikołajczyków|mh|||Juraszowa 28|34-450||13c|115|o
+Kwatery Jankowski|mh|||Słoneczna 7|34-450||15h|zq|o
+Ośrodek Wypoczynkowy Sokolica|mh|||Jagiellońska|34-450||135|xp|o
+Ośrodek wypoczynkowy "Domino"|ah||||||13h|11u|o
+Pod Lubaniem|mh||||||13n|xs|o
+Spanie u Danusi|mh|||Lubań 14a|34-450||13q|xw|o
+U Danusi|mh|||Świętej Kingi 7|34-450||12p|zp|o
+U Teresy|mh||||||11g|11s|o
+Willa Granit|mh||||||137|y8|o
+Willa Kinga|mh||||||143|yq|o
+Willa Krysia|mh||||||11z|10t|o
+Willa Maria|mh||||||11j|11q|o
+Zajazd Sokolica|h||||||144|yp|o
+Sokolica|x||26|Jagiellońska 86|34-450||||m|1
+Crosna - Spa|x|3|24|Św. Kingi 73 D|34-450||||m|1
+Magnolia|ap||1|Świętej Kingi 10|34-450||12k|zo|mo
+Chalet (nom non renseigné)|ch||||||14n|y7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||142|10p|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16i|zn|mo

@@ -1,0 +1,5 @@
+@pl_chotowa|49.9|21.1|pl|Chotowa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Grand|h|3|24|87c|39-217||10r|1ev||1
+Chalet (nom non renseigné)|ch|||Głowaczowa 83E|39-217||193|1md|mo
+Chalet (nom non renseigné)|ch||||||10u|1f0|mo

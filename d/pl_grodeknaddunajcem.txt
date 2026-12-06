@@ -1,0 +1,8 @@
+@pl_grodeknaddunajcem|49.6|20.6|pl|Gródek nad Dunajcem
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Heron|h|5|81|Sienna 104|33-318|||||1
+Lemon Resort Spa|h|||83|33-318||15r|10r|o
+Apartamenty na wodzie|ch|||83|33-318||16b|10k|mo
+Chalet (nom non renseigné)|ch||||||161|119|mo
+Chalet (nom non renseigné)|ch||||||14z|11m|mo
+Chalet (nom non renseigné)|ch||||||12e|zy|mo

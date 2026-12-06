@@ -1,0 +1,11 @@
+@pl_gubin|51.6|14.6|pl|Gubin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Onyx|h|1|16|Kresowa 122|66-620||2rb|19q||1
+Noclegi Lawenda|h||||||2ng|ym|o
+PTTK Dom Turysty|h|||Obrońców Pokoju 18|66-620||2pj|y1|o
+Pause Gubin|mh|||Stanisława Wrońskiego 7|66-620||2pk|12u|o
+Pokoje Gościnne Atena|h|||Obrońców Pokoju 18|66-620||2pi|y0|o
+Retro|h||||||2p5|xy|o
+U Lecha|h|||Obrońców Pokoju 19|66-620||2p8|yg|o
+Zajazd|mo||||||2dq|ww|o
+Maison d'hôtes (nom non renseigné)|mh||||||1ii|16u|mo

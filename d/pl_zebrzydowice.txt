@@ -1,0 +1,5 @@
+@pl_zebrzydowice|49.7|18.4|pl|Zebrzydowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pass|h|1|16|Kochanowskiego 39|43-410||1dd|1mr||1
+La Mirage|h|||Adama Asnyka 28|43-410||1dy|1ht|o
+Nasz Folwark|mh||||||13a|1ws|o

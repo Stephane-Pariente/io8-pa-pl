@@ -1,0 +1,5 @@
+@pl_wlodzicewielkie|51.0|15.4|pl|Włodzice Wielkie
+Agroustronie|mh||||||1e6|1r5|o
+Amigo|mh|||84b|59-600||1dy|192|o
+Malinowa Kuźnia|mh|||52|59-600||1gs|149|o
+Zielony Zakątek Zdrowia|mh||||||1gs|191|o

@@ -1,0 +1,5 @@
+@pl_sekowa|49.5|21.0|pl|Sękowa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Sękowski Dwór|h|3|16|Sękowa 445|38-307||122|1hy||1
+Schronisko Turystyki Kwalifikowanej Bacówka Pttk W Bartnem|x||6|Bartne|38-307||||m|1
+Motel (nom non renseigné)|mo||||||15l|1hg|mo

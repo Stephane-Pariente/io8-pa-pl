@@ -1,0 +1,9 @@
+@pl_kleszczow|50.2|18.3|pl|Kleszczów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Solpark|h|3|32|Sportowa 3|97-410||7ui|7u6||1
+Tawerna|h|2|13|Wolności 8|44-164||15m|1rg||1
+Energetyk|h||||||1gi|21t|o
+Laguna|h||||||1gv|1jt|o
+Szafirowy Dwór|h|||Marcina 35|44-153||ww|215|o
+Chalet (nom non renseigné)|ch||||||1fb|1fx|mo
+Chalet (nom non renseigné)|ch||||||1f7|1gk|mo

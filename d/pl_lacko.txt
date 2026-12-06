@@ -1,0 +1,6 @@
+@pl_lacko|49.4|20.3|pl|Łącko
+Grodzisko Zyndrama|h|||1050|33-390||16h|16p|o
+Noclegi|mh||||||14y|1a5|o
+Zajazd "Kałużna"|mh||||||14f|t4|o
+Chata Miłośliwka|ch||||||140|11h|mo
+Nowa Osada|ch||||||wb|up|mo

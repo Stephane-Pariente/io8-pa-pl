@@ -1,0 +1,4 @@
+@pl_szale|51.6|18.0|pl|Szałe
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Maria|mo|2|11|Kaliska 80|62-860||yv|151||1
+Gościniec u Eli i Krzysztofa|mh|||Kaliska 72|62-860||ym|16w|o

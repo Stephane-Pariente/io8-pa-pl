@@ -1,0 +1,4 @@
+@pl_kuraszkow|51.2|16.8|pl|Kuraszków
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Akademia Kuraszków|h||||||wv|14h|o
+Szkolne Schronisko Młodzieżowe "dworek"|x||7|Turystyczna 2|55-120||wm|13x|m|1

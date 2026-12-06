@@ -1,0 +1,4 @@
+@pl_mlawa|53.0|20.2|pl|Mława
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Mława|h|1|27|Kopernika 38|06-500||y4|1e9||1
+Bursa szkolna|mo||||||vw|1ci|o

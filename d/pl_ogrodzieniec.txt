@@ -1,0 +1,4 @@
+@pl_ogrodzieniec|50.3|19.3|pl|Ogrodzieniec
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Centuria|h|3|31|Centuria 1|42-440||u4|1e1||1
+Gościniec w Ratuszu|h|||Plac Józefa Piłsudskiego 12|42-440||16a|1qi|o

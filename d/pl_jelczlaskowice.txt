@@ -1,0 +1,7 @@
+@pl_jelczlaskowice|50.7|17.2|pl|Jelcz-Laskowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Antonio|h|3|24|Wrocławska 10|55-220||11a|1pz||1
+Arkadia|h|3|19|Zachodnia 12|55-220|||||1
+Hotel i restauracja Arkadia|h|||Zachodnia 12|55-220||2k5|sx|o
+Pensjonat Trzy Stawy|h|||Wrocławska 10|55-220||2hu|vz|o
+Pokoje hotelowe "Pod Lipami"|h|||Techników 20a|55-220||2ka|wp|o

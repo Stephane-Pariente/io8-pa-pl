@@ -1,0 +1,8 @@
+@pl_jakubowice|51.0|17.4|pl|Jakubowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Za Parkiem|h|3|13|Jakubowice 36|46-113|||||1
+Pałac|h|3|11|Jakubowice 36|46-113|||||1
+Gospodarstwo Agroturystyczne Zagroda|mh||||||yv|2uh|o
+Jakubus|h|||36|46-113||12q|2by|o
+Jakubus|h||||||135|2e4|o
+Markus|h||||||103|11q|o

@@ -1,0 +1,12 @@
+@pl_piaski|53.5|21.4|pl|Piaski
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Mazurski Raj|h|3|65|5|12-220||1fp|1em||1
+Gästehaus Kruschka|mh||||||1fl|143|o
+Wioska rowerowa w Piaskach.|h||||||1er|1ea|o
+Chalet (nom non renseigné)|ch||||||1ei|17b|mo
+Chalet (nom non renseigné)|ch||||||1e4|172|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1f7|1ek|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1e3|1dp|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1i0|19t|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1et|1eb|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1fx|14u|mo

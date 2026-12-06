@@ -1,0 +1,4 @@
+@pl_tomaszowice|50.0|19.7|pl|Tomaszowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dwór W Tomaszowicach|h|3|40|Krakowska 68|32-085|||||1
+Hôtel (nom non renseigné)|h||40|Krakowska 68|32-085||11k|13d|mo

@@ -1,0 +1,98 @@
+@pl_pobierowo|53.9|14.8|pl|Pobierowo
+Hotel Gołębiewski|h|5|1240|Frontowa 1|72-346||16n|ry|o
+Linea Mare|h|5|233|Karola Borka 6|72-346||175|ws|o
+Spark by Hilton Pobierowo|h||161|Grunwaldzka 82A|72-346||18v|11o|o
+Grand Laola Spa|h||110|Grunwaldzka 10|72-346||17j|vp|o
+Bagińscy SPA|mh||60|Polna 5|72-346||18i|15j|o
+Willa Cicho Sza|mh||10|Juliusza Słowackiego 4|72-346||179|yi|o
+Pokoje u Marii|mh||8|Władysława Reymonta 25|72-346||170|100|o
+Villa Ula Apartament|h||1|Grunwaldzka 12b/23|72-346||17l|w5|o
+8 Sosen|mh||||||16u|11f|o
+Adrianna|mh|||Zgody 3|72-346||183|zt|o
+Amber Tiger Villa|mh||||||17j|10b|o
+Baltic Palace|h|4||Grunwaldzka 97|||18o|11h|o
+Blekitna Laguna|mh||||||17h|10e|o
+Brzezina|mh||||||16p|z5|o
+Bursztyn|mh|||Adama Mickiewicza 48|72-346||16f|100|o
+Całoroczny Dom Pod Gruszką|mh|||Władysława Reymonta 31|72-346||16v|100|o
+Dom Gościnny "Gałek"|mh|||Grunwaldzka 53|72-346||187|zq|o
+Dom Gościnny "Piątka"|mh|||Władysława Reymonta 5|72-346||17s|zv|o
+Dom Gościnny Emilia Binkowska|mh|||Władysława Reymonta 33|72-346||16t|102|o
+Dom Gościnny KAJA|mh|||Południowa 3|72-346||182|11f|o
+Dom gościnny "Kawka"|mh|||Grunwaldzka|||19n|15c|o
+El Jan|mh|||Władysława Reymonta 27|72-346||16z|100|o
+Europa|mh|||Adama Mickiewicza 15|72-346||17l|zh|o
+Ewa|mh|||Adama Mickiewicza 40|72-346||16o|zw|o
+Forest House|mh||||||16r|11e|o
+Haus Elisabeth|h|||Łowicka 3|72-346||19l|14i|o
+Holiday|mh||||||17t|zm|o
+Jędrzejówka|mh|||Adama Mickiewicza 38|72-346||16r|zv|o
+Kapitan|mh||||||16x|101|o
+Korona|mh||||||17f|zs|o
+Kwatery Prywatne "maks"|mh|||Grunwaldzka 24|72-346||17t|ww|o
+Kwatery Prywatne Beata|mh||||||172|100|o
+Kwatery Prywatne Beata|mh||||||171|yl|o
+Kwatery prywatne u Eli|mh|||Władysława Reymonta 26|72-346||179|103|o
+Lotos|mh|||Piastowska 8|72-346||19h|15b|o
+Lux Mimoza|mh||||||16i|105|o
+Mała Sycylia Restauracja i Apartamenty|mh|||Grunwaldzka 70C|72-346||18h|zx|o
+O.W.Kala|mh||||||180|10l|o
+OW Diament|h||||||175|zw|o
+Ośrodek Wypoczynkowo-Szkoleniowy Uniwersytetu Szczecińskiego|mh||||||18e|zf|o
+Palma|mh|||Adama Mickiewicza 46|72-346||16i|100|o
+Panorama|mh|||Adama Mickiewicza 36|72-346||16v|zu|o
+Paradiso Park|h|3|||||16t|wu|o
+Paula Spa|h||||||198|13t|o
+Pensjonat "Pisz"|mh|||Piastowska 5|72-346||19c|15u|o
+Pensjonat Perła|mh|||Powstańców 19|||18t|145|o
+Pensjonat Sipiak|mh|||Grunwaldzka 20|72-346||17r|wu|o
+Piotr Gronostaj Wynajem Pokoi Gościnnych|mh|||Władysława Reymonta 34|72-346||16w|106|o
+Pod Bukiem|mh||||||17q|zz|o
+Pokoje w Pobierowie|mh|||Władysława Reymonta 17|72-346||17b|zy|o
+Portulka|mh|||Władysława Reymonta 14|72-346||17k|101|o
+Posejdon|mh||||||16w|zy|o
+Puerto Spa|h||||||188|yz|o
+ReveliQa|mh|||Pomorska 11|72-346||177|108|o
+ReveliQa2|mh|||Zgody 4|72-346||17z|zu|o
+Spolmot ASOS 3 - Ośrodek Wypoczynkowy|mh||||||17f|zp|o
+Spółdzielczy Ośrodek Wypoczynkowy|mh|||Zachodnia 20|72-346||16g|yn|o
+Sternik|mh|||Elizy Orzeszkowej 36|72-346||176|10g|o
+Summer House|mh||||||196|16g|o
+Sun & Wine|mh|||Adama Mickiewicza 28|72-346||172|zs|o
+Sun Park|mh||||||18g|13c|o
+Szkolne Schronisko Młodzieżowe FALA|ah|||Adama Mickiewicza 19C|||177|zl|o
+Słoneczne Domki|mh|||Tadeusza Kościuszki 1|72-346||17f|y7|o
+Słoneczne Domki|mh||||||16v|yr|o
+U Anny|mh||||||17i|102|o
+U Kowala|mh||||||17j|zx|o
+U Michała|mh|||Adama Mickiewicza 19b|72-346||17c|zj|o
+U Stacha|mh|||Władysława Reymonta 15|72-346||17d|zx|o
+U Stasia|mh||||||18k|13q|o
+Villa Tropico|h|||Stanisława Moniuszki 41|72-346||16r|10n|o
+Willa Marlin|mh|||Adama Mickiewicza 42|72-346||16m|zx|o
+Willa Szelega|mh|||Zachodnia 23|72-346||172|ye|o
+Zacisze|mh|||Władysława Reymonta 39|72-346||16n|103|o
+Zielono Mi|mh|||Adama Mickiewicza 50|72-346||16d|101|o
+h2o|mh|||Warszawska 12|72-346||182|130|o
+Villa Continental|ap||18|Adama Mickiewicza 12|72-346||17p|zo|mo
+Pod Rekinem - domki na leśnej polanie|ch||2|Piastowska 24b|72-346||18l|13l|mo
+Apartamenty Anna|ap|||Wojska Polskiego 42B|72-346||17k|12s|mo
+Apartamenty w Pobierowie|ap|||Grunwaldzka 125|72-346||195|13g|mo
+Aqua Holiday|ch||||||17e|11d|mo
+Chalet (nom non renseigné)|ch||||||14q|109|mo
+Dom Gościnny Flaming|ap||||||17l|10d|mo
+Domki Letniskowe "Calypso"|ch|||Gnieźnieńska 11|72-346||17u|12m|mo
+Domki pod Jabłonią|ch||||||xj|17t|mo
+Domki „Sosnowy las”|ch||||||172|wj|mo
+Kotwica Morska|ch||||||16w|y8|mo
+Maison d'hôtes (nom non renseigné)|mh|||Elizy Orzeszkowej 51|72-346||16g|10g|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17j|y6|mo
+Maison d'hôtes (nom non renseigné)|mh|||Jodłowa 10|72-346||16x|xm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||186|13e|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17e|zr|mo
+Maison d'hôtes (nom non renseigné)|mh|||Majowa 1A|72-346||191|16g|mo
+Marta|ap||||||17r|109|mo
+Morskie Ogrody|ap|||Grunwaldzka|||19j|14w|mo
+PINEA Apartaments|ap|||Mazowiecka 2B|72-346||190|11q|mo
+Pod Rekinem|ap||||||16r|103|mo
+Villa Helena|ap||||||17n|10d|mo

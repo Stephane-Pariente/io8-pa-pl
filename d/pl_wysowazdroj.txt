@@ -1,0 +1,36 @@
+@pl_wysowazdroj|49.3|21.0|pl|Wysowa-Zdrój
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+"biawena" Ośrodek Uzdrowiskowy|h|2|16|Wysowa Zdrój 107|38-316|||||1
+Gościnna Chata|h|3|13|Wysowa Zdrój 63|38-316||12n|1c3||1
+Agroturystyka Zakątek|mh|||206|||130|1fo|o
+Agroturystyka u Karasiów|mh|||78|||137|14r|o
+Chutor Grzegorza|mh|||338|38-316||ys|1ey|o
+Czarny Dział|mh|||361|||125|1h0|o
+Dom Gościnny Kowalówka|mh|||297|38-316||zf|1g4|o
+Dom gościnny Orange|mh|||320|38-316||131|1a9|o
+Dom pod Ostrym Wierchem|mh||||||13j|12i|o
+Domki "Gaja"|mh||||||13f|1e0|o
+Dziurnówka|h||||||12s|1cf|o
+Julia|mh|||114|38-316||11s|1bo|o
+Ośrodek Wypoczynkowy "Cztery Pory Roku"|mh||||||131|1e6|o
+Ośrodek wczasów rodzinnych Zacisze|ah||||||15c|1ig|o
+Panorama|mh|||242|38-316||13x|19i|o
+Pokoje Gościnne Pod Wysotą|mh||||||109|1gg|o
+Rozdroże|mh||||||11i|1do|o
+Stary Dom Zdrojowy|mh|||12|||12n|1db|o
+U Małgosi pod przełęczą|mh|||92|38-316||13t|13n|o
+Willa Anna Maria|mh||||38-316||11d|1bf|o
+Wysowa Dwór|mh|||289|||12f|1ai|o
+Emilia|x|2|10|Wysowa Zdrój 207|38-316||||m|1
+Beskidzka Chatka|ch||||||114|1f2|mo
+Chalet (nom non renseigné)|ch||||||158|1i9|mo
+Chalet (nom non renseigné)|ch||||||yq|1f7|mo
+Domki nad Ripką|ch||||||13b|19c|mo
+Drewniany Biały Domek na Słonecznym Stoku|ch||||||115|1f3|mo
+Hôtel (nom non renseigné)|h||||||12e|1cf|mo
+Hôtel (nom non renseigné)|h||||||127|1ez|mo
+Hôtel (nom non renseigné)|h||||||13q|1ea|mo
+Hôtel (nom non renseigné)|h|||107|||140|1ex|mo
+Maison d'hôtes (nom non renseigné)|mh||||||10g|1em|mo
+Maison d'hôtes (nom non renseigné)|mh|||11|||130|1e8|mo
+Trzy Domki|ch||||||138|1af|mo

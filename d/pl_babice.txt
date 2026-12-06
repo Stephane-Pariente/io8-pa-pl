@@ -1,0 +1,4 @@
+@pl_babice|49.9|19.0|pl|Babice
+Adria|h|||Wawelska 4|||1ca|1cl|o
+Pokoje Gościnne "KALINA"|mh|||Grunwaldzka 14A|32-600||167|1mk|o
+Zajazd Skorpion|mo|||Krakowska 4A|32-600||16k|1pb|o

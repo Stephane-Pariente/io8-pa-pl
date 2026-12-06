@@ -1,0 +1,6 @@
+@pl_konikowo|54.0|16.0|pl|Konikowo
+cicha dolina|mh||5||||1t7|1c6x|o
+Sielska Farma Agroturystyka|mh|||1a|19-500||28o|1coy|o
+Zajazd Piękna Góra|h|||11|19-500||26d|1chu|o
+Chalet (nom non renseigné)|ch|||144|76-024||17c|1dk|mo
+Siedlisko nad Łąkami|ch||||||1ia|1c5u|mo

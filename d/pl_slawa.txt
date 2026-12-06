@@ -1,0 +1,6 @@
+@pl_slawa|51.7|15.9|pl|Sława
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pensjonat Słoneczko|h|||Odrodzonego Wojska Polskiego 19|67-410||1e4|17f|o
+Pensjonat u Dudka|h|||Nowy Rynek 36|67-410||1dl|1b4|o
+Rewenton|mh||||||1ce|16h|o
+Słoneczny|x|2||Odrodzonego wojska polskiego 19|67-410||||m|1

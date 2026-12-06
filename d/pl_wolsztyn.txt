@@ -1,0 +1,5 @@
+@pl_wolsztyn|52.0|15.9|pl|Wolsztyn
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Kaukaska Hotel|h|3|17|Poniatowskiego 19|64-200||uz|1jj||1
+Sportowy|h|1|17|Bohaterów Bielnika 30|64-200|||||1
+Montana|mo|2||Karpicko,ul. Wczasowa 73|64-200|||||1

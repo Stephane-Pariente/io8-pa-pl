@@ -1,0 +1,4 @@
+@pl_izby|49.3|20.9|pl|Izby
+Dom Za Potokiem|mh|||35|||16i|17f|o
+Dom na Łąkach|mh||||||16e|17o|o
+Maison d'hôtes (nom non renseigné)|mh||||||16b|17n|mo

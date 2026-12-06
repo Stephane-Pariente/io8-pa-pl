@@ -1,0 +1,8 @@
+@pl_szczutowo|52.8|19.4|pl|Szczutowo
+Chalet (nom non renseigné)|ch||||||16e|1d4|mo
+Chalet (nom non renseigné)|ch||||||16r|1da|mo
+Chalet (nom non renseigné)|ch||||||173|1cr|mo
+Maison d'hôtes (nom non renseigné)|mh|||3 Maja 65C|||116|1dp|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1c2|19m|mo
+Maison d'hôtes (nom non renseigné)|mh||||||179|1gj|mo
+Motel (nom non renseigné)|mo||||||zl|1l6|mo

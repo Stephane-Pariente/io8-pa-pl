@@ -1,0 +1,12 @@
+@pl_piotrkowtrybunalski|51.3|19.5|pl|Piotrków Trybunalski
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Mercure Piotrków Trybunalski Vestil|h|3|64|Armii Krajowej 22C|97-300|||||1
+Trybunalski|h|3|55|Grota-Roweckiego 5|97-300|||||1
+Agat|h|3|42|Wojska Polskiego 118|97-300||vy|1c1||1
+Altamira|h|3|33|Dmowskiego 38|97-300|||||1
+Pod Dobrym Aniołem|h|1|18|Kleszcz 4|97-300|||||1
+Piocel|h|1|11|Dworska 6A|97-300|||||1
+B&B HOTEL Piotrków Trybunalski|h|||Generała Stefana Grota-Roweckiego 5|97-300||ur|1g7|o
+Hotel Vestil Piotrków Trybunalski|h|||Aleje Armii Krajowej 22c|97-300||tp|1d6|o
+Kamienica Szefferów 1848 r.|h||||||u2|1ia|o
+Lemon|h||||||vx|1mz|o

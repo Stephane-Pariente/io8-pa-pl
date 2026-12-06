@@ -1,0 +1,11 @@
+@pl_przezmierowo|52.3|16.6|pl|Przeźmierowo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Edison|h|3|60|Wypoczynkowa 60|62-081|||||1
+Orange Przeźmierowo 1|h|2|32|Poznańska 14|62-081|||||1
+Wzgórze Toskani|h|3|20|poznańska 35|60-081|||||1
+Comet|mo|2|11|Rynkowa 138|62-081||xv|1fw||1
+Orange Przeźmierowo|h|3|10|Poznańska 14|62-081|||||1
+"14-stka" MiniHotell|ah|||Sosnowa 14|62-081||wu|1e4|o
+Glamour|h||||||zd|1f4|o
+Hotel Orange|h|||Poznańska 41A|62-081||11g|1ct|o
+Wzgórze Toskanii|h||||||11k|1dj|o

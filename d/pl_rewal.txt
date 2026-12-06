@@ -1,0 +1,89 @@
+@pl_rewal|53.9|14.9|pl|Rewal
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Sunset Spa|h||71|Klifowa 14|72-344||1fe|yr|o
+VillaBaltica|mh||12|Dworcowa 22|72-344||1dc|v4|o
+Willa Claudia|mh||6|Sztormowa 12|72-344||1dt|tv|o
+Acapulco|mh||||||1fp|11w|o
+Albatros|mh|||Tadeusza Kościuszki 4|72-344||1f1|yd|o
+Alcest|h||||||1f8|xq|o
+Alfa|mh|||Szczecińska 2|72-344||1e4|ue|o
+Apartamenty Klifowa Rewal|mh|||Morska|72-344||1fd|z8|o
+Bałtyk|mh|||Saperska 21|72-344||1ds|v0|o
+Bumerang|mh|||Pogodna 1|72-344||1dv|u9|o
+Bursztyn|h||||||1ej|yk|o
+Bursztyn 2|h||||||1ed|yh|o
+Diament|mh|||Słonecznikowa 1a|72-344||1du|wo|o
+Dom Gościnny "Luna"|mh|||Różana 3|||1fk|zv|o
+Dom Gościnny Marcela|mh|||Kamieńska 3|72-344||1dm|up|o
+Dom Gościnny „Irena”|mh||||72-344||1dx|w3|o
+Dom Wczasowy "California"|ah|||Saperska 3|72-344||1em|v3|o
+Dom Wczasowy "Radość"|mh|||Warszawska 8|72-344||1em|w9|o
+Dom Wczasowy „Plaża”|ah||||||1eg|uk|o
+Domki Albatros|mh|||Albatrosa 6|72-344||1ec|11d|o
+Dworek Zielińskich|mh||||||1d7|ut|o
+Fart|mh|||Jana Matejki 1|72-344||1er|yp|o
+Gościniak Domki|mh|||Czapli Siwej 3|72-344||1dy|119|o
+Grobelny|mh|||Generała Władysława Sikorskiego 15A|72-344||1eu|wg|o
+Gwiazda|mh|||Saperska 5|72-344||1eh|ud|o
+Hania|mh|||Jana Matejki 3|72-344||1er|yq|o
+Hiszpan|mh|||Warszawska 7|||1el|we|o
+Hotel Jantar|h|||Warszawska 29|72-344||1f3|x8|o
+Hotel Residence|h||||||1ei|v1|o
+Julia|h|||Jana Matejki 5|72-344||1ep|yq|o
+Krab2|mh|||Westerplatte 2A|72-344||1eh|vw|o
+Nadmorski|mh|||Piastowska 16|||1f6|100|o
+O.W. Adria|mh|||Generała Władysława Sikorskiego 13|72-344||1es|w4|o
+Ośrodek Aga Rewal|h|||Polna 14R|72-344||1cy|vj|o
+Ośrodek Kolonijny Bazylak|mh|||Dworcowa 25|72-344||1ch|vp|o
+Ośrodek Kolonijny Bazylak 2|mh|||Chabrowa 3|||1dq|xc|o
+Ośrodek Wypoczynkowy "Mieszko"|mh|||Piastowska 26|||1ff|10a|o
+Ośrodek Wypoczynkowy AMBER|mh|||Piastowska 19|||1fk|103|o
+Pensionat Baltic Sun|h|||Piastowska 12|||1f2|zu|o
+Pensjonat Gwiazda Morza|mh|||Generała Władysława Sikorskiego 11A|72-344||1er|w0|o
+Pensjonat Lux|mh|||Piastowska 15|||1fb|zu|o
+Pensjonata Maja|mh|||Polna 16|72-344||1cv|vj|o
+Piast|h|||Piastowska 2|72-344||1et|yw|o
+Pina House|mh|||Topolowa 12|72-344||1ef|10p|o
+Pod Słoneczkiem|mh||||||1f2|y3|o
+Posejdon|h||||||1e0|vg|o
+Roksana|mh|||Dworcowa 28|72-344||1da|ve|o
+Róża Wiatrów|mh||||||1fb|yc|o
+Różanka|mh|||Różana 5|||1fj|zy|o
+Soleil|mh|||Szczecińska 10|72-344||1e1|tp|o
+U Julii|mh||||||1fk|11o|o
+Villa Molo|mh|||Długa 2|72-344||1dm|u3|o
+Villa Ventus|mh|||Generała Władysława Sikorskiego 2|72-344||1eq|vl|o
+Viva|h|||Nowy Świat 16|72-344||1ek|y9|o
+Willa Arielka|mh|||Saperska 26|72-344||1dv|v3|o
+Willa Dana|mh|||Mieszka I 5|||1ew|zy|o
+Willa Rancho|mh|||Adama Mickiewicza 17A|72-344||1eo|xd|o
+Willa Rawia 2|h||||72-344||1ef|z9|o
+Willa WiK|mh||||||1d3|vh|o
+u Ryśka|mh||||||1cb|xh|o
+Amber Resort|ch||||||1eg|109|mo
+Apartamenty Gryf Rewal|ap|||Dworcowa 5|72-344||1dy|vb|mo
+Apartamenty Prima|ap|||Piastowska 28|||1fs|10g|mo
+Apartamenty Zuza|ap|||Piastowska 18A|||1f8|105|mo
+Apartamenty przy plaży|ap|||Generała Władysława Sikorskiego 6|72-344||1eq|vp|mo
+Arkadia Ośrodek Wczasowy|ch|||Różana 2|||1fg|zw|mo
+Bianco House Apartments|ch|||Kamieńska 8A|72-344||1dq|vj|mo
+Camping KLIF|x|4||Kamieńska 2|72-344||1dw|sp|m|1
+Domki Relaxo Rewal|ch|||Kasztanowa 18E|72-344||1bv|u4|mo
+Domki Rewal|ch||||||1d1|vl|mo
+Domki letniskowe Wachta|ch|||Wakacyjna 2|72-344||1dq|tg|mo
+Domki u Beaty|ch|||Kondora 9|72-344||1fo|14l|mo
+Easy apartamenty Rewal|ap||||||1dq|t4|mo
+Eurobałtyk|ch|||Kormoranów 2B|||1dx|11w|mo
+Lena|ap||||||1f3|y0|mo
+Magdalena|ch|||Szczecińska 9|72-344||1e6|tp|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1e5|vr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1e9|we|mo
+Maison d'hôtes (nom non renseigné)|mh|||Szczecińska 23|72-344||1e0|t0|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1fs|112|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1fx|106|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ee|ye|mo
+Maison d'hôtes (nom non renseigné)|mh|||Morska 4|72-344||1f6|za|mo
+Nadmorska Przystań|ch|||Polna 14e|72-344||1d1|vp|mo
+Oscar|ch|||Szczecińska 11|72-344||1e8|to|mo
+Pokój mała magia|ap|||Tadeusza Kościuszki 2|72-344||1f3|y9|mo
+Stachowiak Family|ch|||Szczecińska 7|72-344||1e5|tr|mo

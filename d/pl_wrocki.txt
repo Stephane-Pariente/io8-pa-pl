@@ -1,0 +1,3 @@
+@pl_wrocki|53.1|19.0|pl|Wrocki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zajazd Złota Podkowa|h|3|10|Wrocki 84|87-400||ud|1c2||1

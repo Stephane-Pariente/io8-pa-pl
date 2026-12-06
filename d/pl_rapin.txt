@@ -1,0 +1,7 @@
+@pl_rapin|52.6|15.6|pl|Rąpin
+4 Strony Świata|h|3||Ogrodowa 4|||1u9|1qu|o
+Grażyna / Zbyszek|h||||||173|11f|o
+Maria|h||||||174|11l|o
+Marszałek|h||||||178|11k|o
+Stara Chata - agroturystyka|mh|||76|66-530||1df|1e4|o
+Za lasem|ch||||||17j|zd|mo

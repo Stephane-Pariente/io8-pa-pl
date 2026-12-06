@@ -1,0 +1,6 @@
+@pl_ketrzyn|53.9|21.2|pl|Kętrzyn
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel "agros"|h|3|54|Kasztanowa 1|11-400||1ei|171||1
+Hotel "koch"|h|3|29|Sportowa 1|11-400||1ec|1ej||1
+Hotel Wanda|h|2|23|Wojska Polskiego 27|11-400|||||1
+Hôtel (nom non renseigné)|h||||||1cm|1f5|mo

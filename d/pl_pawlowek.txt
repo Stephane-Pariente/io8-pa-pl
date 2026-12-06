@@ -1,0 +1,4 @@
+@pl_pawlowek|53.0|17.7|pl|Pawłówek
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Karczma Rzym|h|3|26|Bydgoska 1|86-014||16z|1i0||1
+Pod Dębami|h|3|13|23|95-081|||||1

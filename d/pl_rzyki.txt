@@ -1,0 +1,10 @@
+@pl_rzyki|49.6|19.2|pl|Rzyki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Czarny Groń Hotel & Spa|h|4|38|os. Praciaki 91 A|34-125||1i2|1g1||1
+Chatka na Potrójnej|mh|||4|34-125||1dj|1av|o
+Dom Pod Groniem|mh|||27a|34-125||1jb|1nd|o
+Madahora|mh|||82|34-125||1iu|1gg|o
+Apartament Gajówka|ap||||||1kp|1g3|mo
+Apartamenty 58|ap|||58|34-125||1jq|1g0|mo
+Chata Gołębiówka|ch|||2a|34-125||1fq|1cm|mo
+Domki pod Czarnym Groniem|ap||||||1jo|1g9|mo

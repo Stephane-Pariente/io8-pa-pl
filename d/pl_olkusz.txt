@@ -1,0 +1,8 @@
+@pl_olkusz|50.1|19.4|pl|Olkusz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Victoria|h|3|30|Mickiewicza 18|32-300||1ek|17v||1
+Bursa|ah|||Strzelców Olkuskich 3|32-300||1af|1cy|o
+Complex Cabała|mo|||Zagaje 2|32-300||1c2|1i2|o
+Szkolne Schronisko Młodzieżowe "jura"|x||11|Legionów Polskich 3|32-300||1ae|1d0|m|1
+Hôtel (nom non renseigné)|h|||Marcina Bylicy 6|32-300||1dy|1ah|mo
+Motel (nom non renseigné)|mo||||||1fn|155|mo

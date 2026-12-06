@@ -1,0 +1,5 @@
+@pl_rabienab|51.6|19.2|pl|Rąbień AB
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Jan Sander|h|3|61|Wycieczkowa 10-lut|95-070||1kb|xs||1
+Gościniec Alex|h||||||1nn|zo|o
+Rezydencja Szmaragdowy Ogród|mh||||||1cp|10e|o

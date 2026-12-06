@@ -1,0 +1,247 @@
+@pl_szklarskaporeba|50.7|15.3|pl|Szklarska Poręba
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Blue Mountain Resort|h|4|273|1 Maja 51|58-580||z2|1u8|o
+Bergo Resort & Spa|h|5|140||||xd|1pq|o
+Bornit|h|4|82|Mickiewicza 21|58-580||yu|1ni||1
+Europa - Górnicza Strzecha|h|3|56|Wysoka 7|58-580|||||1
+Jakuszyce Sport & Spa|h|3|37|Jakuszyce 5a|58-580||x7|12b||1
+Kryształ Conference&spa|h|4|37|1 Maja 19|58-580|||||1
+Szrenicowy Dwór|h|3|33|Wzgórze Paderewskiego 12|58-580||yv|1po||1
+Dobry Klimat|h|1|30|PARKOWA 3a|58-580||9q4|r1e||1
+Dobry Klimat|h|2|30|PARKOWA 3a|58-580||9q4|r1e||1
+Hotel & Spa Villa Wernera|h|3|29|Armii Krajowej 9|58-580||12i|1oi||1
+Trzy Sosny|h|2|28|OKRZEI 1c|58-580|||||1
+Wiktoria|h|2|27|Jeleniogórska 3|58-580||zl|1r5||1
+Sasanka|h|3|26|Słowackiego 4|58-580|||||1
+Na Skarpie|h|3|24|OKRZEI 1b|58-580|||||1
+Hotel&sound Bossa Nova|h|4|23|Kilińskiego 14|58-580|||||1
+Szklarka|h|1|22|11 Listopada 18|58-580|||||1
+Agat|h|3|20|1 Maja 11|58-580|||||1
+Pensjonat Przy Skałkach|mh||20|1 Maja 36A|58-580||xu|1s1|o
+Willa Liczyrzepa|mh||16|Juliusza Słowackiego 8|||10x|1nr|o
+Willa Odkrywców|h|3|16|Okrzei 25|58-580||x1|1p1||1
+Diament|h|2|15|Kilińskiego 22|58-580||wi|1qo||1
+Hotel & Spa Villa Wernera|h|3|13|Armii Krajowej 9|58-580||12i|1oi||1
+Klejnot Karkonoszy|h||12|Odrodzenia 16|58-580||yj|1o7|o
+Villa Romantica|h|3|11|Partyzantów 8|58-580|||||1
+Magnes|h|3|10|Kilińskiego 17|58-580||wk|1r1||1
+Willa Słoneczko|mh||10|Turystyczna 7|58-580||yh|1qb|o
+Scots|mh||9|Jana Kilińskiego 11A|58-580||xk|1rh|o
+Chata Biegacza|mh||6|Odrodzenia 25|58-580||y7|1o1|o
+Willa Anna|mh||6|Wolności 15|58-580||11f|1jt|o
+Limba|mh||5||||zo|1p6|o
+"Marta" Dom Rekolekcyjno – Wypoczynkowy Kongregacji Sióstr Miłosierdzia św. Karola Boromeusza w Trzebnicy|mh|||Sudecka 6|58-580||12g|1kx|o
+Aduś|mh||||||yr|1p9|o
+Agroturystyka "U Rumcajsa"|mh|||Stefana Żeromskiego 19|58-580||11m|1he|o
+Alfreda|mh|||Stanisława Moniuszki 2|58-580||yi|1sq|o
+Ametyst|mh||||||xm|1pc|o
+Apartamenty Malina|mh|||Stefana Okrzei 21C|58-580||x3|1pi|o
+Aqua|h||||||wk|1qd|o
+Arnika|mh|||Władysława Broniewskiego 16|58-580||xk|1pg|o
+Arnika|mh|||11 Listopada 24C|58-580||133|1tg|o
+Arnika Górska|mh|||Hugona Kołłątaja 16|||zh|1vm|o
+Aster|mh|||Władysława Broniewskiego 15|58-580||xl|1pf|o
+Boryna|mh||||||yf|1ok|o
+Chata Izerska|h|||Piastowska 32|58-580||135|1yz|o
+Chata Sudecka z widokiem|mh||||||13p|1sd|o
+Claudia|mh|||Narciarska 1|58-580||xa|1ow|o
+Cristal Resort|h|4||Hugona Kołłątaja 4A|58-580||y8|1ur|o
+Crystal Resort|h||||||y3|1vl|o
+Cytryn|mh|||Jana Kilińskiego 21|58-580||we|1qz|o
+Czarny Kamień|h|||Wojska Polskiego 11|58-580||10d|1n4|o
+Cztery Pory Roku|mh|||Stefana Okrzei 18|||xo|1ph|o
+DW Marysieńka|mh||||||wp|1p5|o
+Do Słońca|h|||11 Listopada 31|58-580||12z|1sj|o
+Dolina Szczęścia|h|||11 Listopada 13|58-580||11h|1rf|o
+Dom Nad Potokiem "Borszówka"|mh|||Wolności 19|58-580||11h|1j4|o
+Dom Wycieczkowy OSiR|mh|||11 Listopada 6|58-580||11v|1s1|o
+Domek Epona|h|||Jana Matejki 9|58-580||117|1xq|o
+Domek Wesołych Kolejarzy|mh|||16b|58-580||yy|1ic|o
+Domki Apartamenty u Bodzia|mh|||1 Maja 45A|58-580||yk|1tk|o
+Dworek Niespodzianka|mh|||1 Maja 64B|58-580||yr|1uo|o
+Dzika róża|h||||||xd|1re|o
+Eko-agro|mh||||||9tz|rdb|o
+Eliza|mh||||||yt|1p7|o
+Ewa|mh|||Odrodzenia 6B|58-580||yx|1p8|o
+FMA ski & bike|mh|||Stanisława Moniuszki 21|58-580||ym|1sh|o
+Five Seasons|h|||Caritas 1c|58-580||wl|1qo|o
+Gencjana|mh||||||x5|1oz|o
+Gospoda Graniczna BOMBAJ|h|||Jakuszyce 6|58-580||x5|11w|o
+Gościniec Adam|mh|||Stefana Okrzei 24|58-580||xc|1pb|o
+Gościniec Leśniczówka|mh|||Jakuszyce 1|58-580||xz|13w|o
+Gościniec Marcel|mh|||1 Maja 21|58-580||ym|1r3|o
+Gościniec Mała Bawaria|mh|||Turystyczna 29|||xb|1o2|o
+Gościniec Pod Lipą|mh|||Turystyczna 6|58-580||yj|1pz|o
+Górnicza Strzecha|h||||||xn|1ni|o
+Górska Chata|mh|||Wysoka 1|58-580||y2|1od|o
+Hektor|mh|||Władysława Broniewskiego 10|58-580||xi|1p8|o
+Hotel Bosman|h||||||105|1q3|o
+Internat ZSOiMS|mh|||Franciszkańska 34|58-580||10k|1rl|o
+Jagna|mh||||||yk|1oq|o
+Jaś i Małgosia|mh||||||x6|1oq|o
+Joanna|mh|||1 Maja 60D|58-580||ya|1tk|o
+Kaprys|mh||||||zp|1oq|o
+Karkonoskie chaty|h|||Jana Kilińskiego 15|58-580||x9|1ra|o
+Krystan|mh|||Stefana Okrzei 14|58-580||xm|1pm|o
+Królowa Karkonoszy|mh|||Juliusza Słowackiego 11|58-580||11o|1mb|o
+Lena|mh||||||yu|1pc|o
+Leśna 19|ah|||Leśna 19|58-580||xt|1s7|o
+Lola|mh|||Turystyczna 27|58-580||wm|1o1|o
+Luna|mh||||||yd|1om|o
+Marzanna|mh|||Gimnazjalna 2|58-580||z5|1p1|o
+Michałówka|mh||||||yh|1pz|o
+Na Stromej|mh|||Stroma 2|58-580||yi|1oz|o
+Norweska Dolina|h||||||12a|1to|o
+OSSiR Mauritius|h|||Dworcowa 6|58-580||10i|1pi|o
+OW Politechniki Łódzkiej "Cis"|mh|||Demokratów 1a|58-580||10o|1nl|o
+Opal|mh|||Bronka Czecha 13|58-580||xc|1pz|o
+Orchidea|mh|||1 Maja 37c|58-580||ya|1sm|o
+Orzechówka|mh|||Armii Krajowej 1B|58-580||10z|1p9|o
+Ośrodek Olimp|h|||1 Maja 62|58-580||xu|1u4|o
+Ośrodek Retro|mh|||1 Maja 64|58-580||yh|1u1|o
+Ośrodek Szkoleniowy P. Wr. Radość|mh||||||11v|1ve|o
+Ośrodek Wypoczynkowy "Halny" Szklarska Poręba|mh|||Partyzantów 15|58-580||11l|1m8|o
+Pensjonat Carmen|mh||||||xg|1p4|o
+Pensjonat Cross|h||||||ye|1n4|o
+Pensjonat Cztery żywioły|mh|||Wrzosowa 5|58-580||yr|1r4|o
+Pensjonat Jural|mh|||Turystyczna 28|58-580||x3|1o1|o
+Pensjonat KiM|mh||||||x9|1p9|o
+Pensjonat Krystyna|mh|||Demokratów 4|58-580||10w|1nd|o
+Pensjonat Pod Smerkami|h|||Juliusza Słowackiego 17|58-580||11v|1lw|o
+Pensjonat Trans|mh|3||Turystyczna 21|58-580||x9|1op|o
+Pensjonat Zameczek|mh||||||13l|20l|o
+Platinum|h||||||xg|1rn|o
+Platinum|h||||||wz|1re|o
+Platinum Mountain Hotel & Spa|h|5||Jana Kilińskiego 15b|58-580||wx|1r8|o
+Platinum adult|h|||Jana Kilińskiego 14|58-580||x9|1r4|o
+Pod Bukami|h|||Jana Kasprowicza 13K|58-580||xw|1t6|o
+Pod Modrzewiem|mh|||Stefana Okrzei 10a|||xr|1pu|o
+Pod Różami|mh|||1 Maja 43a|58-580||yj|1td|o
+Pod Siódemką|mh||||||101|1qv|o
+Pod Szrenicą|h|||Władysława Broniewskiego 17|58-580||xj|1pj|o
+Poezja|mh|||Bronka Czecha 2|58-580||xq|1pl|o
+Pokoje Gościnne|mh||||||xi|1ss|o
+Pokoje Gościnne Leśna 1|mh||||||xn|1sg|o
+Pokoje Grażka|mh|||Stanisława Moniuszki 16|58-580||yp|1sp|o
+Pokoje gościnne Anabela|mh|||Demokratów 2|58-580||10u|1nf|o
+Pokoje gościnne Domeczek|mh|||Jana Kasprowicza 39|58-580||xc|1th|o
+Polana Jakuszycka|h|||Jakuszyce 8|58-580||vw|zy|o
+Przemko|mh||||||xl|1pp|o
+Przystań Nad Potokiem|h|||Jeleniogórska 9A|58-580||101|1vg|o
+Puchatek|mh|||Turystyczna 17a|58-580||xm|1p6|o
+Radisson|h|||Osiedle Podgórze 1F|58-580||12f|1o4|o
+Rafa|mh||||||wy|1nz|o
+Relaks|mh|||Franciszkańska 35|58-580||10t|1ro|o
+Rezydencja Piastowska|mh||||||13r|21n|o
+Rezydencja Pod Szczytami|mh|||Elizy Orzeszkowej 8|58-580||10h|1lh|o
+Rezydent|mh|||Narciarska 4|58-580||x5|1ou|o
+Skalnik|mh|||Stanisława Moniuszki 23|58-580||yl|1si|o
+Skalny|mh|||Władysława Broniewskiego 5|58-580||xa|1p6|o
+Szara Willa, Pensjonat i Restauracja|mh|||Turystyczna 21c|58-580||x7|1on|o
+Szkolne Schronisko Młodzieżowe "Wojtek"|mh|||Piastowska 1|58-580||13t|1vk|o
+Szymonówka w Szklarskiej Porębie|mh||||||xk|1sq|o
+Topaz|mh|||Bolesława Prusa 3|58-580||z0|1qn|o
+Uroboros|mh||||||ym|1uh|o
+Victoria|mh|||Władysława Broniewskiego 11|58-580||xk|1p9|o
+Villa Awangarda|mh||||||zq|1p4|o
+Villa Grace|mh|||Hutnicza 9|58-580||10i|1lc|o
+Villa TO-TU|mh|||Narciarska 2|58-580||x7|1ow|o
+WDW Wysoki Kamień|mh|||Oficerska 4|58-580||124|1n5|o
+Wiking Pokoje gościnne|mh|||Adama Mickiewicza 23|58-580||yw|1nb|o
+Willa Alfa|mh|||Turystyczna 28A|58-580||x3|1nz|o
+Willa Anna Maria|mh|||Narciarska 3|58-580||x9|1oy|o
+Willa Asia - Apartamenty|mh||||||xp|1su|o
+Willa Bajka|mh|||Turystyczna 18|58-580||xm|1p2|o
+Willa Echo|mh||||||yj|1om|o
+Willa Eskapada|mh|||Władysława Broniewskiego 12|58-580||xh|1pc|o
+Willa Górska Pasja|mh|||Turystyczna 23|58-580||x1|1oh|o
+Willa Izabela|mh||||||xq|1sh|o
+Willa Izery|h||||||yu|1px|o
+Willa Jaskółka|mh|||Wolności 10|58-580||127|1l7|o
+Willa Józefina|mh|||Szosa Czeska 4|58-580||yv|1l9|o
+Willa Lawenda|mh|||Bronka Czecha 12|58-580||xl|1px|o
+Willa Magnat|mh|||Demokratów 10|58-580||10z|1n5|o
+Willa Majfill|mh|||1 Maja 51A|58-580||yn|1tw|o
+Willa Marant|mh|||Odrodzenia 33|58-580||yb|1nn|o
+Willa Marzenie|mh||||||11y|1hs|o
+Willa Monte Rosa|mh||||||xl|1pt|o
+Willa Onyks|mh|||Narciarska 5|58-580||x9|1p1|o
+Willa Padama|mh||||||13v|1qe|o
+Willa Paweł|mh|||Demokratów 6|58-580||10x|1nb|o
+Willa Pod Lasem|mh|||Stanisława Moniuszki 18|58-580||yq|1sk|o
+Willa Pod Szrenicą|mh||||||xw|1qh|o
+Willa Pokusa|mh||||||xn|1px|o
+Willa Polny Krzew|mh|||Muzealna 3|58-580||12a|1vp|o
+Willa Poręba|mh|||Jeleniogórska 7|58-580||100|1v0|o
+Willa Roma|mh|||Turystyczna 23A|58-580||x3|1oj|o
+Willa Storczyk|mh|||Stanisława Moniuszki 25|58-580||yj|1sj|o
+Willa Słoneczna Róża|mh||||||z3|1od|o
+Willa górska Szrenicówka|mh||||||x6|1p4|o
+Willa w Dole|mh|||Franciszkańska 26|58-580||zw|1rf|o
+Willa z Widokiem|mh|||1 Maja 50|58-580||y7|1su|o
+Wrzos|mh|||Wrzosowa 3|58-580||yq|1r3|o
+Zającówka|mh||||||zl|1od|o
+Złoty Kłos Agroturystyka|mh|||Marii Konopnickiej 5|58-580||106|1j7|o
+dask resort|h||||||ye|1ui|o
+CRR KRUS Szklarska Poręba|x|3|81|Kopernika 14|58-580||||m|1
+Szrenica|x||24|Szrenica 1|58-580||||m|1
+Etna|x|3|23|Mickiewicza 4|58-580||||m|1
+Pod Łabskim Szczytem|x||22|Szklarska Poręba|58-580||||m|1
+Carmen|x|2|21|Broniewskiego 8|58-580||||m|1
+Zameczek|x|1|21|Piastowska 39|58-580||||m|1
+Lider|x|3|20|Cicha 4|58-580||||m|1
+Orla Skała|x|3|16|Orla Skała 2|58-580||136|20h|m|1
+Trans|x|3|16|Turystyczna 21|58-580||||m|1
+Villa Alpina|ap||16|Stefana Okrzei 22|58-580||xe|1pe|mo
+Pod Łabskim Szczytem|x||14|Szklarska Poręba|58-580||||m|1
+Raad Na Uroczysku|x|2|10|Kołłątaja 3a|58-580||||m|1
+Magdalena|x|3|9|Oficerska 2|58-580||125|1mb|m|1
+Martin|x|2|9|Odrodzenia 7|58-580||u43|r22|m|1
+Reszyniec|x|3|9|Zielona 2|58-580||||m|1
+Kamieńczyk|x||4|Kolejowa 1|58-580||||m|1
+Apartament Panorama z widokiem na góry|ap||2|Górna 19A/15|58-580||13s|1rd|mo
+Wojtek|ap||2|Górna 19A/33|58-580||13s|1rh|mo
+Apartamenty Jola|ap|||1 Maja 35F|||ya|1rl|mo
+Apartamenty Sun & Snow Ostoja Parku Narodowego|ap|||Jana Kasprowicza 13H/309|58-580||xq|1tm|mo
+Apartamenty pod Jedynką|ap|||Jedności Narodowej 3/1|||zy|1op|mo
+Calypso|ap||||||u42|r25|mo
+Chalet (nom non renseigné)|ch||||||139|1rd|mo
+Hôtel (nom non renseigné)|h|||Jana Kilińskiego 15d|58-580||x6|1ra|mo
+Hôtel (nom non renseigné)|h||||||xk|1ri|mo
+Iga|ap||||||u40|r24|mo
+Leśna Chata|ch|||1 Maja 60H|58-580||ya|1ty|mo
+Maison d'hôtes (nom non renseigné)|mh||||||10y|1n0|mo
+Maison d'hôtes (nom non renseigné)|mh|||Turystyczna 28C|58-580||x4|1ny|mo
+Maison d'hôtes (nom non renseigné)|mh|||Franciszkańska 21|58-580||10d|1rd|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wlastimila Hofmana 11|58-580||110|1ui|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bolesława Prusa 5|58-580||z1|1qp|mo
+Maison d'hôtes (nom non renseigné)|mh|||Krótka 12|58-580||yf|1qw|mo
+Maison d'hôtes (nom non renseigné)|mh|||Słoneczna 9|58-580||xg|1qz|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bronka Czecha 3|58-580||xr|1q5|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12h|1kz|mo
+Maison d'hôtes (nom non renseigné)|mh|||Turystyczna 22A|58-580||xd|1oi|mo
+Maison d'hôtes (nom non renseigné)|mh|||Księdza Kardynała Stefana Wyszyńskiego 1a|58-580||10r|1ra|mo
+Maison d'hôtes (nom non renseigné)|mh||||||101|1qz|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ludwika Waryńskiego 22|58-580||124|1vw|mo
+Maison d'hôtes (nom non renseigné)|mh|||Turystyczna 25|58-580||wn|1nx|mo
+Maison d'hôtes (nom non renseigné)|mh||||||xq|1p8|mo
+Maison d'hôtes (nom non renseigné)|mh|||Władysława Broniewskiego 4|58-580||xc|1p5|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bronka Czecha 18a|58-580||x9|1pv|mo
+Maison d'hôtes (nom non renseigné)|mh|||Caritas 1a|58-580||wm|1qc|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bronka Czecha 2|58-580||y7|1pu|mo
+Maison d'hôtes (nom non renseigné)|mh|||Górna 21|58-580||13t|1rs|mo
+Maison d'hôtes (nom non renseigné)|mh||||||110|1rs|mo
+Maison d'hôtes (nom non renseigné)|mh|||Władysława Grabskiego 6|58-580||zo|1p5|mo
+Maison d'hôtes (nom non renseigné)|mh|||Cicha 8|58-580||102|1p1|mo
+Maison d'hôtes (nom non renseigné)|mh|||Gimnazjalna 8|58-580||z0|1pq|mo
+Maison d'hôtes (nom non renseigné)|mh|||Armii Krajowej 1E|58-580||111|1p6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||11a|1m9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||11e|1tm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||11p|1m4|mo
+Maison d'hôtes (nom non renseigné)|mh|||Dolna 17D|58-580||139|1s7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||137|1rl|mo
+Maison d'hôtes (nom non renseigné)|mh|||Hugona Kołłątaja 3D|58-580||y9|1vr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||x4|1ti|mo
+Maison d'hôtes (nom non renseigné)|mh|||Franciszkańska 9A|58-580||zs|1qg|mo
+Maison d'hôtes (nom non renseigné)|mh||||||105|1jy|mo
+Maison d'hôtes (nom non renseigné)|mh||||||xy|1r8|mo

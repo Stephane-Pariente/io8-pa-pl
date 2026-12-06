@@ -1,0 +1,3 @@
+@pl_budygrabskie|51.9|20.1|pl|Budy Grabskie
+Dom Turysty|mh|||49|96-100||v4|ul|o
+Willa Doktorówka|mh||||||v9|ul|o

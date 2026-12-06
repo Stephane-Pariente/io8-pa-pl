@@ -1,0 +1,7 @@
+@pl_lapszenizne|49.2|20.1|pl|Łapsze Niżne
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Noname Luxury Hotel & Spa|h|4|11|Leśna 46|34-442|||||1
+No Name Luxury Hotel & Spa|h|||Leśna 46|34-442||1f2|10z|o
+Pensjonat „Nowak”|mh|||Długa 132|34-442||1j1|13u|o
+Nowak|x|3|22|Długa 132|34-442||||m|1
+Chata na Spiszu|ap|||Potok 6|34-442||1da|169|mo

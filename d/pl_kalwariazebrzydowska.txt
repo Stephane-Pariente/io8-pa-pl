@@ -1,0 +1,9 @@
+@pl_kalwariazebrzydowska|49.7|19.5|pl|Kalwaria Zebrzydowska
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Tatarscy|h|3|23|Sądowa 11|34-130|||||1
+Barka|h|3|21|Partyzantów 6A|34-130||1af|171||1
+Pawilon Sportowo-Turystyczny Kalwarianka|h||18|Adama Mickiewicza 16|34-130||1bh|1eg|o
+Dom Pielgrzyma|mh||||||18k|1bc|o
+Noclegi Viktor|mh|||Stolarska 6|34-130||1b3|1b5|o
+Indra|x||13|Zebrzydowice 10|34-130||||m|1
+Hôtel (nom non renseigné)|h||||||18f|1bg|mo

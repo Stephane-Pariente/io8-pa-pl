@@ -1,0 +1,4 @@
+@pl_otyn|51.7|15.6|pl|Otyń
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zajazd U Basi|mo|2|16|Gawła 23|67-106||14t|sh||1
+Korona|x|3|25|Konopnickiej 43|67-106||||m|1

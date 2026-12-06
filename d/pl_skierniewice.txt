@@ -1,0 +1,5 @@
+@pl_skierniewice|51.8|20.0|pl|Skierniewice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Dworek|h|3|24|Piłsudskiego 24|96-100|||||1
+Dworek Skierniewice|h||||||17u|11g|o
+Start|h|||Pomologiczna 8|96-100||185|169|o

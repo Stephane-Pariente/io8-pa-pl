@@ -1,0 +1,5 @@
+@pl_jarkow|50.3|16.1|pl|Jarków
+Agroturystyka|mh|||12|57-343||sq|1a6|o
+Dom na Wzgórzu|mh|||7|57-343||s2|1a3|o
+Rancho Stokrotka|mh|||14|57-343||so|1a0|o
+Domki pod Jabłonką|ch||||||se|1b7|mo

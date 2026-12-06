@@ -1,0 +1,8 @@
+@pl_tykocin|53.1|22.6|pl|Tykocin
+Apart Regent|h||||||tp|1ac|o
+Austeria u Augusta|h|||Plac Stefana Czarnieckiego 11|16-080||tt|1c7|o
+Dom pod Czarnym Bocianem|mh|||Poświętna 16|16-080||u2|1cv|o
+Villa Regent|h|||Sokołowska 3|16-080||tp|1ao|o
+Zamek w Tykocinie|h||||||vg|1bd|o
+agroturystyka|mh|||Kolonia Kaczorowo 40|16-080||su|11m|o
+Apartament Hania|ap|||11 Listopada 37|||u0|1e3|mo

@@ -1,0 +1,52 @@
+@pl_radom|51.2|19.2|pl|Radom
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hilton Garden Inn Radom|h|4|114|Jana Kilińskiego 14|26-610||1k2|f2x|o
+Iskra|h|3|50|Planty 4|26-600||1ho|f2p||1
+Gromada|h|3|49|Narutowicza 9|26-600|||||1
+Hotel Lord|h|3|48|Poranna 6|26-600|||||1
+Osz|h|2|38|Kraszewskiego 1 7|26-600|||||1
+Poniatowski|h|3|37|Poniatowskiego 4|26-600|||||1
+Aviator|h|4|34|Malczewskiego 18|26-600|||||1
+Europejski Boutique Hotel|h|4|29|Słowackiego 11|26-600|||||1
+Astor|h|3|25|Chorzowska 1|26-600|||||1
+Gryf|h|3|25|Puławska 8|26-600|||||1
+Arbiter|h|3|23|Michałowskiego 1|26-600||mtu|1je||1
+Glass|h|2|22|Prażmowskiego 17|26-600|||||1
+Aparts & Hotel Garbarska Radom|h||21|Garbarska 27A|26-610||1kb|ev1|o
+Hotel-Restauracja "Nihil Novi"|h|4|19|Rynek 3|26-600|||||1
+Hotel Prymus|h|3|18|Czarneckiego 69|26-600||1o4|ex7||1
+E-7|h|1|16|Czarnieckiego 70|26-600|||||1
+Noclegi w Radomiu|mo||13|Wyścigowa 7F|||1dt|f4i|o
+Tm|h|2|10|Focha 12|26-600|||||1
+Air Tel Home|ah|||Energetyków 16h|26-613||1wb|fdp|o
+Aparts Hotel|h||||||1kj|f47|o
+Cameralna - Bankiety, Wesela|mh||||||1kj|en3|o
+Centrum Wolontariatu Międzynarodowego|h||||||1ki|f4l|o
+Dom Weselny "Gębarzówka"|mh||||||1cd|evv|o
+Dom Weselny "Róża"|mh|||Walentego Jastrzębskiego 3|||191|fek|o
+Dom Weselny "U Kowala"|mh||||||1d3|env|o
+Dom Weselny Antalia|mh||||||1i0|eit|o
+Dom bankietowy Radiostacja|h||||||1ll|esd|o
+Dom weselny Retro|mh||||||151|evf|o
+Dworek Saski|h|||Bolesława Limanowskiego 150|||1dx|esj|o
+Hostel|ah||||||1lj|f20|o
+Hostel|ah||||||1kt|f11|o
+Hostel Avatar|ah|||Profesora Włodzimierza Sedlaka 26|||1i3|ey7|o
+Hotel|h||||||186|fhi|o
+Hotel E7|h|||Stefana Czarnieckiego 70|||1nz|exn|o
+Hotel Europejski|h|3||Juliusza Słowackiego 11|26-600||1jb|f4l|o
+Hotel Promenada|h|||Bulwarowa 15|26-612||1h9|ere|o
+Hotel Restauracja "Astor"|h|3|||||1iv|fdv|o
+Internat|ah||||||1gi|f38|o
+MOSIR Borki|h||||||1hs|esu|o
+Nihil Novi|h||||||1ki|ezk|o
+Noclegi Pod Wieżą|mo||||||1k6|eys|o
+Ośrodek Imprez Okolicznościowych „Pod Brzozami”|mh||||||19r|eog|o
+Pensjonat Kameralny|mh||||||1lh|ewj|o
+Rynek 6|ah||||||1ki|ezf|o
+Sala Bankietowo-weselna "Luximo"|mh||||||1w5|eqe|o
+Sołtykowski Dworek|mh||||||156|f8i|o
+StarBal|h|||Wjazdowa 4A|26-616||1dj|ew9|o
+Stella|ah||||||1km|f09|o
+Szkolne Schronisko Młodzieżowe|h||||||1j7|eyh|o
+Villa Renard|mh||||||16l|ewq|o

@@ -1,0 +1,142 @@
+@pl_skape|52.1|15.2|pl|Skąpe
+1 Dąb|ch|||Niesulice 17E|66-213||x3|1hy|mo
+10 Dąb View|ch|||Niesulice 17E|66-213||x9|1i7|mo
+100 Modrzew|ch|||Niesulice 17E|66-213||x6|1h5|mo
+101 Jodła|ch|||Niesulice 17E|66-213||x7|1h2|mo
+102 Świerk|ch|||Niesulice 17E|66-213||x6|1gv|mo
+103 Modrzew|ch|||Niesulice 17E|66-213||x4|1h2|mo
+104 Modrzew|ch|||Niesulice 17E|66-213||x5|1h1|mo
+105 Modrzew|ch|||Niesulice 17E|66-213||x6|1h0|mo
+106 Modrzew|ch|||Niesulice 17E|66-213||x4|1h0|mo
+107 Modrzew|ch|||Niesulice 17E|66-213||x5|1gx|mo
+108 Modrzew|ch|||Niesulice 17E|66-213||x4|1gw|mo
+109 Kosmos|ch|||Niesulice 17E|66-213||x7|1gp|mo
+11 Dąb View|ch|||Niesulice 17E|66-213||x9|1i5|mo
+110 Kosmos|ch|||Niesulice 17E|66-213||x5|1gt|mo
+111 Świerk|ch|||Niesulice 17E|66-213||x2|1hm|mo
+112 Świerk|ch|||Niesulice 17E|66-213||x3|1hm|mo
+113 Świerk|ch|||Niesulice 17E|66-213||x4|1hl|mo
+114 Świerk|ch|||Niesulice 17E|66-213||x5|1hk|mo
+115 Świerk|ch|||Niesulice 17E|66-213||x6|1hk|mo
+116 Akacja|ch|||Niesulice 17E|66-213||x3|1ho|mo
+117 Akacja|ch|||Niesulice 17E|66-213||x4|1ho|mo
+118 Akacja|ch|||Niesulice 17E|66-213||x5|1ho|mo
+119 Akacja|ch|||Niesulice 17E|66-213||x6|1hn|mo
+12 Dąb View|ch|||Niesulice 17E|66-213||xa|1i2|mo
+120 Akacja|ch|||Niesulice 17E|66-213||xb|1hh|mo
+121 Modrzew Lux|ch|||Niesulice 17E|66-213||xb|1hl|mo
+122 Modrzew Lux|ch|||Niesulice 17E|66-213||xa|1hm|mo
+123 Modrzew Lux|ch|||Niesulice 17E|66-213||xb|1hn|mo
+124 Cis View|ch|||Niesulice 17E|66-213||xd|1hn|mo
+125 Cis View|ch|||Niesulice 17E|66-213||xc|1hl|mo
+126 Cis View|ch|||Niesulice 17E|66-213||xc|1hi|mo
+127 Cis View|ch|||Niesulice 17E|66-213||xc|1hf|mo
+128 Cis View|ch|||Niesulice 17E|66-213||xc|1hd|mo
+129 Cis View|ch|||Niesulice 17E|66-213||xd|1hb|mo
+13 Buk|ch|||Niesulice 17E|66-213||x9|1i0|mo
+130 Cis View|ch|||Niesulice 17E|66-213||xd|1ha|mo
+131 Cis View|ch|||Niesulice 17E|66-213||xe|1h8|mo
+132 Modrzew Lux|ch|||Niesulice 17E|66-213||xe|1h6|mo
+133 Akacja|ch|||Niesulice 17E|66-213||xc|1h6|mo
+134 Modrzew Lux|ch|||Niesulice 17E|66-213||xc|1h8|mo
+135 Modrzew Lux|ch|||Niesulice 17E|66-213||xb|1ha|mo
+136 Modrzew Lux|ch|||Niesulice 17E|66-213||xb|1hc|mo
+137 Modrzew Lux|ch|||Niesulice 17E|66-213||xb|1he|mo
+138 Modrzew Lux|ch|||Niesulice 17E|66-213||xa|1hf|mo
+139 Akacja|ch|||Niesulice 17E|66-213||xa|1hc|mo
+14 Buk|ch|||Niesulice 17E|66-213||x9|1hz|mo
+140 Akacja|ch|||Niesulice 17E|66-213||xa|1ha|mo
+141 Cis|ch|||Niesulice 17E|66-213||xb|1h7|mo
+142 Cis|ch|||Niesulice 17E|66-213||xa|1h8|mo
+143 Świerk|ch|||Niesulice 17E|66-213||x8|1hh|mo
+144 Świerk|ch|||Niesulice 17E|66-213||x8|1hf|mo
+145 Świerk|ch|||Niesulice 17E|66-213||x8|1hd|mo
+146 Świerk|ch|||Niesulice 17E|66-213||x8|1hb|mo
+147 Świerk|ch|||Niesulice 17E|66-213||x8|1h9|mo
+148 Świerk|ch|||Niesulice 17E|66-213||x8|1h8|mo
+15 Buk|ch|||Niesulice 17E|66-213||xa|1hw|mo
+16 Dąb|ch|||Niesulice 17E|66-213||x9|1hs|mo
+17 Buk|ch|||Niesulice 17E|66-213||x9|1hu|mo
+18 Sosna|ch|||Niesulice 17E|66-213||x9|1hy|mo
+19 Sosna|ch|||Niesulice 17E|66-213||x8|1i2|mo
+2 Sosna|ch|||Niesulice 17E|66-213||x3|1i0|mo
+20 Dąb|ch|||Niesulice 17E|66-213||x7|1i3|mo
+21 Modrzew|ch|||Niesulice 17E|66-213||x7|1i0|mo
+22 Sosna|ch|||Niesulice 17E|66-213||x9|1hx|mo
+23 Dąb|ch|||Niesulice 17E|66-213||x7|1hv|mo
+24 Buk|ch|||Niesulice 17E|66-213||x7|1ht|mo
+25 Buk|ch|||Niesulice 17E|66-213||x7|1hx|mo
+26 Dąb|ch|||Niesulice 17E|66-213||x6|1i0|mo
+27 Dąb|ch|||Niesulice 17E|66-213||x5|1hz|mo
+28 Buk|ch|||Niesulice 17E|66-213||x6|1hw|mo
+29 Dąb|ch|||Niesulice 17E|66-213||x5|1hu|mo
+3 Modrzew|ch|||Niesulice 17E|66-213||x4|1i1|mo
+30 Buk|ch|||Niesulice 17E|66-213||x5|1hv|mo
+31 Modrzew|ch|||Niesulice 17E|66-213||x3|1ht|mo
+32 Sosna|ch|||Niesulice 17E|66-213||x2|1hw|mo
+33 Sosna|ch|||Niesulice 17E|66-213||x2|1hv|mo
+34 Buk|ch|||Niesulice 17E|66-213||x9|1hm|mo
+36 Buk|ch|||Niesulice 17E|66-213||x7|1hi|mo
+37 Modrzew|ch|||Niesulice 17E|66-213||x5|1hr|mo
+38 Modrzew|ch|||Niesulice 17E|66-213||x6|1ht|mo
+39 Modrzew|ch|||Niesulice 17E|66-213||x6|1hq|mo
+4 Sosna|ch|||Niesulice 17E|66-213||x5|1i3|mo
+40 Modrzew|ch|||Niesulice 17E|66-213||x7|1hr|mo
+41 Sosna|ch|||Niesulice 17E|66-213||x6|1hy|mo
+42 Buk|ch|||Niesulice 17E|66-213||xb|1hy|mo
+44 Sosna XL|ch|||Niesulice 17E|66-213||x3|1hv|mo
+5 Sosna|ch|||Niesulice 17E|66-213||x6|1i4|mo
+51 Cis|ch|||Niesulice 17E|66-213||xe|1gm|mo
+52 Cis|ch|||Niesulice 17E|66-213||xe|1gk|mo
+53 Cis|ch|||Niesulice 17E|66-213||xe|1gi|mo
+54 Cis|ch|||Niesulice 17E|66-213||xc|1gl|mo
+55 Sosna XL|ch|||Niesulice 17E|66-213||xd|1gn|mo
+56 Modrzew|ch|||Niesulice 17E|66-213||xd|1gv|mo
+57 Sosna XL|ch|||Niesulice 17E|66-213||xd|1gx|mo
+58 Jodła|ch|||Niesulice 17E|66-213||xd|1h0|mo
+59 Modrzew|ch|||Niesulice 17E|66-213||xd|1h2|mo
+6 Dąb View|ch|||Niesulice 17E|66-213||x6|1i5|mo
+60 Modrzew|ch|||Niesulice 17E|66-213||xc|1h3|mo
+61 Modrzew|ch|||Niesulice 17E|66-213||xb|1h3|mo
+62 Modrzew|ch|||Niesulice 17E|66-213||x9|1h4|mo
+63 Modrzew|ch|||Niesulice 17E|66-213||x8|1h4|mo
+64 Jodła|ch|||Niesulice 17E|66-213||x8|1h1|mo
+65 Jodła|ch|||Niesulice 17E|66-213||x9|1h1|mo
+66 Jodła|ch|||Niesulice 17E|66-213||xb|1h1|mo
+68 Jodła|ch|||Niesulice 17E|66-213||xc|1gx|mo
+69 Jodła|ch|||Niesulice 17E|66-213||xb|1gx|mo
+7 Dąb View|ch|||Niesulice 17E|66-213||x7|1i6|mo
+70 Modrzew|ch|||Niesulice 17E|66-213||x9|1gy|mo
+71 Modrzew|ch|||Niesulice 17E|66-213||x8|1gz|mo
+72 Modrzew|ch|||Niesulice 17E|66-213||x8|1gx|mo
+73 Modrzew|ch|||Niesulice 17E|66-213||x7|1gv|mo
+74 Modrzew|ch|||Niesulice 17E|66-213||x9|1gv|mo
+75 Modrzew|ch|||Niesulice 17E|66-213||xa|1gv|mo
+76 Modrzew|ch|||Niesulice 17E|66-213||xc|1gu|mo
+77 Modrzew|ch|||Niesulice 17E|66-213||xa|1gt|mo
+78 Modrzew|ch|||Niesulice 17E|66-213||x9|1gr|mo
+79 Modrzew|ch|||Niesulice 17E|66-213||x8|1gs|mo
+8 Sosna|ch|||Niesulice 17E|66-213||x8|1i7|mo
+80 Modrzew|ch|||Niesulice 17E|66-213||x9|1gp|mo
+81 Modrzew|ch|||Niesulice 17E|66-213||xa|1gq|mo
+82 Modrzew|ch|||Niesulice 17E|66-213||xa|1gp|mo
+83 Modrzew|ch|||Niesulice 17E|66-213||x9|1gn|mo
+84 Modrzew|ch|||Niesulice 17E|66-213||xa|1gm|mo
+85 Modrzew|ch|||Niesulice 17E|66-213||x9|1gk|mo
+86 Dąb|ch|||Niesulice 17E|66-213||x8|1gl|mo
+87 Dąb|ch|||Niesulice 17E|66-213||x6|1gl|mo
+88 Dąb|ch|||Niesulice 17E|66-213||x5|1gm|mo
+89 Modrzew|ch|||Niesulice 17E|66-213||x5|1gp|mo
+9 Dąb View|ch|||Niesulice 17E|66-213||x8|1i8|mo
+90 Modrzew|ch|||Niesulice 17E|66-213||x3|1gq|mo
+91 Klon|ch|||Niesulice 17E|66-213||x3|1gp|mo
+92 Klon|ch|||Niesulice 17E|66-213||x2|1gq|mo
+93 Brzoza|ch|||Niesulice 17E|66-213||x2|1gs|mo
+94 Brzoza|ch|||Niesulice 17E|66-213||x2|1gt|mo
+95 Brzoza|ch|||Niesulice 17E|66-213||x2|1gx|mo
+96 Brzoza|ch|||Niesulice 17E|66-213||x2|1gy|mo
+97 Klon|ch|||Niesulice 17E|66-213||x3|1h2|mo
+98 Modrzew|ch|||Niesulice 17E|66-213||x3|1h4|mo
+99 Modrzew|ch|||Niesulice 17E|66-213||x5|1h4|mo
+R1 Rybakówka|ch|||Niesulice 17E|66-213||xh|1h1|mo
+R2 Rybakówka|ch|||Niesulice 17E|66-213||xh|1h2|mo

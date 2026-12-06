@@ -1,0 +1,6 @@
+@pl_kombornia|49.6|21.7|pl|Kombornia
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Wine Garden Hotel|h|3|22|1|38-420|||||1
+Dwór Kombornia|h|4|15|1|38-420||sd|1aj||1
+Dom pod Wiankami|mh||||||zq|1bz|o
+Pod Brzęczącymi Trzmielami|mh||||||xm|19y|o

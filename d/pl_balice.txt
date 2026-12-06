@@ -1,0 +1,6 @@
+@pl_balice|49.9|19.7|pl|Balice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hilton Garden Inn Kraków Airport|h|4|178|Medweckiego 3|32-083||1bo|sj||1
+Hampton by Hilton Krakow Airport|h||173|Kapitana Mieczysława Medweckiego 22|32-083||1aa|s3|o
+AirPark Blice|h||12|Kapitana Mieczysława Medweckiego 79|32-083||19n|sw|o
+KRK Stop|ap||||||17p|se|mo

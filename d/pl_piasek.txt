@@ -1,0 +1,4 @@
+@pl_piasek|49.9|18.8|pl|Piasek
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Styl 70|h|3|32|Studzienicka 58|43-211|||||1
+Kwatera Myśliwska Osowiec|mh||5|2|43-211||14j|187|o

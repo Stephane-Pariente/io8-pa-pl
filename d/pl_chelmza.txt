@@ -1,0 +1,5 @@
+@pl_chelmza|53.0|18.5|pl|Chełmża
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Imperium|h|3|21|Mickiewicza 5|87-140||1fj|tf||1
+Loft11|ap||||||1fm|u9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15u|zl|mo

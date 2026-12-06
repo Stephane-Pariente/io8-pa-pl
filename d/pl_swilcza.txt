@@ -1,0 +1,7 @@
+@pl_swilcza|49.9|16.9|pl|Świlcza
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Nowy Dwór|h|3|38|146e|36-072||ayn|18p||1
+Hotel Apollo|h||||36-072||1bf|12rz|o
+Hotel Imperium|h||||36-072||1b9|12ry|o
+Hotel Wellness & Spa Nowy Dwór|h|3|||36-072||1ak|12rb|o
+Hôtel (nom non renseigné)|h||||||18j|12tl|mo

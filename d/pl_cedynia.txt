@@ -1,0 +1,5 @@
+@pl_cedynia|52.7|14.1|pl|Cedynia
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Klasztor Cedynia|h|4|22|Konopnickiej 10|74-520||1dj|tz||1
+Margo|h|1|20|Czcibora 22|74-520||1dg|ru||1
+Piast|h|3|16|Staromiejska 2|74-520||1df|so||1

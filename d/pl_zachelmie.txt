@@ -1,0 +1,8 @@
+@pl_zachelmie|50.7|15.5|pl|Zachełmie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Concordia|h|3|22|68 Ab|58-562||w9|18e||1
+Gospodarstwo agroturystyczne AGRO-TOUR-FARM|mh||||||wv|18m|o
+Pokoje Gościnne u Kuby|h||||||14v|13g|o
+Szczurze Wzgórze|mh|||4a|58-562||z2|17s|o
+Maison d'hôtes (nom non renseigné)|mh|||Karkonoska 4|||11w|18u|mo
+Maison d'hôtes (nom non renseigné)|mh||||||z0|18p|mo

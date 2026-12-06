@@ -1,0 +1,7 @@
+@pl_andrespol|51.6|17.4|pl|Andrespol
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Azymut|h|2|16|Rokicińska 104|95-020||5kf|17e||1
+Alfa Marina|ah||||||5j9|15r|o
+Azymut Hotel&Restaurant|h|||Rokicińska 104|95-020||y2|hb0|o
+Auberge de jeunesse (nom non renseigné)|ah|||Działkowców 9|||5j6|15u|mo
+Maison d'hôtes (nom non renseigné)|mh||||||v6|h63|mo

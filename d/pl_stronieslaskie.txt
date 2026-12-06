@@ -1,0 +1,18 @@
+@pl_stronieslaskie|50.1|16.7|pl|Stronie Śląskie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Willa Akme|mh||14|Tadeusza Kościuszki 33|57-550||1ir|1c6|o
+Dom na Skale|mh||12|Bielice 5|57-550||1br|2cn|o
+ESKAPADA Chata Sudecka|mh||5|37|57-550||1kw|1vp|o
+Apartamenty u Bodzia|mh|||Akacjowa 22|57-550||1fk|1dm|o
+Chata Cyborga|mh||||||1cy|2de|o
+Chatka Trapera|mh||||||1cd|2dw|o
+Dom Gościnny u Majów|mh||||||1bp|2cx|o
+Górska Dolina|mh|||Polna 18c|57-550||1mh|1dl|o
+Hotel Stronie|h|||Tadeusza Kościuszki 20|57-550||1jg|1c5|o
+Mikołajówka|mh|||Dolna 9a|57-550||1jv|1c0|o
+Noclegi Restauracja Górski Poranek|mh||||||1eq|1e5|o
+Pensjonat Lew Jaskiniowy|mh|||Klonowa 14|57-550||1fp|1eg|o
+Pokoje Gościnne U Ireny|mh|||Sportowa 2|57-550||1gy|1c9|o
+Villa Elise|h|||Adama Mickiewicza 9|57-550||1it|1ee|o
+Emilia|x|2|28|Bolesławów 3|57-550||||m|1
+Pod Jesionami|ch|||Turystyczna 18a|57-550||1gz|1as|mo

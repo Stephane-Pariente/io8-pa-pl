@@ -1,0 +1,5 @@
+@pl_zieleniewo|54.0|15.4|pl|Zieleniewo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Agroturystyka Ranczo u Tosi|mh||||||xi|13z|o
+Wypoczynkowa Kraina|mh|||Wypoczynkiwa 27|78-100||14s|10r|o
+Kemping Nr 104 Zieleniewo|x|2||Szczecińska 32|73-108||||m|1

@@ -1,0 +1,8 @@
+@pl_myslakowice|50.7|15.6|pl|Mysłakowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Chata Za Wsią|h|3|42|Górska 1|58-533|||||1
+Agroturystyka Tyrolczyk|mh|||Władysława Łokietka|58-533||13i|1d1|o
+Pod Dobra Aura|mh|||Tyrolska 2|58-533||134|1d5|o
+Apartamenty Czerwony Dworek|ap||||||120|189|mo
+Appartement touristique (nom non renseigné)|ap||||||145|1bv|mo
+Czerwony dworek 8|ap|||Czerwony Dworek 8|||12f|187|mo

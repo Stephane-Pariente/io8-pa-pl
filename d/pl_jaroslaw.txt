@@ -1,0 +1,14 @@
+@pl_jaroslaw|49.9|22.5|pl|Jarosław
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Coloseum|h|3|31|Kruhel Pełkiński 72|37-500||147|18o||1
+Jarosław|h|3|30|Pruchnicka 65|37-500|||||1
+Turkus|h|1|27|Sikorskiego 5A|37-500||vx|1f4||1
+Pegaz|mo|2|10|3 Maja 94C|37-500|||||1
+Aljan|h||||||1ae|1nr|o
+Hetman|h|||Hetmana Jana Tarnowskiego 18|37-500||wr|1gw|o
+Hotelik Luna|h||||||101|1oc|o
+Kamienica Asticus|h|||Rynek 25|37-500||wy|1eo|o
+Noclegi Apartament Jarosław|h|||Jana Dobrzańskiego 2|37-500||x8|1co|o
+SSM i Bursa szkolna|ah|||Władysława Reymonta 1|37-500||v7|1fi|o
+Sanova|h|||Jana Pawła II 44|37-500||wb|1aq|o
+Szkolne Schronisko Młodzieżowe|x||9|Reymonta 1|37-500||||m|1

@@ -1,0 +1,12 @@
+@pl_tczew|53.9|18.6|pl|Tczew
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Carina|h|3|31|Al. Solidarności 19|83-110||1km|1c5||1
+Link|h|3|19|Jagiellońska 55e|83-110|||||1
+First|h|2|18|Czyżykowska 67|83-110|||||1
+Vela|h|2|11|Żeglarska 3|83-110||1gf|1kj||1
+First Noclegi|ah|||Czyżykowska 67|83-110||1d4|1jr|o
+Hotel ZSE Tczew|ah||||||1j1|1e1|o
+Piaskowa|mo|||Piaskowa 3|83-110||1g5|1fq|o
+Pokoje Gościnne Koschel|ah|||Armii Krajowej 4|83-110||1k8|1ao|o
+Zajazd Roma|h|||Rokicka 11|83-110||1fr|175|o
+Hôtel (nom non renseigné)|h|2||Aleja Solidarności 19|83-110||1km|1c5|mo

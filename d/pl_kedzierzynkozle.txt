@@ -1,0 +1,13 @@
+@pl_kedzierzynkozle|50.2|17.9|pl|Kędzierzyn-Koźle
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Hugo|h|3|43|Orkana 14|47-230|||||1
+Court|h|3|29|B.Śmiałego 2|47-232|||||1
+Dworska Elektrownia|h|2|15|Puszkina 1|47-230||1dy|38o||1
+Ada|h|3|||||11o|1k3|o
+Makadam Noclegi|mh||||||xl|1vk|o
+Markus|ah||||||16x|2se|o
+Solidaris|h|3||Ludwika Waryńskiego 5|47-223||ym|2ms|o
+Zajazd PIK|mo||||||16n|1dn|o
+Zajazd Polonia|h||||||135|2c7|o
+Dom|ap|||Aleja Partyzantów 26D|47-224||11t|2bp|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1cx|3kh|mo

@@ -1,0 +1,6 @@
+@pl_siechnice|50.8|16.9|pl|Siechnice
+Hotel Róża|h||16||||24a|23z|o
+Hotel Pod Baranami|h|||Lwowska 2|55-011||1t6|1u9|o
+Noclegi Siechnice|h||||||1qt|1yi|o
+Zajazd Wiejski|h||||||1jl|1g0|o
+Hôtel (nom non renseigné)|h||||||1j9|1dh|mo

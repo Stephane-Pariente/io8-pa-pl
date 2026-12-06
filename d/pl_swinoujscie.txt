@@ -1,0 +1,114 @@
+@pl_swinoujscie|53.7|14.1|pl|Świnoujście
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Radisson Blu Resort|h|5|340|Baltic Park Molo 2|72-600|||||1
+Interferie Medical Spa|h|4|308|Uzdrowiskowa 15|72-600||1ok|19o||1
+Hilton Swinoujscie Resort & Spa|h|5|173|Baltic Park Molo 4|72-601||1p6|18i||1
+Trzy Wyspy|h|3|159|Cieszkowskiego 1|72-600||1of|179||1
+Hampton By Hilton Świnoujście|h|3|140|Wojska Polskiego 14|72-600||1nd|11z||1
+Nat Świnoujście|h|3|120|Kasprowicza 14|72-600|||||1
+Cesarskie Ogrody|h|3|93|Wyspiańskiego 34a|72-600||1nz|12m||1
+West Baltic Resort|h|4|72|Stefana Żeromskiego 22|||1ph|13h|o
+Sanatorium Barbarka|h||68||||1ox|15n|o
+Polaris|h|1|66|Słowackiego 33|72-600||1ox|14e||1
+Ewerdin|h|4|61|Żeromskiego 76|72-600||1pd|15r||1
+Ottaviano|h|3|44|Monte Cassino 3|72-600||1lz|16e||1
+Gold|h|3|43|Uzdrowiskowa 2|72-600|||||1
+Dom Zdrojowy Amber|mh||38|Jana Matejki 19|72-600||1ou|14n|o
+Hossa|ah||24|Jana Kasprowicza 4|72-600||1ov|166|o
+Villa Herkules|h|3|23|Juliusza Słowackiego 29|72-600||1ov|14k||1
+Cis|h|2|19|Piłsudskiego 26|72-600||1ol|15g||1
+Ośrodek Szkoleniowo-Wypoczynkowy "Tęcza"|ah||14|Juliusza Słowackiego 26|72-600||1p1|14c|o
+44wyspy.pl|h|||Orzeszkowej 5/1a|72-600||1oj|17v|o
+Admirał I|h|||Stefana Żeromskiego 13|72-600||1p7|14s|o
+Admirał II|h|||Stefana Żeromskiego 12|72-600||1p6|14x|o
+Albatros|h||||||1ot|16b|o
+Apartamenty Swinoujscie|h||||||1p6|12n|o
+Apartamenty przy Parku Zdrojowy|h||||||1n3|16p|o
+Aparthotel Baltic Spa|h|||Bronisława Trentowskiego 6|72-600||1oo|175|o
+Apollo Resort|h|||Uzdrowiskowa 60|72-600||1p5|1ba|o
+Appartamenty|mh|||Marii Konopnickiej 5a|72-600||1p8|137|o
+Aquamarina MariSol|h||||||1of|180|o
+Atol|h|3||Władysława Orkana 3|72-600||1ox|13z|o
+Baltic Home Regina Maris|h|||Augusta Cieszkowskiego 6|72-600||1om|17p|o
+Centrum Rehabilitacji Rolników KRUS "Sasanka"|h|||Marii Konopnickiej 17|72-600||1pf|12l|o
+Dom Pracy Twórczej|mh||||||1o0|18x|o
+Dom Wczasowy Ewunia|h||||||1ou|15i|o
+Dom Wczasowy Karkonosze|h||||||1oq|169|o
+Dom Wczasowy Koral|h|1|||||1p5|156|o
+Dom Wczasowy Porąbka|h|1|||||1oj|160|o
+Dom Wczasowy Tryton|h||||||1p5|152|o
+Dom Wczasowy Warszawianka|h||||||1or|15f|o
+Dom Zdrojowy Senator|h||||||1p9|14h|o
+El Pak|h|2|||||1of|15r|o
+Hamilton Conference Hotel Swinemünde|h|5||Uzdrowiskowa 23|72-600||1op|1ae|o
+Hotel *** NAT Rybniczanka|h|3||Jana Kasprowicza 14|72-600||1p1|14w|o
+Hotel Antares II|h|||Feliksa Nowowiejskiego 5|||1p4|14k|o
+Hotel Arstone ( Villa am Park )|h||||||1ok|16u|o
+Irys|h|||Stefana Żeromskiego 2|||1oz|164|o
+Kwatery prywatne Med Uznam|h|||Rycerska 22|72-600||1lw|10b|o
+Laguna|h||||||1oo|18d|o
+Lazur|h|||Juliusza Słowackiego 21|72-600||1oo|158|o
+Monte Carlo Boutique Hotel|h|||Stanisława Wyspiańskiego|72-600||1nf|135|o
+Muselet Adults Only|h|3||Juliusza Słowackiego 19|72-600||1oo|15d|o
+Nautilus|h||||||1on|17b|o
+Ośrodek Sanatoryjno-Wczasowy Rybniczanka|h||||||1p1|14x|o
+Ośrodek Sanatoryjno-Wypoczynkowy Henryk|h||||||1ob|16c|o
+Ośrodek Sanatoryjno-Wypoczynkowy Swarożyc|h||||||1p0|157|o
+Ośrodek Szkoleniowo-Wypoczynkowy Temida|h||||||1or|161|o
+Ośrodek Wczasowy KWP|h||||||1op|15w|o
+Ośrodek Wypoczynkowo-Rehabilitacyjny Amigo|h||||||1on|162|o
+Ośrodek Wypoczynkowo-Sanatoryjny Sobótka|h|||Henryka Sienkiewicza 13|72-600||1om|14x|o
+Ośrodek Wypoczynkowy Helios|h|||Henryka Sienkiewicza 16|72-600||1or|14c|o
+Ośrodek Wypoczynkowy Meduza|h|||Władysława Orkana 7|72-600||1p3|142|o
+Panorama Avangard|h||||||1om|17i|o
+Park Avangard|h||||||1os|17m|o
+Pensjonat Jowisz|h|3||Jana Matejki 21|72-600||1oq|14k|o
+Perła Bałtyku|h||||||1oe|15v|o
+Platino Mare Resort SPA|h|||Stefana Żeromskiego 78|72-600||1p9|16c|o
+Pokoje gościnne Bumerang|mh||||||1m5|187|o
+Radisson Blu Resort Świnoujscie|h|||aleja Baltic Park Molo 2|72-600||1oy|18g|o
+Rentumi|ah||||||1my|16p|o
+Rezydencja Bursztyn|mh|||Stefana Żeromskiego 31|72-600||1pr|12i|o
+Rezydent|h||||||1ot|179|o
+Rybaczówka Karczma Rybna|h||||||16q|1k1|o
+Sanatorium Adam i Ewa|h|||Emilii Gierczak 2|||1ou|15a|o
+Sanatorium Bałtyk|h||||||1op|154|o
+Sanatorium Bursztyn|h||||||1p4|158|o
+Sanatorium Energetyk|h||||||1p1|15s|o
+Sanatorium Trzygłów I|h||||||1on|167|o
+Sanatorium Światowid|h||||||1oz|15e|o
+Stawa Vilka&Apart|h|||Marszałka Józefa Piłsudskiego 1a|72-600||1mc|15m|o
+Szkolne Schronisko Młodzieżowe|ah||||||1kg|115|o
+Villa Astoria|mh|||Kapitańska 11|||1nz|18c|o
+Villa Cristal|h||||||1o0|181|o
+Villa Dorota|h|||Feliksa Nowowiejskiego 3|72-600||1p2|14i|o
+Villa Kapitańska|mh|||Kapitańska 16|||1o0|182|o
+Villa Magnolia|mh|||Kapitańska 2|||1o3|183|o
+Villa Merry|h||||||1p8|14c|o
+Villa Park & Plaża|mh|||Kapitańska 15|||1o0|185|o
+Villa Pasja|mh|||Kapitańska 13|||1nz|188|o
+Villa Stil I|mh|||Marii Konopnickiej 5|72-600||1p8|13b|o
+Villa Stil II|mh||||||1p6|13a|o
+Villa Sunny Rose|mh||||||1nt|127|o
+Willa 4 Pory Roku|h|||Kornela Ujejskiego 8|72-600||1ph|132|o
+Willa Adonis|mh|||Kapitańska 4|||1o3|185|o
+Willa Afekt|mh|||Kapitańska 14|||1nz|186|o
+Willa As|h|||Jana Kasprowicza 7|72-600||1os|15w|o
+Willa Atena|mh|||Kapitańska 5|||1o3|187|o
+Willa Carmen|mh||||||1om|15i|o
+Złoty Kłos|h||||||1ol|15t|o
+Łabędz|mh||||||1or|148|o
+Pastelowy|x|3|23|Słowackiego 35|72-600||3f2|96p|m|1
+Albus|ap||||||1oz|1ah|mo
+Appartement touristique (nom non renseigné)|ap|||Stefana Żeromskiego 75|72-600||1p7|15v|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Aleksandra Fredry 5/4|||1o6|114|mo
+Baltic Park Fort E|ap||||||1ow|18o|mo
+Baltic Park Fort F|ap||||||1ow|18t|mo
+Baltic Park Fort G|ap|||Uzdrowiskowa 40|72-600||1ov|18z|mo
+Baltic Park Loft E|ap||||||1ov|196|mo
+Chalet (nom non renseigné)|ch||||||3f3|96w|mo
+Lividus|ap|||Uzdrowiskowa 46|72-600||1oy|1a4|mo
+Panorama Park|ap|||Henryka Sienkiewicza 15|72-600||1oq|14f|mo
+Rubus|ap||||||1oy|1ac|mo
+Villa Artis|ap|||Stefana Żeromskiego 14|72-600||1p8|14m|mo
+Willa Nemuna|ap|||Feliksa Nowowiejskiego 7|72-600||1p6|14l|mo

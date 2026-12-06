@@ -1,0 +1,6 @@
+@pl_swietalipka|53.9|21.1|pl|Święta Lipka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Taurus|h|2|30|16|11-440|||||1
+Dom Pielgrzyma|h||||||ye|we|o
+Chalet (nom non renseigné)|ch|||34|11-440||wy|xe|mo
+Maison d'hôtes (nom non renseigné)|mh||||||tv|yr|mo

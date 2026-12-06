@@ -1,0 +1,8 @@
+@pl_marki|52.2|21.0|pl|Marki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Mistral|h|3|38|Słoneczna 1|05-270||zy|u6||1
+Slavador|h|1|15|Piłsudskiego 237|05-261|||||1
+Cicha 23|mh|||Cicha 23|||137|108|o
+Pod Kasztanami|mo|||Aleja Marszałka Józefa Piłsudskiego 143C|05-270||13b|x3|o
+TenisHouse|h||||||11h|v0|o
+Zajazd Śpioch|mo|||Aleja Marszałka Józefa Piłsudskiego 123B|05-270||125|w4|o

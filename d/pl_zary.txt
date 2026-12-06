@@ -1,0 +1,19 @@
+@pl_zary|50.2|15.0|pl|Żary
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Glas Hotel|h|4|26|Witosa 50|68-200||b12|11r||1
+Chopin|h|3|24|Zielonogórska 24|68-200||b8b|14g||1
+Glas|h|3|21|Witosa 50|68-200||b12|11r||1
+ApartHotel Sorau|h|||Żabikowska 1|68-200||b4l|11u|o
+Apartamenty HAYDUK|h|||Stanisława Moniuszki 11|68-200||b44|10i|o
+Glass Hotel|h|||Wincentego Witosa 50|68-200||b11|11j|o
+Hotel Janków|h|||Jana Długosza 13|68-200||b2c|13l|o
+Kary Mustang|mh||||||18i|1mwx|o
+Leon's Rooms|h|||Piastowska 1|68-200||b6f|zt|o
+Zajazd Anatol|h||||||b4y|12c|o
+Zajazd Zacisze|h|3||Śląska 12|68-200||b07|14a|o
+miniHostel Żary|ah|||Bolesława Chrobrego 37|68-200||b3g|13b|o
+Stara Owczarnia|x|1|7|Grabik 125|68-200||||m|1
+Powiatowe Schronisko Młodzieżowe|x||6|Górnoślaska 2|66-200||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1x2|1mx9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||20d|1myx|mo
+Maison d'hôtes (nom non renseigné)|mh|||9e|23-425||1ww|1n0f|mo

@@ -1,0 +1,13 @@
+@pl_mszanadolna|49.5|19.9|pl|Mszana Dolna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Folwark Stara Winiarnia|h|3|29|Ogrodowa 2|34-730||1b4|1ec||1
+JANDA Resort & Conference|h||25|Marszałka Józefa Piłsudskiego 25|34-730||1d5|1f3|o
+Amiszówka|mh||||||1df|11v|o
+Baza Szkoleniowo- Wypoczynkowa "Lubogoszcz"|mh||||||1ka|17y|o
+OSR Słoneczny|mh||||||1ee|1ed|o
+Ośrodek Wypoczynkowy "Słoneczko"|mh|||Stawowa 35|34-730||1ck|17b|o
+Zagórzanka|mh||||||1b3|13t|o
+Szczebel|x|3|17|Krakowska 21|34-730||1dx|17y|m|1
+Zagórzanka Pensjonat Rehabilitacyjno - Rekreacyjny|x|4|7|Zarabie 27B|34-730||||m|1
+Appartement touristique (nom non renseigné)|ap||||||1dh|1cw|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1kb|182|mo

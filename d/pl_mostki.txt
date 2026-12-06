@@ -1,0 +1,6 @@
+@pl_mostki|50.9|15.2|pl|Mostki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Port 2000|mo|3|24|Mostki|66-018||akl|1ee||1
+Magnat|h|2|11|Mostki 41A|26-130||198|182a||1
+Agroturystyka Nadia|mh|||75b|26-130||17s|1805|o
+Motel|mo||||||ail|1i8|o

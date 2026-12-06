@@ -1,0 +1,10 @@
+@pl_konin|52.1|18.1|pl|Konin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Konin|h|2|23|Al. 1 Maja 13|62-510||zo|15n||1
+Ogonowski (Kresowianka)|h|3|16|Kolska 55|62-500||sx|1a7|o
+Konin|h|3|15|Al. 1 Maja 13|62-510||zo|15n||1
+Kresowianka|h|3|15|kolska 55a|62-500|||||1
+Blues Hostel|ah||5|3 Maja 1|62-500||uy|16z|o
+Kakadu|h|2||Cukrownicza 4|62-506||1o3|1fo||1
+Pałacyk|h|4||Al 1 Maja 15a|62-510||zn|16c||1
+Zajazd Grodzki|h|||Plac Wolności 7|62-500||v3|175|o

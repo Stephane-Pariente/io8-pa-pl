@@ -1,0 +1,4 @@
+@pl_polichno|51.3|19.6|pl|Polichno
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Złoty Młyn Polichno|h|3|62||97-320||185|1e6||1
+Hotel Górski|h|3|||||18p|1e5|o

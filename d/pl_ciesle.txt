@@ -1,0 +1,3 @@
+@pl_ciesle|0|0|pl|Cieśle
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Amber|h|3|10|47|56-400|||||1

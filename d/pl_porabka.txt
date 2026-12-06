@@ -1,0 +1,3 @@
+@pl_porabka|49.7|19.1|pl|Porąbka
+Dom Wczasów Dziecięcych|mh|||Wielka Puszcza 91|43-353||uz|11p|o
+Pensjonat Zakątek|mh|||Źródlana 2|43-353||v4|ui|o

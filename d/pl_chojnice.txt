@@ -1,0 +1,7 @@
+@pl_chojnice|53.5|17.4|pl|Chojnice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Olimp|h|1|29|Kościerska 5|89-604||1j5|1b7||1
+Sukiennice|h|3|18|Sikienników 14|89-600||1hy|18s||1
+Hotel Polka|h||17||||1hh|17g|o
+Ratuszowy|h|2|13|Myśliboja 5|89-600|||||1
+Polonia|h|1|10|Dworcowa 30|89-620||1g3|1cf||1

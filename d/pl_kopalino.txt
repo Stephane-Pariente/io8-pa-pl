@@ -1,0 +1,16 @@
+@pl_kopalino|54.6|17.6|pl|Kopalino
+Mirabelka|mh||5|Dzierzby 2|84-210||1gw|1z0|o
+Pałac Ciekocinko Hotel Resort & Wellness|h|5|||||14f|1ir|o
+Błażejówka|ch||4|Kwiatowa 6|84-210||1g9|1xu|mo
+Bursztynowa Osada|ch|||Północna 33|84-210||1hf|1u3|mo
+Chalet (nom non renseigné)|ch|||Jałowcowa 8A|||1g0|1y9|mo
+Chalet (nom non renseigné)|ch||||||1av|1in|mo
+Chalet (nom non renseigné)|ch||||||1b0|1jk|mo
+Domki u Edzia|ch|||Rybacka 2|84-210||1hh|1vi|mo
+Dream House|ch|||Bursztynowa 25|84-210||1gl|1yl|mo
+Kubiczówka|ch|||Tataraki 7|84-210||1hp|1vf|mo
+Osada Cztery Pory Roku|ch|||Tataraki 9|84-210||1hm|1vj|mo
+Osada Rybacka|ch|||Tataraki 5|84-210||1hp|1v9|mo
+OsadyKopalino.pl - Domek sosnowy|ch|||Północna 30|84-210||1hf|1u9|mo
+OsadyKopalino.pl - Domek świerkowy|ch|||Północna 32|84-210||1hh|1u9|mo
+Szklane Domki|ch|||Rajska 18|||1hi|1z9|mo

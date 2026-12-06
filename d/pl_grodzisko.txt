@@ -1,0 +1,4 @@
+@pl_grodzisko|50.1|19.7|pl|Grodzisko
+Noclegi Nad Prądnikiem|ap||3|21|32-043||wp|11k|mo
+Dom w Grodzisku|ap|||35|||102|104|mo
+Grodzianka|ch|||22|19-520||vlf|hwf|mo

@@ -1,0 +1,6 @@
+@pl_mszczonow|51.8|20.4|pl|Mszczonów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Panorama|h|2|50|Tarczyńska 109A|96-320|||||1
+Hotel Panorama 2|h|3|39|Tarczyńska 109A|96-320|||||1
+U Wodnika|h|||Józefpolska 30|96-320||1co|sr|o
+Viva.pl|mh|||Rawska 30|96-320||1bi|u7|o

@@ -1,0 +1,6 @@
+@pl_pionki|51.3|21.3|pl|Pionki
+Gdzie Marian mówi Dobranoc|mh||||||1g8|1od|o
+Hotel Imperium|h|3||Plac Konstytucji 3 Maja 1|26-670||1bj|140|o
+Noclegi Pecado|h||||||1ap|133|o
+Pensjonat Royal|mo|||Księdza Jerzego Popiełuszki 6|26-670||1dz|15e|o
+Auberge de jeunesse (nom non renseigné)|ah||||||18j|17b|mo

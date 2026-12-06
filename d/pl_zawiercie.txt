@@ -1,0 +1,8 @@
+@pl_zawiercie|50.3|19.2|pl|Zawiercie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Villa Verde|h|4|166|Mrzygłodzka 273|42-400||1mg|1ek||1
+Zawiercie|h|4|31|Wierzbowa 6|42-200||1hv|1rj||1
+Dom na Jurze|h|||Skarżycka 30|42-400||1pg|2bt|o
+Irini|mh|||Jurajska 138|42-400||1nc|2p8|o
+Morsko Plus - Ośrodek Wypoczynkowy|h|||Zamkowa 70|42-400||1xb|2hd|o
+Putex|h|||Ignacego Jana Paderewskiego 61|42-400||1dw|1wg|o

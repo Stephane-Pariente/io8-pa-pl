@@ -1,0 +1,39 @@
+@pl_przemysl|49.0|22.2|pl|Przemyśl
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+accademia|h|3|84|Wybrzeże Marszałka Józefa Piłsudskiego 4|37-700||613|4bj||1
+Gloria|h|3|33|Sybiraków 31|37-700||62o|4ln||1
+Albatros|h|3|28|Ofiar Katynia 26|37-700||5zf|4ty||1
+Europejski|h|2|19|Sowińskiego 4|37-700||61g|4g1||1
+Trojka|h|3|18|Lwowska 20|37-700||61d|4mh||1
+Facpol|h|2|16|Armii Krajowej 14|37-700||68j|4cl||1
+Marko|h|3|15|Lwowska 40|37-700||61d|4pz||1
+Faho|h|1|13|Batorego 55A|37-700||5zi|4na||1
+Apartamenty Galicja|mh|||Aleksandra Dworskiego 78|37-700||60m|4je|o
+Apartamenty InforesPark|ah|||Seweryna Goszczyńskiego 7A|37-700||62n|4ax|o
+Apartamenty Rejtana|ah||||||610|4g3|o
+Apartamenty na Mniszej|ah|||Mnisza|37-700||61o|4fe|o
+Ares Apartments|ah|||Marii Konopnickiej 3/38|37-700||62m|4id|o
+Bielpon 24h Noclegi|ah|||Lwowska 144a|37-700||61i|4yt|o
+Borek|mh||||||67s|5gx|o
+Dom pod Zegarem|mh|||Kruhelska 4|37-700||5zm|49x|o
+Hostel "likeHOME"|ah|||Ratuszowa 10/7|37-700||61h|4eh|o
+Hostel Akademik|ah|||Żołnierzy I Armii Wojska Polskiego 1F|37-700||5yy|4ji|o
+Karczma Brzeziniak|ah||||||1f9|1gb|o
+Modryna|mh||||||1f2|1gz|o
+Peremoga|ah|||Tadeusza Rejtana 2|||613|4g6|o
+Podzamcze PTTK|ah|||Walerego Waygarta 3|37-700||61d|4dd|o
+Pokoje Gościnne "Aquarium"|ah|||Teofila Lenartowicza 23|37-700||63x|4fe|o
+Restauracja Na Górce|mh|||Armii Krajowej 13a|37-700||686|4co|o
+SSM w Czudcu filia w Przemyślu|ah|||Józefa Kraszewskiego|37-700||62s|4cx|o
+Schronisko Młodzieżowe PTSM "Matecznik"|ah|||Joachima Lelewela 6|37-700||63z|4ci|o
+U Jana|ah|||Stefana Batorego 5|37-700||60m|4o2|o
+U Marisa|ah||||||65r|47w|o
+Zajazd Rosa|mo|||Jana i Jędrzeja Śniadeckich 2|37-700||61m|4nt|o
+Matecznik|x||12|Lelewela 6|37-700||1f9|1gk|m|1
+Apartament Lena|ap||||||628|4b6|mo
+Apartamenty Przemyśl|ap|||Aleksandra Dworskiego 11|37-700||616|4gc|mo
+Appartement touristique (nom non renseigné)|ap|||Wybrzeże marszałka Józefa Piłsudskiego 7|37-700||61k|4db|mo
+Appartement touristique (nom non renseigné)|ap|||Zofii Chrzanowskiej 45|||66k|46p|mo
+Dom Pstrąga|ch||||||1ep|1ge|mo
+Old Town Studio|ap|||Serbańska 13|37-700||61e|4em|mo
+Panorama|ap|||3 Maja 1|37-700||62f|4db|mo

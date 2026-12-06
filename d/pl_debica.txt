@@ -1,0 +1,11 @@
+@pl_debica|49.9|21.2|pl|Dębica
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Gold|h|3|70|Sportowa 22|39-200||181|1ik||1
+Lord|h|3|31|Leśna 36|39-200||118|1iq||1
+Dębicki|h|||Krakowska 74|||14h|1kf|o
+Folkowa Dolina|h||||||xy|1ts|o
+Hotel Zaułek|h|||Józefa Ignacego Kraszewskiego 11|39-200||15l|1l1|o
+Hotel u Jana|h|3||Budzisz 30 K|39-200||144|1ta|o
+Zamek Camelot|h|||Kawęczyńska 59B|39-200||11h|1ln|o
+Dwór Na Wolicy|x|4|13|Leśna 183|39-200||10m|1j0|m|1
+Chalet (nom non renseigné)|ch||||||12l|1lw|mo

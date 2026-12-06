@@ -1,0 +1,12 @@
+@pl_gniew|50.2|18.2|pl|Gniew
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Zamek Gniew (Hotel Rycerski)|h|4|48||||s1j|4uu|o
+Pałac Marysieńki|h|3|47|Zamkowa 3|83-140|||||1
+Rycerski|h|4|47|Zamkowa 3|83-140||xr|6wt||1
+Na Wzgórzu|h|2|19|Krasickiego 10|83-140||yb9|1hp||1
+Hotel Zamek Gniew (Pałac Marysieńki)|h|4|||||s1b|4uu|o
+Zamek Gniew Hotel|h|||Zamkowa 3|83-140||s1l|4ug|o
+Appartement touristique (nom non renseigné)|ap||||||s2n|4so|mo
+Hôtel (nom non renseigné)|h||||||xv|6wr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||ycz|1ct|mo
+Maison d'hôtes (nom non renseigné)|mh||||||ybr|1bg|mo

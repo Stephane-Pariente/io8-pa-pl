@@ -1,0 +1,6 @@
+@pl_sieroslaw|52.3|16.5|pl|Sierosław
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Przylesie|h||35|Bukowska 2A|62-080||s9|1ay|o
+Przy Lesie|h|2|25|Bukowska 2a|62-080|||||1
+IronResorts|h||15|Niedźwiedzia 25|62-080||vw|1au|o
+Nocleg Zacisze Kalwy|mh||||||s8|sp|o

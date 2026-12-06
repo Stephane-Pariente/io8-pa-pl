@@ -1,0 +1,9 @@
+@pl_dobroslaw|53.5|15.9|pl|Dobrosław
+AgroChlebowo|mh||||||114|12c|o
+Agroturystyka Ul|mh||||||16k|wo|o
+Dolina Trzech Stawów|mh||||||1g2|15p|o
+Mała Wenecja|mh||||||1ga|1fv|o
+Ranczo w Dolinie|mh|||4|78-506||118|up|o
+Wilcza Ostoja|mh||||||zo|tw|o
+Worowy Dworek|mh||||||120|1md|o
+Zielone Domki|ch|||4a|78-506||11f|va|mo

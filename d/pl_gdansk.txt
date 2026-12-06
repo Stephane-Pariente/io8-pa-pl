@@ -1,0 +1,265 @@
+@pl_gdansk|50.5|18.3|pl|Gdańsk
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Mercure Gdańsk Stare Miasto|h|4|281|Jana Heweliusza 22|80-890||tr4|2pk||1
+Holiday Inn - City Centre|h|4|239|Chmielna 1|02-822|||||1
+Puro Hotel Gdańsk|h|4|209|Stągiewna 26|80-750||tos|2rp||1
+Novotel Gdańsk Marina|h|3|188|Jelitkowska 20|80-342||ubc|28n||1
+Hampton By Hilton Gdańsk Old Town|h|3|174|Lektykarska 4|80-831||tpa|2pn||1
+Number One|h|3|172|Jaglana 4|80-749|||||1
+Sadova|h|4|164|Łąkowa 60|80-769||tob|2t6||1
+Novotel Gdańsk Centrum|h|3|158|Przenna 1|80-749|||||1
+Mercure Gdańsk Posejdon|h|3|151|Kapliczna 30|80-341||u9n|2ag||1
+Hilton|h|5|150|Targ Rybny 1|80-838|||||1
+Hilton Gdansk|h|5|150|Targ Rybny 1|80-838||tqh|2rk|o
+Scandic Gdańsk|h|4|143|Podwale Grodzkie 9|80-895|||||1
+Radisson Hotel&suites Gdańsk|h|4|139|Chmielna 10|81-748||tp5|2rc||1
+Grano|h|3|136|Pszenna 3|80-749||toe|2rd||1
+Radisson Blu Hotel|h|5|134|Długi Targ  / Powroźnicza 19|80-828||tov|2qj||1
+Orle|h|3|128|Lazurowa 8|80-680||toc|4fv||1
+Ibis Gdańsk Stare Miasto|h|2|120|Heweliusza 24|80-861|||||1
+Focus Hotel Premium Gdańsk|h|4|116|Nad Stawem 5|80-454|||||1
+Hampton By Hilton Gdańsk Airport|h|3|116|Słowackiego 220|80-298||tym|1b2||1
+Qubus Hotel Gdańsk|h|4|110|Chmielna 47 52|80-748|||||1
+Almond|h|4|109|Toruńska 12|80-747||tnp|2p8||1
+Hampton By Hilton Gdańsk Oliwa|h|3|101|Aleja Grunwaldzka 507|80-320||u60|22k||1
+Smart Hotel Garnizon|h|2|100|Słowackiego 4|80-257||tya|29z||1
+Focus|h|3|99|Elbląska 85|80-718|||||1
+Ibb Hotel Długi Targ|h|4|89|Długi Targ 14 16|80-828|||||1
+Gdańsk|h|4|87|Szafarnia 9|80-755||tp8|2s5||1
+ARKON PARK Gdańsk|h|4|81|Śląska 10|80-384|||||1
+Zatoka|h|3|81|Trakt św. wojciecha 149|80-017||thi|2k4||1
+Gryf|h|2|66|Jana z Kolna 22/26|80-864|||||1
+Hanza|h|4|60|Tokarska 6|80-888||tps|2rb||1
+Oliwski|h|3|52|Piastowska 1|80-332||u6j|22b||1
+Renusz|h|3|51|Nadwiślańska 56|80-680||tor|3ys||1
+Artus|h|3|50|Piwna 36/39|80-831||tp8|2q1||1
+Grand Cru|h|4|50|Rycerska 11 12|80-882|||||1
+Galion|h|3|47|Stogi 20|80-642|||||1
+Olivia|h|2|47|Al. Grunwaldzka 470|80-309||u3k|23c||1
+Admirał|h|4|44|Tobiasza 9|80-837|||||1
+Amber|h|3|44|Powstańców Warszawskich 45|80-165||tro|2hb||1
+Wolne Miasto|h|3|43|Św. Ducha 2|80-834||tps|2p3||1
+Dwór Oliwski|h|5|40|Bytowska 4|80-328|||||1
+Central|h|4|39|Podwale Grodzkie 4|80-895|||||1
+Hi Hotel|h|2|35|Słowackiego 165|80-298|||||1
+Lival|h|3|35|Młodzieży Polskiej 10-12|80-512|||||1
+Szydłowski|h|3|35|Grunwaldzka 114|80-244||txk|2ce||1
+Logos|h|2|34|J. Uphagena 28|80-237||tww|2g9||1
+Marina Club|h|3|34|Szafarnia 10|80-755|||||1
+Bonum|h|3|32|Sieroca 3|80-839||tqy|2qv||1
+Arena Expo|h|2|30|Marynarki Polskiej 71|80-557||tzf|2oe||1
+Bartan|h|3|30|Turystyczna 9a|80-680||tnq|43o||1
+Królewski|h|3|30|Ołowianka 1|80-751||1ic|vkq||1
+Impresja|h|3|29|Tuwima 12|80-210||tto|2kb||1
+Faros|h|3|28|Słowackiego 165|80-298||txo|1fm||1
+Platan|h|3|28|Niepołomicka 36|80-180|||||1
+Stay Inn|h|3|28|Piwna 28 31|80-831||tpa|2py||1
+Fahrenheit|h|3|23|Grodzka 19|80-841||tql|2rk||1
+Beethoven|h|3|18|Beethovena 7|80-171||tr4|2ga||1
+So Stay|h|3|17|Kartuska 18|80-104||tpm|2ks||1
+Vesper House|h|2|17|Daniela Fahrenheita 3|80-214||tu4|2j1||1
+Villa Eva|h|2|13|Stefana Batorego 28b|80-251||tx3|2b5||1
+Moris|h|2|12|Bursztynowa 10|80-342|||||1
+SleepPort|mh||11|Nowatorów 23|80-298||tu2|1gi|o
+Podewils|h|5|10|Szafarnia 03-lut|80-755||tpl|2s2||1
+Grand Hostel Gdańsk|ah||9|Świętojańska 43/44|80-849||tpv|2rd|o
+Stara Wędzarnia|h||8|Nadwiślańska 79|80-680||tp0|3v8|o
+Bielski Guesthouse|h||4|Spichrzowa 24/2|80-750||too|2rh|o
+Bielski Rooms|h||3|Lawendowa 2/3|80-840||tq2|2q1|o
+3City Hostel|ah|2|||80-886||tq1|2of|o
+AB Wentur|h|2||Drwęcka 7|||to7|2gr|o
+Adlon|h|||Prezydenta Lecha Kaczyńskiego 14|||u78|2b6|o
+AgaTomDom|mh||||||top|2jk|o
+Apartamenty Collegia|h||||||tu5|2et|o
+Apartamenty Goldwasser|h||||||tph|2r7|o
+Apartamenty Olimp|h||||||tx7|2d2|o
+Aparthotel Baltic Gdańsk|h||||||tpa|2qe|o
+Aparthotel Grodzka 10|h|||Grodzka 10|80-841||tql|2s3|o
+Apro|mh||||||tq8|354|o
+Arche Hotel|h||||||tyr|1ck|o
+Arkon Park|h|||Śląska 10|80-384||u51|24q|o
+B&B Hotel|h|||Długi Targ 14/16|||tou|2qc|o
+B&B Hotel|h||||||ubp|1at|o
+B&B Hotel|h||||||tox|2qc|o
+Baltic|ah|||3 Maja 25|||ts2|2n7|o
+Baltic Hostel|ah|||Zaroślak 12|80-811||tno|2n8|o
+Balticus Hostel|ah||||||trk|2yb|o
+Browar Hevelius Apartments|h|||Jana Kilińskiego 7|80-452||tyl|2di|o
+Celestin Residence|h|||Straganiarska 19|80–837||tq2|2qx|o
+Centrum Hotelowe GUMed|h|||Dębowa 5|80-208||tso|2jl|o
+Dom Aktora|h|||Straganiarska 55/56|80-837||tq6|2qu|o
+Dom Muzyka|h|3||Łąkowa 1-2|80-743||to3|2sl|o
+Dom Oliwski|h|||Kościerska 1A|80-328||u65|1xd|o
+Dom Sonata|ah|||Łąkowa 1-2|80-743||to6|2su|o
+Dom Tancerza|h||||||tz0|2fa|o
+Domki w sadzie|mh|||Mieczysława Boguckiego 41|80-690||tlw|4q2|o
+Fama Residence|h||||||tpd|2or|o
+Flohotel|ap||||||tni|2rb|o
+Focus Premium|h|||Nad Stawem 5|80-454||tyq|2cn|o
+Forrest|ah|||Spichrzowa 13|80-750||tom|2ru|o
+Gdanziger Dom|mh||||||tnj|2wz|o
+Gdański Dom Turystyczny|h|2||Rzęsna 1|80-716||tp9|34p|o
+Golden Tulip Gdańsk Residence|h|4|||||u8w|2bs|o
+Goldwasser|h|||Długie Pobrzeże 4|80-888||tp0|2qw|o
+Gotyk House|mh||||||tpd|2qc|o
+Grand Guesthouse|mh|||Długa 4/3|80-849||tpb|2os|o
+Guest Rooms Patron|ah|||Władysława Cieszyńskiego 1|80-809||tlv|2fe|o
+Happy 7|ah|||Grodzka 7|80-841||tqj|2rt|o
+Holland house|h||||||toz|2qj|o
+Hostal 4-friends|ah||||||tpd|2r5|o
+Hostel Dom Zachariasza Zappio|ah|||Świętojańska 49|||tpw|2r6|o
+Hostel Filip|h||||||ts3|2of|o
+Hostel Filip 2|h||||||trk|2pn|o
+Hostel Galaxy|ah||||||twf|2fr|o
+Hostel Pracowniczy|ah||||||txe|2l5|o
+Hostel Przy Targu Rybnym|mh|||Grodzka 21|80-841||tqk|2rf|o
+Hostel Sun&Sea|ah|||Konstantego Ildefonsa Gałczyńskiego 4|80-524||u59|2ma|o
+Hostel Zielony Domek|ah|||Nowogródzka 22|80-124||tnw|2ez|o
+Hostel4u|ah|||Rzeźnicka 2|80-822||toc|2oo|o
+Hotel Central Gdańsk|h|4||Podwale Grodzkie 4|80-895||tqn|2nr|o
+Hotel Grano Solmarina|h||||||tmp|40x|o
+Hotel Milo|h||||||ty8|1bu|o
+Hotel Urbi|h|||Źródlana 3|80-176||tn3|1wm|o
+Hotel Vrest|h||||||ty1|2a8|o
+Ibis|h|2||Jana Heweliusza 24|80-861||tr8|2px|o
+Ibis Styles|h||||||tzx|2kz|o
+Jess Hotel Królewski|h|3|||||tq1|2rs|o
+JustHostel|ah|||Zawodzie 20|80-726||tnd|2yg|o
+Kamienica 22|mh||||||tqp|2qr|o
+Kamienica Zacisze|mh||||||tp0|2pm|o
+Kobza Haus|h||||||toq|2rd|o
+La Guitarra Hostel|ah||||||tqm|2s3|o
+Leszczynowy Dworek|mh|||Leszczynowa 12D|80-175||tlz|1zm|o
+Liberum|h||||||tpe|2or|o
+Mac-Tur / Abak|mh|2||Ludwika Beethovena 8|80-171||tr5|2fo|o
+Main Station Hostel|ah|||Podwale Grodzkie 2M|80-895||tra|2nx|o
+Mammas and pappas|ah|||Nowiny 19|||th4|2jg|o
+Milestone|h|||Robotnicza 16|||tt4|2o6|o
+Miniloft|h|||Chmielna 70|||tnh|2q7|o
+Moon Hostel|ah||||||tol|2sb|o
+Neptun Apart|h|||Grząska 1|||tp8|2qo|o
+Noli Gdansk Old town|h|||Lakowa 59|80-759||to6|2tj|o
+Novotel Centrum|h|3|||||tof|2ro|o
+O.W. Rzemieślnik|h||||||u9c|2cb|o
+Olive Hostel|ah|||Maurycego Beniowskiego 78|80-355||u74|24p|o
+Oliwa Park Residence|h|3|||||u5p|1z9|o
+Ostatni Pokój|mh||||||tpd|2qc|o
+Ośrodek Wypoczynkowy Pomeranka|mh||||||u5h|2iy|o
+Ośrodek wypoczynkowy Bursztyn|mh|||Falowa 8|80-680||tom|44t|o
+Pokoje Western Hills|h||||||tq6|3qb|o
+Pokoje gościnne w Domu Studenta ASP|mh||||||tp2|2qr|o
+Prawdzic Resort&Conference|h||||||u93|2bu|o
+Q Hotel Grand Cru Gdańsk|h|4||Rycerska 11-12|80-882||tqp|2s1|o
+Qubus|h|||Chmielna 47/52|80-748||to4|2qo|o
+Ratusz B&B|mh||||||u5t|201|o
+Royal House|mh||||||tmi|20h|o
+Royal Residence|h||||||toh|2hl|o
+SCSK Brzeźno|mh|||Aleja Generała Józefa Hallera 227A|80-502||u45|2im|o
+Scandic|h|4||Podwale Grodzkie 9|80-895||tr3|2od|o
+Sleep&Fly|h|||Spadochroniarzy 12|||tz8|1bl|o
+SleepInn|h||||||u1f|1cb|o
+Soul House|mh||||||tqj|2ob|o
+Sound|ah||||||tpd|2r5|o
+Spoko|ah||||||tya|2fj|o
+Szkolne Schronisko Młodzieżowe nr 1|ah|||Wałowa 21|80-858||try|2pk|o
+The Brick Hotel|h||||||tor|2ra|o
+The Cloud One|h||||||tos|2rg|o
+Trip&hostel|ah||||||tq7|2ov|o
+UWH Hostel|ah||||||twm|2dg|o
+Universus|ah||||||tp5|2oi|o
+Via Steso|h||||||tr1|2h5|o
+Viktoria Dom na Wyspie|mh|||Mieczysława Boguckiego 84|80-690||tle|4us|o
+Vila Pascal|h|||Łamana 5|80-510||u68|2jw|o
+Villa Ambra|h|||Juraty 24|80-299||ude|1au|o
+Villa Anna|mh|||Ludwika Rydygiera 10|80-809||tnq|2j4|o
+Villa Asesor|mh||||||tmt|2c1|o
+Villa Bałtycka|h||||||u9q|2bo|o
+Villa Familia|mh||||||tn2|2cb|o
+Villa Irys|h|||Stanisława Noakowskiego 6|80-313||u49|21g|o
+Villa Jantar|mh||||||u5u|2kf|o
+Villa Krystyna|mh||||||uac|296|o
+Villa Matarnia|mh|||Radarowa 18|80-298||tzd|1fp|o
+Villa Palladium|h|||Józefa Czyżewskiego 20|80-336||u85|1zv|o
+Villa Pallas|h|||Franciszka Schuberta 57|80-171||trb|2ay|o
+Villa Paul|mh||||||ueo|17g|o
+Villa Pica Paca|h|||Spichrzowa 20|80-750||ton|2rl|o
+Villa Ramzes|mh|||Dworska 4A|80-511||u5o|2k2|o
+Villa SART|mh|||Stanisława Wąsowicza 2A|80-318||u5c|21p|o
+VillaMaria|mh||||||u3x|2km|o
+Walewscy Dworek i Restauracja|h|||Kartuska 477|80-298||tqg|1i7|o
+Willa Biała Lilia|h|||Spichrzowa 16|80-750||tom|2rq|o
+Willa Bliska|h||||||tnv|27k|o
+Willa Bursztyn|mh||||||u5y|2kr|o
+Willa Jaśkowy Dworek|mh||||||tv9|2ap|o
+Willa Jelitkowska|mh||||||uap|292|o
+Willa Jolanta|mh||||||tok|2hd|o
+Willa Litarion|h|||Spichrzowa 18|80-750||ton|2ro|o
+Willa Maciejka|mh|||Ostrzycka 1|80-175||tjn|1yl|o
+Willa Parnas|h|||Spichrzowa 27|80-750||too|2re|o
+Willa Zbyszko|mh|||Władysławowska 1|80-388||u56|26i|o
+World Hostel|ah|||Brygidki 14|80-856||tr0|2px|o
+Za Murami|ah|||Za Murami 2/10|||tp0|2on|o
+Złoty Staw|mh||||||tbd|2ck|o
+sejf house|mh|||Mieczysława Karłowicza 86|||tyy|26q|o
+Szkolne Schronisko Młodzieżowe|x||38|Grunwaldzka 244|80-266||||m|1
+Stara Karczma|x|3|29|Stary Rynek Oliwski 7|80-324||||m|1
+Szkolne Schronisko Młodzieżowe, Filia Nr 2|x||25|kartuska 245B|80-125||||m|1
+Szkolne Schronisko Młodzieżowe|x||23|Wałowa 21|80-858||||m|1
+Apartment Goya|ap||1|Świętej Barbary 12/23|80-753||tp3|2so|mo
+Bielski Apartments|ap||1|Katarzynki 9|80-884||tqj|2q4|mo
+Bielski Apartments Ogarna|ap||1|Ogarna 73/75|80-750||ton|2qi|mo
+Apartament Bea 92|ap||||||toq|2ll|mo
+Apartament w Brzeźnie|ap||||||u5z|2l9|mo
+Apartamenty Do Studzienki 65|ap||||||tui|2e1|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||tt3|29i|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||tvf|3b6|mo
+Baltic Haus|ap||||||tpe|2d8|mo
+Blue Mandarin|ap||||||tr1|2sw|mo
+Boutique Residence|ap||||||tzf|2cc|mo
+Chalet (nom non renseigné)|ch||||||tba|2jp|mo
+Chalet (nom non renseigné)|ch||||||tun|3bx|mo
+Chalet (nom non renseigné)|ch||||||tup|3ba|mo
+Chalet (nom non renseigné)|ch||||||u3t|2c2|mo
+Chleb i Wino|ap||||||top|2rs|mo
+Focus Premium Apartments|ap||||||tpi|2ne|mo
+Hôtel (nom non renseigné)|h||||||tnm|2j6|mo
+Hôtel (nom non renseigné)|h|||Trakt Świętego Wojciecha 217|80-017||tfr|2jj|mo
+Hôtel (nom non renseigné)|h|||Kempingowa 117|80-690||tli|4ri|mo
+Kamienica nad Motławą|ap||||||tot|2rv|mo
+Kuchciak Apartments|ap||||||u2w|221|mo
+Lunette|ap||||||tp0|2om|mo
+Maison d'hôtes (nom non renseigné)|mh|||Piastowska 206|80-341||u97|2ce|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kielnieńska 173|80-299||uem|17b|mo
+Maison d'hôtes (nom non renseigné)|mh|||Trakt Świętego Wojciecha 346A|80-001||tb9|2jz|mo
+Maison d'hôtes (nom non renseigné)|mh|||Zielna 15|80-727||tns|2wz|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wydmy 4|80-656||tvf|3b8|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wydmy 10|80-656||tuo|3bz|mo
+Maison d'hôtes (nom non renseigné)|mh|||Nadwiślańska 37|80-680||tok|3z0|mo
+Maison d'hôtes (nom non renseigné)|mh|||Promienista 6A|80-680||tny|443|mo
+Maison d'hôtes (nom non renseigné)|mh|||Barwna 1|80-680||tod|43r|mo
+Maison d'hôtes (nom non renseigné)|mh||||||too|450|mo
+Maison d'hôtes (nom non renseigné)|mh||||||tnf|43e|mo
+Maison d'hôtes (nom non renseigné)|mh||||||tua|3o1|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wydmy 6|80-656||tv5|3c6|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wiosłowa 8A|80-690||tm2|4q3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||tlm|4vb|mo
+Maison d'hôtes (nom non renseigné)|mh||||||tl9|4vu|mo
+Maison d'hôtes (nom non renseigné)|mh||||||tnb|4i5|mo
+Maya's|ap||||||tmz|2qo|mo
+Motel (nom non renseigné)|mo||||||ua8|1fg|mo
+Motława Riverside Apartments|ap||||||tp0|2u1|mo
+Nadmotławie Riverside Studio, Sauna & Gym by Downtown Apartments|ap|||Sienna Grobla 6D|||tr0|2uh|mo
+Nalu Beach|ch||||||u66|2kh|mo
+Pokoje 3city|ap||||||typ|2ae|mo
+Riviera Brzeźno|ap|||Brzeźnieńska 16|80-512||u6e|2jq|mo
+Royal Apartments|ap||||||twx|2dn|mo
+Stogi Nr 218|x|2||Wydmy 9|80-656||||m|1
+Sun&Snow Stara Winiarnia|ap||||||tqo|2rs|mo
+Słoneczna Przystań|ch||||||tnd|487|mo
+Słoneczne Tarasy I|ch||||||tn9|4ba|mo
+Słoneczne Tarasy II|ch||||||tnc|46l|mo
+Villa Josef|ap|||Turystyczna 68|80-680||tnf|479|mo
+Vns|ap||||||tpc|2r5|mo
+Youniq|ap||||||tt1|2o2|mo
+Zacisze|ch|||Wiosłowa 45|||tm0|4tt|mo
+shower|ch||||||tul|3bi|mo

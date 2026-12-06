@@ -1,0 +1,8 @@
+@pl_staresady|53.7|21.4|pl|Stare Sady
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel "robert`s Port"|h|4|139|4|11-730||120|14s||1
+Mazurski Dworek|h|3|54|1|11-730|||||1
+Willa Port|h|3|28||||128|147|o
+Kaminland|h|||20|11-730||13p|y2|o
+Port&Chillout Stare Sady|h|||13f|11-730||158|12v|o
+Koniec Świata|ap||||||15e|yf|mo

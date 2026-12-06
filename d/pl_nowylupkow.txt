@@ -1,0 +1,5 @@
+@pl_nowylupkow|49.1|21.9|pl|Nowy Łupków
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Agroturystyka Lemciówka|mh|||35a|||16a|1fn|o
+Pensjonat w Łupkowie|mh|||18|38-543||16e|1en|o
+Kimadło Wampira|x|2|11|18|38-543||||m|1

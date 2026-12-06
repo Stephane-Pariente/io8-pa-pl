@@ -1,0 +1,3 @@
+@pl_tomaszkowice|49.8|20.0|pl|Tomaszkowice
+Dworek Emili|h||10|440|32-020||1cy|s1|o
+Willa Marka|h||||||1bd|10x|o

@@ -1,0 +1,29 @@
+@pl_leszno|51.6|16.4|pl|Leszno
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Akwawit|h|3|63|Św. Józefa 5|64-100||1v0|184||1
+Sandro Silver|h|3|34|antoniny|64-100||1ws|1em||1
+Hotel I Restauracja Antonińska|h|3|30|Jana Ostroroga 8A|64-100|||||1
+Grant|h|2|24|Osiecka 4|64-100|||||1
+Leszno Gliding Hotel|h|2|24|Szybowników 28|64-100|||||1
+Perła|h|2|12|Konstytucji 3 Maja|64-100||1r3|1jw||1
+Wieniawa|h|4|11|Rynek 29|64-100||1vi|1cp||1
+Bursa Międzyszkolna nr 1|ah||||||1wt|1bo|o
+Bursa"Hazema"|ah||||||1vf|1cc|o
+Eden|mo|3|||||1iu|1y1|o
+G&J sp z o.o.|mh|||Poznańska 25|64-100||21w|1by|o
+Hostel Leszno|ah||||||1qa|1g2|o
+Hotel Antoniński|h|||Jana Ostroroga 8a|64-100||1wt|1fh|o
+Hotel Apartamenty Leszno|h|||Niepodległości 5|64-100||1w3|1d4|o
+Komenik|ah||||||1xu|1dz|o
+MO&JA Motel|mo|||Szybowników 35|64-100||1sa|119|o
+Mamut|h||||||1ux|1b6|o
+Mo & Ja|mo|2||Strzyżewice, ul. Balonowa 35|64–100|||||1
+Motel Grant|mo|||Osiecka 4|||1zt|1ma|o
+N°1 B@b|h|||Słowiańska 30|64-100||1vk|1b4|o
+Olimpijczyk|h||||||1sm|1ez|o
+Rydzyna Castle|h||||||1gc|22t|o
+Tortuga|mo|||Lipowa 22A|64-100||1tx|1cr|o
+Willa Leszczynko|mh||||||1te|1cj|o
+Zamek Królewski w Rydzynie|h||||||1g1|23d|o
+Ester|x|2|9|Narutowicza 61a|64-100||||m|1
+Auberge de jeunesse (nom non renseigné)|ah||||||1ou|1ee|mo

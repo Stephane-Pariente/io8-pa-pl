@@ -1,0 +1,20 @@
+@pl_kalisz|51.6|17.9|pl|Kalisz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hampton by Hilton Kalisz|h||91|Fryderyka Chopina 9|62-800||19z|1ew|o
+Hotel Calisia|h|3|37|Nowy Świat 03-sty|62-800||17m|1fc||1
+Europa|h|4|34|Al.Wolności 5|62-800||18k|1g5||1
+Bursztyn|h|1|24|Łódzka 29|62-800||18l|1kb||1
+Seven|h|3|20|częstochowska 77|62-800||14h|1hz||1
+Flora|h|3|18|Wiatraki 3|62-800||1bo|1kh||1
+E.t|h|3|17|Tuwima 6|62-800|||||1
+Dom Pielgrzyma|mh||15|Plac Jana Pawła II 3|62-800||19l|1hn|o
+Wojaczek|mh||12|Poznańska 201-205|62-800||1bw|117|o
+Roma|h|3|10|chopina 9|62-800||19y|1f3||1
+B&B Hotel|h|||Alfonsa Parczewskiego 9a|62-800||199|1ft|o
+Baba Hostel|ah||||||195|1ff|o
+Dom Studenta Bulionik|ah|||Łódzka 149|62-800||163|1sh|o
+Dom Studenta Rubin|mh||||||171|1gk|o
+Gospodarstwo Agroturystyczne Zacisze|mh||||||1di|1or|o
+Magic Garden Hostel|ah|||Jagodowa 16|62-800||19s|1bw|o
+Rendez-Vous|mh|||Słowiańska 3|62-800||y8|1ie|o
+Villa Stary Kalisz|h|||Polna 63b|62-800||14j|1f3|o

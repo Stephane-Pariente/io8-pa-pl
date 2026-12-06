@@ -1,0 +1,5 @@
+@pl_sejny|53.9|23.1|pl|Sejny
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Skarpa|h|2|46|Józefa Piłsudskiego 13|16-500|||||1
+Gospodarstwo agroturystyczne Irmina i Andrzej Norwa|mh||||||1gd|1ef|o
+Maison d'hôtes (nom non renseigné)|mh|||Łąkowa 40A|16-500||1ns|1v6|mo

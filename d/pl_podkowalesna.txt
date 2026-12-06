@@ -1,0 +1,6 @@
+@pl_podkowalesna|52.0|20.6|pl|Podkowa Leśna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Gościniec "Mazowsze"|h||||||x7|175|o
+Pałacyk Otrębusy|h||||||11b|18q|o
+Pensjonat Krzysin|h|||Henryka Sienkiewicza 7|05-807||w8|113|o
+Krzysin|x|3|7|Sienkiewicza 7|05-807||||m|1

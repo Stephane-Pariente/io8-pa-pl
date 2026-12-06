@@ -1,0 +1,10 @@
+@pl_gawrychruda|53.9|22.8|pl|Gawrych Ruda
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Nad Wigrami|h|3|34|39 B|16-400||wx|1nc||1
+A.Anser|mh||||||wm|1ix|o
+Agroturystyka|mh|||19a|16-402||xl|1hn|o
+Młodzieżowy Ośrodek Edukacyjno-Wypoczynkowy "Zatoka Uklei" w Gawrych Rudzie|mo||||||vw|1ha|o
+U Jawora|mh|||40|16-402||x1|1ou|o
+Chalet (nom non renseigné)|ch||||||vr|1ht|mo
+Maison d'hôtes (nom non renseigné)|mh|||19e|16-402||xn|1ho|mo
+Maison d'hôtes (nom non renseigné)|mh|||104|16-400||vt|1ha|mo

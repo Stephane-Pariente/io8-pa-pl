@@ -1,0 +1,3 @@
+@pl_suraz|0|0|pl|Suraż
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Centrum Turystyki Aktywnej "bajdarka"|x|1|13|Piłsudskiego 3|18-105||||m|1

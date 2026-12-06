@@ -1,0 +1,46 @@
+@pl_ostrowo|52.3|17.8|pl|Ostrowo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Moran|h|4|40|ostrowo 30|62-430||zc|173||1
+Agata|mh|||Dębowa 5|84-105||jgk|3e2|o
+Albatros|mh|||Sosnowa 28|84-105||jgo|3d4|o
+Anna|mh|||Równa 4|84-105||jh3|3dw|o
+Arko|mh|||Zabytkowa 51|84-105||jhj|3hk|o
+Balfala|mh|||Kasztanowa 31|84-105||jgz|3f1|o
+Buja|mh|||Sosnowa 21|84-105||jgz|3eg|o
+Czarna Perła|mh|||Dębowa 6|84-105||jgg|3dx|o
+Dom Wypoczynkowy "Irmina"|mh|||Kominiarska 1|84-105||jh8|3fd|o
+Domki u Asi|mh||||||jh2|3e9|o
+Ewa|mh|||Wiankowa 3|84-105||jh1|3gt|o
+Halebaja|mh|||Sosnowa 14|84-105||jgz|3e3|o
+Kacper|mh|||Sosnowa 15|84-105||jh2|3ep|o
+Kormoran|mh|||Sosnowa 47|84-105||jgq|3dp|o
+Kormoran Bis|mh|||Cisowa 5|84-105||jgi|3dq|o
+Kotwica|mh|||Sosnowa 37|84-105||jgu|3e0|o
+Käszebë|mh|||Dożynkowa 10|84-105||jh7|3gg|o
+Largo|mh|||Sosnowa 50|84-105||jgg|3cc|o
+Lawendowa Wyspa|mh||||||jgz|3cb|o
+Madura|mh|||Dębowa 1|84-105||jgr|3dv|o
+Magnolia|mh|||Bielawska 3|84-105||jh3|3f9|o
+Muszelka|mh|||Równa 2|84-105||jh4|3dz|o
+Na Skrzynce|mh||||||11t|1mc|o
+Nadmorski Skarb|mh|||Karwieńska 24|84-105||jhb|3dy|o
+Natura Park|mh|||Łowiecka 18|84-105||jfz|3dh|o
+Oliwia|mh|||Sosnowa 6|84-105||jh4|3el|o
+Pelikan|mh|||Nowa 9|84-105||jgq|3cz|o
+Port Ostrowo|mh|||Zabytkowa 49|84-105||jhj|3hg|o
+Przystań Jagoda|mh|||Łowiecka 9|84-105||jgg|3df|o
+Rejs|mh|||Dębowa 3|84-105||jgp|3dx|o
+Sandra|mh|||Sosnowa 17|84-105||jh1|3em|o
+Sztorm|mh|||Sosnowa 3|||jh9|3f6|o
+Willa Jaś i Małgosia|mh|||Wiankowa 2|84-105||jgy|3gq|o
+Willa Sosnowa|mh|||Sosnowa 20|84-105||jgw|3du|o
+Zacisze|mh|||Księdza Ignacego Budzisza 6|84-105||jgs|3gz|o
+Zielony Bursztyn|mh|||Sosnowa 4A|84-105||jh7|3ep|o
+Domki Letniskowe PAULA|ch|||Pustki 3|84-105||jj9|3n6|mo
+Hôtel (nom non renseigné)|h|||30|62-430||zd|16z|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kaczeńców 3|84-105||ji0|39l|mo
+Maison d'hôtes (nom non renseigné)|mh|||Sosnowa 9|84-105||jh1|3ez|mo
+Maison d'hôtes (nom non renseigné)|mh|||Pustki 7|84-105||jja|3mx|mo
+Maison d'hôtes (nom non renseigné)|mh|||Obozowa 76D|84-105||jhz|3ma|mo
+Morena|ch||||||zs|146|mo
+Ostrowo Plaza|ap|||Żniwna 21|84-105||jgt|3ho|mo

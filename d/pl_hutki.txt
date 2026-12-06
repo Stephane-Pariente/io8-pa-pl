@@ -1,0 +1,6 @@
+@pl_hutki|50.4|23.0|pl|Hutki
+Agroturystyka "Pod Lasem"|mh||6|117|22-440||177|187|o
+Agroturystyka "Noclegi Pod Figurą"|mh|||47|22-440||16u|1a1|o
+Apartament HUTKI|mh|||81a|22-440||16m|187|o
+Chatka u Leśniczego|mh|||57|22-440||16u|19n|o
+Chalet (nom non renseigné)|ch||||||16f|18h|mo

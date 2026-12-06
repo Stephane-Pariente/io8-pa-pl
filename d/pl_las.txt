@@ -1,0 +1,5 @@
+@pl_las|49.9|19.2|pl|Las
+Apartamenty Las|ch|||Słoneczna 23|32-641||10s|1e3|mo
+Chalet (nom non renseigné)|ch||||||10r|1e1|mo
+Chalet (nom non renseigné)|ch||||||10l|1da|mo
+Słoneczne Zacisze|ch|||Słoneczna 4|32-641||10m|1dc|mo

@@ -1,0 +1,3 @@
+@pl_sremskieprzedmiescie|0|0|pl|Śremskie Przedmieście
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+L`ascada|h|3|22|chłapowskiego 1|63-100|||||1

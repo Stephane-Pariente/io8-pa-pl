@@ -1,0 +1,6 @@
+@pl_mszana|49.3|18.4|pl|Mszana
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Leśne Runo|mo|2|11|ks. Styry 21|44-325||53u|z1||1
+Beskid bez Barier|mh|||30|38-454||1is|p0s|o
+Stara Szkoła|mh|||11|38-454||1hn|p2c|o
+Zajazd Astoria|mo||||||58n|wb|o

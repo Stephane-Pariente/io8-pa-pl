@@ -1,0 +1,56 @@
+@pl_brenna|49.5|18.7|pl|Brenna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Kotarz|h|3|47|Wyzwolenia 40|43-438|||||1
+Agroturystyka Promyczek|mh|||Żarnowiec 41|43-438||1wx|19q|o
+Agrotutystyka "U Gazdy"|mh|||Malinka 7|43-438||1b3|1pd|o
+Bacówka Górska Ostoja|mh|||Skałka 19|43-438||1s1|21a|o
+Dolina Leśnicy|h||||||1fh|1mu|o
+Dom Formacyjny "Tabor"|mh|||Leśników 26|43-438||1rm|1ku|o
+Dom Seniora SilesiaMed|mh||||||1pu|1ms|o
+Domki & Apartamenty nad Strumykiem|mh||||||1ra|1ta|o
+Fanaberia|mh||||||1os|1sh|o
+Hotelik Krokus|h||||||1pn|1o4|o
+Hołcyna 21|mh|||Hołcyna 21|43-438||1oh|1ra|o
+Kotarz SPA&Wellness|h|3|||||1pe|1nv|o
+Krystyna - Pokoje Gościnne|mh||||||1p3|1rm|o
+Kwatery w centrum Brennej|mh||||||1ps|1oi|o
+Kącik Emanuela|h||||||1rj|1km|o
+Noclegi|mh||||||1pt|1nv|o
+Noclegi (domek, pokoje)|mh|||Lachy Górne 9|43-438||1oc|1y8|o
+O.W. Dom Młodzieżowo-Rekolekcyjny|h||||||1kg|1lt|o
+Ośrodek Kolonijno - Wypoczynkowy "HUCUŁ"|h||||||1tg|1o6|o
+Ośrodek Spotkań i Formacji Archidiecezji Katowickiej|h||||||1rt|1kh|o
+Ośrodek Wypoczynkowo - Szkoleniowy REGOR|h||||||1ou|1rg|o
+Ośrodek Wypoczynkowy Savana|h||||||1of|1sl|o
+Ośrodek Wypoczynkowy i Stacja Narciarska "Pod Starym Groniem"|mh||||||1p1|1p6|o
+Ośrodek Wypoczynkowy „Pod Świerkami”|h|||Bukowa 86|43-438||1ns|1ww|o
+Pensjonat HAWANA|mh||||||1qu|1le|o
+Pensjonat Jawor|h||||||1oi|1s5|o
+Pensjonat MALWA|mh|||Jatny 11|||1qy|1l1|o
+Pensjonat Perła|h||||||1kx|1k6|o
+Pokoje Gościnne "Eden"|mh||||||1oq|1km|o
+Pokoje Gościnne - Jolanta Sikora|mh||||||1pt|1o2|o
+Pokoje Gościnne - Krystian Żyłka|mh||||||1qc|1k5|o
+Pokoje Gościnne - Ryszard Słowiok|mh|||Słoneczna 16c|43-438||1r3|1lo|o
+Pokoje Ilona Moskała|ah||||||1pk|1om|o
+Pokoje gościnne "Mirella"|mh||||||1s0|1eu|o
+Pokoje gościnne Grzegorz|mh||||||1oi|1r2|o
+Pokoje gościnne Kaprys|mh||||||1ov|1rb|o
+Pokoje pod Kotarzem|mh||||||1nz|1uz|o
+Pokoje przy ul. Sportowej|mh||||||1o1|1qt|o
+Ranczo Błatnia|mh|||Błatnia 15|43-438||1wh|1u7|o
+Równica|mh||||||1ov|1ke|o
+Willa Jarmar|mh||||||1o2|1qp|o
+Willa Oleńka|h||||||1qp|1jn|o
+Willa Roma|h||||||1qo|1lc|o
+Willa Sonia|mh||||||1pp|1ol|o
+Willa Wodnik|h||||||1ot|1qz|o
+Wolne pokoje z łazienkami|mh|||Lachy Górne 25|43-438||1og|1yi|o
+Zajazd Skalny Dworek|h||||||1q5|1mg|o
+„Konczakówka”|mh|||Głębiec 26|||1x3|1j0|o
+Hawana|x|3|40|Jatny 34|43-438||||m|1
+Góralska Chata|ch||4||||228|1bc|mo
+Anna|ap||||||1q1|1no|mo
+Hôtel (nom non renseigné)|h||||||1ql|1k9|mo
+Hôtel (nom non renseigné)|h||||||1hm|1li|mo
+Przytulisko "Telesforówka"|ch||||||19v|1ln|mo

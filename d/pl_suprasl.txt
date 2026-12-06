@@ -1,0 +1,15 @@
+@pl_suprasl|53.1|23.2|pl|Supraśl
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Knieja|h|3|39|Al. Niepodległości 6|16-030||sf|11w||1
+Supraśl|h|3|39|19|16-030||ug|101||1
+Borowinowy Zdrój Wellness Spa & Conference|h|3|33|Zielona 3|16-030||t4|14s||1
+Apartamenty na wynajem|mh||2|Krasny Las 7|16-030||ry|142|o
+Bohema|mh|||Plac Tadeusza Kościuszki 1|16-030||to|13i|o
+Petra|mh|||Nowy Świat 10|16-030||s6|13g|o
+Stokrotka|mh|||Fryderyka Wilhelma Zacherta 10|16-030||uk|zq|o
+Willa Polesie|mh|||Kodeksu Supraskiego 5|16-030||v6|105|o
+Zacisze|mh||||||sl|113|o
+Zajma Pensjonat|h|||Cieliczańska 2|16-030||tf|13v|o
+Hôtel (nom non renseigné)|h||||||uf|101|mo
+Incognito|ap|||11 Listopada 7|16-030||t3|13o|mo
+Maison d'hôtes (nom non renseigné)|mh||||||si|10t|mo

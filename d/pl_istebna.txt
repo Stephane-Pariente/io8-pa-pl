@@ -1,0 +1,31 @@
+@pl_istebna|49.4|18.7|pl|Istebna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Złoty Groń Resort & Spa|h|4|38|593|43-470||1a8|1mx||1
+Agroturystyka "U Kukuczków"|mh|||257|43-470||1fw|1vi|o
+Agroturystyka Beskid|mh|||1246|43-470||17k|1ot|o
+Agroturystyka Bucznik|mh|||927|43-470||1d5|1iq|o
+Agroturystyka Maria|mh|||670|43-470||1b4|1qj|o
+Agroturystyka Olzianka|mh|||1145|43-470||1ck|1kz|o
+Bożena i Ryszard Haratyk|mh||||||19a|1k3|o
+CSW Halniak|h||||||1ca|1jw|o
+Chata Bystre|mh|||365|43-470||1ek|12t|o
+Czarna Owca|mh|||1331|43-470||1av|1hh|o
+Do Gazdy|mh|||775|43-470||1e2|1jd|o
+Dom Gościnny Parafii Ewangelicko-Augsburskiej|mh||||||17x|1ol|o
+Dom Góralski|mh|||447|43-470||1ao|1hp|o
+Domki Krótki Szpic|mh|||1616|43-470||1dq|1kn|o
+Domki na Złotym Groniu|mh|||1824|43-470||19h|1nb|o
+Domki w Istebnej|h|||1601|43-470||1cf|1kg|o
+Noclegi Na Andziołówce|mh||||||1ej|1j7|o
+ORS Zagroń|h|||1588|43-470||1cf|1lg|o
+OSW Groń|mh|||634|43-470||1cr|1kq|o
+Srebrny Bucznik|h||||||1dg|1ij|o
+Willa Zagroniówka|mh|||1123|43-470||1cn|1l7|o
+Willa Zwolakówka|mh|||452|43-470||1de|1i6|o
+Sielankowo|ap||4|608|43-470||1f9|1u0|mo
+Alpejska Wioska|ap||||||1at|1st|mo
+Chalet (nom non renseigné)|ch||||||1cp|1f6|mo
+Chatka AKT na Pietraszonce|ch|||244|43-470||1es|24h|mo
+Domki inNatura|ch|||1876|43-470||16a|1pi|mo
+Woodbox Istebna|ch||||43-470||1ar|1qv|mo
+Świerkowa Oaza|ch|||1324|43-470||1ea|1sf|mo

@@ -1,0 +1,6 @@
+@pl_elgiszewo|52.9|18.8|pl|Elgiszewo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Osada Karbówko Wellness & Spa|h|3|32|Elgiszewo 37|87-408|||||1
+Agroturystyka|mh||||||1a1|1d2|o
+Orzechowy Jar|mh|||33b|87-408||19i|13s|o
+Osada Karbówko|h|3||37|87-408||19l|187|o

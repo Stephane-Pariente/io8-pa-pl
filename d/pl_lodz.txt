@@ -1,0 +1,193 @@
+@pl_lodz|51.5|19.2|pl|Łódź
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Vienna House Andel`s Łódź|h|4|278|Ogrodowa 17|91-065|||||1
+andel's Hotel Łódź|h|4|278|Ogrodowa 17|91-065||25e|1x2|o
+Ibis|h|2|207|Al.Piłsudskiego 11|90-368||1zy|20n||1
+Ambasador Premium|h|4|205|Kilińskiego 25|90-315||1zz|22k||1
+Doubletree By Hilton Łódź|h|4|200|Łąkowa 29|90-554||1zh|1ve||1
+Novotel|h|4|161|Aleja Marszałka Józefa Piłsudskiego 11A|90-368||200|20w|o
+Novotel Łódź Centrum|h|4|161|Al. Piłsudkiego 11a|90-368|||||1
+B&b Hotel Łódź Centrum|h|2|149|Al. Kościuszki 16|90-419|||||1
+Hampton by Hilton Lodz City Center|h||149|Piotrkowska 157|90-440||205|1zi|o
+Hotel B&B|h|4|149|Aleja Tadeusza Kościuszki 16|90-419||22c|1yq|o
+Światowit|h|3|142|AL.Kościuszki 68|90-432|||||1
+Ambasador Centrum|h|4|141|Al.Piłsudskiego 29|90-307||204|22b||1
+Puro Hotel Łódź Centrum|h|4|130|Ogrodowa 16|91-065|||||1
+Holiday Inn|h|4|127|Piotrkowska 229/231|||1y5|203|o
+Holiday Inn Łódź|h|4|127|Piotrkowska 229/231|90-456|||||1
+Ambasador Chojny|h|3|120|Kosynierów Gdyńskich 8|93-320||1n2|26p|o
+Ambasador|h|3|117|Kosynierów Gdyńskich 8|93-320|||||1
+Tobaco|h|3|115|Kopernika 62|90-553||1zo|1tz||1
+Focus Hotel|h|3|110|Łąkowa 23/25|90-554||201|1vj||1
+Mazowiecki|h|2|105|28 Pułku Strzelców Kaniowskich 53/57|90-640||21j|1uy||1
+Campanile|h|3|104|Al.Piłsudskiego 27|90-307||204|228||1
+Savoy|h|2|91|Traugutta 6|90-107|||||1
+Grand|h|3|81|Piotrkowska 72|90-102||22l|1zg||1
+Boss|h|3|80|Tatrzańska 11|93-115|||||1
+Qubus|h|3|78|Mickiewicza 7|90-443||1zj|1x9||1
+Nu Hotel|h|1|72|Piłsudskiego 141|92-318|||||1
+Reymont|h|3|72|81|91-072|||||1
+Boutique Hotel's|ap||69|Rewolucji 1905 r. 8|90-273||24g|1zb|o
+Hotel Boutique|h|2|65|Milionowa 25|93-193||1xc|24x|o
+Borowiecki|h|3|56|Kasprzaka 09-lip|91-078||23k|1ri||1
+Iness Hotel|h|3|55|Wróblewskiego 19/23|93-578||1vx|1vo||1
+Eskulap|h|2|50|Paradna 46|93-345||1m7|255||1
+Yuca|h|3|47|Złotno 83A|94-221||255|1dj||1
+Abton|h|3|46|Prądzyńskiego 9|93-478||1pw|1uq||1
+BedRooms 64|mh||44||||22v|1za|o
+Ośrodek Wypoczynkowo-Hotelowo Prząśniczka|h||43|Studencka 20/24|91-513||2hy|24m|o
+Boutique|ah||41|Profesora Bohdana Stefanowskiego 17|90-537||1xw|1y8|o
+"mhotel"|h|3|39|Św.Teresy od Dzieciątka Jezus 111|91-222|||||1
+Vigo|h|3|35|Limanowskiego 126|91-041||28h|1sg||1
+Agat|h|2|31|Strykowska 94|91-604|||||1
+Agat Hotel i Restauracja|h|2|31|Strykowska 94|91-604||2h4|2dw|o
+Hensch|h|1|26|Szczecińska 95|91-222|||||1
+Nobo Hotel|h|3|26|Liściasta 86|91-357||2du|1qf||1
+Klon|mh||21|Srebrna 27|91-334||29j|1sm|o
+Centrum Konferencyjno-Bankietowe Rubin|h|3|20|Lodowa 94|93-232||1u1|2ib|o
+Dom Gościnny „Linat Orchim”|mh||20|Pomorska 18|91-416||254|1zy|o
+Rubin|h|3|20|Lodowa 94|93-232|||||1
+Flora|h|3|16|Hodowlana 15|91-231||2fl|1el||1
+Skarpa|h|2|15|Beskidzka 2|91-612||2an|2ab||1
+Zajazd Rubin|mh||13|Scaleniowa 11|93-436||1jf|1vb|o
+Apartamenty Hotelowe Brass Suits|ap||12|Prezydenta Gabriela Narutowicza 16|90-135||23a|1zx|o
+Relax Usługi Noclegowe|ah||12|Piotrkowska 192|90-368||1z9|203|o
+Willa Marina|mh||12|Pabianicka 274b|93-457||1k7|1oz|o
+Hostel Luna|ah||11|Bolesława Limanowskiego 157|91-340||293|1q4|o
+Alicja|h|2|10|Al. Politechniki 19A|93-590||1um|1xw||1
+Daria|h|2|10|Studencka 04-lut|91-513||2i3|22q||1
+Flamingo|ah||10|Henryka Sienkiewicza 67|90-009||212|20s|o
+Hostelik Wiktoriański|ah||9|Henryka Sienkiewicza 40|90-009||21m|20r|o
+Marina Willa Łódź-Widzew|mh||9|Aleja Marszałka Józefa Piłsudskiego 135|92-319||20z|2cb|o
+DUX Pokoje Hotelowe|mh||8|Junacka 23|92-109||292|2h8|o
+Music Hostel|ah||8|Rewolucji 1905 r. 48|90-213||24w|21q|o
+Piątka|mh||8|Rynek Nowosolna 10|92-701||29p|303|o
+Hostel Lawenda|ah||7|Studzienna 7a|93-308||1pv|277|o
+Hotelik|ap||7|Karola Libelta 12|91-713||28v|25t|o
+Hotelik SJ|mh||7|Rokicińska 425|92-614||1sc|3ao|o
+Zajazd Don Kichot|mh||7|Strykowska 98|91-604||2i2|2ft|o
+Amadeusz|mh||6|Brzoskwiniowa 2|91-365||2i8|1rd|o
+Music Hostel|ah||6|Piotrkowska 60|90-105||22z|1zg|o
+Rezydencja na Wzgórzu|h||5|Wazów 30/32|93-435||1if|201|o
+Arrivia Bed & Breakfast|mh||4|Prezydenta Gabriela Narutowicza 24|90-135||23g|20e|o
+City Center Rooms|h||4|Piotrkowska 91|90-423||21x|1zb|o
+Hotelik na Zdrowiu|mh||4|Minerska 6|94-304||217|1ki|o
+Hostel na Złotnie|ah||3|Podchorążych 39|94-234||25t|1dr|o
+M7|ah||3|Cieszyńska 47B|93-554||1t5|1vm|o
+Visit-Lodz.pl New City Center Appartments|mh||3|Polskiej Organizacji Wojskowej 17|90-248||23x|21t|o
+Aiden by Best Western Łódź|h|||Legionów 81|91-072||23z|1ua|o
+Aleks|h||||||2bv|1rq|o
+Aparthotel Krzywa Kamienica|h|||Doktora Adama Próchnika 53|90-712||240|1vj|o
+Aparthotel Łódź 55|ap|||Piotrkowska 55|90-413||22x|1z5|o
+Axel|ah||||||1yq|1rc|o
+Boutique's Hotel's|ap|2||Aleja Marszałka Józefa Piłsudskiego 10/14|90-051||208|20d|o
+Campoverde|h||||||2fo|2zc|o
+Domy Studenta Uniwersytetu Łódzkiego|ah|||Patrice Lumumby 1/3|91-404||259|29t|o
+Dwór Giemzów|h||||||1fp|2xk|o
+Europejskie Centrum Młodzieży|h||||||1tt|323|o
+Fantazja|mh||||||1mv|2o8|o
+Fantazja Kompleks Bankietowo-Noclegowy|mh|||Kolumny 298|93-642||1na|2o6|o
+Fresco|ah|||6 Sierpnia 80|90-646||21y|1tz|o
+Good Time ApartHotel|ap|||Piotrkowska 120|90-006||211|1zt|o
+Gościniec u Zawierki|h||||||2n9|2rd|o
+Green Hostel 24|ah|||Zachodnia 50|90-403||24o|1y7|o
+Home & Travel Apartamenty Hotelowe|ap|||Piotrkowska 21|90-406||23z|1yt|o
+Hostel Łódź|mh|||Gdańska 10|91-066||24u|1wu|o
+Hotel K.S. Budowlani|h|||Górnicza 5|91-765||29u|22a|o
+Hotel Puro Łódź|h|4||Ogrodowa 16|91-065||259|1xq|o
+Hotel „Brzozowy Lasek”|h||||||1ya|2rf|o
+Hotelik A1|ap|||Zgierska 229a|91-496||2hk|1s9|o
+Hotelik Rodzinny 365|h|||Łomnicka 10|||28i|29h|o
+Hotelowy Kompleks Leśny Arturówek|ch|||Skrzydlata 75|91-503||2hw|23v|o
+Kloss Rooms|h|||Doktora Adama Próchnika 37|90-001||245|1wk|o
+Milenium|h||||||1hh|1m0|o
+Nocleg Baśniowy|mh|||Baśniowa 14|93-463||1pq|1r5|o
+Pietryna|h|4||Piotrkowska 40|90-265||23k|1z7|o
+Piotrkowska 89 Residence|mh||||||21y|1za|o
+Royal Aparthotel|mo||||||216|1zr|o
+Syrenka|ah|||Zachodnia 56A|91-415||24j|1y8|o
+Szkolne Schronisko Młodzieżowe w Łodzi|ah|||Ludwika Zamenhofa 13|90-510||20s|1y3|o
+The Loom|h|4||Ogrodowa 21|91-065||25b|1w4|o
+Willa Masoneria|mh|||Tramwajowa 11|92-132||238|24u|o
+Zajazd Adaś|h||||||29h|39g|o
+Zajazd Arka|mh|||Brzoskwiniowa 17|91-365||2i7|1qj|o
+Zawierkowo|mh|||Strykowska 284|91-531||2na|2rc|o
+Arche Residence Łódź|ap||233|Jana Matejki 11|90-237||25s|271|mo
+Noclegi Sami Swoi Molo|ap||110|Okopowa 70/106|91-849||2ai|22q|mo
+Hôtel (nom non renseigné)|h|2|91|Generała Romualda Traugutta 6|90-107||22s|1zt|mo
+Dom Wycieczkowy Nr 3|x||70|Łęczycka 70|93-193||1v3|27l|m|1
+Centrum Szkoleniowo-Konferencyjne UŁ|ap||60|Doktora Stefana Kopcińskiego 16/18|90-232||24j|26j|mo
+Centrum Szkoleniowo-Konferencyjne Uniwersytetu Łódzkiego budynek 2|ap||51|Rogowska 35|||2gs|2aq|mo
+Centrum Szkoleniowo-Konferencyjne UŁ|ap||51|Rogowska 26|91-529||2gy|2al|mo
+Stare Kino - Cinema Residence|ap||50|Piotrkowska 120|90-006||211|1zx|mo
+Campoverde|ap|3|40|Grabińska 43|92-701||2fn|30e|mo
+Hôtel (nom non renseigné)|h|3|39|Świętej Teresy od Dzieciątka Jezus 111|91-222||2eq|1e3|mo
+Noclegi Elan|ap||37|Aleja Marszałka Józefa Piłsudskiego 143|92-236||1zy|2cu|mo
+Loft Aparts|ap||31|Księdza Biskupa Wincentego Tymienieckiego 25C|90-350||1yc|25q|mo
+Szkolne Schronisko Młodzieżowe|x|1|25|Legionów 27|91-069||24s|1x8|m|1
+Pokoje Gościnne Sonia|ap||22|Trzcinowa 27|91-495||2ik|1td|mo
+Szkolne Schronisko Młodzieżowe|x||21|Zamenhofa 13|90-510||24s|1x8|m|1
+Malaga Centrum Bankietowo-Noclegowe|ap||19|Kolumny 217|93-613||1lz|2ia|mo
+Aparts B&B|ap||18|Generała Lucjana Żeligowskiego 46|90-644||21t|1uk|mo
+Aurora Residence|ap||16|Mikołaja Kopernika 65|90-350||1zo|1ts|mo
+K20 Apartamenty|ap||12||||2b7|1tv|mo
+BedRooms|ap||11|3 Maja 15A|93-408||1oh|1vb|mo
+Golda Apartments|ap||10|Romualda Mielczarskiego 16|91-067||24s|1w0|mo
+Noclegi Słomkowscy|ap||10|Piotrkowska 247|90-456||1xm|1zx|mo
+Perfect Noclegi|ap||9|Ruska 3/7|92-319||20o|2a0|mo
+Drukarnia Apartments|ap||8|Marii Skłodowskiej-Curie 20|90-571||20v|1vw|mo
+Pokoje Gościnne P.O.W. 17|ap||6|Polskiej Organizacji Wojskowej 17|90-248||23y|21x|mo
+Księży Młyn|ap||5|Księdza Biskupa Wincentego Tymienieckiego 25c|90-350||1yf|26e|mo
+Apartament w Sercu Miasta|ap||3|Henryka Sienkiewicza 55|90-009||21e|20k|mo
+City Rent Apartment|ap||3|Karolewska 13B|90-560||20c|1u6|mo
+Q Apart Stary Rynek|ap||3|Podrzeczna 9|91-437||267|1z2|mo
+Q Apart Zachodnia|ap||3|Zachodnia 16F|91-058||26o|1xn|mo
+Anna Pokoje Gościnne|ap||2|Łagiewnicka 185|91-863||2eb|1z8|mo
+Apartament 9 piętro|ap||2|Władysława Łokietka 3|93-335||1og|29q|mo
+Apartament Nykiel|ap||2|Hermana Konstadta 7|91-430||26d|1zv|mo
+Apartament Wrzos|ap||2|Odolanowska 8|91-008||25v|1sj|mo
+Apartament przy Woonerfie|ap|5|2|6 Sierpnia 4|91-348||22m|1yy|mo
+ApartamentyLove|ap||2|Pułkownika Doktora Stanisława Więckowskiego 54|90-735||23f|1vx|mo
+Duplex Apartament Bałuty|ap||2|Nefrytowa 74|91-360||2fg|1o5|mo
+LoftLodz|ap||2|Mikołaja Kopernika 64A|90-553||1zk|1u2|mo
+Apartament Finezja 21|ap||1|Generała Lucjana Żeligowskiego 40|90-624||221|1uh|mo
+Apartament Słoneczny|ap||1|Aleja Harcerzy-Zatorowców 7|91-144||2a8|1h7|mo
+Kazimir Apartament Łódź|ap||1|Świętego Kazimierza 7|92-237||21h|2du|mo
+Luksusowe Apartamenty Łóź|ap||1||||24b|1r8|mo
+Prowansalski Zakątek|ap||1|Wioślarska 19|94-036||1wx|1qe|mo
+Red Apartament|ap||1|Kapitana Stefana Pogonowskiego 18/20|90-746||23i|1va|mo
+Suite Apartment Central|ap||1|Rewolucji 1905 r. 7|90-273||24b|1zb|mo
+deLux1|ap||1|Rewolucji 1905 r. 84|90-223||24u|248|mo
+deLux3|ap||1||||1zm|232|mo
+Apartament Andrzej|ap|||Podrzeczna 17|91-006||265|1ya|mo
+Apartament Piotrkowska|ap|||Piotrkowska 92|90-103||220|1zh|mo
+Apartament Sapphire Time|ap|||Karola Kniaziewicza 13|91-347||2bh|1t2|mo
+Apartamenty Fresco Plus|ap||||||23d|20f|mo
+Appartement touristique (nom non renseigné)|ap||||||1oh|29p|mo
+Appartement touristique (nom non renseigné)|ap|||Piotrkowska 64|90-105||22v|1zf|mo
+Appartement touristique (nom non renseigné)|ap|||Odolanowska 8|||25v|1sj|mo
+Arturówek Dom Wycieczkowy|ch||||||2hz|23l|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1xj|1sc|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Rewolucji 1905 r. 48|90-213||24t|21r|mo
+BIBLIO Apartamenty|ap|||Marii Skłodowskiej-Curie 28|90-571||20q|1vm|mo
+Boat City Aparts|ap|||Poznańska 20|93-134||1vl|25t|mo
+Cosy Apt Wierzbowa|ap|||Wierzbowa 12|90-227||258|256|mo
+Dom KD Kruk|ap|||6 Sierpnia 68|90-646||228|1us|mo
+Dream Apartments|ap|||Gdańska 72|90-613||227|1xh|mo
+Dworek na Chojnach|ch||||||1n6|279|mo
+Helenówek Pokoje Gościnne|ap||||||2it|1p2|mo
+Hôtel (nom non renseigné)|h||||||1ob|1vd|mo
+Hôtel (nom non renseigné)|h||||||2hy|24p|mo
+Hôtel (nom non renseigné)|h||||||2i4|22r|mo
+Lite House|ap|||Henryka Sienkiewicza 106|90-357||1y9|21l|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1w2|1v7|mo
+Marina Łódź-Kaliska|ap|||Aleja Włókniarzy 227|94-015||1zx|1sd|mo
+Motel (nom non renseigné)|mo||||||297|1yo|mo
+Nettuno Aparts - Manufaktura|ap||||91-003||26l|1vk|mo
+Noclegi Sami Swoi|ap|||Senatorska 7/9|93-192||1wj|22v|mo
+Noclegi Sami Swoi|ap|||Milionowa 53|93-113||1xs|27p|mo
+Rent Apart City Center|ap|||Wschodnia 68/70|90-266||23l|200|mo
+Rokicinska54.com|ap||||||20u|2k0|mo
+Willa Pory Roku|ap|||Rudzka 65|93-423||1jk|1u6|mo
+theApartments Radwańska|ap|||Radwańska 51|||1xy|1we|mo
+Łódzki Pałacyk|ap|||Stefana Żeromskiego 52|90-626||220|1wp|mo

@@ -1,0 +1,4 @@
+@pl_noweopole|52.0|21.9|pl|Nowe Opole
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zajazd Podkowa|h|2|21|Warszawska 51|08-103||1cu|28h||1
+Motel|mo||||||1ii|158|o

@@ -1,0 +1,21 @@
+@pl_nowecin|54.6|17.4|pl|Nowęcin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Apartamenty Magnolia|mh|||Polanki 5|84-360||15i|1df|o
+Apartamenty Polanki 2|mh|||Polanki 2|84-360||15o|1da|o
+Becia|mh|||Łebska 5|84-360||16g|1f0|o
+Dworek Łeba|mh|||Polanki 11|84-360||15r|1do|o
+Holiday Park Kacze Stawy|h|||Żwirowa 24|84-360||13v|1dn|o
+Sielska Chata|mh|||Łebska 98|84-360||16c|1fa|o
+Unda Marina Dom Wakacyjny|mh|||Słoneczna 8|84-360||160|1cj|o
+Villa Nobis|ah||||84-360||15x|1cg|o
+Zamek Nowęcin|h|2||Jeziorna 2|84-360||16m|1gl|o
+Krystyna|x|1|12|Łebska 128|84-360||||m|1
+La Plata|ch||||||14w|1bp|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16w|1f5|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16p|1fr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||zn|15h|mo
+Maison d'hôtes (nom non renseigné)|mh||||||154|1a9|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bursztynowa 15|84-360||14q|1b4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||13b|1de|mo
+Maison d'hôtes (nom non renseigné)|mh|||Miła 5|84-360||164|1da|mo
+Oliwia domki|ch||||||y1|11l|mo

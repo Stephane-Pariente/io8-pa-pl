@@ -1,0 +1,4 @@
+@pl_zmigrod|51.3|16.8|pl|Żmigród
+Stanica Rowerowa|ah||23|Aleja Zesłańców Sybiru 1|55-140||1et|wp|o
+Nad Baryczą|mh||5||||1n4|1bc|o
+Hotelik BARYCZ|h||||||1cn|up|o

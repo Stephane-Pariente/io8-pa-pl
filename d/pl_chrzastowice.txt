@@ -1,0 +1,4 @@
+@pl_chrzastowice|50.5|17.9|pl|Chrząstowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Tenis|h|3|22|oPOLSKA 15|46-053||1b2|1g6||1
+Maison d'hôtes (nom non renseigné)|mh||||||wi|1fz|mo

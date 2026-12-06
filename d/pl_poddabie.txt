@@ -1,0 +1,18 @@
+@pl_poddabie|54.5|16.8|pl|Poddąbie
+Dom nad Morzem|mh||16|Promenada Słońca 20|76-270||y3|1fb|o
+Murena|mh||4|Spacerowa 9|76-270||y9|1fl|o
+Apartamenty Bałtyk|mh||||||y2|1g0|o
+Apartamenty Prima|mh||||||ya|1fh|o
+Apartamenty Słoneczna|mh|||Słoneczna 8|76-270||yj|1gp|o
+Domek letniskowy - Baltic Fox|mh|||Wczasowa 6|76-270||yf|1gu|o
+Maraton|h|||Promenada Słońca 24|||y0|1ep|o
+Ośrodek Rehabilitacyjno-Wypoczynkowy „Korsarz”|mh||||||yo|1gp|o
+Ośrodek Wczasowy „Słoneczna Polana”|ah||||||y3|1f1|o
+Słowiniec|mh|||Promenada Słońca 24|76-270||xx|1eq|o
+U Zosi|mh|||Promenada Słońca 12|76-270||y5|1fs|o
+Villa Bursztyn|mh|||Plażowa 18|76-270||yp|1fy|o
+Willa na klifie|mh|||Plażowa 28|76-270||yu|1ft|o
+Apartamenty Blue Marine|ap||2|Wakacyjna 6|76-270||yd|1fo|mo
+Drewniane domki letniskowe|ch|||Wczasowa 21|||yp|1h5|mo
+Maison d'hôtes (nom non renseigné)|mh|||Promenada Słońca 4|76-270||y8|1g5|mo
+Maison d'hôtes (nom non renseigné)|mh||||||xz|1fj|mo

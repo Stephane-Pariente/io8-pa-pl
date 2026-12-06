@@ -1,0 +1,4 @@
+@pl_zblewo|53.8|18.2|pl|Zblewo
+Dworek Tucholski|h|||Leśna 6|83-210||yu|vc|o
+Chalet (nom non renseigné)|ch|||Leśna 6|83-210||yx|vi|mo
+Hôtel (nom non renseigné)|h|||Leśna 6|83-210||yw|vd|mo

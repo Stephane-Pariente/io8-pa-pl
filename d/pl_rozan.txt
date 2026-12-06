@@ -1,0 +1,3 @@
+@pl_rozan|52.7|21.3|pl|Różan
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Avangarda|h|3|31|Królowej Bony 3|06-230||1em|sg||1

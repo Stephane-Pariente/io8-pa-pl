@@ -1,0 +1,12 @@
+@pl_pieszyce|50.5|16.4|pl|Pieszyce
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Sowia Dolina|h|3|23|Kamionki 65|58-250||1bw|13k|o
+Agat|mh||7||||1kw|zo|o
+Agroturystyka|mh|||Rościszów 66|58-250||1kl|101|o
+Cicha Woda|mh|||1|58-250||1jp|10f|o
+Czarny Rycerz|h|||Kamionki 76|58-250||1au|127|o
+Kasztel.Pałac z XVIII w.|mh|||Rościszów 71|58-250||1kw|zb|o
+Wilinianka|mh|||Kamionki 66|58-250||1bx|136|o
+Magda|x|2|24|Lasocin 9|58-250||1iy|zv|m|1
+Szkolne Schronisko Młodzieżowe|x||6|Mickiewicza 8|58-250||||m|1
+Chalet (nom non renseigné)|ch||||||1lg|x0|mo

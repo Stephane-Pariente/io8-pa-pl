@@ -1,0 +1,30 @@
+@pl_mragowo|53.6|21.1|pl|Mrągowo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Mrągowo Resort & Spa|h|4|213|Giżycka 6|11-700||246|1ps||1
+Hotel "huszcza"|h|3|93|Roosevelta 21|11-700||22h|1lh||1
+,,panoramic-oscar"|h|3|85|Jaszczurcza Góra 16/18/20|11-700||23j|1px||1
+Hotel Mazuria|h|3|85|Jaszczurcza Góra 28|11-700||23c|1qo||1
+Hotel Anek|h|3|56|Roosevelta 25A|11-700||22d|1lr||1
+Hotel****solar Palace Spa & Wellness|h|4|47|Jaszczurcza Góra 22.24|11-700|||||1
+Kosewo 78 Family Hotel & SPA|h|3|34|78|11-700||1rv|25c|o
+Kowalski|h|1|12|Marii Curie-Skłodowskiej 1A|11-700||212|1jg||1
+Dom Gościnny Parafii Ewangelicko-Augsburskiej „ Koinonia“|mh||||||23c|1l3|o
+Eva|h|||Jaszczurcza Góra 14|||23k|1pp|o
+Gościniec Mazurski|h|||Wolności 10|11-700||25h|1kn|o
+Gościniec Molo|h|||Jeziorna 1b|11-700||231|1lj|o
+Hotel Solar|h|||Jaszczurcza Góra 24|11-700||23i|1q5|o
+Hotel ToTu|h|||Jaszczurcza Góra 26|11-700||23i|1qb|o
+Pawilon A|mh||||||1cr|1w8|o
+Pawilon C|mh||||||1ck|1w5|o
+Zielony Domek|ah|||Młodkowskiego 24|11-700||26n|1i7|o
+Pensjonat Wileński|x|2|15|Wileńska 8A|11-700||||m|1
+Edyta|x|3|13|Laskowa 10|11-700||||m|1
+Apartament DANUTA|ap|||Giżycka 8|||24y|1py|mo
+Camping "cezar"|x|3||Jaszczurcza Góra 1.-6|11-700||||m|1
+Chalet (nom non renseigné)|ch||||||1d4|1wc|mo
+Domek na Mazurach - noclegi Mrągowo|ch|||Oficerska 13a|11-700||21j|1m0|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2h7|1kr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1cj|1vy|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ee|1tz|mo
+Pensjonat Edyta|ap||||||259|1ni|mo
+Pokoje Letni Wynajem Zdzisław|ap|||Słoneczna 63|11-700||1xh|1k6|mo

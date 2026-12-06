@@ -1,0 +1,7 @@
+@pl_bartkowaposadowa|49.6|20.6|pl|Bartkowa-Posadowa
+OW Bartek|h|||207|33-318||175|zd|o
+OW Stalownik|h|||264|33-318||174|102|o
+Pawilon C|h|||264|33-318||175|107|o
+Domki Wiesiółka Rożnów|ch||||||17c|x4|mo
+Hôtel (nom non renseigné)|h|||264|33-318||173|zr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||176|10r|mo

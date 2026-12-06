@@ -1,0 +1,9 @@
+@pl_kostrzynnadodra|52.4|14.4|pl|Kostrzyn nad Odrą
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Bastion|h|3|59|Graniczna 1|66-470|||||1
+Dom Turysty|mh||||||1gq|1x5|o
+Kamienica Hostel|h||||||1e0|1u0|o
+Kuźnia Hotelik|h|||Orła Białego 2|66-470||1hh|1w7|o
+Nocleg Kostrzyn|mo|||Władysława Sikorskiego 8|66-470||1fj|1wx|o
+Restauracja Bastion|h||||||1dx|1ub|o
+Chatka Wiedźmy|ch||||||1ua|13b|mo

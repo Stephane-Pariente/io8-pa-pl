@@ -1,0 +1,3 @@
+@pl_ropa|0|0|pl|Ropa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pod Chełmem|h|3|10|Ropa 1118|38-312|||||1

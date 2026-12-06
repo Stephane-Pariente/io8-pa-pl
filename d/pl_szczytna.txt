@@ -1,0 +1,8 @@
+@pl_szczytna|50.2|16.3|pl|Szczytna
+Agroturystyka Bobrowniki|mh|||Bobrownicka 29|57-330||1jq|12x|o
+Domek Skowronek|mh|||Łąkowa 12a|57-330||1k7|13e|o
+Góralski Dwór|mh|||Bobrowniki Stare 6|57-330||1j8|u2|o
+Tajemniczy Ogród|mo|||Dojazdowa 2|57-330||1on|15r|o
+Auberge de jeunesse (nom non renseigné)|ah|||Batorów 6|57-330||1ta|10c|mo
+Chalet (nom non renseigné)|ch||||||1qb|1b1|mo
+Willa Berg|ap||||||1kf|128|mo

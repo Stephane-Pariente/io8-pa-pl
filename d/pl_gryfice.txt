@@ -1,0 +1,10 @@
+@pl_gryfice|53.7|14.9|pl|Gryfice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Browar Folga|h||21|Nowy Świat 8|72-300||1pb|2a2|o
+Restauracja 32 Motel|mo|3|16|Trzygłowska 32|72-300||1m9|29t||1
+Brama Kamienna|h|||Kamienna Brama 1A|||1oe|2bd|o
+Gryf|h|||Tadeusza Kościuszki 13|72-300||1nd|29j|o
+Kapitol|h||||||1nv|2at|o
+Pałac Ptaszynka Rybokarty|h||||||1mx|1e0|o
+Chalet (nom non renseigné)|ch||||||1an|1nm|mo
+Hôtel (nom non renseigné)|h|||Niechorska 29|72-300||1q5|23u|mo

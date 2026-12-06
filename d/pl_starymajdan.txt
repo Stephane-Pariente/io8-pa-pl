@@ -1,0 +1,5 @@
+@pl_starymajdan|50.7|23.3|pl|Stary Majdan
+Gospodarstwo Gościnne "Stary Majdan"|mh||3|80|22-120||1kq|1i8|o
+Gospodarstwo agroturystyczne "Kozi Raj"|mh||||||1p9|1v3|o
+Szkolne Schronisko Młodzieżowe Zespołu Szkół|ah||||||xc|1x6|o
+Maison d'hôtes (nom non renseigné)|mh||||||1m2|2p5|mo

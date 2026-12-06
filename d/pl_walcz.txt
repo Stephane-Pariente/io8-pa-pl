@@ -1,0 +1,12 @@
+@pl_walcz|53.1|16.3|pl|Wałcz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Biały Domek|h|2|24|Kościuszki 27|78-600||1d2|1c7||1
+Agroturystyka ANDY|mo||||||1a1|14f|o
+ApartHotel Wałcz|h|||Ciasna 8-10|78-600||1el|1eb|o
+Dom wędkarza|h|||Orla 3|78-600||||o
+Motel Korona|mo|||Aleja Zdobywców Wału Pomorskiego 103|78-600||178|wa|o
+Pokoje u Globusa|mo||||||19y|171|o
+Za grosik|mo||||||1el|16n|o
+Hôtel (nom non renseigné)|h||||||195|10p|mo
+Hôtel (nom non renseigné)|h||||||18t|117|mo
+Maison d'hôtes (nom non renseigné)|mh||||||xv|1s1|mo

@@ -1,0 +1,6 @@
+@pl_oblasy|51.2|21.8|pl|Oblasy
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Kazimierski Zdrój|h|3|22|Oblasy 198|24-123||yr|vg||1
+Longinówka|mh||||||171|tk|o
+Oblasówka|mh|||190|24-123||z0|v9|o
+Chalet (nom non renseigné)|ch||||||15t|vj|mo

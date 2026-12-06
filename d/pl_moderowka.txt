@@ -1,0 +1,4 @@
+@pl_moderowka|49.6|21.5|pl|Moderówka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Venus|h|3|29|317|38-460||17c|xq||1
+Artis|h|2|11|307|38-460||16o|xx||1

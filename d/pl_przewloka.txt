@@ -1,0 +1,8 @@
+@pl_przewloka|54.4|16.8|pl|Przewłoka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pokoje w Orzechowie|mh||||||1g7|wd|o
+Chalet (nom non renseigné)|ch||||||1dg|ta|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1f7|sv|mo
+Morski Nr 101|x|2||Armii Krajowej 4|76-270||||m|1
+domki Leśna Kraina|ch|||Leśna 16|76-270||1et|u0|mo
+domki letniskowe WIKA|ch|||Ustecka 13|76-270||1dh|s9|mo

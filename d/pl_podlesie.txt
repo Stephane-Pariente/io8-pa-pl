@@ -1,0 +1,4 @@
+@pl_podlesie|50.1|17.2|pl|Podlesie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Aspen|h|3|31|Podlesie 52|48-340||1cj|166||1
+Osada Z ogrodem na Ty|ch||||||1dw|14v|mo

@@ -1,0 +1,6 @@
+@pl_lubaczow|50.0|23.0|pl|Lubaczów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel - Restauracja "u Dina"|h|2|24|Józefa Ignacego Kraszewskiego 3|37-600|||||1
+Hotel Feniks|h|||Arcybiskupa Eugeniusza Baziaka 8|37-600||187|xj|o
+Auberge de jeunesse (nom non renseigné)|ah||||||197|146|mo
+Hôtel (nom non renseigné)|h||||||15y|wt|mo

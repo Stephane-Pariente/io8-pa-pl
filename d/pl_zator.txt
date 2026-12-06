@@ -1,0 +1,57 @@
+@pl_zator|49.8|15.6|pl|Zator
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Housine.pl|h||97|Jana Pawła II|32-640||1hp|tkf|o
+Karpik|h|2|26|Graboszyce 192|32-640||r5i|1ek||1
+,,Domek u Mai''|mh||3|Wiejska 5|32-640||1gn|ts5|o
+Alibi|mh||||||qdm|180|o
+Aquila Hotel|h|||Stanisława Staszica 31|32-640||1iw|til|o
+Eko Dworek|mh|||Kolejowa 13|32-640||1jz|tju|o
+Hostel Pod Różą|ah||||||1ip|tlu|o
+Housine.pl|h|||Jaśminowa 1|32-640||1fr|tea|o
+IzaBell by Housine|h|||Bugajska 22d|32-640||1fj|tdz|o
+Kwatera Myśliwska Borowiec|h||||||q6v|159|o
+Presto by Housine|h|||Jana Pawła II 11|32-640||1hn|tke|o
+Villa Królewiec|mh|||Generała Józefa Hallera 12|32-640||1gq|tiy|o
+Zator Home|h|||Mikołaja Kopernika 6c|32-640||1i4|tis|o
+Apartamenty Housine.pl|ap||50|Jana Pawła II 13/52|32-640||1ho|tk5|mo
+Hôtel (nom non renseigné)|h|4|50|Rynek 5|32-640||1ie|tm7|mo
+Jasmine by Housine|ap||29|Jaśminowa 1|32-640||1fr|te9|mo
+Holiday Park Zator Resort & Spa|ch||22|Włodzimierza Puchalskiego 77|32-640||1kk|tcp|mo
+Auberge de jeunesse (nom non renseigné)|ah||4|Jana Pawła II 9|32-640||1hl|tkb|mo
+Apartament Zosienka|ap|||Kolejowa 3|32-640||1jc|tjr|mo
+Apartamenty MAJKA|ap|||Księcia Władysława 2|32-640||1ha|tku|mo
+Appartement touristique (nom non renseigné)|ap|||Jana Pawła II 13|32-640||1ho|tk5|mo
+Appartement touristique (nom non renseigné)|ap|||Jaśminowa 33|32-640||1g9|te8|mo
+Azalia|ch|||Bugajska 45D|32-640||1g0|tew|mo
+Azalia|ch|||Bugajska 45D|32-640||1fr|te4|mo
+Black Villa|ch|||Stawowa 3|32-640||1fx|tgm|mo
+Calm Village|ch|||Centralna 1|32-640||1f1|tcp|mo
+Calma|ap|||Elizy Orzeszkowej 14|32-640||1kg|tpo|mo
+Chalet (nom non renseigné)|ch||||||qcp|18y|mo
+Chalet (nom non renseigné)|ch||||||qfy|1ax|mo
+Chalet (nom non renseigné)|ch||||||1iv|tjj|mo
+Chalet (nom non renseigné)|ch|||Elizy Orzeszkowej 22H|32-640||1kq|tp0|mo
+Chalet (nom non renseigné)|ch||||||1fy|tgf|mo
+Chalet (nom non renseigné)|ch||||||1f1|tcq|mo
+Chalet (nom non renseigné)|ch||||||1fr|tbs|mo
+Chalet (nom non renseigné)|ch||||||1kk|tq0|mo
+Chalet (nom non renseigné)|ch||||||1l3|trm|mo
+Chalet (nom non renseigné)|ch||||||1ft|te3|mo
+Chalet (nom non renseigné)|ch||||||1fc|tdx|mo
+Chalet (nom non renseigné)|ch||||||1fr|td3|mo
+Chalet (nom non renseigné)|ch||||||1fz|tme|mo
+Domki Paradise|ch|||Elizy Orzeszkowej 22I|32-640||1kr|tp1|mo
+Domki na Wiśniowej|ch|||Wiśniowa 12|32-640||1fb|te0|mo
+Fantazja Resort|ch|||Graniczna 5|32-640||1fn|tc0|mo
+Forest Camp|ch|||Wisławy Szymborskiej 40|32-640||1kj|tq0|mo
+Hôtel (nom non renseigné)|h||||||1hn|tkd|mo
+Jasmin|ap|||Jaśminowa 3|32-640||1fu|teb|mo
+Jaśminowa Park Zator|ap|||Jaśminowa 7|32-640||1g8|tea|mo
+Kapsuła|ap|||Rynek 7|32-640||1id|tm3|mo
+Kongresowa 6b|ap||||||1hz|tlw|mo
+Maison d'hôtes (nom non renseigné)|mh||||||qs2|1cm|mo
+Osada Zator|ch|||Podleśna|32-640||1dr|td7|mo
+Scandinavia Resort|ch|||Stawowa 15|32-640||1es|thl|mo
+Scandinavia marine|ch|||Stawowa 15|32-640||1ev|th7|mo
+Skandynawia|ch|||Romana Rybarskiego 5|32-640||1i7|tfb|mo
+Tinyhouse Zator|ch|||Parkowa 2B|32-640||1fz|tmj|mo

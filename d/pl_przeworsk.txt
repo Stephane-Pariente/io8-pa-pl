@@ -1,0 +1,5 @@
+@pl_przeworsk|49.9|22.3|pl|Przeworsk
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Leliwa|h|2|20|Lwowska 110|37-200||15r|1qr||1
+Galton|h||||||17l|1i3|o
+Chalet (nom non renseigné)|ch||||||1i6|150|mo

@@ -1,0 +1,6 @@
+@pl_rochna|51.6|19.6|pl|Rochna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Nad Mrogą|h|3|23|3a|95-060||1b6|1ip||1
+Nad Mrogą|x||14|38|95-060||1b6|1ip|m|1
+Chalet (nom non renseigné)|ch||||||1bb|1iy|mo
+Hôtel (nom non renseigné)|h||||||1cr|1oc|mo

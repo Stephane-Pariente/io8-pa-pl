@@ -1,0 +1,35 @@
+@pl_zwardon|49.3|18.8|pl|Zwardoń
+Agat 1|mh|||2|34-373||1kn|1dh|o
+Chata u Żaby|mh|||36|34-373||1k9|1c4|o
+Chatka Skalanka|ah|||251|34-373||1gq|1at|o
+Cyprys|mh|||13|34-373||1kd|1dc|o
+Dom Pod Wyciągiem|mh|||42a|34-373||1ji|1c2|o
+Dom Wczasowy "Zgoda"|mh|||45a|34-373||1jy|1da|o
+Dworek Szwajcaria|h|||42|34-373||1jn|1c8|o
+Gościniec "Halka"|mh|||17|34-373||1kk|1cv|o
+Granit|mh|||114b|34-373||1ms|1b6|o
+Kaja|mh|||64b|34-373||1kx|1by|o
+Krokus|mh|||182b|34-373||1js|1eo|o
+Maja Noclegi|mh|||37a|34-373||1ka|1cn|o
+Na Rachowcu|mh|||149b|34-373||1nk|1i7|o
+Na Szlaku|mh|||73b|34-373||1md|1bc|o
+Orawcowa|mh|||186a|34-373||1k9|1e0|o
+Pod Skrzydłami|mh|||16|34-373||1kf|1dn|o
+Raj|mh|||117|34-373||1n0|1c4|o
+Reksona|mh|||25a|34-373||1kk|1ck|o
+Relax|mh|||118a|34-373||1n3|1aw|o
+U Agi|mh|||32|34-373||1kf|1c5|o
+U Jury|mh|||56|34-373||1k7|1cj|o
+U Kazka|mh|||90|34-373||1mb|196|o
+U Moniki|mh|||179|34-373||1lv|1i3|o
+U Wilczka|mh|||175a|34-373||1ku|1ho|o
+Willa Jasień|mh|||166a|34-373||1l1|1ih|o
+Zwardoń Noclegi|mh|||117a|34-373||1my|1bt|o
+Zwardoń-Agroturystyka|mh|||39|34-373||1k0|1cn|o
+Chalet (nom non renseigné)|ch||||||1fb|19d|mo
+Chata Zwierzówka|ch|||180|34-370||1kr|1gz|mo
+Chałupa 172|ap|||172|34-373||1kk|1if|mo
+Dom przy starym szlaku|ch|||196c|34-370||1i3|1el|mo
+Drewutnia|ch|||101a|34-373||1ml|19u|mo
+Gierkówka|ch|||145|34-373||1nt|1jq|mo
+Noconiówka|ch|||50a|34-373||1jv|1em|mo

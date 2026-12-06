@@ -1,0 +1,45 @@
+@pl_rymanowzdroj|49.4|21.7|pl|Rymanów-Zdrój
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Świtezianka|h||28|Kasztanowa|38-481||161|162|o
+Agroturystyka "Zielone Wzgórze"|mh|||Szkolna 4|||11o|112|o
+Agroturystyka "Śnieżka"|mh|||Wierzbowa 2|||166|16v|o
+Agroturystyka Dom pod Lipą|mo|||Węgierska 10a|||12p|12r|o
+Agroturystyka Motyl|mh||||||121|11a|o
+Agroturystyka Stokrotka|mo||||||131|12x|o
+Asturia|mh||||||11s|122|o
+Bliżej Słońca|mh|||Słoneczny Stok 23|38-481||152|154|o
+Defala|mh||||||16g|164|o
+Dom Wczasów Dziecięcych|h|||Anny i Jana Potockich 3|||13g|146|o
+Kaja|mh||||||16p|165|o
+Kamienica Karmelowa|mh||||||16n|15w|o
+Na Stoku|mh|||Słoneczny Stok 19|||14y|14z|o
+Na Słonecznym Stoku|mh|||Słoneczny Stok 17|||14w|14z|o
+Pensjonat "Szajna Spa"|h|||Kasztanowa 11|38-481||15x|15j|o
+Sanatorium Anna|h||||||135|16b|o
+Sanatorium Gozdawa|h||||||163|15k|o
+Sanatorium Gołąbek|h||||||151|15k|o
+Sanatorium Krystyna|h||||||13o|14j|o
+Sanatorium Maria|h|||Stanisława Wyspiańskiego 5|||13a|15e|o
+Sanatorium Pogoń|h|||Zdrojowa 56|38-481||14q|159|o
+Sanatorium Staś|h||||||13p|16b|o
+Sanatorium Teresa|h|||Zdrojowa 54|38-481||14u|157|o
+Słoneczna|mh||||||16d|167|o
+Słoneczny Domek|mh|||Słoneczny Stok 25A|38-481||154|15b|o
+Słoneczny Stok|mh|||Słoneczny Stok 13|||14t|14w|o
+Trzy Sosny|mh|||Słoneczny Stok 16|||150|159|o
+Villa Asturia|mh|||Widokowa 21|38-481||16j|14v|o
+Villa Maja|mh|||Słoneczny Stok 5|||14k|14y|o
+Willa Opatrznosć|h||||||14w|15j|o
+Willa Parkowa|mh|||Słoneczny Stok 18|||152|15a|o
+Willa Vista|mh|||Słoneczny Stok 21|||150|151|o
+Zajazd Zacisze|h|||Ogrodowa 28|38-481||16u|15r|o
+Zofia|h||||||13f|15c|o
+Świerkowy Zdrój|h|||Świerkowa 1|38-481||14a|147|o
+Szajna Spa|x|3|11|Kasztanowa 11|38-481||||m|1
+Agroturystyka nad Taborem|ap|||Spacerowa|||12c|11m|mo
+Bliźniaczek|ap||||||16u|160|mo
+Jagoda|ap||||||135|12r|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kasztanowa 21|||16e|14y|mo
+Panorama|ch||||||16h|157|mo
+Smerek|ap||||||16m|163|mo
+Zdrojówka|ap||||||17b|15s|mo

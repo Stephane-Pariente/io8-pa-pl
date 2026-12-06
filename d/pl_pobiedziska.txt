@@ -1,0 +1,5 @@
+@pl_pobiedziska|52.3|17.1|pl|Pobiedziska
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Alexandra|h|3|12|Radosna 6|62-010||1d7|1d2||1
+Bachus|h|2|10|Rynek 3|62-010|||||1
+Ranczo Daniela|h|||Główna 74|62-010||1hi|1hv|o

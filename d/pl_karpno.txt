@@ -1,0 +1,7 @@
+@pl_karpno|53.5|15.7|pl|Karpno
+Agroturystyka Greanna|mh||||||zi|1f9|o
+Agroturystyka Łabądkowo|mh||||||132|tv|o
+Folwark Karpno|mh|||3|78-506||146|1f9|o
+Ranczo Boleno|mh||||||10a|1ma|o
+Siedlisko Niebieski Szczur|mh||||||1c4|19b|o
+Domek Karpno|ch|||5|78-506||13j|1gh|mo

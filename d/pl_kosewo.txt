@@ -1,0 +1,9 @@
+@pl_kosewo|53.7|16.7|pl|Kosewo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Country - Holiday|h|2|28|78|11-700|||||1
+Hubertus|mh||11|77|11-700||111|105u|o
+Country House|h||||||zx|106k|o
+Pensjonat "hubertus"|x|3|11|77|11-700||1h5|14s|m|1
+Camping Ostoja Stara Baśń|x|3||90|11-700||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1j5|107|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1kp|113|mo

@@ -1,0 +1,15 @@
+@pl_cieszyno|53.3|15.9|pl|Cieszyno
+Agro Western-Monika|mh||||||28o|1ip|o
+Kalem - Domki Letniskowe|mh||||||10v|1dl|o
+O.W. Drawa|mh||||||27d|105|o
+Pałac w Cieszynie|h||||||28n|137|o
+Przystań Uroczysko|mh||||||2dr|uf|o
+Schronisko Młodzieżowe|ah||||||1tc|w1|o
+Stary Dworzec|h||||||29c|14x|o
+Willa Alkor|mh||||||26m|sf|o
+Chalet (nom non renseigné)|ch||||||28a|ys|mo
+Chalet (nom non renseigné)|ch|||Cieszynie 37 37|||27g|10b|mo
+Drawa|ch||||||27i|10c|mo
+Ekoeden|ch||||||278|wk|mo
+Ekoland|ch||||||287|w3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||18r|1k8|mo

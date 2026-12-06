@@ -1,0 +1,6 @@
+@pl_radzyn|51.7|15.8|pl|Radzyń
+Ośrodek Wypoczynkowy Miedziak|mh||||||15s|1le|o
+Ośrodek Wypoczynkowy Relax|mh||||||171|1fg|o
+Apartament Słoneczna|ap|||Słoneczna 55|67-410||1ee|1oo|mo
+Chalet (nom non renseigné)|ch||||||18i|1dl|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1a4|1ef|mo

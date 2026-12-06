@@ -1,0 +1,8 @@
+@pl_sierpc|52.7|19.4|pl|Sierpc
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Skansen Conference & Spa|h|3|50|Narutowicza 64|09-200||19u|1sf||1
+Gospodarstwo agroturystyczne "Miś"|mh||||||x0|1an|o
+Hotel Ambrozja|h||||||13i|2gn|o
+Chalet (nom non renseigné)|ch||||||x7|1hp|mo
+Chalet (nom non renseigné)|ch||||||x8|1h2|mo
+Chalet (nom non renseigné)|ch||||||wu|1h7|mo

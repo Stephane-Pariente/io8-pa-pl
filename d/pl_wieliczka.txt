@@ -1,0 +1,22 @@
+@pl_wieliczka|49.8|19.9|pl|Wieliczka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Lenart|h|4|62|G. Narutowicza 1|32-020||1gp|15s||1
+Turówka|h|4|53|Żeromskiego 1|32-020||1g5|15v||1
+Grand Sal|h|4|39|Park Kingi 7|32-020||1ep|172||1
+Galicja|h|3|36|Dembowskiego 20|32-020||1fe|16p||1
+Na-wierzynka|h|3|28|Wierzynka 9|32-020||1eq|1cy||1
+Górsko|h|3|23|Górsko 14 16|32-020||1ei|181||1
+Salin|h|3|23|Kościuszki 5|32-020|||||1
+Koral|h|3|18|Przebieczany 432|32-020|||||1
+Solny|h|3|16|Grottgera 27|32-020|||||1
+Soray|h|3|16|Krakowska 14C|32-020||1i3|10w||1
+Galant|h|2|14|Niepołomska 16D|32-020||1gb|1cz||1
+Dworek Emilii|h|3|10|Tomaszkowice 440|32-020|||||1
+Classic|mo|||Edwarda Dembowskiego|||1h1|14t|o
+Hostel Ave Lagiewniki|h|||Jana Mikołaja Daniłowicza 10|32-020||1en|17f|o
+Hotel Clasic|h|||Edwarda Dembowskiego 60a|32-020||1h3|14r|o
+ULMA studio|h||||||1gr|170|o
+Wieliczka Home|mh|||Gdowska 57b|32-020||1dq|1dt|o
+Willa Zacisze|h||||||1hc|1ck|o
+Południe|x|2|8|Czarnochowska 30|32-020||1ht|1a3|m|1
+Apartament Solny|ap||||||1fu|17t|mo

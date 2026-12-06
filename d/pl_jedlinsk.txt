@@ -1,0 +1,10 @@
+@pl_jedlinsk|51.3|20.9|pl|Jedlińsk
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+U Grubego|h|3|16|Warszawska 98/100|26-660||1cs|1t1||1
+Camping GOSIR|mh||||||1lu|1p3|o
+Dom Weselny "Majka"|mh||||||1fh|1pp|o
+Spacerowa - Wesela, przyjęcia|mh||||||1i4|1rq|o
+Domek Dzięcioł|ch||||||1k8|17g|mo
+Domek Gil|ch||||||1k0|17f|mo
+Domek Kos|ch||||||1jz|17f|mo
+Domek Sowa|ch||||||1jy|174|mo

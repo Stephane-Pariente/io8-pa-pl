@@ -1,0 +1,7 @@
+@pl_ozarowmazowiecki|52.1|20.5|pl|Ożarów Mazowiecki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Mcc Mazurkas Conference Centre &hotel|h|4|158|Poznańska 177|05-850||uf|2bc||1
+Lamberton|h|3|102|Poznańska 129/133|05-850||vd|1vn||1
+Bida z Nędzą|h|1|27|Poznańska 266|05-850||un|2cd||1
+Grudniewski|h||||||ud|29f|o
+Hotel Święcice|h|3|||||un|1eq|o

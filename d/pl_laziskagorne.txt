@@ -1,0 +1,4 @@
+@pl_laziskagorne|50.0|18.7|pl|Łaziska Górne
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Modus|h|3|29|Św. Jana Pawła II 10B|43-170||15d|15d||1
+tanie noclegi hotelaziska.pl|h|1|12|Stanisława Moniuszki 15|43-170||15a|11z|o

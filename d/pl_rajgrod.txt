@@ -1,0 +1,19 @@
+@pl_rajgrod|53.6|22.5|pl|Rajgród
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Biały Port|mh|||Plac 1000-lecia 8A|19-206||108|1gn|o
+Centrum Szkoleniowo-Rekreacyjne "Knieja"|mh|||Leśna 21|||zu|129|o
+Energetyk|mh|||Leśna 1|||zi|11v|o
+Gardenia Rajgród|mh|||Szkolna 27|19-206||115|1fv|o
+Gościniec Joanna|mh|||Franciszka Zabielskiego 11|19-206||zy|1dt|o
+Pensjonat Pod Zamkową Górą|mh|||Szkolna 15|19-206||10u|1gi|o
+Pensjonat Raj|h|3||1 Maja 22|19-206||109|1fh|o
+Wilińscy Pokoje|mh|||Warszawska 43A|19-206||108|1ih|o
+Zakątek River|mh|||Piaski 16|19-206||10t|1jd|o
+Raj|x|3|24|22|19-206||||m|1
+Chalet (nom non renseigné)|ch||||||uq|16o|mo
+Chalet (nom non renseigné)|ch||||||uo|15e|mo
+Chalet (nom non renseigné)|ch||||||uc|15v|mo
+Chalet (nom non renseigné)|ch||||||ug|175|mo
+Hôtel (nom non renseigné)|h||||||13h|1wz|mo
+Maison d'hôtes (nom non renseigné)|mh|||Opartowo 1|19-206||12f|15a|mo
+Osródek wypoczynkowy Łoś|ch|||Opartowo 1|19-206||12f|15f|mo

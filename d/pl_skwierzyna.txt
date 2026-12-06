@@ -1,0 +1,7 @@
+@pl_skwierzyna|52.4|15.3|pl|Skwierzyna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dom Nad Rzeką|h|3|29|Mostowa 3|66-440||3zc|1o5u||1
+Dom nad Rzeką (nieczynny)|h||||||1k7|1jk|o
+Gościniec Skwierzyna|mo|||Gorzowska 19a|66-440||1g9|1co|o
+Hotel robotniczo-chłopski|ah||||||1hq|1hi|o
+Pod akacją|mh||||||18d|107|o

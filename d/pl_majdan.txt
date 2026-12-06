@@ -1,0 +1,5 @@
+@pl_majdan|52.1|21.1|pl|Majdan
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Brant Hotel & Restaurant|h|4|60|80c|05-462|||||1
+Gracja|mh||||||vg|17p|o
+Mercure Wiazowna Brant|h|||Równa 20|05-462||u1|191|o

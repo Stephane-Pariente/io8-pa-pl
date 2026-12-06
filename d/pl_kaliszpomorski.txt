@@ -1,0 +1,8 @@
+@pl_kaliszpomorski|53.1|15.7|pl|Kalisz Pomorski
+7 Ogrodów|mh||||||1th|2kz|o
+Hotel Park|h||||||1rt|2in|o
+Hotel Solaris Lupus|mo|||Wolności 38|78-540||1iv|1l3|o
+Motel na stacji paliw Seydak|mo|||Szczecińska 39|78-540||1h4|1f9|o
+Pałac Myśliwski Orle|mh||||||22m|2ev|o
+Jelonkowo|ch||||||uj|11a|mo
+Pole namiotowe Mąkowary|ch||||||1fh|107|mo

@@ -1,0 +1,10 @@
+@pl_szarlota|53.9|17.7|pl|Szarlota
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Szarlota|h|2|30|Szarlota 11|83-400||1k4|1w4||1
+BP Motel|mo||||||1ru|18y|o
+Mała Szarlota|mo||||||1jj|1ud|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1kh|1w6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1rf|1ik|mo
+Ośrodek Wypoczynkowy Worzałówka|ch||||||1ns|1ck|mo
+Zakątek Szarlota|ch||||||1j5|1xt|mo
+www.domkikaszebe.pl|ch||||||1f4|1cj|mo

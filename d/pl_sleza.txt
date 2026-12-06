@@ -1,0 +1,5 @@
+@pl_sleza|50.9|16.8|pl|Ślęza
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zamek Topacz Resort & Art Spa|h|4|39|Główna 12|55-040||11f|1gr||1
+Zamek Topacz Resort & Art Spa|h|3|26|Główna 12|55-040||11f|1gr||1
+Willa Akacja|h||||||103|1ub|o

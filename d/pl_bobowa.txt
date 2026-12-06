@@ -1,0 +1,5 @@
+@pl_bobowa|49.6|20.8|pl|Bobowa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Ostoja|h|3|18|Grunwaldzka 53|38-350||vq|16o||1
+Motel-IK|mo||||||tx|13h|o
+Szkolne Schronisko Młodzieżowe|ah|||Węgierska 28|38-350||tf|12c|o

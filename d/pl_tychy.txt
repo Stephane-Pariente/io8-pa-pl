@@ -1,0 +1,14 @@
+@pl_tychy|49.9|18.8|pl|Tychy
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Tychy|h|3|87|Al.Jana Pawła II 10|43-100|||||1
+Piramida Park Hotel & Wellness|h|4|63|Sikorskiego 100|43-100|||||1
+Arena|h|3|49|de Gaulle'a 8|43-100||1lt|1kf||1
+Stara  Poczta|h|3|49|24|43-100|||||1
+Aros|h|3|46|51|43-100|||||1
+Daria|h|3|33|Składowa 2|43-100|||||1
+Ab|h|2|22|Oświęcimska 148|43-100|||||1
+Magnolia|h|2|17|Oświęcimska 164a|43-100||1nq|1tk||1
+Hotel Tychy Prime|h|4|13|Al. Jana Pawła II 10|43-100||1mx|1fs||1
+Fantazja|h||||||1oe|1ax|o
+Hotel Flora|h|3|||||1s2|1h5|o
+Hotel Piramida Spa & Business|h|5|||||1gn|1ic|o

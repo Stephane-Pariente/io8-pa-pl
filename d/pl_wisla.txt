@@ -1,0 +1,120 @@
+@pl_wisla|49.5|15.9|pl|Wisła
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Gołębiewski|h|4|564|Aleja księdza Biskupa Juliusza Bursche 3|43-460|||||1
+Stok|h|4|205|Jawornik 52a|43-460|||||1
+ARIES HOTEL & SPA Wisła|h|4|89|Czarne 3|40-460||z3|n7o||1
+Vestina|h|3|81|Malinka 35|43-460||11m|ndq||1
+Pod Jedlami|h|3|54|17|43-460|||||1
+Hotel Wisła Premium|h|3|42|Kopydło 20|43-460||119|myh||1
+New Wave|h|3|37|Górnośląska 44|43-460||10nt|168||1
+Nat Wisła|h|3|36|Malinka 8|43-460|||||1
+Arka Spa|h|2|18|Świerkowa 8|43-460||19q|mn1||1
+Podium|h|3|15|Os. Bajcary 13|43-460||zu|n7k||1
+Rezydencja Pod Ochorowizówką B&B|mh||13|Juliana Ochorowicza 4|43-460||13n|mws|o
+Pod  Gołębiem|h|2|12|Wodna 1a|43-460||18e|mt5||1
+Willa Jodła|mh||10|Groniczek 2|43-460||142|mxp|o
+Villa Vanilla|h||9|Kopydło 23|43-460||11w|myx|o
+Villa Kokosowa|mh||7|Wypoczynkowa 6|43-460||12a|n1j|o
+Agroturystyka "Pod Jaworem"|mh||6|Soszowska 14|43-460||11y|mi2|o
+Wiślańska Osada - apartamenty i domki ze strefą SPA|mh||4|Władysława Reymonta 3G|43-460||11w|mxi|o
+Adelajda|mh||||||13t|n1x|o
+Admirał|mo||||||10nn|186|o
+Agroturystyka "Na Wymowie"|mh|||Partecznik 3|||16q|mwf|o
+Agroturystyka "Za Wodą"|mh|||Boczna 3|43-460||15k|mv3|o
+Agroturystyka Maria i Natasza|mh|||Wyzwolenia 46|43-460||12k|n0m|o
+Agroturystyka Na Kamiennym nr 5|mh||||||195|n2k|o
+Agroturystyka Na Kępie|mh|||Gościejów 1|43-460||12s|n0g|o
+Allegro|mh|||Krzywa 7|||137|mxt|o
+Apartamenty Stok Bukowej Góry|h|||Bukowa 6A|||19a|mtv|o
+Bacówka PTTK na Małym Stożku|ah|||Osiedle Mały Stożek 1|43-460||wl|mli|o
+Bajkowe Zacisze|mh||||||10nl|187|o
+Biały dworek|mh|||1 Maja 6|||134|mxw|o
+CRR Jubilat|mh|||Bukowa 9|43-460||19h|mtg|o
+Centrum Green Hill Business & SPA|h|||Dziechcinka 7|43-460||143|mvr|o
+Chata Góralska Aggeusz|mh|||Głębce 26a|43-460||xc|n0a|o
+Chatka Malinka|mh||||||10b|n9r|o
+Chatki Magika|mh||||||197|n2a|o
+Cieślarówka|mh|||Osiedle Mały Stożek 13A|43-460||wr|mj7|o
+Crystal Mountain|h|5|||||1a6|mt3|o
+Dom Gościnny Parafii Ewangelicko-Augsburskiej|h|||Jodłowa 8a|43-460||16e|mko|o
+Dom Wczasowy Beskidy|mh|||Wypoczynkowa 10|||125|n1y|o
+Domek Pod Zielonym Kopcem|mh|||Rastoki 17A|43-460||13o|ns7|o
+Domek na Leśnej|mh|||Leśna 25a|43-460||18l|mmz|o
+Dworek Sylwia|mh|||Aleja Księdza Biskupa Juliusza Bursche 55|||18x|mvg|o
+Dworek nad Wisłą|mh|||Wyzwolenia 65|43-460||12s|mzn|o
+Fiedorowie|mh|||Fiedorowska 47A|43-460||155|ngw|o
+Gajówka|h||||||uz|nbq|o
+Gawra|h||||||17p|mwf|o
+Geovita|h|||Bajcary 14|||zz|n7q|o
+Gospodarstwo agroturystyczne u Gazdy|mh||||||11x|mx0|o
+Hillton Jawornik|mh|||Cieślarów 22C|||15l|mja|o
+Hotel Jarzębata|h|||11 Listopada 36A|43-460||15e|mx6|o
+Hotel Ogrodzisko|h|||Malinka 8|||10r|ndp|o
+Hotel Start|h|2||Olimpijska 1|43-460||16m|mvf|o
+Karolina|mh|||Nowina 2b|||xl|ng3|o
+Karolowy Dwór|h|||Spacerowa 30b|43-460||z3|n0i|o
+Kłos|h|||Na Stoku 2|43-460||114|n4i|o
+Leśny Dwór|h|||Turystyczna 4a|43-460||y4|mwa|o
+Leśny Kącik|mh|||Koszarzyska 4A|43-460||119|na7|o
+Modrzew|h|||Czarne 3L|46-460||zh|n70|o
+Natalie|mh||||||10nk|18a|o
+Niby Nic|mh||||||177|mtq|o
+Niech To Szlak|mh|||Juliana Ochorowicza 13A|43-460||13s|mvk|o
+Ośrodek Wczasowo Szkoleniowy "Mitur"|ah|||Fiedorowska 2|43-460||12k|nft|o
+Pensjonat Ale Widok|mh|||Sosnowa 2G|43-460||156|mvh|o
+Pokoje gościnne|mh|||Spacerowa 20|||12k|myt|o
+Pokoje pod Orłową|mh||||||1eg|mx5|o
+Pokoje pod Piramidą|mh||||||19v|n0p|o
+Polonia|h|1|||||11l|n1p|o
+Potok|h||||43-460||103|myr|o
+U Janka|mh|||Koszarzyska 4|43-460||114|nad|o
+Uśmiech|h|1||Chałupiańska 1|43-460||11f|ndd|o
+Villa Brody|mh|||Górnośląska 30|||175|mwu|o
+Villa Cynamon|mh|||Kopydło 39|43-460||11b|myu|o
+Villa Dominika|mh|||1 Maja 38|||14f|mx4|o
+Vislow Resort|h||||||zf|n6v|o
+Willa Alicja|mh|||Kozińce 9|||wh|n52|o
+Willa Amalia|mh||||||13b|mtf|o
+Willa Emilia|mh||||||10b|n6m|o
+Willa Larysa Agro|mh||||||144|n1u|o
+Willa Luiza|mh|||11 Listopada 18|43-460||16a|mww|o
+Willa Malinka|mh||||||10r|ncc|o
+Willa Monte|mh||||||10y|nc8|o
+Willa Sepia Spa|mh||||||13h|mts|o
+Willa Stareczka|mh|||Świerkowa 15|||19s|mni|o
+Willa Stenia Centro|mh|||1 Maja 28|||147|mxd|o
+Willa Szwajcarja|mh||||||14q|mxq|o
+Willa Urocza|mh||||||15v|mx6|o
+Willa Wenecja|mh||||||13z|myq|o
+Willa Wisiełka|mh||||||u2|ncs|o
+Willa alpejska|mh||||||145|mxe|o
+Willa na jonidle|mh||||||13z|mym|o
+Willa Ślązaczka|mh||||||13c|mti|o
+Wisła mountain spa|h||||||14n|mxy|o
+Zajazd Głębce|mh|||Głębce 32D|||ws|n0o|o
+Zamek Dolny|h|||Zameczek 1|43-460||va|nbt|o
+Święty Spokój|mh||||||xj|n2i|o
+Stożek|x||12|Turystyczna 19|43-460||||m|1
+Soszów|x||8|Soszowskiej 10|43-460||||m|1
+Apartamenty Renesans|ap||||||16c|mur|mo
+Apartamenty przy Świerku|ap|||Kolejowa 3|43-460||175|mtm|mo
+Chalet (nom non renseigné)|ch||||||120|mxj|mo
+Chalet (nom non renseigné)|ch||||||15q|nkr|mo
+Chata Rodło|ch|||Wątrobne 1|||wx|nrw|mo
+Domeczki Aneczki - Domek Jadzia|ch|||Władysława Reymonta 3H|43-460||120|mxj|mo
+Domek u źródeł Wisły|ch||||||v0|ngb|mo
+Domki Wisła - Domek Gabrysia|ch|||Władysława Reymonta 3I|43-460||121|mxj|mo
+Hôtel (nom non renseigné)|h||||||16d|mun|mo
+Hôtel (nom non renseigné)|h||||||182|mte|mo
+Hôtel (nom non renseigné)|h||||||188|mw1|mo
+Hôtel (nom non renseigné)|h||||||16g|mk1|mo
+Maison d'hôtes (nom non renseigné)|mh|||Olimpijska 12|||16n|mvu|mo
+Maison d'hôtes (nom non renseigné)|mh|||11 Listopada 10B|||16f|mwk|mo
+Maison d'hôtes (nom non renseigné)|mh|||Siglanów 3|||137|mxa|mo
+Maison d'hôtes (nom non renseigné)|mh|||Jesionowa 8|43-460||13a|myb|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bajcary 14|43-460||zy|n7s|mo
+Maison d'hôtes (nom non renseigné)|mh|||Dworcowa 13|43-460||xu|mx8|mo
+Michalikówka|ch||||||x9|njh|mo
+Tęczowe Wzgórze|ap|||Miła 2|43-460||15k|mx4|mo
+Villa Japonica|ap|||Turystyczna 32|43-460||wk|mu1|mo
+Wasza Chata|ch|||Jurzyków 13|43-460||zy|mow|mo

@@ -1,0 +1,15 @@
+@pl_milicz|51.4|17.1|pl|Milicz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Libero|h|3|34|Kościuszki 2|56-300||zh|1db||1
+Domek Rekreacyjny „SOSENKA"|h||||||157|1i4|o
+Hubertówka|mh||||||19m|1zz|o
+Kaskada|h||||||14f|1ba|o
+Pokoje Gościnne|mh|||Krotoszyńska 21|56-300||120|1b6|o
+Pokoje gościnne „Pod Lasem"|h||||||15b|1gc|o
+Pokoje gościnne „Przy Lesie"|h||||||15a|1gb|o
+Szkolne Schronisko Młodzieżowe "Dolina Baryczy" w Miliczu|ah|||Trzebnicka 4b|56-300||xs|1ca|o
+Wawrzyniak|h||||||1z9|28k|o
+Міліч|h||||||105|1c9|o
+Agroturystyka "Lawendowa Ścieżka"|ap||||||sg|18h|mo
+Ceglany Dom|ap||||||tk|10y|mo
+Stodoła|ch||||||tm|10x|mo

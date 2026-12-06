@@ -1,0 +1,15 @@
+@pl_szczecinek|53.5|16.5|pl|Szczecinek
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pojezierze|h|1|35|Ks. Kard. S. Wyszyńskiego 69a|78-400||1km|1j4||1
+Merkury|h|1|16|Cieślaka 11|78-400||1mg|1l0||1
+Active|h|3|11|Ordona 29|78-400||1mc|1e8||1
+Agroturystyka Alex|mh||||||2at|1gn|o
+Dworek|mh||||||zk|1em|o
+Hotel Resiedence|h|||Joachima Lelewela 12|78-400||1mk|1do|o
+Hotel Viki|h||||||1o2|17j|o
+Izabella|h||||||1oe|1up|o
+Siedem Świerków|h|||Wczasowa 2|78-400||1oo|zs|o
+Schronisko Młodzieżowe|x||27|Kościuszki 47-49|78-400||||m|1
+Żółty Domek|x|3|8|Ordona 11|78-400||||m|1
+Maison d'hôtes (nom non renseigné)|mh|||Wierzbowa 4|78-400||1cd|1qg|mo
+Motel (nom non renseigné)|mo||||||1fi|1mj|mo

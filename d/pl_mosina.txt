@@ -1,0 +1,5 @@
+@pl_mosina|52.1|16.7|pl|Mosina
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Restauracja Morena|h|1|13|Konopnickiej 1|62-050|||||1
+Morena|h|||Marii Konopnickiej 1A|62-050||14j|13j|o
+Hubertus|x|1|7|Chopina 42|62-050||||m|1

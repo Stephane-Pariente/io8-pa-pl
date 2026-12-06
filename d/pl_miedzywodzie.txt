@@ -1,0 +1,34 @@
+@pl_miedzywodzie|53.3|14.4|pl|Międzywodzie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Amber Suite|h|3|13|Puławska 3|72-415||yl|191||1
+Pogodna 1|mh||10|Pogodna 1|72-415||5et|2b2|o
+AgCez|mh||||||5fj|29m|o
+Amber Hotel|h|3|||||5g0|2at|o
+Bursztyn|h||||||5fb|25y|o
+Gryf Resort Międzywodzie|h|||Armii Krajowej 12|72-415||5fo|29u|o
+Lawendowe domki|mh||||||5fc|25o|o
+Marena Wellness & Spa|h|||Turystyczna 1|72-415||5ev|24o|o
+Millennium Health Resort & Spa|h|||Zielona 58c|72-415||5ev|22i|o
+Międzycechowy|h|||Spokojna 1|72-415||5f2|26b|o
+Ośrodek PORTUS|mh||||||5fy|27d|o
+Ośrodek Wypoczynkowy Inco Międzywodzie|mh|||Turystyczna 5|72-415||5ez|257|o
+Poranna Bryza|mh||||||5gw|2at|o
+Sevilla Park|mh||||||5gj|2am|o
+Villa Amber|mh|||Radosna 2|72-415||5f6|2af|o
+Villa Horyzont|mh||||||5fn|2a9|o
+Villa Posh|h|||Pogodna 13|72-415||5em|2af|o
+Ładoga|h|||Zbożowa 5|||ym|1a1|o
+Appartement touristique (nom non renseigné)|ap||||||59e|29k|mo
+Chalet (nom non renseigné)|ch||||||5f3|24u|mo
+Chalet (nom non renseigné)|ch||||||5c4|27g|mo
+Chalet (nom non renseigné)|ch||||||5f7|2a7|mo
+D.G. Dona|ap||||||5ew|2bc|mo
+Maison d'hôtes (nom non renseigné)|mh||||||5gw|2a0|mo
+Maison d'hôtes (nom non renseigné)|mh||||||5fw|2a2|mo
+Maison d'hôtes (nom non renseigné)|mh|||Armii Krajowej 35|72-415||5fg|29g|mo
+Maison d'hôtes (nom non renseigné)|mh|||Zielona 3C|72-415||5ez|22y|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wczasowa 1a|72-415||5f6|25g|mo
+Maison d'hôtes (nom non renseigné)|mh|||Zaciszna 15|72-415||5h7|2ak|mo
+Maison d'hôtes (nom non renseigné)|mh|||Westerplatte 21a|72-415||5gn|2an|mo
+Maison d'hôtes (nom non renseigné)|mh||||||5g4|28a|mo
+Maxcamp Kolor|ch||||||5fr|26t|mo

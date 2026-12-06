@@ -1,0 +1,7 @@
+@pl_dorotowo|53.5|20.2|pl|Dorotowo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Galery69|h|4|21|38|11-034||1i1|1me||1
+Apartamenty Dorotowo|mh|||74a|11-034||1ii|1nz|o
+Hotel Jabłoński|h|||74b|11-034||1ie|1nt|o
+Chalet (nom non renseigné)|ch||||||1if|1jb|mo
+Chalet (nom non renseigné)|ch||||||1i4|1ix|mo

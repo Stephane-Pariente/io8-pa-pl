@@ -1,0 +1,7 @@
+@pl_rymanow|49.4|21.7|pl|Rymanów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Jaś Wędrowniczek|h|2|19|dr. Bieleckiego 8|38-480||1dt|18k||1
+BP Motel|mo||||||1ea|16d|o
+Mały Dworek|mh|||Dworska 20|38-480||1cf|1b5|o
+Agroturystyka Biała Sowa|ap||||||1au|19r|mo
+Apartamenty na szlaku wina i soli|ap||||||1cw|1aq|mo

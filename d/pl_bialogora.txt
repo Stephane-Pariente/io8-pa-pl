@@ -1,0 +1,110 @@
+@pl_bialogora|54.7|17.8|pl|Białogóra
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Rezydencja Wilków Morskich|h||32||||xe|1dy|o
+Ada|mh||||||vy|19u|o
+Apartamenty TOTU|mh||||||w5|1a9|o
+Arka|mh||||||w8|173|o
+Bartek|mh||||||vn|18y|o
+Białe Piaski|mh||||||w4|18f|o
+Biały Dom|mh||||||ve|173|o
+Bonanza|mh||||||vy|1ab|o
+Bosman|mh||||||vz|19l|o
+Dom Rekolekcyjno-Wypoczynkowy Diecezji Pelplińskiej|mh||||||w8|16l|o
+Dom Wypoczynkowy Marzenie|mh||||||wm|192|o
+Domek Letniskowy|mh||||||w5|17e|o
+Domki modrzewiowe Rezydencji Wilków Morskich|mh||||||xo|1eq|o
+Dorota|mh||||||w3|19j|o
+Dudek Zygmunt. Wynajem pokoi gościnnych|mh||||||vp|19d|o
+Elżbieta|mh||||||wv|174|o
+Emilia|mh||||||vq|19n|o
+Gabryś|mh||||||w7|19u|o
+Gościniec Kaszubski|mh||||||v7|189|o
+Gwiazda Morza|mh|||Plażowa 4|84-113||wj|19j|o
+Heep|mh||||||w7|19c|o
+Jantar|mh||||||vu|19j|o
+Konkel|mh||||||wk|189|o
+Kotwica|mh||||||w7|17q|o
+Lawendowy Gościniec|mh||||||vy|17k|o
+Lusia|mh||||||vv|187|o
+Mansarda|mh||||||vy|1ay|o
+Maria|mh||||||w6|194|o
+Marika|mh||||||wb|19q|o
+Martynka|mh||||||w0|188|o
+Maxim|mh||||||vy|19c|o
+Na Sosnowej 3|mh||||||vt|19u|o
+Na Szkolnej|mh||||||w7|194|o
+Noce i Dnie|mh||||||wa|174|o
+Panorama|mh||||||wq|18e|o
+Patrycja|mh|||Morska 19|84-113||ws|17o|o
+Pod Żaglami|mh||||||w3|19u|o
+Pokoje Gościnne Marian Matusewicz|mh||||||w2|19u|o
+Pokoje Gościnne Trella Agnieszka|mh||||||vz|19o|o
+Pokoje Gościnne Zygfryd Styn|mh||||||wd|180|o
+Pokoje gościnne Maria Ceynowa|mh|||Bałtycka 3|84-113||wg|196|o
+Pokoje i Apartamenty Kazimierz Wichert|mh||||||w3|19l|o
+Pokoje na Słonecznej|mh||||||w1|19c|o
+Ponderosa|mh||||||w4|18q|o
+Promyk|mh||||||w5|16w|o
+Przy Wiatraku|mh||||||vu|19n|o
+Pszczółka|mh|||Lipowa 2|84-113||w2|1al|o
+Ronin|mh|||Plażowa 5|84-113||wl|19b|o
+Róża Wiatrów|mh|||Słoneczna 14|||w5|1a5|o
+Słoneczna 8|mh||||||w3|19o|o
+U Basi|mh||||||w2|1a4|o
+U Reginy|mh||||||w1|190|o
+Walczak Zbigniew. Pokoje gościnne|mh||||||wb|19t|o
+Willa Flo|mh||||||w5|1a1|o
+Willa Klara|mh||||||vu|1ab|o
+Willa Retro|mh||||||w5|19c|o
+Zacisze|mh||||||w7|170|o
+Znowu Wrócisz|mh||||||uy|181|o
+Mijamar|x|2|14|Hallera 3|84-113||ww|18g|m|1
+3 Domki|ch||||||w6|17z|mo
+Ach i Och|ch||||||vk|19c|mo
+Apartamenty "Dom Ogrodnika"|ch||||||wh|18u|mo
+Beztroska|ch||||||vi|179|mo
+Białka|ch||||||vq|189|mo
+Białka B|ap|||Generała Józefa Hallera 2|84-113||wm|17z|mo
+Białogórska Kajuta|ch||||||vc|18f|mo
+Białogórskie Wrzosowisko|ch||||||uw|17r|mo
+Chalet (nom non renseigné)|ch||||||ws|17w|mo
+Chalet (nom non renseigné)|ch||||||w4|1bi|mo
+Chalet (nom non renseigné)|ch||||||vq|18m|mo
+Cisowa 2|ch||||||vt|19f|mo
+Czarny Bocian|ch||||||wx|16y|mo
+Dom wakacyjny w kratkę & spa|ap||||||wv|18s|mo
+Domki "Marzenie"|ch||||||wm|18q|mo
+Domki Białogóra|ch||||||wr|18o|mo
+Domki Bosman|ch|||Księdza Prałata Doktora Hilarego Jastaka 5|84-113||v9|16w|mo
+Domki Sara|ch||||||vm|18q|mo
+Domki u Janki|ch||||||wh|18o|mo
+Domki w centrum|ch||||||vp|18e|mo
+Green Park Sport|ch|||Księdza Prałata Doktora Hilarego Jastaka 10|84-113||vq|177|mo
+Herba Nord|ch||||||wf|18d|mo
+Holiday Park Białogóra|ch||||||wu|188|mo
+Irek|ch||||||wg|18g|mo
+Kaszubski Zakątek|x|2||Lubiatowska 8|84-113||w3|15v|m|1
+Lawendowy Gościniec II|ap||||||x0|17x|mo
+Maison d'hôtes (nom non renseigné)|mh||||||w5|18b|mo
+Maison d'hôtes (nom non renseigné)|mh||||||uz|us|mo
+Maison d'hôtes (nom non renseigné)|mh|||Szkolna 6|84-113||w1|190|mo
+Maison d'hôtes (nom non renseigné)|mh|||Lubiatowska 4C|84-113||w8|16t|mo
+Maison d'hôtes (nom non renseigné)|mh||||||uz|17w|mo
+Maison d'hôtes (nom non renseigné)|mh||||||w2|1bc|mo
+Malinowo|ch||||||wi|17d|mo
+Morska Kraina|ch||||||w4|172|mo
+Morskie Marzenie|ch||||||wp|18u|mo
+Na Fali|ch|||Kaszubska 9|84-113||vh|187|mo
+Ośrodek Szkoleniowo-Wypoczynkowy Nadleśnictwa Choczewo|ch||||||xa|173|mo
+Paloma|ch||||||vu|1a1|mo
+Pensjonat Bursztynowa|ap|||Morska 20|84-113||wp|17t|mo
+Sei Venti|ch|||Księdza Prałata Doktora Hilarego Jastaka 9|84-113||vc|178|mo
+Solaris|ch||||||vy|178|mo
+Szum|ch||||||vo|183|mo
+Topole|ch|||Księdza Prałata Doktora Hilarego Jastaka 5|84-113||vr|17q|mo
+U Maksa|ch||||||wl|17f|mo
+U Małgosi|ch||||||wg|17g|mo
+Wittenberg|ch||||||w3|178|mo
+Zachodni Wiatr|ch||||||w5|16l|mo
+Zachodni Wiatr Kaszubska|ch|||Kaszubska 27|84-113||v6|184|mo
+Zachodni Wiatr Zawiszewskiego|ch||||||v1|179|mo

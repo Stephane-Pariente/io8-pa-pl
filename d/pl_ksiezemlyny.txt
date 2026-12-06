@@ -1,0 +1,10 @@
+@pl_ksiezemlyny|51.7|18.5|pl|Księże Młyny
+Eko-Agroturystyka|mh||||||107|1qw|o
+Gospodarstwo Agroturystyczne "Siedlątków 19"|mh||||||167|1us|o
+Gospodarstwo Agroturystyczne "Zielona Przystań"|mh||||||152|1pf|o
+Gospodarstwo Agroturystyczne - Anna Dygas|mh||||||11s|1ux|o
+Van-Tur|h|||14a|99-235||1e0|1u1|o
+Zajazd Zapiecek|mh||||||1bp|wo|o
+Domek nr 5|ch||||||16h|1bs|mo
+Domek nr 6|ch||||||16i|1bt|mo
+Domek nr 7|ch||||||16j|1bu|mo

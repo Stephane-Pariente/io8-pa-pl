@@ -1,0 +1,6 @@
+@pl_staremiasto|52.0|17.9|pl|Stare Miasto
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Anna|mo||||||18t|192|o
+Pensjonat Nad Zalewem|h|||Ogrodowa 65A|62-500||1bi|2g1|o
+Zajazd Blue|mo||||||19j|2eh|o
+Nad Zalewem|x|3|12|Ogrodowa 65|62-571||||m|1

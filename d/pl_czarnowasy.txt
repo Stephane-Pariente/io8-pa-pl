@@ -1,0 +1,5 @@
+@pl_czarnowasy|50.6|17.7|pl|Czarnowąsy
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Regius|h|3|15|Jagiełły 8A|46-020||y8|1k4||1
+Hubertus Dwór Myśliwski|h||||||1f4|1rm|o
+u Justyny|mh||||||1ep|t4|o

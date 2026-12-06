@@ -1,0 +1,3 @@
+@pl_karpniki|50.7|15.7|pl|Karpniki
+Zamek w Karpnikach|h|||Łąkowa 1|58-533||14p|15n|o
+Młyn Karpnicki|ap|||Rudawska 49|58-533||16b|19g|mo

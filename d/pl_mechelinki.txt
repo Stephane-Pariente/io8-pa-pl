@@ -1,0 +1,8 @@
+@pl_mechelinki|54.5|18.4|pl|Mechelinki
+Folwark Nadmorska Ostoja|mh|||Szkolna 23A|81-198||uk|up|o
+Klif|mh|||Nadmorska 43A|81-198||uv|uz|o
+Przystań Mechelinki|mh|||Klifowa 16|81-198||tm|vk|o
+Villa Bryza|mh|||Szkolna 28|81-198||un|tj|o
+Anchoria|ap|||Wielopole 36|81-198||tq|u8|mo
+Apartamenty ReVital Mechelinki|ap||||||tx|uq|mo
+Maison d'hôtes (nom non renseigné)|mh|||Portowa 2|81-198||uz|uw|mo

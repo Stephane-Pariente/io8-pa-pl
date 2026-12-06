@@ -1,0 +1,4 @@
+@pl_terespol|51.9|23.5|pl|Terespol
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zajazd Jędrula|x|2|8|3  Maja 37|21-550||||m|1
+Hôtel (nom non renseigné)|h|||3 Maja 37|05-825||1b6|130|mo

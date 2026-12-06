@@ -1,0 +1,10 @@
+@pl_lesko|49.3|22.2|pl|Lesko
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Szelców|h|3|16|Piłsudskiego 37|38-600||1em|y4||1
+Ranczo Średnia Góra|mh|||Osiedlowa 4|38-600||1aq|139|o
+Szkolne Schronisko Młodzieżowe Bieszczadnik|ah|||Aleja Jana Pawła II 18b|38-600||1dp|xv|o
+Domek Zielony Widok|ap||3|Zielona 10|38-600||19p|14y|mo
+Apartament Zielony Widok|ap||2|Zielona 8|38-600||19s|14y|mo
+Chalet (nom non renseigné)|ch|||Stawowa 33|38-600||1gg|109|mo
+Chalet (nom non renseigné)|ch||||||1bx|12a|mo
+Maison d'hôtes (nom non renseigné)|mh|||Aleja Jana Pawła II 42|38-600||1ei|wd|mo

@@ -1,0 +1,74 @@
+@pl_sopot|54.3|18.4|pl|Sopot
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Radisson Blu|h|4|219|Bitwy pod Płowcami 54|81-731|||||1
+SHERATON Sopot Hotel Conference Center & Spa|h|5|189|Powstańców Warszawy 10|81-718|||||1
+Sopot Marriott Resort & Spa|h|4|145|Bitwy pod Płowcami 59|81-731||117|1f0||1
+Sofitel Grand Sopot|h|5|126|Powstańców Warszawy 14-gru|81-718||14y|1as||1
+Sopot|h|4|124|J.J. Haffnera 88|81-715|||||1
+Sopotorium|h|4|110|Bitwy pod Płowcami 52|81-731|||||1
+Haffner|h|5|105|Jana Jerzego Haffnera 59|81-715||15v|18q||1
+Focus Hotel Premium Sopot|h|3|70|1 maja 7|81-807|||||1
+Focus Premium|h|3|70|1 Maja 7|81-807||13q|17s|o
+Molo|h|3|69|Podjazd 6|81-805|||||1
+Rezydent|h|5|64|Plac Konstytucji III Maja 3|81-704||13n|198||1
+Aqua Sopot|h|3|50|Zamkowa Góra 31|81-713|||||1
+Zong Hua|h|3|49|Al. Wojska Polskiego 1|81-769|||||1
+Eureka|h|3|40|Emilii Plater 2007-09-11|81-777||122|1dt||1
+Villa Baltica|h|3|33|Emilii Plater 1|81-777||127|1cn||1
+Miramar|h|2|32|Zamkowa Góra 25|81-713||18m|17e||1
+Bursztyn|h|3|25|Emilii Plater 19|81-777|||||1
+Opera|h|3|23|Moniuszki 10|81-829|||||1
+Bayjonn|h|3|22|Powstańców Warszawy 7|81-718||14d|1an||1
+Villa Sedan|h|2|22|Puławskiego 18 20|81-762|||||1
+Yacht Club Residence Sopot|h|2|20|Hestii 3|81-777|||||1
+Testa|h|5|18|Kilińskiego 11a|81-772|||||1
+Art House|mh|||Aleja Niepodległości 730A|||11x|18h|o
+Dom Gościnny Luk Luk|ah|||Armii Krajowej 76-82|81-844||12r|180|o
+Dom Misyjny|mh|||Kujawska 50|||17k|148|o
+Dworek Admirał|h|||Powstańców Warszawy 80|81-712||16m|19a|o
+Hipnotic Hostel|ah||||||zt|19d|o
+Hostel George Sopot|ah|||Lipowa 16/7|81-750||129|1at|o
+Hotel Chiński Zhong Hua|h||||||13t|1c9|o
+Hotel Pomarańczowa Plaża|h|||Emilii Plater 19|81-777||11t|1e7|o
+Hotel Radisson Blu Sopot|h|||Bitwy pod Płowcami 54|81-731||10y|1e5|o
+Hotel Villa Aqua|h|||Zamkowa Góra 35|81-713||187|17f|o
+Idylla Sopot|mh|||Parkowa 65|81-770||12s|1cq|o
+La Playa Apartments|h||||||167|193|o
+Loft Apartament|h|||Obrońców Westerplatte 19|81-706||146|18r|o
+Mała Anglia|h||||||12c|1cm|o
+Monte Cassino De Luxe|h|||Bohaterów Monte Cassino 50|81-759||141|1ah|o
+Old house|mh||||||16f|198|o
+Ośrodek Sanatoryjno-Rehabilitacyjny Perła|h|||Bitwy pod Płowcami 62|81-731||10l|1ev|o
+Ośrodek Wczasowy "Sopocki Zdrój"|mo|||Bitwy pod Płowcami 61|||10t|1f1|o
+Pensjonat Irena|mh||||||13f|1az|o
+Pensjonat Wanda|h|3||Księcia Józefa Poniatowskiego 7|81-724||131|1cu|o
+Pensjonatowe Pokoje Gościnna "Iwona" Sopot|mh|||Mariana Mokwy 14 A|81-708||14t|19b|o
+Plac Rybaków inn|mh|||Plac Rybaków 11|||11u|1dk|o
+Pokoje przy plaży Sopot|h||||||136|1br|o
+SeaSide Sopot|h|||Plac Zdrojowy 3|||14a|1bi|o
+Sheraton Sopot|h|5||Powstańców Warszawy 10|||14q|1b0|o
+Sopotel - Pokoje Gościnne Sopot|ah||||||11i|18k|o
+Tetris Hostel|ah|||3 Maja 69C|81-850||116|19g|o
+Umi Hotel|h|||Aleja Niepodległości 659|81-855||zp|19b|o
+Villa 20|mh||||||124|1ci|o
+Villa Antonina|h|||Obrońców Westerplatte 36A|81-706||151|18l|o
+Villa Ozone|h|3||Aleja Niepodległości 766|81-868||134|18c|o
+Willa kameralna|h||||||11w|1e6|o
+Eden|x|2|27|Ks. A. Kordeckiego 4 6|81-722||13o|1bx|m|1
+Hello Sopot|ap||25|Aleja Niepodległości 736|||124|18l|mo
+Wanda|x|3|25|Poniatowskiego 7|81-724||||m|1
+Irena|x|2|16|Chopina 36|81-786||||m|1
+Appartement touristique (nom non renseigné)|ap||||||138|1ch|mo
+Green Park|ap||||||152|1a5|mo
+Hôtel (nom non renseigné)|h|||Władysława Jagiełły 11|||13i|19z|mo
+Kamienica Morska|ap||||||13j|19g|mo
+Lion Apartments|ap||||||138|1bq|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bitwy pod Płowcami 61|81-731||10u|1f0|mo
+Maison d'hôtes (nom non renseigné)|mh|||Jana Kilińskiego 12|81-722||12p|1d7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||11u|1cr|mo
+My Story|ap||||||15s|19a|mo
+Park 45 Camping Sopot|x|3||Bitwy pod Płowcami 73-79|81-831||||m|1
+U Zuzanny|ap|||Aleja Niepodległości 791|||13t|18f|mo
+Villa 21|ap||||||13e|1a6|mo
+Willa Maria|ap|||Jana Jerzego Haffnera 71|81-715||16l|18c|mo
+Willa Szwarc|ap||||||180|17p|mo

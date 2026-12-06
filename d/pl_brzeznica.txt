@@ -1,0 +1,18 @@
+@pl_brzeznica|51.8|14.9|pl|Brzeźnica
+Stary Młyn w Brzeźnicy|ah|||Młyńska 1|||1i2|1r7|o
+10|ch||||||1dd|1je|mo
+11|ch||||||1dd|1jd|mo
+12a|ch||||||1dd|1jc|mo
+12b|ch||||||1dd|1jb|mo
+13a|ch||||||1dd|1ja|mo
+13b|ch||||||1dd|1j9|mo
+2|ch||||||1dg|1jo|mo
+5|ch||||||1de|1jo|mo
+6|ch||||||1dd|1jl|mo
+8|ch||||||1dd|1jh|mo
+9|ch||||||1dd|1jg|mo
+Chalet (nom non renseigné)|ch||||||1dh|1jo|mo
+Chalet (nom non renseigné)|ch||||||1fs|1ch|mo
+Dom dla dwojga|ch||||||1i7|1r9|mo
+Hôtel (nom non renseigné)|h||||||1m2|1yu|mo
+KAJAKI - Kemping Stary Zagór|ch||||||1fs|1ch|mo

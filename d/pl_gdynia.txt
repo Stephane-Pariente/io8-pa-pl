@@ -1,0 +1,69 @@
+@pl_gdynia|54.3|18.3|pl|Gdynia
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Mercure Gdynia Centrum|h|3|294|Armii Krajowej 22|81-372||1oi|1vu||1
+Courtyard Gdynia Waterfront|h|4|200|Waszyngtona 19|81-342|||||1
+Nadmorski|h|4|90|Ejsmonda 2|81-409||1l1|1yp||1
+Antares|h|3|82|Komandorska 59|81-232||1rt|1ig||1
+Hotton|h|3|62|Św. Piotra 8|81-347||1qn|1vz||1
+Dom Marynarza|h|2|55|Al. Marszałka Józefa Piłsudskiego 1|81-406||1lo|1xt||1
+Blick|h|3|47|Jana z Kolna 6|81-351||1q4|1va||1
+Różany Gaj|h|3|39|Korzeniowskiego 19D|81-376||1lx|1y2||1
+Quadrille|h|5|32|Folwarczna 2|81-547||1eb|1uo||1
+Baltic|h|2|27|Starodworcowa 1c|81-575|||||1
+Kuracyjny|h|3|27|Al. Zwycięstwa 255|81-525||1dd|1yk||1
+Sea Hostel|ah||27|Morska 59|81-323||1py|1pe|o
+Jakubowy|h|3|24|Jana z Kolna 2|81-348||1q3|1vg||1
+Gdynia Boutique|h|3|22|Abrahama 38|81-366||1ok|1uw||1
+Morski|h|3|18|Chwarznieńska 170|81-602||1js|19s||1
+Willa Lubicz|h|3|16|Orłowska 42|81-522||1dw|1z1||1
+Willa Weneda|h||8|Światowida 14|||1d9|1yn|o
+Al-Tour|mh||||||1p0|1rh|o
+BP Hostel|ah||||||1l9|1yq|o
+Bryza|mh|||Chwarznieńska 47A|81-602||1j3|1jq|o
+Błękitny Żagiel|h|3|||||1nl|1x2|o
+Courtyard by Marriott Gdynia Waterfront|h|4||Jerzego Waszyngtona 19|81-342||1pb|1x8|o
+DV Hostel|ah|||Morska 101|81-222||1rf|1l9|o
+Eleven|mh|||Kcyńska 11|||1w7|16p|o
+Gavron Boutique Hotel|h||||||1nk|1ws|o
+Gościniec Witomino|mh||||||1j2|1hy|o
+Green Loft|h||||||1qm|1he|o
+Happy 8|ah|||Portowa 8|81-350||1q9|1ve|o
+Hola Gdynia|h|||Starowiejska 1|||1pi|1ve|o
+Hostel Gdynia 2017|ah||||||1oc|1v9|o
+Hotel Dworek Mitro|h|||Chylońska 55|81-041||1v0|1cs|o
+Kamienica Morska Gdynia|h|||Morska 162A|81-225||1sy|1gc|o
+Kropeczka|h|||Doktora Teofila Zegarskiego 8|||1db|20c|o
+Lux Hostel|h||||||1nd|1us|o
+Mały Żagiel|ah||||||1nm|1x2|o
+My Story|h||||||1kp|1th|o
+Młynarzowy Dworek|h||||||1fh|1vz|o
+Noclegi Gdynia|ah||||||1qf|1w7|o
+Pokoje Rest|mh||||||1ob|1v0|o
+Raido|h|||Balladyny 24|||1cx|1za|o
+Smart City Stay|ah||||||1o2|1t5|o
+Villa Gdynia|h|||Mikołaja Kopernika 57|81-411||1jt|1ww|o
+Villa Italiana|h|||Morska 20|81-323||1q3|1pf|o
+Villa Sonata|mh|||Ignacego Paderewskiego 13|81-410||1l6|1ya|o
+Villa Topaz|mh||||||1kz|1y9|o
+Willa Akacja|mh|||Akacjowa 19A|81-520||1ez|1wd|o
+Willa Bryza|h|||Mikołaja Kopernika 86|||1i9|1xn|o
+Willa Długa No. 4 Bed & Breakfast|mh|||Długa 4|81-662||1il|1mg|o
+Willa Julia|h||||||1p0|1uy|o
+Willa Pieńkowskich|h||||||1sv|1dr|o
+Żeglarz|mh|||Chwarznieńska 47|81-602||1j2|1jp|o
+Szkolne Schronisko Młodzieżowe|x||12|Energetyków 13a|81-184||||m|1
+Appartement touristique (nom non renseigné)|ap||||||1qd|1lv|mo
+Blues Rooms|ap||||||1p0|1t6|mo
+Blues Rooms|ap||||||1qc|1vl|mo
+Bożena|ap||||||1oc|1v9|mo
+Figaro|ap||||||1jx|19n|mo
+Hôtel (nom non renseigné)|h|||Przebendowskich 23|||1d1|1zf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1hi|1nl|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1q4|18w|mo
+Maison d'hôtes (nom non renseigné)|mh|||Legionów 153|||1gu|1xd|mo
+Ośrodek Wypoczynkowy Razem|ch|||Szyprów 26|||1fa|1z2|mo
+Pokoje Shire|ap||||||1o9|1v6|mo
+Square Apartments|ap||||||1p2|1vi|mo
+ToTuGdynia Mieszkania Na Wynajem|ap|||Olsztyńska 42|||1n6|1qm|mo
+Villa Gardena|ap||||||1d9|1yl|mo
+Willa Fala|ch||||||1ds|1ww|mo

@@ -1,0 +1,3 @@
+@pl_pelczyn|0|0|pl|Pełczyn
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Regionalny|h|3|23|Pełczyn 186A|21-044|||||1

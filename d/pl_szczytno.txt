@@ -1,0 +1,7 @@
+@pl_szczytno|53.4|20.8|pl|Szczytno
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Krystyna|h|2|39|Żwirki i Wigury 10|12-100|||||1
+Leśna|h|2|39|Ostrołęcka 6|12-100|||||1
+Grota|h|||Plac Wolności 4|12-100||19v|1ia|o
+Hotel Kania|h||||||18r|1j0|o
+LEŚNA Hotel & Restauracja|h||||||18d|1s5|o

@@ -1,0 +1,6 @@
+@pl_cminsk|50.8|20.4|pl|Ćmińsk
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Stodółka|h|3|28|Świętokrzyska 89|26-085||18w|14j||1
+Tor Kielce|mo|2|14|Wykień 95|26-085||18s|12x||1
+Gościniec Europejski|h||4||||1ej|ww|o
+Moto-raj|x|1||Wykień 95|26-085||||m|1

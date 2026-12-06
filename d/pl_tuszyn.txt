@@ -1,0 +1,11 @@
+@pl_tuszyn|51.4|19.3|pl|Tuszyn
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Grzegorzewski|h|3|31|3-go Maja 59|95-080||1mk|1m2||1
+Hotelik Bej|h|1|20|Wschodnia 5|95-080|||||1
+Bukowiecki|mo|||Aleja Jana Pawła II 89|95-080||1p7|1oj|o
+Eden Hotel|h||||||1z4|1ge|o
+Noclegi Tuszyn M|ap||10|Adama Mickiewicza 50|95-080||1pk|1n5|mo
+Noclegi Tuszyn L|ap||8|Leśna|95-080||1ll|1s4|mo
+Appartement touristique (nom non renseigné)|ap||||||1pj|1n5|mo
+Chalet (nom non renseigné)|ch||||||11g|12u|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1dp|1mr|mo

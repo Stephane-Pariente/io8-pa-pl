@@ -1,0 +1,12 @@
+@pl_bytom|50.2|18.7|pl|Bytom
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Prime Bytom|h|3|69|Strzelców Bytomskich 87c|41-914|||||1
+Lantier|h|4|20|Krzyżowa 24|41-909||zp|1s4||1
+Seven Hotel|h|4|19|Feliksa Musialika 7|41-902||15l|1s8||1
+Apart-lux|h|||Gliwicka 29|41-902||14t|1pe|o
+B&B Hotel|h|||Strzelców Bytomskich 87|41-914||1bj|1ht|o
+Boutique Hotel's Bytom|h||||||155|1d2|o
+Hotel Bristol|h|2||Dworcowa 16|41-902||14i|1of|o
+Hotel Rozbark|h|||Juliana Tuwima 15C|41-910||136|1rr|o
+Hotelik Bytom|h|||Zabrzańska 110|||12k|1ed|o
+Twój Hostel|ah|||Strzelców Bytomskich 87a|41-914||1bl|1hl|o

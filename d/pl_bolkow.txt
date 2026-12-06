@@ -1,0 +1,7 @@
+@pl_bolkow|50.8|15.9|pl|Bolków
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Panorama|h|1|12|Mickiewicza 6|59-420|||||1
+Villa Elizabeth|h|||Poprzeczna 2|59-420||xq|1k9|o
+Villa Oranje|mh|||Republikańska 24|59-420||11a|1nk|o
+Zajazd Przy Kominku, Browar ROCH|mh||||59-420||136|12q|o
+Ośrodek Wypoczynku Świątecznego|x|2||Polna 16|59-420||||m|1

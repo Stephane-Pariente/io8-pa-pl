@@ -1,0 +1,7 @@
+@pl_huta|51.1|21.9|pl|Huta
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Osada turystyczna Miłoszówka|mh|||30e|24-160||1d1|1iy|o
+Folwark Hutta|x|3|13|7|16-402||n6a|8me|m|1
+Maison d'hôtes (nom non renseigné)|mh||2||||1fq|1pm|mo
+Chalet (nom non renseigné)|ch|||Lipniak 21E|16-402||ng7|8td|mo
+MojeMiejsce Resort|ch||||||1f8|1bz|mo

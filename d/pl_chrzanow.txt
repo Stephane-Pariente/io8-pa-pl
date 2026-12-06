@@ -1,0 +1,17 @@
+@pl_chrzanow|50.0|19.2|pl|Chrzanów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Park Apartamenty|h||24|Oświęcimska 9A|32-500||13g|1j4|o
+Platan|h|3|18|Rynek 6|32-500||13m|1l7||1
+Mikunda B & B|mo||9|Śląska 87a|32-500||15b|1cn|o
+Domek pod Sosnami|mh|||Borowcowa 118|32-500||w5|1fl|o
+Hotel pracowniczy|ah|||Transportowców 11|32-500||z9|1rg|o
+Apartamenty pod Brzozami|ch|||Łowiecka 4P,4R,4S,4T|32-500||134|1h3|mo
+Bolęcińskie zacisze|ch||||||u2|24t|mo
+Chalet (nom non renseigné)|ch||||||zc|1n6|mo
+Helenka|ch||||||u0|24u|mo
+Karolina|ch||||||u1|24v|mo
+Konrad|ch||||||u3|24p|mo
+Paulina|ch||||||u0|24w|mo
+Paweł|ch||||||u3|24q|mo
+Zosia|ch||||||tz|24v|mo
+Łukasz|ch||||||u2|24s|mo

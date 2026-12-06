@@ -1,0 +1,9 @@
+@pl_niepolomice|49.9|20.0|pl|Niepołomice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Novum|h|3|53|ul. Grunwaldzka 15 H|32-005||10q|1li||1
+Niepołomice|h|3|28|Kościuszki 22|32-005||10r|1mn||1
+Zamek Królewski W Niepołomicach|h|3|24|Zamkowa 2|32-005|||||1
+Zamek Królewski|h||||||11c|1oi|o
+Chalet (nom non renseigné)|ch||||||1el|1hj|mo
+Chalet (nom non renseigné)|ch||||||176|2jc|mo
+Maison d'hôtes (nom non renseigné)|mh||||||175|2ji|mo

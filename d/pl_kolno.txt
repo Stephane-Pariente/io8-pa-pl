@@ -1,0 +1,6 @@
+@pl_kolno|53.2|21.7|pl|Kolno
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Colnus|h|2|11|Strażacka 1|18-500|||||1
+Agroturystyka "U Darka"|mh||||||10t|1bg|o
+Hotel Colnu|h|||Strażacka 1|18-500||1lr|1ss|o
+Chalet (nom non renseigné)|ch||||||ym|1ed|mo

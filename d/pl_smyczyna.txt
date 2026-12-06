@@ -1,0 +1,3 @@
+@pl_smyczyna|0|0|pl|Smyczyna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Ranczo Smyczyna|h|3|24|Smyczyna 18B|64-111|||||1

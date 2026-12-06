@@ -1,0 +1,5 @@
+@pl_krosnoodrzanskie|51.9|14.9|pl|Krosno Odrzańskie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Odra|h|2|24|Grobla 27|66-600||159|1it||1
+Tanie Spanie|mh||||||158|1j5|o
+Hôtel (nom non renseigné)|h||||||wo|1h2|mo

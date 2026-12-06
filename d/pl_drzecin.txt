@@ -1,0 +1,3 @@
+@pl_drzecin|52.6|14.7|pl|Drzecin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Leśniczówka|x|3|38|Drzecin 1|69-100||19r|17t|m|1

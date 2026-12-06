@@ -1,0 +1,7 @@
+@pl_modlniczka|50.0|19.7|pl|Modlniczka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Witek|h|4|49|Handlowców 14|32-085|||||1
+Dworek Magnat|h||30|Kasztanowa 35|32-085||ug|129|o
+Vinci|h|3|28|Kasztanowa 25|32-085||u7|128||1
+Hotel Great Polonia Kraków Airport|h|4||Handlowców 14|32-085||t5|13z|o
+Margerita Hotel & Restaurant|h||||||vx|1b6|o

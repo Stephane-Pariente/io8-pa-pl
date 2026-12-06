@@ -1,0 +1,4 @@
+@pl_gorzow|52.6|15.1|pl|Gorzów
+Hotel Baza|h|||Cicha 9|66-400||vv|161|o
+Hotel Pavco ****|h|||Targowa 2|66-400||yn|13w|o
+Qubus Hotel|h|4||Orląt Lwowskich 3|66-400||10b|zm|o

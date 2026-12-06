@@ -1,0 +1,5 @@
+@pl_marcinowawola|53.8|21.7|pl|Marcinowa Wola
+Agroturystyka Bernat|mh|||3|11-513||uv|16a|o
+Pensjonat Teresa|mh|||2a|11-513||v1|16a|o
+Zajazd „Miłki”|h|||Giżycka 6|11-513||166|1a6|o
+Zakątek Baja|mh|||26|11-513||sd|180|o

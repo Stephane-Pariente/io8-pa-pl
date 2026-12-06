@@ -1,0 +1,7 @@
+@pl_poniatowa|51.0|21.9|pl|Poniatowa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Słowik|h|3|26|Spacerowa 3|24-320||1gu|1bi||1
+Montis Hotel&spa|h|3|15|Nałęczowska 1|24-320|||||1
+Hotel Tukan|h|2||11 Listopada 3|24-320||1g5|1bt|o
+Hotelik Olivia|h|||Kraczewicka 15|24-320||1hy|1b7|o
+SPA Ruska Bania|mh||||||1lp|xh|o

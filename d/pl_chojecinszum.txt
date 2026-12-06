@@ -1,0 +1,4 @@
+@pl_chojecinszum|51.1|17.8|pl|Chojęcin-Szum
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Za Miedzą|mo|2|22|Chojęcin-Szum|63-600||1eq|14i||1
+Motel Pod Borem|mo||||||1uy|16h|o

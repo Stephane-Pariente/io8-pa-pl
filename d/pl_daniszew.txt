@@ -1,0 +1,5 @@
+@pl_daniszew|52.0|18.4|pl|Daniszew
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zajazd Złotogórski|h|3|14|daniszew 88|62-604|||||1
+Bajada|mo||||||15s|1ac|o
+Hotel Złotogórski|h|||88|62-204||11j|1bz|o

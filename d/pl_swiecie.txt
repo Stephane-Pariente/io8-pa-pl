@@ -1,0 +1,5 @@
+@pl_swiecie|53.2|18.2|pl|Świecie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Vistula|h|3|38|Bydgoska 1|86-100||1j7|1hh||1
+Hotel Magdalena|h|||Wojska Polskiego 112|86-100||1m4|1wq|o
+Maison d'hôtes (nom non renseigné)|mh||||||1gv|2px|mo

@@ -1,0 +1,93 @@
+@pl_ustka|54.4|16.7|pl|Ustka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Grand Lubicz-uzdrowisko Ustka|h|5|311|Wczasowa 4|76-270|||||1
+Jantar|h|3|67|Wczasowa 14|76-270||1ft|1cu||1
+Ustka|h|2|66|Wczasowa 25|76-270||1gd|1ey||1
+Royal Baltic|h|4|57|Wczasowa 26|76-270||1g1|1ex||1
+Lubicz|h|4|55|Grunwaldzka 14|76-270||1ea|1an||1
+Morze|h|3|46|Marynarki Polskiej 22|76-270|||||1
+Aleksander|h|2|22|Beniowskiego 2a|76-270|||||1
+Stach|h|2|16|Słowiańska 4b|76-270|||||1
+Alga|h|2|10|Chopina 2|76-270|||||1
+Helios|mh||10|Mała 1|76-270||1f8|17n|o
+Maximus|mh||5|Mała 1|76-270||1f8|17n|o
+Albatros|ah||||||1g3|1ct|o
+Apartamenty Ustka Krokusowa|mh|||Krokusowa 4|76-270||1c1|14s|o
+Apartamenty pod Sosnami|mh||||||1bz|14l|o
+Armada|h||||||1f8|172|o
+Bursztynowy Las|mh|||Uzdrowiskowa 23|76-270||1ca|1ff|o
+Chata Rybacka Saule|mh|||Kaszubska 4|76-270||1f9|17k|o
+Cristal Baltic|h||||||1g8|17v|o
+Dom Pracy Twórczej ZPAP|mh|||Fryderyka Chopina 8|76-270||1g4|19b|o
+Dom Wypoczynkowy Słoneczna|h|||Wczasowa|76-270||1fj|1bb|o
+Dom przy Promenadzie|mh|||Fryderyka Chopina 10/2|76-270||1g5|19g|o
+Domki Magiczny Zakątek|mh|||Stanisława Lema 33|76-270||1dy|1i4|o
+Fala|mh||||||1gd|19v|o
+Flauta|mh||||||1f0|17v|o
+Forest Family Resort by Pomorze|h||||||1fz|1b4|o
+Horizon|mh||||||1g7|19t|o
+Hotel Grand Lubicz|h|5||Wczasowa 4|76-270||1f8|1b1|o
+Kwatery Prywatne w centrum Ustki|mh|||Spokojna 16|76-270||1et|19l|o
+Lawendowa Przystań|mh|||Juliana Ursyna Niemcewicza 22|76-270||1eo|1gv|o
+Morskie Uroczysko|ah||||||1e2|ye|o
+Noclegi Szafir|ah||||||1c3|15h|o
+OW Czarodziejka V|h||||||1g0|1af|o
+Ośrodek Uroczysko|ah||||||1ei|13j|o
+Ośrodek Wczasowy "Niewiadów"|ah||||||1ej|11x|o
+Ośrodek leczniczo-wypoczynkowy DELFIN|ah||||||1fx|19o|o
+PRZYLESIE - Ośrodek Rehabilitacyjno-Wypoczynkowy|h|||Sportowa 18|76-270||1cf|1cp|o
+Pensjonat Oleńka|mh|||Generała Mariusza Zaruskiego 1|76-270||1fy|171|o
+Perła DWS|h|||Wczasowa 27|76-270||1gn|1g8|o
+Pod Rycerzem|mh||||||1g3|19o|o
+Pokoje Gościnne PLUS|mh|||Marynarki Polskiej 44|76-270||1f2|17h|o
+Pokoje Gościnne i Domki Letniskowe "Pod Brzozami"|mh||||||1dd|1fx|o
+Pokoje gościnne "Adaś"|h||||||18a|1mo|o
+Pomorze - Ośrodek Rehabilitacyjno-Wypoczynkowy|mo||||||1ft|1aa|o
+Przystań Ustka|mh||||||1fu|16w|o
+Radość|h||||||1g8|188|o
+Szerokie Wody|h||||||1g8|17t|o
+The Sun by Lubicz|h||||||1g0|188|o
+Uroczysko - Ośrodek Wczasowy|ah||||||1ed|11n|o
+Villa Aronia|mh|||Adama Mickiewicza 15|76-270||1fy|19e|o
+Villa Banita|mh|||Kazimierza Przerwy-Tetmajera 13|76-270||1d5|1fp|o
+Villa Larte|mh||||||1g1|19r|o
+Villa Miła|mh||||||1f3|18u|o
+Villa Red|mh||||||1g7|18j|o
+Villa Wenel|mh|||Tadeusza Kościuszki 1|76-270||1fj|19c|o
+Willa Paulinka|mh||||||1by|14f|o
+Zajazd Dajana|mh||||||1gc|19r|o
+Portobello|x|3|17|Bulwar Portowy 5|76-270||1fa|16z|m|1
+AMD Apartamenty USTKA|ap|||Juliana Ursyna Niemcewicza 2|76-270||1em|1gt|mo
+Apartamenty Bieg|ap|||Armii Krajowej 34|76-270||1eq|1hb|mo
+Appartement touristique (nom non renseigné)|ap|||Adama Mickiewicza 13/1|76-270||1fx|19b|mo
+Appartement touristique (nom non renseigné)|ap|||Juliana Ursyna Niemcewicza 20|76-270||1eq|1gs|mo
+Aqua Marine|ap|||Mikołaja Kopernika 4|76-270||1fj|19o|mo
+Bingo|ch|||Jana Kasprowicza 6|76-270||1e3|1h1|mo
+Chalet (nom non renseigné)|ch||||||1cw|1e7|mo
+Chalet (nom non renseigné)|ch||||||1dn|1eq|mo
+Chalet (nom non renseigné)|ch|||Witolda Gombrowicza 2|76-270||1e4|1hv|mo
+Chalet (nom non renseigné)|ch|||Armii Krajowej 32|76-270||1en|1h6|mo
+Chalet (nom non renseigné)|ch||||||1f8|1ih|mo
+Chalet (nom non renseigné)|ch||||||1da|1h4|mo
+Chalet (nom non renseigné)|ch||||||1ek|123|mo
+Chalet (nom non renseigné)|ch||||||1c5|zh|mo
+Chalet (nom non renseigné)|ch|||Jana Kasprowicza 4|76-270||1e7|1go|mo
+Chalet (nom non renseigné)|ch|||Elizy Orzeszkowej 4|76-270||1dy|1h9|mo
+Chalet (nom non renseigné)|ch|||Zofii Nałkowskiej 32|76-270||1dj|1j3|mo
+Chalet (nom non renseigné)|ch|||Stanisława Lema 8|76-270||1d5|1j9|mo
+Chalet (nom non renseigné)|ch||||||1ds|1im|mo
+Domki całorocznek KLIF|ch|||Jana Kasprowicza 10|76-270||1e5|1h7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ct|1e7|mo
+Maison d'hôtes (nom non renseigné)|mh|||Zofii Nałkowskiej 1|76-270||1de|1gz|mo
+Maison d'hôtes (nom non renseigné)|mh|||Armii Krajowej 61|76-270||1dw|1f1|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1e4|1gy|mo
+Maison d'hôtes (nom non renseigné)|mh|||Marynarki Polskiej 6|76-270||1fo|16w|mo
+Maison d'hôtes (nom non renseigné)|mh|||Armii Krajowej 36|76-270||1es|1hd|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wisławy Szymborskiej 1|76-270||1dl|1hn|mo
+Maison d'hôtes (nom non renseigné)|mh|||Juliana Ursyna Niemcewicza 33|76-270||1ev|1gq|mo
+Mila Maris Apartamenty|ap|||Maurycego Augusta Beniowskiego 12|76-270||1fp|17o|mo
+Pod Lasem|ap|||Juliana Ursyna Niemcewicza 35|76-270||1eu|1gx|mo
+Rafa Ustka Domki Letniskowe|ch|||Piotra Dunina 5|76-270||1cu|1cz|mo
+Słodkie Lenistwo|ch|||Elizy Orzeszkowej 13|76-270||1dr|1gp|mo
+Victoria Apartamenty|ap|||Armii Krajowej 32|76-270||1ej|1gk|mo
+domki letniskowe WIKA 2|ch|||Feliksa Konarskiego 2|76-270||1ef|1hk|mo

@@ -1,0 +1,79 @@
+@pl_ustron|49.5|18.6|pl|Ustroń
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+SPA & Wellness Hotel Diament Ustroń|h||121|Zdrojowa 3/1|43-450||1oq|1r0|o
+Belweder|h|5|97|Zdrojowa 15|43-450||1ox|1sh||1
+Diament Ustroń|h|3|74|Zdrojowa 3|43-450|||||1
+Olympic|h|4|72|Grażyńskiego 10|43-450||1pc|1oi||1
+Jaskółka|h|3|68|Zdrojowa 10|43-450||1p5|1re||1
+Nat Ustroń|h|3|60|88|43-450||1q5|1of||1
+Wilga|h|3|58|Zdrojowa 7|43-450||1pl|1ra||1
+Spa&wellnes Hotel Diament|h|4|44|Zdrojowa 3|43-450|||||1
+Willa Grażyna|mh||15||||1po|1ng|o
+Agroturystyka Folwarczek|mh||5||||1f7|1w8|o
+Jędruś|mh||2||||1q2|1pd|o
+Adriano SPA|h||||||1j1|1qy|o
+Agroturystyka Katarzyna|mh||||||avk|hlu|o
+Agroturystyka Serce Łysicy|mh||||||awb|hjp|o
+Agroturystyka Zacisze|mh||||||awe|hjb|o
+Apartamenty Milenium|h|||Doktora Michała Grażyńskiego 7|43-450||1pa|1n8|o
+CKW Daniel|h|||Sanatoryjna 32a|43-450||1nn|1qr|o
+Dolina Łysicy|mh||||||avq|hmb|o
+Dom Gościnny "Przy szlaku jeleni"|mh|||Krzywaniec 96|43-450||1zp|1vd|o
+Dom Wczasowy GLOBUS|h||||||1jl|1tj|o
+Domek Katarzyna|mh||||||awi|hjd|o
+Dwór Skibówki|h||||||1po|1ym|o
+Dąb. Ośrodek szkoleniowo - wypoczynkowy Poczty Polskiej|h||||||1l1|1wr|o
+Ekochatka Noclegi Św. Katarzyna|mh||||||avd|hlf|o
+Elektron|h|||Zdrojowa 5|43-450||1pd|1r3|o
+Ewa|mh|||Szpitalna 70|43-450||1qk|1o2|o
+Gościniec Groblice|h|||Sanatoryjna 19|43-450||1nu|1rs|o
+Gościniec Równica|mh|||Równica 27|43-450||1p1|1y0|o
+Kolejarz Best 4U|h||||||1ld|1x3|o
+Kos|h|||Zdrojowa 12|43-450||1pd|1rl|o
+Leśnik|h||||||1jk|1t0|o
+Malwa|mh|||Szpitalna 45|43-450||1qj|1oi|o
+Mazowsze Medi SPA|h||||||1lf|1xq|o
+Mileżówka|mh|||Sanatoryjna 52|43-450||1mk|1rs|o
+Montebello Business & SPA|h||||||1jt|1tt|o
+Muflon|h|||Sanatoryjna 32|43-450||1ny|1r5|o
+Narcyz|h|||Zdrojowa 9|43-450||1po|1rm|o
+Niebo nad Łysicą|mh||||||awa|hk4|o
+Noclegi Bumerang|mh||||||axf|hj1|o
+Noclegi Gaja|mh|||Stefana Żeromskiego 40|||aw5|hj7|o
+Orlik|h|2||Zdrojowa 8|43-450||1ou|1ro|o
+Ośrodek Wypoczynkowy Przy Wiśle|mh||||||1ye|1na|o
+Pod Gwiazdami|mh|||Szpitalna 33|43-450||1qq|1oa|o
+Pod Modrzewiem|mh|||Szpitalna 76|43-450||1qh|1o6|o
+Pod Łysicą|mh||||||avs|hmd|o
+Pokoje Gościnne|mh||||||1q4|1pg|o
+Pokoje Gościnne|mh|||Sanatoryjna 13|43-450||1ot|1qj|o
+Pokoje Gościnne SYLWIA|mh|||Sportowa 7B|43-450||1qn|1n2|o
+Pokoje Wiola|mh||||||1nb|1kc|o
+Poniwiec Mała Czantoria|h|||Akacjowa 107|43-450||1h5|1ga|o
+Quiet Hill Poland|mh|||Chabrów 17|43-450||1i8|1uf|o
+Rezydencja Parkowa|h||||||1nw|1oh|o
+Rosomak|h|||Zdrojowa 2|43-450||1o0|1ry|o
+Róża|mh|||Szpitalna 1|43-450||1qc|1ou|o
+Schronisko Młodzieżowe Wiecha|ah|||Stroma 5|43-450||1lj|1xc|o
+Villa Jelenica|h||||||1o2|1ws|o
+Willa Montania|mh|||Polańska 83b|43-450||1gw|1ui|o
+Złocień|mh|||Szpitalna 31|43-450||1qu|1oj|o
+willa koba|h||||||1nb|1nu|o
+Źródełko|x|1|10|Źródlana 24|43-450||avd|hm1|m|1
+Domek Centrum Ustroń|ap||3|Sportowa 7|43-450||1qp|1mu|mo
+Apartamenty Beskidzkie|ap|||Brzozowa 11|||1kg|1ou|mo
+Domek Magnolia|ch||||||awo|hhb|mo
+Domki Wilków|ch||||||ay8|hi6|mo
+Dwupoziomowe Apartamenty Leszczyna|ap||||||1mp|1s1|mo
+Hawana I|ch||||||avi|hjq|mo
+Hawana II|ch||||||avk|hjr|mo
+Hôtel (nom non renseigné)|h||||||1iv|1qk|mo
+Hôtel (nom non renseigné)|h||||||1jc|1ty|mo
+Hôtel (nom non renseigné)|h||||||1jt|1tt|mo
+Hôtel (nom non renseigné)|h||||||1le|1o5|mo
+Hôtel (nom non renseigné)|h||||||1mi|1me|mo
+Hôtel (nom non renseigné)|h||||||1ov|1qx|mo
+Jagodowy Domek|ch||||||av8|hjo|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1i7|1uj|mo
+Maison d'hôtes (nom non renseigné)|mh|||Szpitalna 68|43-450||1ql|1o5|mo
+Wilkowa Chata|ch||||||ax6|hiv|mo

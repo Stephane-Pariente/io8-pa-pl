@@ -1,0 +1,12 @@
+@pl_kolbuszowa|50.1|19.7|pl|Kolbuszowa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dworek|h|3|13|Rzeszowska 16|36-100|||||1
+Stylowa Kolbuszowa|h||12||||14f|g00|o
+Aneta|h||||||feb|1u0|o
+Dom Weselny i Hotel Dworek|h|3||Rzeszowska 16|36-100||13b|g1d|o
+Dom rekolekcyjny pw. bł. Karoliny w Porębach Dymarskich|mh||||||1p5|g93|o
+Fundacja na Rzecz Kultury Fizycznej i Sportu|ah||||||11q|fyj|o
+Pokoje Gościnne|ah||||||fho|1pi|o
+Dom Wycieczkowy|x||21|Wolska 2|36-100||fhj|1vr|m|1
+Maison d'hôtes (nom non renseigné)|mh||||||fhl|1sz|mo
+Motel (nom non renseigné)|mo||||||fs0|zg|mo

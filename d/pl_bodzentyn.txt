@@ -1,0 +1,10 @@
+@pl_bodzentyn|50.8|20.8|pl|Bodzentyn
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Koziołek|h|2|14|Suchedniowska 19C|26-010||13n|140||1
+Agroturystyka Cicha Przystań|mh||||||12r|160|o
+Agroturystyka Pod Świerkami Noclegi|mh||||||129|175|o
+Agroturystyka U Robka|mh|||Południowa 11|26-010||11k|17w|o
+Dom Gościnny Ola|mh||||||12e|176|o
+Mała Czarna|h|||Suchedniowska 16|26-010||13q|14b|o
+SSM filia Bodzentyn|ah|||Wolności 1A|26-010||13r|14x|o
+U Magdy. Agroturystyka. Sędzielewska M.|mh||||||13a|17l|o

@@ -1,0 +1,14 @@
+@pl_raciborz|49.9|18.0|pl|Racibórz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Racibor|h|3|40|wojska polskiego 25|47-400||1gj|1oh||1
+Almina|h|||Rudzka 14|47-400||1j5|1qj|o
+Apartamenty Mariańska 103|mh|||Mariańska 103|47-400||1g1|1kd|o
+Dom Sportowca|h|||Zamkowa 4|47-400||1io|1ox|o
+Gościniec Iza|h|||Bosacka 28|47-400||1ig|1qt|o
+Motell DARO|mo|||Brzeska 112|47-400||1fl|21o|o
+Noclegi|mh||||||17j|164|o
+Pensjonat Sokół|mh||||||1fa|1lw|o
+Willa Starowiejska|mh|||Starowiejska 67|47-400||1hu|1k0|o
+Zajazd Biskupi|h|||Księdza Józefa Londzina 45|47-400||1ip|1mt|o
+Black & White|ap|||Hetmana Jana Karola Chodkiewicza 14|47-400||1fl|1ix|mo
+Obora|x|2||Markowicka 1|47-400||||m|1

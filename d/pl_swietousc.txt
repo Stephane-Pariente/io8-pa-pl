@@ -1,0 +1,4 @@
+@pl_swietousc|53.8|14.5|pl|Świętouść
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Baza ZHP Łódź-Bałuty|ch||||||1h8|154|mo
+Camping Tramp|x|3||Świętouść 65|72-514||1io|152|m|1

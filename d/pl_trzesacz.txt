@@ -1,0 +1,41 @@
+@pl_trzesacz|53.9|14.8|pl|Trzęsacz
+La Mewa, Holiday House|mh||3|Wakacyjna 11|72-344||1bb|1fm|o
+Alicja|mh|||Parkowa 8|72-344||1c2|1gh|o
+Blow Up Baltic|h|||Nadmorska 18|72-344||1d6|1h8|o
+Blue Waves Apartament Trzęsacz|h||||||1ca|1hm|o
+Cztery Pory Roku|mh|||Pogodna 12|72-344||1bq|1fc|o
+DW Airen|mh|||Kamieńska 27|72-344||1da|1j8|o
+Domki Arina|mh||||||1bt|1g5|o
+Dw Aquarius|mh|||Pogodna 4|72-344||1bx|1fd|o
+Emilia|mh|||Olszynowa 18|72-344||1bp|1ga|o
+Fregata|mh|||Kamieńska 39|72-344||1d4|1j1|o
+Iron|mh|||Zaułek 6|72-344||1ce|1fg|o
+Northon|mh|||Kamieńska 27b|72-344||1dk|1k4|o
+Olszynka|mh|||Olszynowa 5|72-344||1c0|1gl|o
+Orka|h||||||1d3|1im|o
+Palisander|mh|||Kamieńska 43|72-344||1d3|1iv|o
+Panorama Spa|h||||||1d8|1j2|o
+Pensjonat Bogdanka|mh|||Olszynowa 26|72-344||1bq|1gi|o
+Pokoje gościnne|mh|||Olszynowa 10|72-344||1bu|1ge|o
+Pokoje przy plaży|mh|||Klifowa 3b/5|72-344||1d4|1hf|o
+Rafa|mh|||Kamieńska 31|72-344||1d4|1j7|o
+Stara Kuźnia|mh|||Kamieńska 1a|72-344||1cm|1g3|o
+Tina Dom Gościnny|mh|||Letniskowa 2|72-344||1cf|1fp|o
+Villa Hoff Wellness & Spa|h|||Słoneczna 3|||1d5|1hx|o
+Villa Klif|mh||||||1cw|1gg|o
+Villa Meridian|mh|||Łąkowa 7|72-344||1c8|1g9|o
+Villa Mila|mh|||Kamieńska 15a|72-344||1d6|1it|o
+Villa Olivia|mh|||Pogodna 7|72-344||1bt|1fd|o
+Willa Asia|mh|||Olszynowa 8|72-344||1bw|1ge|o
+Willa Kliper|mh|||Łąkowa 3|72-344||1cj|1g4|o
+Willa VIP|mh|||Nadmorska 8|72-344||1d2|1gt|o
+Chalet (nom non renseigné)|ch||||||1bu|1fj|mo
+Chalet (nom non renseigné)|ch||||||1cw|1hs|mo
+Domki Aneta|ch|||Łąkowa 15|72-344||1c3|1g8|mo
+Domki Maciejka|ch||||||1bk|1f9|mo
+Domki Magnolia|ch|||Krańcowa 2|72-344||1ca|1fe|mo
+Domki Promyk|ch|||Pogodna 14|72-344||1bn|1fb|mo
+Domki u Eli|ch|||Pogodna 3|72-344||1bw|1fm|mo
+Marina|ch|||Łąkowa 19a|72-344||1bv|1g6|mo
+Neo Rest|ch|||Pogodna 5|72-344||1bu|1fi|mo
+Uleńka|ch|||Parkowa 3|72-344||1c8|1gf|mo

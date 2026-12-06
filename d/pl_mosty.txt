@@ -1,0 +1,7 @@
+@pl_mosty|54.5|18.3|pl|Mosty
+Noclegi u Gosi|mh|||Konwaliowa 17|81-198||ui|1h2|o
+Pachnąca Konwalia|mh|||Konwaliowa 15|81-198||uj|1gy|o
+Pokoje Gościnne Natalia II|mh|||Szkolna 2|81-198||u4|1iq|o
+Villa Leśna|mh|||Leśna 49|81-198||ss|1fs|o
+Dla Przyjaciół - Apartamenty nad morzem|ap|||Konwaliowa 20|81-198||u9|1h8|mo
+Dom Witome|ch|||Deszczowa 14|81-198||v9|1g4|mo

@@ -1,0 +1,9 @@
+@pl_wrzesnia|52.2|17.4|pl|Września
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Kosmowski|h|3|36|Wrocławska 43|62-300||xt|18l||1
+Ignasiak Hotel w Kompleksie Ignasiak|h|3|29|Chocicza Wielka 12a|62-300|||||1
+Czardasz|h|2|20|Czerniejewska 4|62-300||11h|16b||1
+Kassandra|h||15||||z4|1mf|o
+Mansarda|mh||7||||yy|1ai|o
+Kamienica City|mh||||||ym|1ae|o
+Country Club ""na Skraju Lasu""|x|3|11|Nowy Folwark, ul. Mostowa 1|62-300||||m|1

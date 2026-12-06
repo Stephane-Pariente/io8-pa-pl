@@ -1,0 +1,5 @@
+@pl_zabki|52.1|21.0|pl|Ząbki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Mansor|h|3|33|Ks. Ignacego Skorupki 5|05-091||1gh|uy||1
+Fotex - Usługi Noclegowe|mh||||||1gb|x0|o
+Usługi Hotelarskie Jan|mh||||||1gp|xc|o

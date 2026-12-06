@@ -1,0 +1,6 @@
+@pl_nowaslupia|50.7|20.9|pl|Nowa Słupia
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pokoje Gościnne "Wędrowiec"|mh|||Rynek 2|26-006||19j|1go|o
+Schronisko PTSM Pod Pielgrzymem|ah|||Świętokrzyska 61|26-006||18i|1dr|o
+Świętokrzyska Chata Biegacza|mh|||Łazy 37|26-006||168|1d2|o
+Willa Czarownica|x|2|12|Staszica 19B|26-006||1ar|1g7|m|1

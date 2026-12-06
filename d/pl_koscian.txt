@@ -1,0 +1,9 @@
+@pl_koscian|51.9|16.5|pl|Kościan
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Nenufar Club|h|2|25|Boczna 21|64-000||1cz|159|o
+Zajazd u Dudziarza|mo||15|Skwer Krimpen 1|64-000||1ic|12b|o
+Hotel I Restauracja Novopolska|h|3|13|Nacławska 13|64-000|||||1
+Destino|mh|||Marszałka Józefa Piłsudskiego 27|64-000||1gc|153|o
+Extra|ah|||Generała Dezyderego Chłapowskiego 7|64-000||1f7|18y|o
+Hotel Nenufar|h||||||1d6|15f|o
+Świtezianka|mo|||Śmigielska 64|64-000||1cl|xm|o

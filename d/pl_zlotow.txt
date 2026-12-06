@@ -1,0 +1,8 @@
+@pl_zlotow|53.1|16.9|pl|Złotów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Krajna|h|1|14|Aleja Piasta 15|77-400||215|14a||1
+Chalet (nom non renseigné)|ch||||||23r|27o|mo
+Chalet (nom non renseigné)|ch||||||28o|1io|mo
+Hôtel (nom non renseigné)|h||||||1er|2ch|mo
+Hôtel (nom non renseigné)|h||||||1hb|2ce|mo
+Maison d'hôtes (nom non renseigné)|mh||||||28p|1is|mo

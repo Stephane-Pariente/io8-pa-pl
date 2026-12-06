@@ -1,0 +1,3 @@
+@pl_wolica|51.6|18.0|pl|Wolica
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Stajnia Wolica|h|3|10|wolica 1G|62-872||vq|12n||1

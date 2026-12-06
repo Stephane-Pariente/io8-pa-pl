@@ -1,0 +1,345 @@
+@pl_warszawa|52.0|14.7|pl|Warszawa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Marriott|h|5|523|Al. Jerozolimskie 65/79|00-697|||||1
+Novotel Warszawa Centrum|h|4|486|Marszałkowska 94/98|00-510||1rq|1cpn||1
+Jan III Sobieski|h|4|452|pl. Artura Zawiszy 1|02-025|||||1
+Radisson Blu Sobieski|h|4|452|Plac Artura Zawiszy 1|02-025||1q5|1civ|o
+Presidential|h|5|428||||1r9|1cnc|o
+Hotel Intercontinental Warszawa|h|5|414|Emilii Plater 49|00-125|||||1
+InterContinental|h||414|Emilii Plater 49|00-125||1sj|1cmp|o
+The Westin Warsaw|h||361|Aleja Jana Pawła II 21|00-854||1td|1cl1|o
+DoubleTree by Hilton Hotel & Conference Centre Warsaw|h|4|359|Skalnicowa 21|04-797||1fk|1dp8||1
+Sofitel Victoria|h|5|359|Królewska 11|00-065||1um|1cpq||1
+Sheraton Warsaw Hotel & Towers|h|5|350|Prusa 2|00-493|||||1
+Arche Hotel Krakowska|h|3|344|al. Krakowska 237|02-180||1gr|1ca2||1
+Sangate Hotel Airport|h|3|340|Komitetu Obrony Robotników 32|02-148|||||1
+Mercure Warszawa Centrum|h|4|338|Złota 48/54|00-120||1s5|1cmc||1
+Ibis Warszawa Stare Miasto|h||333|Muranowska 2|00-209||1ym|1cln|o
+Motel One Warsaw Chopin|h|2|333|Tamka 38|00-355||1tt|1csb||1
+Hilton Warsaw City|h|4|314|Grzybowska 63|00-844||1st|1ci7|o
+Hilton Warsaw Hotel & Convention Centre|h|4|314|Grzybowska 63|00-844|||||1
+Radisson Collection Hotel Warsaw|h|5|311|Grzybowska 24|00-132|||||1
+Hampton by Hilton Warsaw City Centre|h|3|300|Wspólna 72|00-687||1ql|1cn7||1
+Hotel Czerniewski|h|3|300|Jutrzenki 119|02-231||1hy|1c1y||1
+Hotel Mercure Warszawa Grand|h|4|299|Krucza 28|00-522||1r9|1cr8||1
+Novotel Warszawa Airport|h|4|286|1 Sierpnia 1|02-134||1h0|1cgk||1
+Airport Hotel Okęcie|h|4|263|Komitetu Obrony Robotników 24|02-148||1dk|1ch5|o
+Hotel Ibis Warszawa Stare Miasto dla segmentu A-A6|h|3|258|Muranowska 2|00-209|||||1
+Holiday Inn Warsaw City Center|h|3|256|Twarda 52|00-831|||||1
+Novotel Warszawa Centrum|h|3|256|Marszałkowska 94/98|00-510||1rq|1cpn||1
+Courtyard Warsaw Airport|h|4|241|Żwirki i Wigury 1J|02-143||1bf|1cew|o
+Coutyard by Marriott Warsaw International Airport Hotel|h|4|236|Żwirki i Wigury 1|00-906|||||1
+Hotel Gromada Centrum Budynek A skrzydło B i C oraz budynek B|h|3|235|pl. Powstańców Warszawy 2|00-030|||||1
+Aramis|h|1|234|Mangalia 3B|02-758||1ft|1czg||1
+Atos|h|2|230|Mangalia 1|02-758|||||1
+Best Western Hotel Felix|h|3|227|Omulewska 24|04-128|||||1
+Portos|h|3|225|Mangalia 3A|02-758|||||1
+Renaissance Warsaw Airport Hotel|h|5|225|Żwirki i Wigury 1H|00-906||1bw|1ceq||1
+Ibis Styles Warszawa City|h|3|220|Grzybowska 43|00-855||1t6|1cjv||1
+Patron|h|2|220|Aleja Dzieci Polskich 20|04-730||1l0|1e2q|o
+Holiday Inn Express Warsaw|h|3|218|Rondo Ignacego Daszyńskiego 2A|00-843||1ro|1chn|o
+Holiday Inn Express Warsaw - The Hub|h|3|218|Rondo Ignacego Daszyńskiego 2|00-843|||||1
+Crowne Plaza|h|4|212|Rondo Ignacego Daszyńskiego 2|00-843||1ro|1chp|o
+Metropol|h|3|211|Marszałkowska 99A|00-693||1rm|1cp2||1
+Hotel Bristol Warsaw The Luxury Collection|h|5|206|Krakowskie Przedmieście 42/44|00-325|||||1
+Hotel Polonia Palace|h|4|206|Al. Jerozolimskie 45|00-692||1rn|1cow||1
+Sound Garden Hotel|h|3|206|Żwirki i Wigury 18|02-092|||||1
+Sound Garden Hotel Airport|h|3|206|Żwirki i Wigury 18|02-092||1gy|1cgz|o
+Regent Warsaw Hotel|h|5|200|Belwederska 23|00-761||1ln|1cu4||1
+Puławska Residence|h|3|197|Puławska 361|02-801|||||1
+Four Points by Sheraton|h|4|190|Suwak 7B|02-676||1fd|1cik||1
+Hotel Ibis Warszawa Centrum|h|2|182|al. Solidarności 165|00-876||1u1|1ch7||1
+Ibis Styles|h|3|179|Zagórna 1A|00-441||1qw|1cxl|o
+Ibis Styles Warszawa Centrum|h|3|179|Zagórna 1A|00-441|||||1
+Leonardo Royal Hotel Warsaw|h|4|178|Grzybowska 45|00-844||1t3|1cja||1
+Hotel ibis Budget Warszawa Centrum|h|1|176|Zagórna 1|00-441||1qy|1cxn||1
+Hampton by Hilton Warsaw Reduta|h|3|172|Mszczonowska 5|02-337||1mv|1c7k|o
+Ibis Warszawa West Station|h|2|170|Bitwy Warszawskiej 1920 roku 16|02-366||1nl|1cd8|o
+Holiday Inn Express Warsaw - Mokotow|h|3|167|Postępu 15F|02-676|||||1
+Vienna House Mokotow Warsaw|h|4|164|Postępu 4|02-676|||||1
+Hampton by Hilton Warsaw Mokotow|h|3|163|Postępu 7|02-676||1cw|1ckh|o
+Hampton by Hilton Warszawa Mokotów|h|3|163|Postępu 7|02-676|||||1
+Ibis Budget Warszawa Reduta|h|1|163|Bitwy Warszawskiej 1920 r. 16A|02-366|||||1
+Ibis Budget Warszawa West Station|h|1|163|Bitwy Warszawskiej 1920 roku 16A|02-366||1nm|1cd2|o
+Platinum Hotel & Residence Wilanów|h|3|163|Ledóchowskiej 12|02-972|||||1
+B&B Hotel Warszawa Okęcie|h|2|154|al. Krakowska 193|02-180||1fr|1c95||1
+Campanile Warszawa Północ|h|3|152||||29b|1cll|o
+Airport Hotel Okęcie (stara część)|h|4|147|Komitetu Obrony Robotników 24|02-146|||||1
+Warsaw Plaza Hotel|h|4|146|Łączyny 5|02-822||17s|1cmh||1
+Arche Hotel Poloneza|h|3|145|Poloneza 87|02-826||15w|1cnp||1
+Golden Tulip|h|3|143||||1qs|1ciw|o
+Hotel Golden Tulip Warsaw Centre|h|4|143|Towarowa 2|00-811|||||1
+Hotel Warszawa|h|5|142|pl. Powstańców Warszawy 9|00-039||1tg|1cpf||1
+Puro Warszawa Centrum|h|4|142|Widok 9|00-023||1s8|1cq7||1
+Moxy Warsaw Praga|h|3|141|Ząbkowska 29|03-736||1ys|1cyg||1
+Hotel ibis Ostrobramska|h|2|137|Ostrobramska 36|04-118|||||1
+Boss|h|3|136|Żwanowiecka 20|04-849||1bn|1e7f||1
+Mdm|h|3|134|pl. Konstytucji 1|00-647||1pi|1cqk||1
+Hotel Ibis Warszawa Reduta w części obejmującej pokoje zlokalizowane na piętrzach I oraz IV-IX|h|3|130|Bitwy Warszawskiej 1920 r. 16|02-366|||||1
+Mercure Warszawa Ursus Station B|h|3|129|Cykady 2|02-401||1l8|1brp||1
+Premiere Classe|h|1|126|Towarowa 2|00-811||1qv|1cj0||1
+Holiday Inn Express Warsaw Airport|h|3|124|Poleczki 31|02-822|||||1
+Mercure Warszawa Airport|h|3|117|al. Krakowska 266|02-210||1hj|1cbb||1
+Nobu Hotel Warsaw|h||117|Wilcza 73|00-670||1pz|1co5|o
+Airport Hotel Okęcie (nowa część)|h|4|116|Komitetu Obrony Robotników 24|02-146|||||1
+Hotel Hampton By Hilton Warsaw Airport|h|3|116|Komitetu Obrony Robotników 39F|02-148||1dw|1cfc||1
+Kapsuła Hostel|ah||115|Dowcip 4|00-051||1u0|1cpv|o
+Tulip Residences Warsaw Targowa|h|3|110|Targowa 5|03-727||1wz|1cyj|o
+Raffles Europejski Warsaw|h|5|106|Krakowskie Przedmieście 13|00-071|||||1
+Partner|h|3|103|Marywilska 16|03-228||2ak|1cqg||1
+Hotel Holiday Park|h|3|101|Heroldów 1B|01-991||2ci|1c3q||1
+Campanile|h|2|100|Towarowa 2|00-811||1qr|1cix||1
+V Hotel Warsaw|h|4|99|Kosmatki 8|03-982||1oi|1ddt|o
+Bella Vista|h|3|98|Trakt Brzeski 99|05-070||1q9|1ei6||1
+Hotel Campanile dla piętra V-VIII|h|3|94|Towarowa 2|00-811|||||1
+Golden Tulip Warsaw Airport|h|4|90|al. Krakowska 235|02-180||1go|1ca1||1
+Lord|h|4|90|al. Krakowska 218|02-219||1fv|1c9p||1
+Stay inn|h|4|89|Słowicza 28|02-170||1gk|1cbj|o
+Reytan|h|3|88|Rejtana 6|02-516||1ls|1crm||1
+Mercure Warszawa Ursus Station A|h|4|85|Cykady 2|02-401||1l8|1brp||1
+Hotel Gromada Centrum Budynek A skrzydło A wraz z salami wielofunkcyjnymi|h|4|84|pl. Powstańców Warszawy 2|00-030|||||1
+Hotel Wald|h|3|81|Połczyńska 50A, 50B, 52|01-337|||||1
+Arche Hotel Geologiczna|h|3|80|Geologiczna 4|02-246||1gq|1c9v||1
+Hotel Ibis Warszawa Stare Miasto dla segmentu B-B6|h|2|75|Muranowska 2|00-209|||||1
+Centrum Ojców Barnabitów|h||74|Mariana Smoluchowskiego 1|02-679||1da|1cpc|o
+Hetman|h|3|68|Ks. Ignacego Kłopotowskiego 36|03-717||1y1|1cw2||1
+Hit Hotel|h|3|66|Ks. Ignacego Kłopotowskiego 33|03-720||1y4|1cvz||1
+Mamaison Le Regina Hotel|h|5|61|Kościelna 12|01-218|||||1
+Hotel Indigo Warsaw Nowy Świat|h|4|60|Smolna 40|00-375|||||1
+Mazowiecki|h|1|56|Mazowiecka 10|00-048||1tz|1cpq||1
+Urysnów|h|2|56|Roentgena 5|02-781|||||1
+Belwederski|h|3|53|Belwederska 44C|00-758|||||1
+Hotel Grot|h|2|46|Modlińska 15A|03-216|||||1
+Regent Warsaw Hotel (w części obejmującej pokoje zlokalizowane na piętrze I)|h|4|46|Belwederska 23|00-761|||||1
+Witkowski|h|3|42|al. Krakowska 131/133|02-180||1dr|1c73||1
+Hotel Arkadia Royal|h|3|41|Bronisława Czecha 10|04-555||1qo|1ds7||1
+Gaja|h|2|39|Połczyńska 126|01-304|||||1
+Hotel Ibis Warszawa Reduta w części obejmującej pokoje zlokalizowane na piętrzach II i III|h|2|38|Bitwy Warszawskiej 1920 r. 16|02-366|||||1
+Karat|h|3|35|Słoneczna 37|00-789||1mc|1csr||1
+Gordon|h|2|34|al. Krakowska 157A|02-180||1ei|1c7u||1
+Arkadia|h|3|32|Radzymińska 182|03-671|||||1
+Hotel Witkowski (nowa część)|h|3|30|al. Krakowska 131/133|02-180|||||1
+Subaru|mo|2|29|al. Krakowska 151|02-180|||||1
+Hotel Wiatraczna|h|3|28|Czapelska 34A|04-081|||||1
+Air Hotel|h|2|27|al. Krakowska 42|02-284|||||1
+Hotel Colibra Grażyna Braksator-Mielcarz|h|3|26|Wolska 191|01-258|||||1
+Maria|h|2|26|al. Jana Pawła II 71|01-038|||||1
+Na Uboczu|h|3|26|Jara 4A|02-988||4pq|1bl||1
+Hotel Dedek Park|h||24|Aleja Zieleniecka 6/8|03-727||1vx|1czr|o
+Hotel Poleczki|h|3|24|Poleczki 40A|02-822||17e|1cmy||1
+Roko|h|2|23|Mikołajska 2|02-455||1kh|1c1y||1
+WAW Hotel|h|2|23|Dzwonkowa 62|02-290|||||1
+Lokum|h|2|21|Wołoska 137, budynek "O"|02-507|||||1
+Arcus Premium Hostel|ah||20|Arkuszowa 12|01-934||26w|1bx0|o
+Hotel Bellotto|h|5|20|Senatorska 13/15|00-075||1w4|1cpd||1
+ARTHOTEL Stalowa 52|h|3|19|Stalowa 52|03-429||20o|1cyg||1
+Albert|mh||19|Wał Miedzeszyński 394C|03-994||1hs|1dkb|o
+Teatro Hotel|h|4|17|Nowy Świat 66|00-357||1tr|1cr3||1
+Złote Dęby|h|3|17|Brzeziny 7|03-256||2jw|1cvp||1
+Hotel Duka|h|2|15|Rotundy 6|01-340||1ok|1bwp||1
+H15 Boutique Hotel|h|5|12|Poznańska 15|00-680|||||1
+Level rooms|h||12|Marszałkowska 87|00-683||1r8|1cph|o
+Hotel Marko 2|h|2|10|Połczyńska 55B|01-336|||||1
+Marko|h|1|10|Rotundy 5|01-336|||||1
+Villa Szamocin|h|3|10|Szamocin 28|03-002||2pc|1cso||1
+Relax|ah||6|Dudziarska 1A|04-317||1yv|1deo|o
+LOFT Hostel|ah||5|Janiszowska 28A|02-264||1eh|1c5n|o
+Bobrovia Apartment|mh||1|Bobrowiecka 3A/151|00-728||1is|1cyc|o
+Bobroviecka Apartment|mh||1|Bobrowiecka 3/56|00-728||1j4|1cyv|o
+6 Cities Rooms|h|||Białostocka 24|||1yw|1cxe|o
+A&O Hostel Warszawa Wola|ah|||Marcina Kasprzaka 18/20|01-211||1rp|1cel|o
+AB Hostel|ah|||Tarczyńska 1|||1q3|1cj3|o
+Aga|ah|||Topiel 27|||1ui|1csk|o
+Aleja „Solidarności”|ah||||||1v6|1ckh|o
+American House|ah|||Puławska 529|||yx|1cr9|o
+American House|mh|||Baletowa 3|||xs|1cq6|o
+American House Hennela|h|||Tadeusza Hennela 7|02-495||1jw|1brw|o
+Amicus|ah||||||226|1chg|o
+Anton House|mh||||||26g|1cs8|o
+Apartamenty Sadyba|mh||||||1ev|1d7f|o
+Apartamenty Szmulson|ah|||Łochowska 45A|03-764||209|1d1p|o
+Apple Inn|mh||||||1sh|1cq4|o
+Arche Hotel Puławska Residence|h|4||Puławska 361|||15x|1cr5|o
+Barceló|h|||Wybrzeże Kościuszkowskie 43A|00-347||1uo|1cu4|o
+Bello ApartHostel|ah|||Żurawia 32/34|00-950||1rf|1cpu|o
+Best Western Hotel Portos|h|||Mangalia 3A|02-758||1fw|1czo|o
+Bukowiec|h||||||31e|1c4k|o
+C&G Apartments|h||||||1eu|1coi|o
+CKiA "Mrówka"|h||||||y3|1dcq|o
+Campanile Prime - Warsaw Airport|h||||||1dz|1cg7|o
+Candy Apartments|ah|||Smocza 18|01-034||1wk|1chv|o
+Castle Inn|h|||Świętojańska 2|00-288||1wy|1cpv|o
+Centrum|ah|||Emilii Plater 36A|00-113||1t8|1cmu|o
+Centrum Hotelowo-Konferencyjne WALD|h|2||Połczyńska 52|01-337||1oq|1bwe|o
+Centrum Szkoleniowe Twins|h|||Żywiczna 57|||2i7|1cfo|o
+Centrum Szkoleniowo-Konferencyjne|ah|||Odrębna 22|04-867||1du|1dr9|o
+Chill Out|ah|||Poznańska 7|||1q7|1cpf|o
+Chmielna|h|||Chmielna 7/9|00-021||1sl|1cr0|o
+Chmielna 5|ah|||Chmielna 5|||1sq|1cr3|o
+Chopin|h|||Smolna 14|00-375||1ss|1csp|o
+City Comfort|h||||||1qq|1c65|o
+Cityhostel Dom przy Rynku|ah||||||1yf|1cog|o
+Cloud Hostel|ah||||||1zp|1d26|o
+Coco|ah|||Aleje Jerozolimskie 107|||1qr|1ckn|o
+Colette|h||||||1ta|1cra|o
+Deja Vu|ah|||Karowa 31|||1vd|1cqx|o
+Dobre Miejsce Sp. z o.o.|h||||||2ae|1caj|o
+Dom Literatury|h|||Krakowskie Przedmieście 87/89|00-079||1wk|1cpo|o
+Dom Studencki "BS Kawęczyn"|ah|||Meblowa 7|04-460||23b|1dk7|o
+Dom Studenta "Dziekanka"|ah|||Krakowskie Przedmieście 56|||1vs|1cqa|o
+Dworek w Zieleni|mh|||Kartonowa 4|04-781||1i1|1dtp|o
+Exclusive Aparthotel|ap|||Bagno 2|00-112||1tm|1cnl|o
+Fantastic Inn|ah|||Chmielna 5/7|00-021||1sn|1cr3|o
+Fantastic Inn|ah|||Chmielna 30|||1sh|1cpk|o
+Fantastic Mokotow|mh|||Mahatmy Gandhiego 3|02-645||1i0|1cpo|o
+Flaner|h|4||Krakowskie Przedmieście 4|||1ua|1cr6|o
+Focus Hotel Premium Warszawa|h|4||Suwak 15|02-676||1gh|1cik|o
+Fort Hotel|h|3||Modlińska 310/312|03-152||2nw|1c8p|o
+Green Port|ah|||Matuszewska 20A|||20x|1da3|o
+H15|h|5||Poznańska 15|||1qj|1cp8|o
+Helvetia|ah|||Mikołaja Kopernika 36/40|||1u7|1crs|o
+Hera|h|||Belwederska 26/30|00-594||1lm|1cuo|o
+Hipstel|ah||||||1sa|1ck8|o
+Holiday Inn Express|h|||Postępu 15F|02-676||1e8|1ckc|o
+Holiday Inn Warszawa City Centre|h|||Twarda 52|00-831||1rs|1ckg|o
+Hostel|ah||||||1po|1bw3|o
+Hostel Mleczna|ah|||Mleczna 3|03-667||284|1d2q|o
+Hostel Pracowniczy za FSO|ah|||Golędzinowska 33|03-302||24c|1crr|o
+Hostel Praga|ah|||Otwocka 7|01-759||20b|1d1q|o
+Hostel Stegny|ah|||Inspektowa 1|02-711||1fz|1cxw|o
+Hostel Tatamka|ah|||Tamka 30|00-355||1tx|1ct3|o
+Hostel Zachodni|ah|||Aleje Jerozolimskie 144|02-305||1or|1cbz|o
+Hotel Bristol|h|5||Krakowskie Przedmieście 42/44|00-325||1vc|1cqh|o
+Hotel Europejski|h|5||Krakowskie Przedmieście 13|00-071||1v7|1cq2|o
+Hotel Karter|h|||Jutrzenki 17B|02-230||1dq|1bzg|o
+Hotel Pracowniczy Metro|ah|||Instalatorów 23|02-237||1j8|1c82|o
+Hotel Pracowniczy nr 1|h|||Garwolińska 8/10|04-348||1wp|1dbo|o
+Hotel Pracowniczy nr 2|h||||||1xm|1dbo|o
+Hotel Robotniczy|h|||Antoniewska 1D|02-977||1hv|1dap|o
+Hotel Sante ****|h|||Jagiellońska 55A|03-301||230|1cql|o
+Hotel Szkoleniowy Ursynów|h|||Wilhelma Konrada Roentgena 9|||147|1ctv|o
+Hotel Vienna House by Wyndham Mokotow Warsaw|h|||Postępu 4|||1c6|1cke|o
+Hotel Wilanów|h||||||1bk|1d69|o
+Hotel Łazienkowski|h||||||1no|1cxr|o
+Ibis Styles Warsaw Airport|h|3||Poleczki 31|02-822||176|1cm5|o
+Ibis Warszawa Ostrobramska|h|||Ostrobramska 36|||1sr|1dja|o
+Incanto|h|||Krakowskie Przedmieście 7|00-068||1uo|1cqk|o
+Indigo|h|||Smolna 40|00-375||1sn|1crw|o
+Jess|h|||Krakowskie Przedmieście 47/49/51|||1w0|1cpt|o
+Jess Inn|ah|||Aleje Jerozolimskie 30|||1sb|1cr8|o
+Julianów|h|2||Wał Miedzeszyński 106A|04-987||18o|1dy0|o
+Kanonia Hostel|ah|||Jezuicka 2|00-281||1x9|1cpt|o
+Klub Sosnowy - Businessman Institute|h|||Trakt Lubelski 40A|04-870||1db|1dto|o
+Loft 22|ah|||11 Listopada 22|||1zz|1cw6|o
+Logos|h|||Wybrzeże Kościuszkowskie 31/33|00-379||1u1|1cv1|o
+Lokumed|h|2|||||1jg|1ckw|o
+Lull Hostel|ah||||||1tq|1cyz|o
+Luxhostel24|ah||||||1fm|1cax|o
+Lwowska 11|ah|||Lwowska 11|||1pl|1cpe|o
+Mamaison Hotel Le Regina Warsaw|h|||Kościelna 12|||1yi|1co3|o
+Mamaison Residence Diana|h|||Chmielna 13A|00-021||1sk|1cqo|o
+Mariensztat 8 Apartments|h|||Mariensztat 8|00-302||1wg|1cr3|o
+Matylex|h||||||1gh|1cah|o
+Meksyk|h||||||287|1c9r|o
+Metalowcy|h|||Długa 29|||1wj|1cnb|o
+Mira Rent House|mh|||Wołoska 45|02-639||1ha|1cmc|o
+Mokotów|ah|||Antoniego Malczewskiego 56|02-622||1hj|1cp0|o
+Moon Hostel|ah|||Foksal 16|||1sz|1crv|o
+Moxy Warsaw City|h|||Towarowa 36|00-839||1t4|1ch2|o
+Natura Tour|h||||||1s4|1dot|o
+New World Street Hostel|ah|||Nowy Świat 27|00-029||1sp|1cre|o
+No.4 Residence|h|||Nowogrodzka 4|||1ry|1cr1|o
+Noclegi Centrum|ah|||Jasna 22|||1tm|1cp0|o
+Noclegi Stadion|mh||||||1wo|1czu|o
+Nyx|h|||Chmielna 71|||1rh|1cln|o
+OK Noclegi|ah|||Zwoleńska 92D|04-761||1jw|1dt8|o
+ORSO Rooms & Apartments Loft Affair Collection|ah|||Ryżowa 41|02-495||1gx|1bw7|o
+Oki Doki|ah|||Długa 6|00-238||1xn|1coc|o
+Oliwka|ah|||Plac Jana Henryka Dąbrowskiego 3|||1to|1col|o
+PURO Warszawa Stare Miasto|h|||Canaletta 4|00-099||1vk|1co8|o
+Pastel Guest Rooms|ah||||||1md|1cdl|o
+Patra|mh|||Puławska 411|||14b|1cr5|o
+Pepe Hostel|ah|||Gdańska 25|||24p|1cdx|o
+Platinum Hotel & Residence|h||||||175|1d5g|o
+Platinum Residence|h|||Grzybowska 61|00-844||1st|1cim|o
+Poczta Polska|h||||||18e|1cmd|o
+Pod Kasztanami|h|||Konwaliowa 4|03-194||2c4|1cis|o
+Pod Lasem|h|||Czeremchowa 38A/B|03-159||2no|1cb7|o
+Pokoje Gościnne IFPAN-u|mh|||Aleja Lotników 32/46|||1cv|1cok|o
+Pop Art Apartments|h|||Stefana Żeromskiego 1|01-887||249|1cbw|o
+Powstanie|ah|||Grzybowska 88|||1st|1cgt|o
+Prudentia Apartaments Anin|h|||Zgorzelecka 11/2|04-627||1ow|1dxp|o
+Qubus|h||||||1ti|1cbs|o
+Quiet studio|mh||||||1uo|1cdm|o
+Radisson Collection Hotel|h|||Grzybowska 24|00-132||1tq|1clm|o
+Residence 1898|h|||Marszałkowska 72|00-545||1qq|1cq8|o
+Retri|ah|||Karabeli 2f|||1rk|1bux|o
+Revita Hotel|h||||||127|1e2q|o
+SCSK Żurawia|h|||Żurawia 47/49|||1r4|1cp5|o
+Safestay Warsaw|ah|||Krakowskie Przedmieście 55|00-071||1w2|1cpt|o
+Sava Boutique Hotel|h|4||Wybrzeże Kościuszkowskie 43|00-347||1uj|1cue|o
+Sen Pszczoły|h|||Piękna 66A|||1py|1cop|o
+Sen Pszczoły|h|||Piękna 21|||1q0|1cqs|o
+Sheraton Grand Warsaw|h|||Bolesława Prusa 2|00-493||1rd|1csw|o
+Smart2Stay Magnolia|h|||Aleja Krakowska 236A|02-219||1gc|1ca8|o
+Smart2Stay Pod Lipami|h|||Aleja Krakowska 228|02-219||1g4|1c9w|o
+Smart2Stay U Jakuba|h|||Aleja Krakowska 236|02-214||1gd|1ca3|o
+Sokrates|h|||Smyczkowa 9|02-678||1bh|1cqg|o
+Sport Hostel|ah|||Chodakowska 12|03-826||1x2|1d4p|o
+Stara Praga Poludnie|ah||||||1vd|1d9w|o
+Subaru Motel|mo|||Aleja Krakowska 151|02-180||1ec|1c7o|o
+Szkolne Schronisko Młodzieżowe "Agrykola"|ah|||Myśliwiecka 9|||1pa|1cvr|o
+Twins|h|||Weteranów 44|03-172||2il|1cg6|o
+Varsavia Hostel|ah|||Górczewska 30|||1ud|1ca6|o
+Verte|h|||Podwale 3/5|||1wk|1cp6|o
+Victory Home|h||||||1ms|1bxx|o
+Villa Jeziorki 71|h|||Jeziorki 71|02-863||10j|1co4|o
+Villa Toscana|h|||1 Praskiego Pułku WP 89|||||o
+Vip Park & Stadium Apartment|h|||Stanisława Augusta 75/44|03-846||1vy|1d3t|o
+WCSM Agrykola|ah|||Długa 18/20|||1xa|1cnu|o
+Warsaw Airport Aparthotel|ap|||Bociania 51|||15z|1crx|o
+Warszawska Okręgowa Izba Pielęgniarek i Położnych|h||||||23n|1c41|o
+Willa Bajland|mh||||||1ik|1bno|o
+Wisełka|h|||Wał Miedzeszyński 391|03-975||1qo|1d16|o
+Wolska Residence|h|||Wolska 165|||1qq|1c64|o
+Zajazd Napoleoński|h|||Płowiecka 83|||1rr|1dop|o
+Zakład Hotelowy Monika|ah|||Kwatery Głównej 44a|||1w4|1dht|o
+eMka|ah|||Mikołaja Kopernika 3|||1t2|1cru|o
+o3Hotel|h|3||Mangalia 1|02-758||1g1|1czo|o
+Ąę|ah|||Nowy Świat 53|||1ti|1cr0|o
+Agrykola|x||34|Myśliwiecka 9|00-459||||m|1
+Royal Route Residence|ap||16||||1sr|1crd|mo
+Apart Lofts Car Factory|ap||12||||22z|1crf|mo
+A&B Willa Klaudyny|ap|||Klaudyny 16A|01-684||26d|1cef|mo
+Amica Apartment|ap||||||1sd|1cpc|mo
+Apartament Stare Bielany|ap|||Płatnicza 106|01-827||268|1c7i|mo
+Apartamenty Galeria|ap|||Ludwika Mierosławskiego 9|01-527||21v|1cju|mo
+Appartement touristique (nom non renseigné)|ap||||||1et|1bqr|mo
+Appartement touristique (nom non renseigné)|ap||||||1x2|1cnu|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1di|1cr3|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1px|1eg5|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1ra|1drm|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1vn|1dfi|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Bokserska 41|||1am|1cn8|mo
+B85 Suites|ap|||Bartycka 85A|00-716||1mp|1d3q|mo
+Babka Tower Suites|ap|||Aleja Jana Pawła II 80|00-175||1yi|1chq|mo
+Biz Apartments|ap||||||1rx|1dgc|mo
+CITY COMFORT Wolska Kwadrat|ap|||Wolska 165|01-258||1qr|1c6b|mo
+Camping 123|x|1||Bitwy Warszawskiej 1920 r. 15/17|02-366||||m|1
+Domki wypoczynkowe|ch|||Maślaków 1|02-973||vz|1dbw|mo
+Ego Apartments Old Town|ap|||Piwna 29|||1x5|1cp7|mo
+Esencja Warszawy|ap|||Nowy Świat 53|||1tj|1cr0|mo
+Fantastic|ap||||||1t4|1crb|mo
+Heart of the Old Town|ap|||Podwale 3|||1wo|1cpf|mo
+Hôtel (nom non renseigné)|h||||||2w8|1by0|mo
+Hôtel (nom non renseigné)|h|||Aleje Jerozolimskie 200B|||1hy|1c0w|mo
+Hôtel (nom non renseigné)|h|||Łucznicza 29|02-982||1e9|1daq|mo
+Jessapart|ap||||||1jx|1cct|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1e3|1eiz|mo
+Platinum Residence Mokotów|ap||||||1fn|1cna|mo
+SleepWell Apartments Ordynacka|ap|||Ordynacka 14|00-358||1tj|1crb|mo
+Studio Rental|ap|||Hoża 57|||1qg|1coe|mo
+Towarowa Residence|ap|||Towarowa 35|||1ta|1cgj|mo
+Triton Park Apartments|ap||||||1jq|1ccp|mo
+Vonder UpRiver|ap||||||1sx|1cw5|mo
+Wok|x|4||Odrębna 16|04-867||1dg|1dr0|m|1

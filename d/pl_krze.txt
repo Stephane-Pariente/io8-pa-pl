@@ -1,0 +1,4 @@
+@pl_krze|50.1|19.3|pl|Krze
+Ilkus Hotel|h|||Główna 2a|32-329||1jw|136|o
+Motel Maj|mo||||||1k1|1hh|o
+Ristorante Sorrento|mo||||||1hw|1cr|o

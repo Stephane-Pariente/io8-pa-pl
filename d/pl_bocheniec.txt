@@ -1,0 +1,3 @@
+@pl_bocheniec|50.6|20.2|pl|Bocheniec
+Ośrodek Wczasowy Wierna|h|||55b|28-366||1h6|109|o
+Ośrodek Wczasowy Ptaszyniec|ch|||55c|28-366||1gw|10j|mo

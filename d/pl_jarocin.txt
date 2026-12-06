@@ -1,0 +1,11 @@
+@pl_jarocin|50.4|17.3|pl|Jarocin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Jarota|h|1|50|Sportowa 6|63-200|||||1
+Hotel-restauracja Słoneczna|h|3|38|Al. Niepodległości 34A|63–200|||||1
+Mr Hostel|ah||22||||c40|1em|o
+Walcerek|h|3|13|Poznańska 73|63-200||c8w|1g1||1
+Turysta|h|1|12|Chrobrego 51|63-200|||||1
+Kasyno|h|3|10|Wojska Polskiego 42|63-200|||||1
+Agroturystyka "Zacisze"|mh||||||1mi|138k|o
+Agroturystyka u Małgosi|mh|||10/2|37-405||18f|12t9|o
+Słoneczna|h|3||Aleja Niepodległości 34A|63-200||c40|1ew|o

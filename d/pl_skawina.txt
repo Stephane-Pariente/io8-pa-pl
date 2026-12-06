@@ -1,0 +1,7 @@
+@pl_skawina|49.8|19.7|pl|Skawina
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dworek Skawiński|h|3|29|Kublińskiego 4|32-050||1bz|y6||1
+Spokojny Sen|mh||6|Łanowa 40|32-050||1d1|14x|o
+Minor|h|||Ogrody 21|32-050||1bg|11q|o
+Noclegi u Beaty|h|||Robotnicza 16A|32-050||1e3|sn|o
+Chalet (nom non renseigné)|ch|||Maleniec 35|||1ab|1d2|mo

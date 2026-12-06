@@ -1,0 +1,3 @@
+@pl_blachownia|52.0|19.8|pl|Blachownia
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dom  Wycieczkowy|x||17|Sportowa 1|42-290||tr|13z|m|1

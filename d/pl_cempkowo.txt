@@ -1,0 +1,5 @@
+@pl_cempkowo|52.4|20.3|pl|Cempkowo
+Bizarro|h|||53a|09-100||1ic|zn|o
+Działka|ch||||||23g|1t6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||10x|16k|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15x|1oo|mo

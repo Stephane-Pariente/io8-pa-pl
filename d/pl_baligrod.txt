@@ -1,0 +1,9 @@
+@pl_baligrod|49.2|22.1|pl|Baligród
+Chalet (nom non renseigné)|ch||||||101|1hz|mo
+Chalet (nom non renseigné)|ch|||Podgłębokie 3A|38-606||15a|1ip|mo
+Chalet (nom non renseigné)|ch||||||15j|1hg|mo
+Domki "Pod Skałką"|ch||||||10j|1gw|mo
+Domki Eldorado|ch||||||109|1h0|mo
+Domki Nad Rozlewiskiem|ch||||||10p|1gl|mo
+Domki w Bieszczadach|ch||||||15k|1go|mo
+Motel (nom non renseigné)|mo||||||124|1ft|mo

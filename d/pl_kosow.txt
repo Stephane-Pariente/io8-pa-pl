@@ -1,0 +1,7 @@
+@pl_kosow|51.2|20.9|pl|Kosów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Złoty Karpik|h|2|11|74|26-624||186|17g||1
+Chełmiński s.c. Centrum konferencyjno - rozrywkowe|h||||||10s|1bj|o
+Dom Weselny "Złoty Dworek"|mh||||||118|1i2|o
+Hotel Luka|h||||||1c4|1ct|o
+Siedlisko|mh||||||11z|1l7|o

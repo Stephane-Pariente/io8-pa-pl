@@ -1,0 +1,4 @@
+@pl_serokiwies|52.1|20.3|pl|Seroki Wieś
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Chabrowy Dworek|h|3|49|138a|96-515|||||1
+Hôtel (nom non renseigné)|h|3||138a|96-515||uw|155|mo

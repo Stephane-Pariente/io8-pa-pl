@@ -1,0 +1,5 @@
+@pl_zlockie|49.2|20.7|pl|Złockie
+Arche Metalowiec Muszyna|h|||Złockie 110|33-370||1ai|1fj|o
+Dom Wczasowy Kolejarz|h|||77|33-370||1ay|1f8|o
+Hotel Muszyna|ah|||103|33-370||1a2|1fz|o
+Maison d'hôtes (nom non renseigné)|mh|||77a|33-370||1as|1fm|mo

@@ -1,0 +1,6 @@
+@pl_kamionka|50.0|18.9|pl|Kamionka
+Leśny Pałac|h||6|79b|39-122||13v|lcx|o
+AGR Pod Brzózkami|mh|||25|82-200||vax|13j|o
+Ośrodek Szkoleniowo-Wypoczynkowy Folwark CYZIÓWKA|ah||||||1am|lle|o
+Siedlisko Kamionka 29|mh|||29|11-300||tca|h0j|o
+Chalet (nom non renseigné)|ch||||||v8d|132|mo

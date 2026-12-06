@@ -1,0 +1,36 @@
+@pl_dziwnow|53.9|14.6|pl|Dziwnów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Stary Dziwnów|h|3|37|Kościelna 40|72-420||zk|1ag||1
+Astoria|ah|||Kaprala Koniecznego 5|72-420||zx|1af|o
+Bursztyn Park|mh||||||yi|157|o
+Dankar|mh||||||106|1aw|o
+Dom Gościnny "Morskie Opowieści"|mh|||Elizy Orzeszkowej 4|||yb|140|o
+Dom Gościnny "Złota Rybka"|mh|||Adama Mickiewicza 43b|72-420||yt|16n|o
+Enea|mh||||||y6|15l|o
+Justynka|mh|||Wybrzeże Kościuszkowskie 25|72-420||zl|1bn|o
+Lilu Apartamenty|mh||||||wt|113|o
+MARCO pokoje i apartamenty|mh|||Wybrzeże Kościuszkowskie 26|72-420||zk|1ca|o
+MEDYK Ośrodek Wczasowy PUM|mh|||Jana Matejki 10A|||zu|1an|o
+Morska Chatka nad Dziwną|mh|||Dziwna 16e|72-420||wb|111|o
+Noclegi u Marii|mh||||||xz|119|o
+OW Burstyn|mh||||||yg|157|o
+Ośrodek Wczasów Pracowniczych Urzędu Miasta Gorzowa Wlkp.|mh||||||yi|14a|o
+Ośrodek Wypoczynkowy „Na Wydmie”|mh||||||zk|18o|o
+Plaża Klub - Ośrodek Wypoczynkowy|ah||||||zn|194|o
+Pokoje Gościnne Rest|mh|||Pionierska 6|72-420||zd|1ag|o
+Pokoje gościnne Astra|mh||||||y5|15i|o
+Porta Mare Apartamenty|mh|||Wolności 38|72-420||12d|1mi|o
+Przy plaży|mh||||||11z|1mc|o
+Szyper|mh|||Dziwna 13b|72-420||ww|13s|o
+Willa Nawigator|mh|||Wybrzeże Kościuszkowskie 8|72-420||ze|1bq|o
+Boss|x|2|16|Kościelna 11|72-400||z9|17m|m|1
+Pokoje Bosman Apartamenty|ap||4|Stefana Żeromskiego 1|72-420||xx|139|mo
+Apartment Clara|ap|||Wybrzeże Kościuszkowskie 6G|72-420||z2|1c0|mo
+Chalet (nom non renseigné)|ch||||||zz|1av|mo
+Chalet (nom non renseigné)|ch||||||104|1a3|mo
+Chalet (nom non renseigné)|ch||||||w1|10l|mo
+Maison d'hôtes (nom non renseigné)|mh|||Adama Mickiewicza 28|72-420||y7|14v|mo
+Maison d'hôtes (nom non renseigné)|mh||||||z4|1at|mo
+Osada nad Dziwną|ch||||||wg|10m|mo
+U Zajączka|ap||||||zb|1ap|mo
+Willa Grażyna|ap||||||ys|16i|mo

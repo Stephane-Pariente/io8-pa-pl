@@ -1,0 +1,21 @@
+@pl_pila|51.8|16.6|pl|Piła
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Gromada***|h|3|176|al. Piastów 15|64-920||af5|12k||1
+Gromada **|h|2|48|al. Piastów 15|64-920||af5|12k||1
+Hotel Hołubowski|h|2|36|Orla 67|64-920|||||1
+Kwant|h||19|Aleja Powstańców Wielkopolskich 185|64-920||ajf|19h|o
+Forma|h|3|14|Żeromskiego 90|64-920||ac5|vu||1
+Gringo|h|3|10|Ogrodowa 25|64-920||ag4|1dh||1
+Motel Orion|mo|2|10|Siemiaradzkiego 16|64-920|||||1
+Zajazd Stawisko|mo|1|10|Motylewska 3|64-920|||||1
+Agroturystyka Mirabelka Bon Séjor|mh|||10a|||16a|a68|o
+Arche Hotel|h|||Marszałka Józefa Piłsudskiego 1|64-920||ael|12x|o
+Classic|mo||||||ag3|16r|o
+Geovita Piła-Płotki|h||||||alh|1rl|o
+Gwda|h|||Henryka Dąbrowskiego 8|64-920||agi|14b|o
+Hołubowski Hotel & Restaurants|h|||Orla 67|64-920||a0n|14z|o
+Pokoje gościnne Stolarnia|h|||Wojciecha Kossaka 195|64-920||aj8|1fj|o
+Szkolne Schronisko Młodzieżowe Staszicówka|ah|||Stefana Okrzei 4|64-920||adi|10v|o
+Westernland|mh||||||1gt|a5t|o
+Zajazd TARCZA|mo|||Aleja Powstańców Wielkopolskich 182|64-920||akk|1bn|o
+Hôtel (nom non renseigné)|h||||||a0m|150|mo

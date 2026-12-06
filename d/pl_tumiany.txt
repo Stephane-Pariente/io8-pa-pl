@@ -1,0 +1,9 @@
+@pl_tumiany|53.7|20.6|pl|Tumiany
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Folwark Tumiany|mh||||||v7|1kp|o
+Zalesie Mazury Active SPA|h||||||109|12d|o
+Camping Tumiany|x|4||1a|11-010||||m|1
+Chalet (nom non renseigné)|ch|||1b|||v6|1hn|mo
+Domki nad jeziorem|ch||||||yl|10u|mo
+Hôtel (nom non renseigné)|h||||||v3|1jm|mo
+Maison d'hôtes (nom non renseigné)|mh|||7|||v7|1kq|mo

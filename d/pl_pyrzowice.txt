@@ -1,0 +1,6 @@
+@pl_pyrzowice|50.3|18.9|pl|Pyrzowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Moxy Katowice Airport|h|3|100|wolności 90|42-625||1b0|1ch||1
+De Silva Inn|h|3|77|Równoległa 2|42-625|||||1
+Euro Parking Noclegi|h|||Wolności 45|42-625||18l|1bk|o
+Hotel DeSilva Inn|h|||Równoległa 2|42-625||18l|1er|o

@@ -1,0 +1,3 @@
+@pl_cichowo|51.8|16.8|pl|Cichowo
+Hotel|h|||Osiedle Soplicowo 5|64-010||1hp|1dw|o
+Szkolne Schronisko Młodzieżowe|ah||||||1cp|1do|o

@@ -1,0 +1,6 @@
+@pl_pokrzywna|50.1|17.3|pl|Pokrzywna
+Agroturystyka Bogumiła|mh||9||||1e6|1dh|o
+Ośrodek Chrobry|h||||||1ev|1cj|o
+Ośrodek Natura|h||||||1f3|1cr|o
+Ośrodek Szkoleniowo-Wypoczynkowy Sudety|h|||75|48-267||1fk|1cs|o
+Szkolne Schronisko Młodzieżowe w Głuchołazach|ah||||48-267||1er|1c4|o

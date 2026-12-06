@@ -1,0 +1,18 @@
+@pl_ustrzykigorne|48.9|22.5|pl|Ustrzyki Górne
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Górski Pttk|h|1|62|1|38-713||1m2|16s||1
+Terebowiec|ah||15|14|38-713||1k6|174|o
+Rezerwat Ustrzyki Górne|mh||13||||1kr|14g|o
+Lubega|mh||3|9/1|38-714||1jk|16b|o
+Archidiecezjalny Dom Rekolekcyjny im. bł. Jana Pawła II|mh|||13|38-713||1kk|15u|o
+Carynka|mh|||16|||1kh|175|o
+Kremenaros|ah||||||1kq|148|o
+Kwatery pod 12|mh|||12|38-714||1jt|166|o
+Kwatery u Anety|mh|||10|38-714||1jn|167|o
+Noclegi Ustrzyki Górne|mh|||5|38-714||1kj|149|o
+Noclegi z Żarełkiem|mh|||6|38-714||1kh|145|o
+Pod Szerokim Wierchem|mh|||17/2|38-714||1kj|173|o
+Połoninka|mh|||17/1|38-714||1kj|174|o
+U Gabrysia i Tatiany|mh|||11|38-714||1jq|166|o
+Zajazd pod Caryńską|h|||1a|38-714||1le|15k|o
+Maison d'hôtes (nom non renseigné)|mh||||||1kf|178|mo

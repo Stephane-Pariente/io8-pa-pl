@@ -1,0 +1,11 @@
+@pl_mikoszewo|54.2|18.8|pl|Mikoszewo
+Barcelona Rooms|mh|||Bursztynowa 10|82-103||11q|1ac|o
+Dom Wczasowy Janina|mh|||Gdańska 22|82-103||112|1bj|o
+Leśny Zakątek|h|3||Gdańska 14|82-103||11a|1cz|o
+Ośrodek Wczasowo-kolonijny Korona|h|3||Gdańska 16|82-103||117|1ch|o
+Ośrodek wypoczynkowy SOLAR|h||||||11k|1c9|o
+Sunports.pl|ap||5|Spacerowa 11|82-103||10r|1co|mo
+Maison d'hôtes (nom non renseigné)|mh|||Leśna 6|82-103||11t|1d1|mo
+Maison d'hôtes (nom non renseigné)|mh|||Gdańska 48B|82-103||11b|18s|mo
+Maison d'hôtes (nom non renseigné)|mh||||||119|158|mo
+Maison d'hôtes (nom non renseigné)|mh||||||11h|19p|mo

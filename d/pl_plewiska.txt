@@ -1,0 +1,4 @@
+@pl_plewiska|0|0|pl|Plewiska
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Figa|h|3|10|Grunwaldzka 512|62-064|||||1
+Zacisze|x|3|16|Grunwaldzka 471|62-064||||m|1

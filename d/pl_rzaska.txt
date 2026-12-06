@@ -1,0 +1,3 @@
+@pl_rzaska|49.9|19.7|pl|Rząska
+Neohotel|h||17|Topolowa 12|30-199||1hb|10s|o
+Pokoje Pod Różą|h|||Topolowa 21|30-199||1hv|11o|o

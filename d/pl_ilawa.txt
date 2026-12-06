@@ -1,0 +1,13 @@
+@pl_ilawa|53.4|19.4|pl|Iława
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Grandhotel Tiffi|h|5|155|Dąbrowskiego 9|14-200||1kc|188||1
+Hotel Stary Tartak|h|4|43|Biskupska 5|14-200|||||1
+Hotel Port 110|h|3|27|Konstytucji 3 Maja 7|14-200||1j4|17k||1
+ApartHotel Admirał|mh|||Karola Chodkiewicza 20|14-200||1jr|168|o
+Apartamenty Kapitańskie|mh|||Karola Chodkiewicza 18|14-200||1jr|165|o
+Barakuda|mh|||Karola Chodkiewicza 12|14-200||1jv|15v|o
+Tawerna Kaper|h||||||1hv|19i|o
+Villa Orient|mh||||||1js|162|o
+Willa Alwa|mh|||Henryka Sienkiewicza 18|14-200||1jg|15t|o
+Zesp. Plac. Szkoln.- Wychow. Szkol. Schron. Młodz.|x||9|10a|14-200||||m|1
+Auberge de jeunesse (nom non renseigné)|ah|||Henryka Sienkiewicza 9|||1jb|15h|mo

@@ -1,0 +1,12 @@
+@pl_kutno|52.1|19.2|pl|Kutno
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Stacja Kutno|h|1|43|Łąkoszyńska 127|99-300||ut|1fb||1
+Rondo|h|2|30|Mickiewicza 3|99-300||10u|16b||1
+Awis|h|2|26|Łęczycka 8|99-300||yq|13s||1
+Hubertus|h|3|16|Malina 46|99-300||z8|1k1||1
+Inner City|h|3|16|3-go Maja 32|99-300||zp|152||1
+Zajazd U Liska|h|2|13|Łąkoszyńska 238|99-300|||||1
+Czajkowski Hotel|h||||||103|194|o
+Dworek CukroVia|h|||Tadeusza Kościuszki 9|99-300||114|19l|o
+Hostel Soleil|ah|||Fryderyka Chopina 6c|99-300||yu|12f|o
+Hotel Oleńka|h|||Dudki 6|99-300||wq|12a|o

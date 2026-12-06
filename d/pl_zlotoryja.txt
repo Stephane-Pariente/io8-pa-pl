@@ -1,0 +1,5 @@
+@pl_zlotoryja|51.0|15.8|pl|Złotoryja
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Gold|h|3|50|pl. Reymonta 7|59-500|||||1
+Szkolne Schronisko Młodzieżowe "zacisze"|x||8|Kolejowa 2|59-500||z0|vh|m|1
+Szkolne Schronisko Młodzieżowe "zacisze"|x||7|Kolejowa 4|59-500||z0|vh|m|1

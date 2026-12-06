@@ -1,0 +1,5 @@
+@pl_myslowice|50.0|19.0|pl|Mysłowice
+Hotel Akcept SA|h|||Mikołowska 29|||1sf|wi|o
+Trojak|h|||Stadionowa 11|41-400||1qz|12u|o
+mPark|ah||||||1is|15d|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1td|13c|mo

@@ -1,0 +1,3 @@
+@pl_modliszewice|0|0|pl|Modliszewice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Świętokrzyski Ośrodek Doradztwa Rolniczego|h|1|31|Piotrkowska 30|26-200|||||1

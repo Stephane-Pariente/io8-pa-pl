@@ -1,0 +1,4 @@
+@pl_osiedlewilga|51.7|21.2|pl|Osiedle Wilga
+Ośrodek Wypoczynkowy Politechniki Warszawskiej|mh||||||105|1l2|o
+Ośrodek wypoczynkowy Świt Wilga|mh|||Borowików 8|08-470||10e|1j6|o
+Maison d'hôtes (nom non renseigné)|mh||||||xs|1k3|mo

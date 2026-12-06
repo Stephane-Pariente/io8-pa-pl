@@ -1,0 +1,3 @@
+@pl_kromerowo|53.7|20.7|pl|Kromerowo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Azzun Orient Spa & Wellness|h|4|63|28|11-010||zt|xu||1

@@ -1,0 +1,23 @@
+@pl_inowroclaw|52.6|18.0|pl|Inowrocław
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Bast|h|3|45|Królowej Jadwigi 35|88-100||1it|1zc||1
+Hotel Focus Premium Inowrocław|h|4|34|Solankowa 17|88-100|||||1
+Willa Pod Różami|mh||14|Aleja Henryka Sienkiewicza 11|88-100||1io|1xu|o
+Hotel ""park""|h|2|11|Świętokrzyska 107|88-100||1hk|1vu||1
+Villa Solankowa|mh||6|Solankowa 72|88-100||1i1|1vv|o
+Focus|h|||Solankowa 17|88-100||1if|1yl|o
+Gościniec Pod Młynem|h||||||1gl|2av|o
+Hotel Penelopa|h|4||Solankowa 8|||1iq|1z0|o
+Hotel Solny Dom|h|||Rąbińska 1|||1hj|1to|o
+Jaśminowy Gaj|mh||||||162|27y|o
+Karczma Kujawska|h||||||1jj|1mr|o
+Lew Hostel|ah|||Królowej Jadwigi 1|88-100||1ic|1zw|o
+Maciejewscy|mh|||Marii Konopnickiej 9|||1ie|1wj|o
+Sanatorium Energetyk|h|||Zygmunta Wilkońskiego 2|||1hr|1vv|o
+Sanatorium Oaza|h|||Świętokrzyska 76|||1hr|1w7|o
+Solanki Medical Spa ***|h|||Zygmunta Wilkońskiego 23|88-100||1if|1vg|o
+Willa Bajka|mh|||Solankowa 58|||1i5|1wj|o
+Willa Józefina|mh|||Aleja Henryka Sienkiewicza 47|||1id|1vs|o
+Willa Victoria|mh|||Aleja Powstańców 9|||1ij|1ut|o
+Chalet (nom non renseigné)|ch||||||1nv|1dv|mo
+Hôtel (nom non renseigné)|h||||||1rg|2di|mo

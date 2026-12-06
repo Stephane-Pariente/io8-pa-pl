@@ -1,0 +1,10 @@
+@pl_przywidz|54.0|18.2|pl|Przywidz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Las i Woda|mh|||Jeziorna 6|83-047||1i9|107|o
+Noce i Dnie|mh||||||14p|1u0|o
+Osada 49|h||||||14u|1vm|o
+CAMPING nr 20|x|2||Gdańska 19|83-047||||m|1
+Chalet (nom non renseigné)|ch||||||1hq|z6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ia|102|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wczasowa 11|83-047||1hu|z6|mo
+Półwysep Zacisze|ch||||||1iq|122|mo

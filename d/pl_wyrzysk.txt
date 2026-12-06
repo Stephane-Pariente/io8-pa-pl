@@ -1,0 +1,5 @@
+@pl_wyrzysk|53.2|16.9|pl|Wyrzysk
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dom Polski|h|1|11|pl. Wojska Polskiego 2|89-300||19n|130||1
+Centrum Wypoczynkowo-Konferencyjne Zacisze|mh||||||19d|wh|o
+Maison d'hôtes (nom non renseigné)|mh||||||19e|wd|mo

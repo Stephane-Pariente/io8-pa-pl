@@ -1,0 +1,4 @@
+@pl_przylekow|49.5|19.1|pl|Przyłęków
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Żywiecki Medical Spa & Sport|h|4|21|Kępka 3|34-331|||||1
+Hotel Żywiecki|h|||Kępka 3|34-331||10g|17m|o

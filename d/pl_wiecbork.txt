@@ -1,0 +1,19 @@
+@pl_wiecbork|53.2|17.3|pl|Więcbork
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+"pod Koroną"|h|2|10|Gdańska 30a|89-410||19e|1hd||1
+Internat Centrum Kształcenia Zawodowego i Ustawicznego w Więcborku|ah|||Aleja 600-lecia 9|89-410||17c|1fp|o
+Motel|mo||||||165|1cs|o
+Olimpijka Motel|mh|||Sportowa 2a|89-410||153|1gm|o
+Ośrodek Wczasowy Przy Lesie w Więcborku|mh||||||14v|1h1|o
+Ośrodek Wczasowy „Krajna”|mh|||Strzelecka 39|89-410||14z|1h1|o
+Ośrodek Wczasowy „Na Wzgórzu”|mh|||Sportowa 2|89-410||152|1g9|o
+Ośrodek Wypoczynkowy „Panorama”|mh|||Wyzwolenia 21|89-410||14g|1f7|o
+Ośrodek Wypoczynkowy „Tęcza”|mh||||||14w|1g4|o
+Ośrodek wczasowy RIVA|mh|||Sportowa 3|89-410||14j|1gh|o
+Pensjonat Widok|mh|||Sportowa 1|89-410||14z|1gt|o
+Polonia|ah||||||1yd|1sm|o
+Hôtel (nom non renseigné)|h||||||1yg|1sm|mo
+Motel (nom non renseigné)|mo||||||16h|1gr|mo
+Ośrodek Wczasowy ,,Z Widokiem''|ch|||Szkolna 1|89-410||14o|1fw|mo
+Ośrodek Wczasowy Kamiński|ch||||||140|1en|mo
+Ośrodek Wczasowy „Flis”|ch||||||14l|1g2|mo

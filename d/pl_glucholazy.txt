@@ -1,0 +1,7 @@
+@pl_glucholazy|50.2|17.2|pl|Głuchołazy
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Sudety|h|2|20|Al. Jana Pawła 2 25|48-340||u4|1eh||1
+Gościniec Pod Bukiem|mh||||||tq|1eh|o
+Skowronek|h|||Generała Władysława Andersa|48-340||tw|1bz|o
+Banderoza|ch||||||uy|1h9|mo
+Ośrodek Wczasowo-Wypoczynkowy „Ruch”|ch|||Generała Władysława Andersa|48-340||va|1ab|mo

@@ -1,0 +1,12 @@
+@pl_maleciche|49.1|19.9|pl|Małe Ciche
+Pokoje Gościnne "Pod Limbami"|h||6|29a|34-531||1ld|1ak|o
+Apartamenty|h|||Lichajówki 7|||1mu|18y|o
+Danuta Łukaszczyk|mh|||82b|34-531||1k1|1d5|o
+Gościniec Polana Błociska|mh||||||1ie|1bt|o
+Gościniec nad Potokiem|mh||||||1l8|1ao|o
+Ludwina Żegleń Pokoje Gościnne|mh|||13|34-531||1mj|1ba|o
+U Anety|mh|||82a|34-531||1k1|1db|o
+U Zosi i Jaśka|h|||20|34-531||1lv|1ao|o
+Willa Dorula|h||||||1l7|1bf|o
+Willa Tatry|mh||||||1m5|1af|o
+Willa Zgorzelisko|mo|||90|34-531||1kq|1hj|o

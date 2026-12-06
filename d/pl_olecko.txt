@@ -1,0 +1,9 @@
+@pl_olecko|53.9|22.3|pl|Olecko
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Colosseum|h|3|35|Gołdapska 12|19-400||142|1iq||1
+Mazurski Dwór|h||||||xn|1g2|o
+Olecko|h|3||Parkowa 11|||158|1jh|o
+Ośrodek Wypoczynkowy "Skarpa"|ah|||Jana Sembrzyckiego 20|||140|1kw|o
+Appartement touristique (nom non renseigné)|ap||||||14h|1rp|mo
+Hôtel (nom non renseigné)|h||||||183|1gk|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kotowina 4|||19l|2wd|mo

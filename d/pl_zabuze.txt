@@ -1,0 +1,23 @@
+@pl_zabuze|52.1|22.9|pl|Zabuże
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dwór w Zabużu Hotel Spa|h|3|17|40|08-220||1ny|15d||1
+Agroturistika|mh||||||1iz|143|o
+Agroturystyka|mh||||||1r0|15g|o
+Agroturystyka - Maria Charkiewicz|mh||||||1sh|14j|o
+Agroturystyka - Zbigniew Mormol|mh||||||1t2|12e|o
+Agroturystyka Nad Bugiem|mh|||41a|08-221||1mi|14w|o
+Apart Hostel Korolówka Mielnik|ah||||||1t5|12o|o
+Hotel Partner|h|2|||||1ee|15m|o
+Maria Iwanowska|mh||||||1tc|11o|o
+Ośrodek Wypoczynkowy "U Floriana"|mh||||||1rn|14o|o
+Relaks|h||||||1gk|13z|o
+Stara Wozownia|mh||||||1nq|155|o
+Urocza|h||||||1ez|15h|o
+Chalet (nom non renseigné)|ch||||||1de|14f|mo
+Chalet (nom non renseigné)|ch||||||1u5|x8|mo
+Ośrodek Wczasowy Partner Turuta Sp. z o.o.|ch||||||1en|15t|mo
+Ośrodek i pensjonat Urocza|ch||||||1ez|15g|mo
+Ośrodek szkoleniowo-wypoczynkowy As|ch||||||1gy|14l|mo
+Ośrodek wypoczynkowy Ostoja|ch||||||1gf|14m|mo
+Ośrodek wypoczynkowy Relaks|ch||||||1gj|140|mo
+Ośrodek wypoczynkowy Skarpa|ch||||||1g4|14r|mo

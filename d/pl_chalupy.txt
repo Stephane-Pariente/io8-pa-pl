@@ -1,0 +1,5 @@
+@pl_chalupy|0|0|pl|Chałupy
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Meridian|h|4|26|Kaperska 2|84-131|||||1
+Hotel 77|h|3|13|Kaperska 77|84-120|||||1
+Ekolaguna Camping Nr 5|x|2||Kaperska|84-131||||m|1

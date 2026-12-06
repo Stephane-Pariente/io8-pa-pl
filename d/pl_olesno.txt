@@ -1,0 +1,10 @@
+@pl_olesno|50.7|17.1|pl|Olesno
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Alexandra|h|2|16|Wlk. Przedmieście 35|46-300||dpn|1d2||1
+Olesno|h|3|16|Krzywa 1|46-300||1dj|a7r||1
+Po Prostu Pysznie|mh||9||||dp4|12t|o
+Agro Modrzewiowe wzgorze|h||||||dhm|16o|o
+Bachus|h||||||dpt|1g2|o
+Hotel "Aleksandra"|h|||Wielkie Przedmieście 35|46-300||1cg|a70|o
+Restauracja i Hotel "Na Kamieniu"|h||||||1dr|ap7|o
+U Wąsińskich|h||||||1eh|aeq|o

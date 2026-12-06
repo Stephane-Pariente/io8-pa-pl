@@ -1,0 +1,3 @@
+@pl_podgorki|50.8|15.7|pl|Podgórki
+Nowa Prowincja|mh||10||||1c4|ry|o
+Apikraina|mh||5|1b|59-550||185|xk|o

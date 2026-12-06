@@ -1,0 +1,4 @@
+@pl_kaczorki|50.4|23.0|pl|Kaczórki
+Czardasz Kaczórki|mh||||||1ap|16v|o
+Ośrodek Wypoczynkowy "Sosnowa"|mh|||118|22-440||1ag|14b|o
+Chalet (nom non renseigné)|ch||||||1ak|14f|mo

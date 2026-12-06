@@ -1,0 +1,3 @@
+@pl_karczowiska|51.2|16.0|pl|Karczowiska
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Chata Karczowiska|h|3|24|4|59-307||tt|18g||1

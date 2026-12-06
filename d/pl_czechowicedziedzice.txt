@@ -1,0 +1,9 @@
+@pl_czechowicedziedzice|49.7|18.8|pl|Czechowice-Dziedzice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Ahotel|h|2|41|Droga Krajowa Nr 1|43-503||1s8|1h3||1
+Dworek Eureka|h|||Bolesława Prusa 64|43-500||1kh|1nw|o
+Gościniec|h|||Łukowa 39|43-502||1iu|1oa|o
+Pokoje gościnne|mh||||||1pp|1j0|o
+Rist|h|||Brzeziny 4|43-500||1j4|1j5|o
+Willa Eureka|h||||||1n8|1km|o
+hostel 245|ah|||Legionów 245|43-500||1bj|1rm|o

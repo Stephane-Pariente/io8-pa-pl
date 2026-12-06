@@ -1,0 +1,9 @@
+@pl_kobylagora|51.2|17.6|pl|Kobyla Góra
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Chatka u Dawka|mh|||Droga Księdza Wincentego Rudy 5|63-507||1cp|1rz|o
+Gościniec w Starym Zamku|mh||||||1bi|1ks|o
+Nad Zalewem. Ośrodek szkoleniowo - wypoczynkowy|h|||Kazimierza Tetmajera 4|63-507||1e5|1rm|o
+Maciejanka|x|3|20|Słoneczna 23|63-507||||m|1
+Appartement touristique (nom non renseigné)|ap||||||1sx|1i6|mo
+Hôtel (nom non renseigné)|h|||Słoneczna 23|63-507||1ep|1ty|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ot|1vu|mo

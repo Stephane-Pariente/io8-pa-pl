@@ -1,0 +1,6 @@
+@pl_czajowice|50.0|19.6|pl|Czajowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Łokietek|h|3|32|Ojcowska 126|32-089||1ic|1hf||1
+Agroturystyka Przy Łabajowej|mh||||||1e2|1fg|o
+U Elizy|mh||||||1h3|1je|o
+Maison d'hôtes (nom non renseigné)|mh||||||1hg|1k1|mo

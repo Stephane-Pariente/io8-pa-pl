@@ -1,0 +1,4 @@
+@pl_waszeta|53.4|20.2|pl|Waszeta
+Ośrodek Szkoleniowo-Wypoczynkowy ZHP Perkoz|h|||1|11-015||1gp|1ek|o
+Schronisko|mo||||||1k0|1d2|o
+ZielonoMi Zielonowo noclegi nad jeziorem Pluszne|mh||||||1jy|1d8|o

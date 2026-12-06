@@ -1,0 +1,30 @@
+@pl_murzasichle|49.2|19.9|pl|Murzasichle
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Tatry|h|3|50|Małe Ciche 91|34-531|||||1
+Kopieniec Fizjo - Med & Spa|h|4|28|Budzowa 45G|34-531||vp|10k||1
+Apartamenty Liliowe|mh||||||w0|13s|o
+Dom wczasowy Kasprowy|mh||||||sg|12f|o
+Leśne Zacisze|mh|||Stary Bór 4a|||uq|14w|o
+Pod Reglami|mh|||Sądelska 55b|34-531||v8|13w|o
+Pokoje Gościnne Betka|mh|||Sądelska 13|34-531||x6|139|o
+Pokoje u Gosi i Pawła|mh||||||wk|13x|o
+Tatry De Luxe|h||||||xs|12u|o
+Tawran|mh||||||xa|13h|o
+U Gąsienicy|mh||||||xa|137|o
+U Marzenki|mh||||||wf|13x|o
+U Tośki 3|mh||||||w8|10l|o
+U Zbójnika - Ośrodek Wczasowy|mh|||Sądelska 27A|34-531||wh|13m|o
+Willa Karpatia|mh|||Budzowa 2|34-531||se|12u|o
+Willa Misiaga|mh||||||xv|138|o
+Willa Modrzewiowy Dwór|mh||||||v3|14o|o
+Willa Tatry|mh||||||wo|13l|o
+Zespół Tatry - Hotel Tatry i Budynek Turystyczny|h|3||Małe Ciche 91|34-531||u2|1gl|o
+Sądelski Dwór|x|4|38|Budzowa 40d|34-531||||m|1
+Appartement touristique (nom non renseigné)|ap||||||xe|14b|mo
+Hôtel (nom non renseigné)|h||||||xf|146|mo
+Maison d'hôtes (nom non renseigné)|mh||||||xw|13y|mo
+Maison d'hôtes (nom non renseigné)|mh||||||vt|112|mo
+Maison d'hôtes (nom non renseigné)|mh||||||tq|13t|mo
+Maison d'hôtes (nom non renseigné)|mh||||||ui|13v|mo
+Maison d'hôtes (nom non renseigné)|mh||||||ux|147|mo
+Maison d'hôtes (nom non renseigné)|mh|||Sądelska 34|34-531||w6|13x|mo

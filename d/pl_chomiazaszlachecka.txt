@@ -1,0 +1,6 @@
+@pl_chomiazaszlachecka|52.6|17.6|pl|Chomiąża Szlachecka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Herbarium Hotel&spa|h|4|54|Chomiąża Szlachecka 2|88-410||15y|1uw||1
+Maison d'hôtes (nom non renseigné)|mh||||||14h|1s7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17z|1ui|mo
+Maison d'hôtes (nom non renseigné)|mh||||||14q|1fe|mo

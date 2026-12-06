@@ -1,0 +1,3 @@
+@pl_kepa|0|0|pl|Kępa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Bonifacio Spa & Sport Resort|h|4|56|84|09-110|||||1

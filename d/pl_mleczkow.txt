@@ -1,0 +1,4 @@
+@pl_mleczkow|51.3|20.9|pl|Mleczków
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Karo|h|1|18|Jana Pawła II 2|26-652|||||1
+KARO - Hotel, Restauracja|h|||Jana Pawła II 2|26-652||z0|182|o

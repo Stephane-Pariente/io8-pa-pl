@@ -1,0 +1,6 @@
+@pl_mokra|51.9|20.7|pl|Mokra
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Park Kajetany|h|3|34|7|05-830||1ir|xs||1
+Agroturystyka|mh||||||1g6|y8|o
+Pensjonat Willa Rosa|h||||||1dx|11l|o
+Maison d'hôtes (nom non renseigné)|mh||||||1ew|101|mo

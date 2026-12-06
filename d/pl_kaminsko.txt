@@ -1,0 +1,5 @@
+@pl_kaminsko|50.7|16.9|pl|Kamińsko
+Hotel Przystajn|h||||42-141||1hm|dmm|o
+Novel House|h|||24|62-095||e4a|1a2|o
+Pensjonat Agroturystyczny Dom Pod Modrzewiami|mh|||19|42-142||tl|dzh|o
+Maison d'hôtes (nom non renseigné)|mh||||||v5|dru|mo

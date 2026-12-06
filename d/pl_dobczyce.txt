@@ -1,0 +1,14 @@
+@pl_dobczyce|49.7|19.9|pl|Dobczyce
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Dobczyce|h|3|48|Jałowcowa 30|32-410||1d1|1aw||1
+Dwór Sieraków|h|4|27|Sieraków 233|32-410|||||1
+Kasztelan|h|3|13|Przedbronie 3|32-410||1d5|1hb||1
+Podzamcze|h|3|12|Wąska 1|32-410||1e7|1ge||1
+Noclegi|mh|||Mostowa 5|32-410||1fb|1ew|o
+Ranczo Rozwój Relaks Dziki Sad|mh||||||17j|1qr|o
+Villa "Eko Galicja"|mh||||||17a|1r2|o
+Chalet (nom non renseigné)|ch||||||1je|1uo|mo
+Chalet (nom non renseigné)|ch||||||1fd|1fi|mo
+Chalet (nom non renseigné)|ch||||||181|1q8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1dc|1kf|mo
+Noclegi-Dobczyce|ch|||Turystyczna 10|32-410||1fe|1fl|mo

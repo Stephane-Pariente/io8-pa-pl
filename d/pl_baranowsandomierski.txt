@@ -1,0 +1,11 @@
+@pl_baranowsandomierski|50.3|21.3|pl|Baranów Sandomierski
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zamkowy|h|3|47|Zamkowa 20|39-450|||||1
+Agroturystyka|mh|||Leopolda Okulickiego|||1js|1v5|o
+Agroturystyka "Pod Lipami"|mh||||||1lm|1ts|o
+Bocianówka|mh||||||1i3|1vc|o
+Sosnowa Oaza|h|||Adama Mickiewicza 5|||1jt|1vh|o
+Szkolne Schronisko Młodzieżowe|ah|||Tadeusza Kościuszki|39-450||1ja|1uq|o
+Zajazd|h||||||1hc|1xs|o
+Zajazd pod dębami|mo||||||1td|1hk|o
+Maison d'hôtes (nom non renseigné)|mh||||||1jt|1ub|mo

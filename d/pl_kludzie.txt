@@ -1,0 +1,5 @@
+@pl_kludzie|50.9|21.6|pl|Kłudzie
+Zaciszny Nocleg|mh||2||||1t5|19m|o
+Szkolne Schronisko Młodzieżowe w Solcu nad Wisłą|ah||||||1sp|19k|o
+Maison d'hôtes (nom non renseigné)|mh||||||115|1r3|mo
+Maison d'hôtes (nom non renseigné)|mh|||64|27-320||1wg|1cm|mo

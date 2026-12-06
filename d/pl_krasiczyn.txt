@@ -1,0 +1,7 @@
+@pl_krasiczyn|49.6|22.4|pl|Krasiczyn
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zamkowy|h|3|48|179|37-741|||||1
+Hotel Impresja|h||23|157|37-741||1cg|1y5|o
+Modryna Ranczo|mh||3||||17p|23n|o
+Chata brata|ah||||||1j4|17j|o
+Leśny Zakątek w Hołubli|mh||||||1l6|1v8|o

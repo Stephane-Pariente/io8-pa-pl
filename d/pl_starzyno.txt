@@ -1,0 +1,4 @@
+@pl_starzyno|54.5|18.1|pl|Starzyno
+Pałac Kłanino|h|3|20||||21c|146|o
+Kwatera Agroturystyczna|ah|||Nowa 4|84-107||1ze|18z|o
+Motel (nom non renseigné)|mo|||Czarna Góra 1|84-106||1fq|yf|mo

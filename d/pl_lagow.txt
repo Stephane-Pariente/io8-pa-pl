@@ -1,0 +1,22 @@
+@pl_lagow|52.1|15.1|pl|Łagów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Łagów|h|2|24|Strumykowa 22|59-900|||||1
+Pałac Łagów|h|3|15|Strumykowa 22|59-900|||||1
+Zamek Joannitów|h|2|14|Kościuszki 3|66-220||1t7|1hl||1
+Miło.tu|mh|||Podgórna 11|66-220||1ri|1fe|o
+Nad Stawem|mh|||Kolonia 3|66-220||1w5|1kr|o
+Nad chmurami|mh||||||1sz|1fr|o
+Noclegi|mh||||||1rv|1ey|o
+Ośrodek Wypoczynkowy „Defka”|ah||||||1sy|1gk|o
+Piast|mh||||||1sv|1fr|o
+Picaro Pod Strzechą|h|||4|66-220||1ih|1og|o
+Pokoje "Pod Dębem"|mh||||||1sr|1fr|o
+Pokoje Gościnne MAJA|h|||Zamkowa 4|66-220||1sr|1i6|o
+Smreka - noclegi|mh|||Podgórna 6|66-220||1s0|1ff|o
+U Janeczki|mh|||Kolonia 2|66-220||1vz|1l2|o
+Villarada|mh||||||1tb|1ix|o
+Willa Maria pokoje|mh||||||1xa|1m0|o
+Zofia|mh||||||1sz|1h2|o
+Sage|x|2|22|Adama Mickiewicza 21|66-220||||m|1
+Chalet (nom non renseigné)|ch||||||1u4|1i3|mo
+Villa Vanilla|ap|||Dworcowa 3|66-220||1ts|1jl|mo

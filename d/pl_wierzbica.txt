@@ -1,0 +1,5 @@
+@pl_wierzbica|52.4|20.9|pl|Wierzbica
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Złoty Lin|h|3|14|9|05-140||10l|1b7||1
+Agroturystyka Żabi Raj|mh||5||||1du|1at|o
+Herbowy Gród|mh||||||16o|1ei|o

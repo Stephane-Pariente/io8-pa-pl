@@ -1,0 +1,18 @@
+@pl_suwalki|53.9|22.8|pl|Suwałki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Loft 1898|h|3|76|Generała Kazimierza Pułaskiego 24K|16-400|||||1
+Szyszko|h|3|68|Innowacyjna 3|16-400|||||1
+Logos|h|2|30|Tadeusza Kościuszki 120|16-400||1l0|zm||1
+Velvet|h|3|29|Kościuszki 128|16-400||1lg|zn||1
+Villa Eden & Spa|h|3|26|Noniewicza 37|16-400|||||1
+HostelWigry.pl|ah||24|Zarzecze 26|16-400||1i4|wg|o
+Akvilon|h|3|11|Kościuszki 4|16-400||1hw|zy||1
+Apartamenty-Europejska|h||||||1b6|yq|o
+Fresco Hostel|ah||||||1jt|zz|o
+Hańcza|h|||Wojska Polskiego 2|16-400||1hg|zo|o
+Hostel Texas|ah||||||1mj|15f|o
+Johnny House|ah|||Jałowcowa 2|16-400||1mi|15f|o
+Ośrodek narciarski "Dąbrówka"|mh|||Dąbrówka 10|||1lr|1ch|o
+Zajazd PRIVATE - Jan Leszczyński|mo|||Polna 9|16-400||1hp|119|o
+Pokoje gościnne Wigierskiego Parku Narodowego|ap||8|Krzywe 82|16-402||1f7|1m3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1hs|118|mo

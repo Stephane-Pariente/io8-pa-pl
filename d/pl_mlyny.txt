@@ -1,0 +1,3 @@
+@pl_mlyny|49.8|22.9|pl|Młyny
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Korczowa|h|3|26|142|37-552||1bf|17x||1

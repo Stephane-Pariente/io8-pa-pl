@@ -1,0 +1,4 @@
+@pl_jablonki|49.1|22.1|pl|Jabłonki
+Szkolne Schronisko Młodzieżowe w Jabłonkach Akademia Bieszczadzka|ah|||1|38-606||1dk|1eu|o
+Chalet (nom non renseigné)|ch||||||1d3|1ff|mo
+Jabłonkowa Osada|ch|||14|38-606||1d7|1et|mo

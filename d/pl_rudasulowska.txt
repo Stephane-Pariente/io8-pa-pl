@@ -1,0 +1,5 @@
+@pl_rudasulowska|51.3|16.9|pl|Ruda Sułowska
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Naturum|h|3|24|Ruda Sułowska 20|56-300||1my|1m6||1
+"Książęca Dolina" Domki całoroczne w Dolinie Baryczy|ch||||||18z|10b|mo
+Maison d'hôtes (nom non renseigné)|mh||||||14g|1ao|mo

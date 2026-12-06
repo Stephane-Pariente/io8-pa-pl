@@ -1,0 +1,7 @@
+@pl_kamienpomorski|53.8|14.6|pl|Kamień Pomorski
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pod Muzami|h|2|12|Gryfitów 1|72-400||1c3|1ax||1
+Marina Pallatium|h|||Rybacka 3|72-400||1c5|1aw|o
+Apartamenty MARINA HOUSE|ap||||||1bo|1a6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1bs|1a5|mo
+U Haliny|ap||||||1aq|1am|mo

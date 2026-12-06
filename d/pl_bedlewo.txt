@@ -1,0 +1,4 @@
+@pl_bedlewo|52.0|16.5|pl|Będlewo
+Pałac Będlewo|h||80|Parkowa 1|62-060||1to|1rl|o
+U Jana|ah||||||1dz|1mk|o
+Zagroda Chłopska|mh||||||1u2|1hq|o

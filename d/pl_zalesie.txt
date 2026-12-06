@@ -1,0 +1,8 @@
+@pl_zalesie|50.6|20.9|pl|Zalesie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pajero|h|3|78|Horbów Kolonia 29C|21-512||b2c|iof||1
+Gospodarstwo Agroturystyczne|mh||4|101|26-035||uv|1gm|o
+Gospodarstwo Turystyczne 85|mh||||||bd0|ixq|o
+Hotel Lotos|h|3|||||b26|iac|o
+Posiadłość Grabowszczyzna|h||||||a2c|it3|o
+Zajazd Pod Lasem|mo||||||b35|j7m|o

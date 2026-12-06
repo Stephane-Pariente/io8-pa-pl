@@ -1,0 +1,9 @@
+@pl_niedzwiedz|49.5|19.9|pl|Niedźwiedź
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Górski Raj|h|3|17|Poręba Wielka 765|34-735||rv|1be||1
+Agroturystyka Pod Brzegiem|mh||||||u3|19f|o
+Agroturystyka u Misia|mh||||||uv|19x|o
+Pokoje gościnne DUDA|mh||||||va|197|o
+U Joanny|mh||||||v7|196|o
+Amonit|x|2|23|Podobin 328|34-735||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||sc|18o|mo

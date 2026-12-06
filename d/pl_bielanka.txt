@@ -1,0 +1,4 @@
+@pl_bielanka|50.9|15.5|pl|Bielanka
+Halka Pod Starym Dębem|mh|||14|59-600||1p9|1g6|o
+Hotel|h|||59|59-600||1nz|1kl|o
+Wczasy Na Wulkanie|h||||||1fs|1lz|o

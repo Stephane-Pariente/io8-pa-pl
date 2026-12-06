@@ -1,0 +1,6 @@
+@pl_szarejki|54.0|22.1|pl|Szarejki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Jabłkowo|mh|||Jabłonowo 22|||12b|13f|o
+Szwajcaria Mazurska|mh|||Zawady Oleckie 29|||vm|1e3|o
+Chalet (nom non renseigné)|ch||||||zd|2e0|mo
+Szarejkowe Wzgórza|x|1||13|19-420||zr|2dt|m|1

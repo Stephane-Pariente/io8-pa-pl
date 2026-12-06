@@ -1,0 +1,7 @@
+@pl_russow|51.7|17.9|pl|Russów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+NATALIA - obecnie Rusałka|h|1|22|Russów|62-817|||||1
+Maxim|h|3|||||1mn|1lv|o
+Noclegi u Joanny|mh||||||13z|1hf|o
+Rusałka|h|||73a|62-817||13e|1if|o
+Zajazd Noce i Dnie|mo|||71|62-817||13k|1id|o

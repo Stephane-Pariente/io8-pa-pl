@@ -1,0 +1,25 @@
+@pl_gniezno|52.4|17.4|pl|Gniezno
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Ibis Styles|h|3|74|Bolesława Chrobrego 20|62-200||10z|1kr|o
+Hotel Pietrak|h|4|56|Chrobrego 3|62-200|||||1
+Lech|h|1|33|Bł. Jolanty 5|62-200|||||1
+W Starej Kamienicy|h|3|32|3 maja 13|62-200||12g|1js||1
+Awo|h|3|25|Warszawska 32|62-200|||||1
+Adalbertus|h|3|24|Tumska 7A|62-200||11t|1ho||1
+Słowianin|mo|1|14|Modliszewo 8|62-200||1kt|1oh||1
+Nest|h|3|12|JanaII Sobieskiego 20|62-200||118|1lh||1
+Feniks|h|3||Wrzesińska 18|62-200||yw|1ih||1
+Gewert|h|2|||||13u|1m5|o
+Gościniec Sobańskich|h||||||1p4|1n1|o
+Hostel Jaśmin|ah|||Chłopska|||122|1by|o
+Hotelik Orzeł|h||||||10n|17v|o
+Ibis Styles Gniezno Stare Miasto|h|3||Chrobrego 20|62–200|||||1
+Motel|h||||||106|1hf|o
+Noclegi|mh||||||vu|1n0|o
+Noclegi Irena|mh|2|||||vm|1nb|o
+Staromiejski|ah||||||11u|1ia|o
+Villa VIP|mh||||||12c|1cc|o
+Zajazd Osiniec|mh||||||ut|1s4|o
+Wieża Gniezno|ap||3|Franciszka Żwirki i Stanisława Wigury 29|62-200||13d|1kr|mo
+Apartament Glamour|ap||||||z0|1f8|mo
+Hôtel (nom non renseigné)|h||||||122|1j7|mo

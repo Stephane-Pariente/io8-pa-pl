@@ -1,0 +1,6 @@
+@pl_lubyczakrolewska|50.1|23.4|pl|Lubycza Królewska
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Xavier|h|2|23|Jana III Sobieskiego 14|22-680||1to|xr||1
+Agroturystyka Kresówka|mh|||Kolejowa 42|22-680||1v9|10e|o
+Zajazd|h||||||2oc|35f|o
+Motel (nom non renseigné)|mo|2|||||1dj|1fk|mo

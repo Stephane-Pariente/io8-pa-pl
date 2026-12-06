@@ -1,0 +1,5 @@
+@pl_turzno|53.0|18.6|pl|Turzno
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pałac Romantyczny|h|4|67|Toruńska 1|87-148||ts|z6||1
+Polanka|mh||||||10z|1cp|o
+Maison d'hôtes (nom non renseigné)|mh||||||19k|rz|mo

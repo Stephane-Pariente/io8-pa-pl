@@ -1,0 +1,12 @@
+@pl_karlow|50.3|16.2|pl|Karłów
+Gościniec Szczeliniec|ah||20|5a|51-137||1cu|12o|o
+Dworek Karłów|h|3|11|10|57-350||1cj|123|o
+Domek w lesie|mh|||1|57-350||1ds|13b|o
+Domki pod Szczelińcem|mh||||||1dl|12u|o
+Michałówka|mh|||9|||1cv|127|o
+Zacisze|mh|||25|57-350||1b1|15e|o
+Zajazd Karłów - Carlsberg|mh|||8b|57-350||1cs|12d|o
+Chalet (nom non renseigné)|ch||||||1ch|13q|mo
+Hôtel (nom non renseigné)|h||||||1cy|12q|mo
+Ośrodek Szczeliniec|ch||||||1ck|13v|mo
+Szczeliniec Domki Brda|ch|||6a|57-350||1cl|13j|mo

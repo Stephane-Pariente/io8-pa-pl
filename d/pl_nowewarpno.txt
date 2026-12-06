@@ -1,0 +1,6 @@
+@pl_nowewarpno|53.5|14.1|pl|Nowe Warpno
+Agroturystyka STAJNIA|mh||||||1ck|24r|o
+Farma Zdrowia|mh||||||1cq|25w|o
+Pod Orzechem|mh||||||1pw|1g1|o
+PsiHotel|h|||Szczecińska 7b|72-022||1ll|1mo|o
+Holiday Home|ch|||Szczecińska 4F|||1lz|1mf|mo

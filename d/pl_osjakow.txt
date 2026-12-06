@@ -1,0 +1,6 @@
+@pl_osjakow|51.1|18.6|pl|Osjaków
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Symfonia|h|3|34|Częstochowska 53 A|98-320|||||1
+Zajazd Podjadek|mo|||Spacerowa 5|98-320||1eo|1go|o
+Hôtel (nom non renseigné)|h|||Wesołe Kąty 4|98-320||1ie|1ge|mo
+Motel (nom non renseigné)|mo||||||16i|xn|mo

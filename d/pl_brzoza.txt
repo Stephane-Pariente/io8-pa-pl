@@ -1,0 +1,6 @@
+@pl_brzoza|52.8|18.5|pl|Brzoza
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Brzoza|h|4|41|Bydgoska 34|86-061|||||1
+Agroturystyka Brzoza|mh|||Ciechocińska 23|87-103||199|1gf|o
+Zajazd Pod Kominkiem|mo|||Leśna 3|87-103||1az|1e1|o
+Apartament 7|ap||||||1co|1du|mo

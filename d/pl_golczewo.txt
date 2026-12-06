@@ -1,0 +1,5 @@
+@pl_golczewo|53.7|14.8|pl|Golczewo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pokoje Gościnne Suomi|mh||4|Szkolna 11/2|72-410||xk|1ds|o
+Stary Spichlerz|mh||||||18g|v1|o
+Camping Nad Jeziorem|x|3||Stary Tartak 2|72-410||||m|1

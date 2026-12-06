@@ -1,0 +1,168 @@
+@pl_niechorze|53.9|14.9|pl|Niechorze
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Apartamenty Bursztynowa 17|mh||14|Aleja Bursztynowa 17A|72-350||1ij|1gc|o
+Apartament z balkonem blisko plaży|mh||2|Spacerowa 23|72-350||1gd|14u|o
+AS - Pensjonat|mh|||Krakowska 14|72-350||1ih|1e9|o
+Akwamaryn Spa|mh|||Żeglarska 28|72-350||1hb|1a5|o
+Alma|mh|||Aleja Bursztynowa 26|72-350||1ia|1fh|o
+Amber Park Spa|h||||||1gn|17o|o
+Amelia Villa & Restauracja|mh||||||1ik|1f5|o
+Anna I|mh|||Polna 16|72-350||1hw|1be|o
+Anna II|mh|||Polna 19|72-350||1hn|1b3|o
+Apartamenty A i Z|mh|||Żeglarska 2|72-350||1h9|1b5|o
+Apartamenty Pasadena|mh|||Kapitańska 9|72-350||1hc|1b3|o
+Apartamenty Patio|mh|||Parkowa 5A|72-350||1ik|1d3|o
+Apartamenty Rybak 3|mh|||Pomorska 5|72-350||1ig|1ci|o
+Arena|mh|||Aleja Bursztynowa 72|72-350||1ii|1ig|o
+As Pik|h|||Parkowa 11|72-350||1ir|1e4|o
+Astoria|mh|||Śląska 1|72-350||1i4|1fo|o
+Baltica|mh|||Krakowska 4|72-350||1i9|1ee|o
+Basia|mh|||Ludna 11|72-350||1i1|1bq|o
+Chimera SPA|mh|||Wschodnia 22|72-350||1j3|1ht|o
+Czarka|mh|||Śląska 3|72-350||1i0|1fo|o
+DW "Koral"|ah|||Aleja Bursztynowa 8|72-350||1i3|1ei|o
+DW Ali-Baba|mh|||Polna 44|72-350||1hq|1ak|o
+DW Jędrek|mh|||Pocztowa 1|72-350||1i7|1dp|o
+DW Kama|mh|||Mazowiecka 5|72-350||1i8|1dc|o
+DW Pikolo|mh|||Słoneczna 17|72-350||1ir|1eo|o
+DW Zielona|mh|||Aleja Bursztynowa 10|72-350||1i5|1eo|o
+Dafne 2|mh|||Pocztowa 3A|72-350||1i9|1dq|o
+Danutówka|mh|||Kolejowa 10|||1i1|1cs|o
+Delfin|mh|||Marynarska 9|72-350||1ho|1b7|o
+Dom Gościnny Latarenka|mh|||Słoneczna 2|72-350||1ie|1ew|o
+Dom Gościnny SAMI SWOI|mh|||Krótka 7|72-350||1iy|1he|o
+Dom Gościnny SENYA|mh|||Wschodnia 7|72-350||1in|1i3|o
+Dom Wczasowy KOALA|mh||||||1is|1hg|o
+Dom gościnny|mh|||Aleja Bursztynowa 15|72-350||1if|1fs|o
+Dom gościnny "Muszelka"|mh|||Kolejowa 15|72-350||1i3|1dt|o
+Dom gościnny AVILA|mh|||Trzebiatowska 1C|72-350||1hm|1cm|o
+Dom gościnny Anna|mh|||Krakowska 12|72-350||1ie|1e3|o
+Dom gościnny Karolina|mh|||Trzebiatowska 7B|72-350||1h0|1bo|o
+Dom gościnny Maja|mh|||Spokojna 10|72-350||1ii|1fq|o
+Dom gościnny Mawir|mh|||Trzebiatowska 9|72-350||1gn|1ax|o
+Dom gościnny Potorejko|mh|||Rybacka 1A|72-350||1i0|1ea|o
+Dom gościnny SZPILKA|mh|||Aleja Bursztynowa 2|72-350||1i2|1eb|o
+Dom gościnny Sabina|mh|||Nadmorska 7|72-350||1ij|1c8|o
+Dom gościnnyRELAX|mh|||Wschodnia 2B|72-350||1i5|1hz|o
+Dom wypoczynkowy ALEKSANDRA|mh|||Polna 31D|72-350||1hg|19m|o
+Dom wypoczynkowy Dudek|mh|||Krótka 6|72-350||1iw|1hf|o
+Domki Letniskowe "Siedlisko"|mh|||Słodka 19|72-350||1gc|14z|o
+Domki Letniskowe "Słoneczna Polana"|mh|||Spacerowa 12|72-350||1g4|14z|o
+Domki Letniskowe MARTYNKA|mh|||Stokrotki 1|72-350||1fz|153|o
+Domki Wypoczynkowe "Morskie Opowieści"|mh|||Spacerowa 31|||1g5|156|o
+Domki i pokoje DOBEK|mh|||Krótka 2|72-350||1j1|1hh|o
+Dworek Prawdzic|h|||Słoneczna 14|72-350||1is|1eu|o
+Ebony|mh|||Kapitańska 13|72-350||1hb|1b1|o
+Elf|mh|||Pomorska 8|72-350||1i9|1cq|o
+Emilka|mh|||Żeglarska 30|72-350||1he|1a4|o
+Frajda Niechorska|mh|||Kapitańska 4|72-350||1hj|1al|o
+Gołąbek|mh|||Trzebiatowska 3C|72-350||1hd|1c9|o
+GrAnt|mh|||Marynarska 2|72-350||1hg|1bc|o
+Grzesiuk|mh|||Kapitańska 5|72-350||1hc|1b8|o
+Gwarówka|mh|||Trzebiatowska 1B|72-350||1hj|1ck|o
+Haryzma|mh|||Świdnicka 4|72-350||1i6|1hd|o
+Horst|mh|||Kapitańska 1|72-350||1hc|1bc|o
+Ika|mh|||Starowiejska 3|72-350||1if|1bk|o
+Jana|mh|||Kapitańska 3|72-350||1hc|1b9|o
+Jaśmin|mh|||Śląska 1a|72-350||1i7|1fn|o
+Karat|mh|||Pomorska 8A|72-350||1ic|1cp|o
+Karmazyn|mh|||Pocztowa 18|72-350||1ik|1dn|o
+Klifowa 7|mh||||||1hs|19i|o
+Kliper|mh|||Leśna 2|72-350||1hy|1h3|o
+Kormoran|mh|||Polna 23|72-350||1ho|1av|o
+Krakus|mh|||Modrzewiowa 3|72-350||1it|1i8|o
+Krystyna|mh||||||1j2|1i0|o
+Kwatery prywatne Marzena|mh|||Rybacka 3|72-350||1hz|1ej|o
+Lider|mh|||Trzebiatowska 2A|72-350||1hq|1by|o
+Luna|mh|||Aleja Bursztynowa 14|72-350||1i5|1ex|o
+MEWA - Ośrodek wczasowy|mh|||Leśna 8|72-350||1j2|1gx|o
+Medusa Apartamenty i Bungalowy|mh|||Zaciszna 1|||1gy|170|o
+Mimon|mh|||Bosmańska 3|72-350||1hi|1b1|o
+OW Martin|mh|||Krakowska 5a|72-350||1if|1eg|o
+Oktawia|mh|||Środkowa 6|72-350||1i8|1cj|o
+Olivina Park Spa|mh|||Długa 6|72-350||1gn|17x|o
+Ośrodek Wczasowo - Leczniczy ZACISZE|mh|||Aleja Bursztynowa 33|72-350||1il|1hp|o
+Ośrodek Wczasowy Marysia|mh|||Żeglarska 3|72-350||1h4|1b1|o
+Ośrodek rehabilitacyjny NATALIA|mh|||Trzebiatowska 3A|72-350||1h9|1ca|o
+Ośrodek wczasowy Jantar|mh|||Aleja Bursztynowa 31|72-350||1im|1hb|o
+Ośrodek wypoczynkowy BAŁTYK PARK|mh|||Polna 2|72-350||1i0|1by|o
+Ośrodek wypoczynkowy Kaprys|mh|||Wschodnia 20|72-350||1iz|1ht|o
+Ośrodek wypoczynkowy STOLTUR|mh|||Aleja Bursztynowa 29|72-350||1im|1h0|o
+Pablo|mh|||Krótka 5|72-350||1iu|1hf|o
+Pensjonat "Dom na plaży"|mh|||Nadmorska 5|72-350||1ii|1bz|o
+Pensjonat Agawa|mh|||Polna 42|72-350||1ht|1ai|o
+Pensjonat BURSZTYN|mh|||Aleja Bursztynowa 60|72-350||1ih|1ho|o
+Pensjonat New Corner|mh|||Aleja Bursztynowa 32|72-350||1ic|1fv|o
+Pensjonat PARKOWA|mh|||Parkowa 16|72-350||1im|1dt|o
+Pensjonat Pod Kasztanem|mh|||Kolejowa 18|72-350||1i3|1d6|o
+Pensjonat Pomona|mh|||Polna 25|72-350||1ht|1b1|o
+Pensjonat SZKLANY DOM|mh|||Spokojna 3|72-350||1i8|1fx|o
+Pensjonat TAWERNA POD WODNIKIEM|mh|||Parkowa 12|72-350||1il|1do|o
+Piotruś Pan|mh|||Szczecińska 4|72-350||1i3|1f8|o
+Pod Lwem|mh|||Parkowa 8|72-350||1im|1dx|o
+Pod Modrzewiem|mh|||Krakowska 2|72-350||1i7|1ef|o
+Pokoje DAFNE 2|mh|||Mazowiecka 3A|72-350||1i8|1di|o
+Pokoje gościnne|mh|||Ludna 12|72-350||1i9|1bv|o
+Pokoje gościnne|mh|||Polna 12|72-350||1hx|1bi|o
+Pokoje gościnne Aster|mh|||Aleja Bursztynowa 37|72-350||1il|1i4|o
+Pokoje gościnne DOROTA|mh|||Marynarska 6|72-350||1hj|1be|o
+Pokoje gościnne Marcela|mh|||Polna 20/20|72-350||1hv|1b8|o
+Pokoje gościnne Oliwia|mh|||Polna 5|72-350||1hv|1bs|o
+Pokoje gościnne U Ireny|mh|||Kolejowa 4|72-350||1hy|1cc|o
+Pokoje gościnne i domki PELIKAN|mh|||Klifowa 23|72-350||1h0|174|o
+Przy Molo|mh|||Mazowiecka 10|72-350||1il|1dd|o
+Ptasi Zaułek|mh|||Aleja Bursztynowa 74|72-350||1ii|1il|o
+Puchacz Spa|mh|||Aleja Bursztynowa 64|72-350||1ih|1hz|o
+Ramzes|mh|||Wschodnia 4|72-350||1ia|1hz|o
+Rezydencja Niechorze|h||||||1ir|1fd|o
+RiA|mh|||Morska 10|72-350||1ia|1cu|o
+Rybakówka|mh|||Rybacka 7|72-350||1hy|1f2|o
+Sonia|mh|||Żeglarska 4|72-350||1h8|1b2|o
+Szymański|mh|||Trzebiatowska 2B|||1hs|1c1|o
+Słoneczna Przystań|mh|||Aleja Bursztynowa 70A|72-350||1ie|1i8|o
+U Doroty|mh|||Rybacka 9|72-350||1hz|1f5|o
+U Emilii|mh|||Ludna 10|72-350||1i8|1bz|o
+U Ewy|mh|||Kolejowa 8|72-350||1i1|1co|o
+U Kazi|mh|||Polna 18|72-350||1hv|1bb|o
+U Wojtka|mh|||Ludna 23|72-350||1i0|1al|o
+U Wojtka|mh|||Żeglarska 7|72-350||1h3|1ay|o
+Villa Amber|mh|||Aleja Bursztynowa 35|72-350||1im|1il|o
+Villa Atol|mh|||Aleja Bursztynowa 9|72-350||1id|1fl|o
+Villa DEL MAR|mh|||Szczecińska 11|72-350||1iu|1f4|o
+Villa Livia|mh|||Rybacka 5A|72-350||1i0|1ep|o
+Villa Marina|mh|||Graniczna 5|72-350||1it|1if|o
+Villa Morskie Oko|mh|||Aleja Bursztynowa 7|72-350||1ie|1fh|o
+Villa SOL|mh|||Wolska 9|72-350||1i7|1ht|o
+Villa Solaris|mh|||Spokojna 7|72-350||1i8|1g4|o
+Vipabo|mh|||Trzebiatowska 6C|72-350||1hl|1bv|o
+Wczasowisko SYRENA|mh|||Parkowa 1|72-350||1ie|1cx|o
+Willa Americano|mh|||Aleja Bursztynowa 66|72-350||1ii|1i4|o
+Willa Azyl|mh|||Trzebiatowska 1A|72-350||1hj|1cn|o
+Willa Bryza|mh|||Polna 24|72-350||1hu|1b5|o
+Willa DAFNE|mh|||Wschodnia 10|72-350||1id|1i0|o
+Willa Feniks|mh|||Graniczna 7|72-350||1ie|1ii|o
+Willa Pod Brzozami|mh|||Śląska 5|72-350||1hy|1fp|o
+Zefir|mh||||||1ib|1do|o
+Zielony Domek|mh|||Aleja Bursztynowa 16|72-350||1i7|1f0|o
+Zodiak|mh||||||1he|1bz|o
+Zofka|mh|||Ludna 7|72-350||1i3|1c6|o
+Żagiel|mh|||Starowiejska 4|72-350||1ig|1bo|o
+Ava Apartamenty|ap|||Aleja Bursztynowa 43|72-350||1in|1io|mo
+Baltic Cliff Apartments|ap||||||1ho|1a3|mo
+Baltic Natur Park|ch||||||1gg|1ci|mo
+Camping POMONA|x|3||Polna 25|72-350||1h9|1ac|m|1
+Chalet (nom non renseigné)|ch||||||1gu|1ce|mo
+Chalet (nom non renseigné)|ch||||||1ia|1bj|mo
+Chimera Apartamenty|ap||||72-350||1j0|1i1|mo
+Domki KAKADU|ch|||Kapitańska 6|72-350||1hl|1ak|mo
+Domki letniskowe ZIELONA OSTOJA|ch|||Łąkowa 5|72-350||1gy|1cd|mo
+Duet|ch||||||1go|1bn|mo
+Graniczna 2G|ap||||||1iz|1ij|mo
+Holiday Park & Resort|ch|||Wschodnia 1|72-350||1i5|1ii|mo
+Konik Morski|ch|||Kolejowa 16|72-350||1i3|1d2|mo
+Liwia 2|ap|||Wschodnia 2|72-350||1hz|1i0|mo
+Molo Resort|ch||||||1gs|181|mo
+Morska 5|ap|||Morska 5|||1ih|1cv|mo
+Rodzinka B&M|ch||||||1gt|163|mo
+Studio na fali|ch|||Łąkowa 7|72-350||1gr|1cn|mo
+U Josefa|ch|||Kapitańska 15|72-350||1hb|1ax|mo

@@ -1,0 +1,8 @@
+@pl_bialawoda|50.1|16.7|pl|Biała Woda
+Aparthotel Czarna Góra|h|||Na Skarpie 4|57-512||193|w1|o
+Bormio|ap||||||18u|vp|mo
+Ischgl|ap||||||18x|w4|mo
+Livigno|ap||||||18x|vs|mo
+Solden|ap||||||18t|w4|mo
+Stubai|ap||||||18x|vz|mo
+Tignes|ap||||||18u|vx|mo

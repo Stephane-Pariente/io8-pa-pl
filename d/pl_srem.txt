@@ -1,0 +1,7 @@
+@pl_srem|51.9|16.8|pl|Śrem
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Metropol|h|3|27|Pl. 20 paxdziernika 43|63-100||1i7|1pn||1
+Cztery Korony|h|2|13|Malczewskiego 1|63-100||1go|1if||1
+Dworek Andrzejówka|h||||||1ms|23a|o
+L'Ascadia|h|3||Józefa Chełmońskiego 2|63-100||1h5|1li|o
+Sportowy|h|1||Poznańska 15|63-100||1k2|1qa|o

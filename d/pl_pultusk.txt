@@ -1,0 +1,13 @@
+@pl_pultusk|52.5|15.2|pl|Pułtusk
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dom Polonii|h|3|56|Szkolna 11|06-100||1kl|19hf||1
+Stanica Wodna|h|2|18|Podzamcze 39|06-100||cq8|1jf||1
+Baltazar|h|2|12|Baltazara 41|06-100||1n7|19ey||1
+Hostel Polon|ah||10|Marii Skłodowskiej-Curie 9|06-100||1hl|19bo|o
+7 Dziewczyn|ah||||||ci9|1fs|o
+Gandelinka|mh||||||c2u|1y4|o
+Gospodarstwo Agroturystyczne Aleksander Szwarc|mh||||||cbi|1sc|o
+Hotel Kasztel|h|2||Szkolna|06-100||1l2|19h8|o
+Hôtel (nom non renseigné)|h||8||||17s|19i7|mo
+Ranczo u Rybaka - Stawy Kędrzyno|ch||||||c5e|1u1|mo
+Zalewski|x|2||Jana Pawła II 19|06-100||1it|19eb|m|1

@@ -1,0 +1,3 @@
+@pl_zerkow|51.9|17.4|pl|Żerków
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Mct|h|3|45|Parkowa 6|63-210||19y|1az||1

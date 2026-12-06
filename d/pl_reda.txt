@@ -1,0 +1,4 @@
+@pl_reda|54.5|18.2|pl|Reda
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+River Style Hotel&spa|h|3|86|Pucka 10B|84-240||tz|15d||1
+Oberża Pod Turbotem|h|2|10|Spółdzielcza 1|84-240|||||1

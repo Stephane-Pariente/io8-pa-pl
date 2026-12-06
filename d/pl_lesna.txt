@@ -1,0 +1,7 @@
+@pl_lesna|50.9|15.2|pl|Leśna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Leliwa|h|2|15|Rynek 8|59-820|||||1
+"Polana" Gospodarstwo Agroturystyczne|mh||||||w2|vb|o
+Agroturystyka Błogostany|mh|||Stankowice 54|59-820||u5|uz|o
+Dom gościnny "Leniuchy"|mh||||||xh|wd|o
+Stadnina Izery|mh||||||wa|vh|o

@@ -1,0 +1,7 @@
+@pl_zaczernie|49.9|16.9|pl|Zaczernie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Nowy Dwór|h|3|46|955a|36-062||ayn|18p||1
+Marand|h|1|17|914|36-062|||||1
+Marand Loft|h|||917|36-062||1fr|138i|o
+Marand Restauracja & Hotel|h||||||1fo|138d|o
+Nowy Dwór Zaczernie|h||||||1f1|138o|o

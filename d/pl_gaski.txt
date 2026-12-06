@@ -1,0 +1,33 @@
+@pl_gaski|54.1|15.7|pl|Gąski
+Non Stop|mh||7|Nadbrzeżna 2|||13p|1i0|o
+Hanse-Dialog-Hanza-Ferienhaus|mh||4||||13q|1d2|o
+Bałtycka Głębia|mh||||||13b|1dk|o
+Betania Ośrodek Religijno-Wypoczynkowy|mh||||||13u|1dz|o
+Biała Plaża|mh|||Nadbrzeżna 26a|76-034||13u|1i0|o
+Domki Letniskowe Tusiaczek|mh|||Nadbrzeżna 115b|76-034||132|1as|o
+Domki Pat i Mat|h|||Bałtycka 2|76-034||13f|1eq|o
+Family Resort Gąski|mh||||||11h|1d9|o
+Gęsi Puch|mh|||Masztowa 4|76-034||13m|1i4|o
+Villa Muszelka|mh|||Nadbrzeżna 29|76-034||13m|1hu|o
+Zielona Gąska|mh|||Bursztynowa 4|76-034||13h|1fj|o
+Gold Apartment Gąski B29|ap||2|Nadbrzeżna 52|76-034||142|1fs|mo
+Admirał|ap||||||135|1dg|mo
+Alfa Klif|ch|||Marynarzy 3|76-034||13u|1fl|mo
+Apartamenty|ap||||76-034||13g|1fv|mo
+Chalet (nom non renseigné)|ch|||Piaskowa 6b|76-034||132|1h2|mo
+Chalet (nom non renseigné)|ch||||||13a|1du|mo
+Chalet (nom non renseigné)|ch||||||13m|1eh|mo
+Chalet (nom non renseigné)|ch||||||12t|1bw|mo
+Chalet (nom non renseigné)|ch||||||12h|1h0|mo
+Domki Letniskowe Dominika|ch|||Nadbrzeżna 55|76-034||13j|1ga|mo
+Domki Letniskowe Kaya|ch|||żaglowa 2|76-034||13i|1ft|mo
+Domki Letniskowe WESOŁA GĄSKA|ch||||||13l|1ea|mo
+Domki MARIO|ch|||Morska 2|76-034||13n|1eu|mo
+Kolorowe Domki|ch|||Nadbrzeżna 74|76-034||13g|1d4|mo
+Nautilus Camp|ch||||||13j|1cm|mo
+Navigus|ch|||Marynarzy 4|76-034||13u|1fn|mo
+Ośrodek Rekreacyjny AGA|ch||||||13g|1bk|mo
+Ośrodek Roksana|ch|||Nadbrzeżna 100|76-034||13f|1b7|mo
+Ośrodek wypoczynkowy Morska Mila|ch|||Perłowa 5|76-034||133|1dx|mo
+Rodzinne wczasy pod gruszą|ch|||Nadbrzeżna 36|76-034||13y|1gv|mo
+Wśród Jabłoni|ch||||||12r|1dm|mo

@@ -1,0 +1,3 @@
+@pl_zajeczniki|52.2|22.6|pl|Zajęczniki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Drohicki|h|3|28|117|17-312||1i4|tn||1

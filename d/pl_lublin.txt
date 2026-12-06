@@ -1,0 +1,96 @@
+@pl_lublin|50.2|16.2|pl|Lublin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Victoria|h|3|160|Narutowicza 58 60|20-016|||||1
+Arche Hotel Lublin|h|3|132|Zamojska 30|20-105|||||1
+B&B Lublin Centrum|h||130|Dolna 3 Maja 7|20-079||845|1d2n|o
+Arche Hotel|h||128|Zamojska 30|20-105||80u|1d5u|o
+Holiday Inn Express Lublin|h|3|128|Spadochroniarzy 9|20-043||836|1cuj|o
+Huzar|h|3|128|Spadochroniarzy 9|20-043|||||1
+Hampton By Hilton Lublin|h|3|121|Kompozytorów Polskich 1|20-848||84v|1d0q||1
+Ibis Styles|h||114|Aleja Solidarności 7|20-841||84h|1d49|o
+Ibis Styles Lublin Stare Miasto|h|3|114|Solidarności 7|20-841|||||1
+Mercure Lublin Centrum|h|3|110|Racławickie 12|20-037|||||1
+Campanile|h|3|81|Lubomelska 14-16|20-072||843|1d09||1
+Focus Hotel Premium Lublin|h|4|77|Podzamcze 1|20-126|||||1
+Europa|h|4|75|Krakowskie Przedmieście 29|20-002||836|1d30||1
+Grand Lublinianka|h|4|70|Krakowskie Przedmieście 56|20-002|||||1
+Polski Związek Motorowy|h|3|59|B. Prusa 8|20-064|||||1
+Lubhotel|h|3|56|Krańcowa 107A|20-338||7yl|1dbs||1
+Royal Botanic|h|3|55|Pólnocna 219|20-818||870|1cqw||1
+Hotel Korona|h|4|50|Zemborzyce Tereszyńskie 97A|20-515|||||1
+Wieniawski|h|3|49|Sądowa 6|20-107||82l|1d0r||1
+Luxor|h|4|44|Warszawska 175a|20-284||8an|1ci9||1
+Ilan|h|4|40|Lubartowska 85|20-123|||||1
+Piano|h|3|39|Jana Pawła II 19|20-535||7xp|1cqf||1
+Hotel Lwów|h|3|34|Bronowicka 2|20-301|||||1
+Forum|h|3|30|Obywatelska 8|20-092|||||1
+Trzy Róże|h|3|27|Zemborzyce Dolne 96A|20-515||7nv|1c8e||1
+Rubikon|h||25|Frezerów 2|20-209||82p|1dgr|o
+Hotel Lublin|h|2|22|Radziwiłłowska 3|20-080|||||1
+Focus    Centrum Konferencyjne|h|3|21|Skowronkowa 2|20-832||88h|1cly||1
+Logos|h|1|20|Akademicka 4|20-033|||||1
+Pod Kasztanami|h|3|20|Krężnicka 96A|20-518||7j7|1cq7||1
+Atelia Banquet&catering Centre|h|4|18|Warszawska 175a|20-824|||||1
+Vanilla|h|3|18|Krakowskie Przedmieście 12|20-002||82y|1d3v||1
+Młyn|h|3|17|Racławickie 23a|20-034||83w|1cv5||1
+Agit Congress&spa|h|3|16|Wojciechowska 29|20-078|||||1
+Hotel&restaurant Willowa|h|3|16|Sławinkowska 15a|20-810|||||1
+Etiuda|h|3|15|Szerokie 123A|20-050||1ic|1fj||1
+Focus|h|3|15|Kraśnicka 80|20-718||81b|1cnj||1
+Grodzka 20|h|3|15|Grodzka 20|20-112||83f|1d54||1
+Hotel Na Rogatce|h|1|14|Sielankowa 1|20-802||84j|1crz||1
+Locomotiva|h|3|14|Północna 28C|20-064|||||1
+Alter|h|5|13|Grodzka 30|20-112||83j|1d58||1
+Motel PINUS|mo|2|13|Łuszczów I 130A|20-258|||||1
+Bellis|h|3|12|Dębówka 28B|20-050||8bt|1cg6||1
+Irys|h|2|12|Rąblowska 20|20-509|||||1
+Agit|h|||Wojciechowska 29|20-704||831|1cm1|o
+Agroturystyka|mh||||||7ix|1djr|o
+Akropol|h|||Aleja Warszawska 179a|20-823||8aw|1chu|o
+Apartamenty|h||||||82z|1d3a|o
+Apartamenty Od Kuchni|h|1||Grodzka 26|20-112||83h|1d56|o
+Avatary Miasta|h||||||835|1d4r|o
+Cent Hostel|ah|||Ewangelicka 6|20-075||83a|1d13|o
+Dom na Podwalu|h|||Podwale 15|20-117||83i|1d5l|o
+Dworek Szlachecki|h|||Sienna 25|20-118||841|1d84|o
+Dworek Vesaria|h||||||7wq|1d3f|o
+Dworek Vincent|mh|||Aleja Warszawska 179|20-823||8b1|1chx|o
+Focus Premium|h|||Podzamcze 1|20-126||84s|1d73|o
+Folk Hostel|ah|||Zielona 20|20-002||834|1d3g|o
+For rest|ah||||||80t|1cxf|o
+Foto Hostel|ah||||||82s|1d0a|o
+Hostel Królewska|ah|||Królewska 6|20-109||82t|1d4j|o
+Hostel Orla|ah|||Orla 6|20-022||828|1d1j|o
+Hotel Forum Fitness Spa & Wellness|h|||Obywatelska 8|20-092||861|1d5p|o
+Hotel Havana|h|||Abramowicka 57|20-391||7ni|1d9d|o
+Hotel Willowa|h|||Sławinkowska 15a|20-810||88l|1cph|o
+IBB Grand Hotel Lublinianka|h|4||Krakowskie Przedmieście 56|20-002;20-001||82z|1d22|o
+ICPE Mission Poland|mh|||Księdza Mieczysława Brzozowskiego 6|||84z|1cr3|o
+Kujawska Rooms|mh|||Kujawska|20-721||7xz|1cku|o
+Lawendowy Dworek|h|||Krochmalna 13c|20-401||7xa|1d0r|o
+LoLek Hostel|ah||||||82a|1d4h|o
+LuLu|ah|||Królewska 15|20-109||82o|1d4q|o
+Mercure|h|||Aleje Racławickie 12|20-037||82z|1cys|o
+Noclegi "Wytchnienie"|mh|||Powstańców Śląskich 15|20-806||85m|1ctl|o
+Noclegi Jodełka|mh|||Jodłowa 36|20-825||88x|1cof|o
+Noclegi Relax|ah|||Grenadierów 15|20-331||7zk|1dj3|o
+Perła|h|||Bernardyńska|||81y|1d4t|o
+Pokoje Goscinne Strumykowa|mh||||||85c|1ckb|o
+Pokoje gościnne Zbożowa 12|mh||||||88x|1cne|o
+Przystań|h||||||7u5|1d8g|o
+Pzm|h|||Bolesława Prusa 8|20-064||84r|1d3g|o
+Redwood|ah|||Wyzwolenia 26|20-368||7vy|1daq|o
+Relax|mh||||||822|1db4|o
+Rezydencja Parysa|ah||||||80c|1cio|o
+Skłodowska|ah||||||82n|1cz3|o
+Villa MERLINI|mh|||Grodzka 19|20-400||83j|1d5e|o
+Zajazd Krężniczanka|mo||||||7cc|1cea|o
+Zajazd pod Gwiazdami|h|||Lipska 37|20-510||7pf|1cpr|o
+novomiejska 17|h||||||7zw|1cy4|o
+LuxApart 23|ap||1|Aleje Tysiąclecia 5|20-400||841|1d5b|mo
+LuxApart 9|ap||1|Furmańska 9/11|20-122||83x|1d57|mo
+Apartamenty Centrum RS SUITES|ap|||Kowalska 12|||83n|1d59|mo
+Appartement touristique (nom non renseigné)|ap|||Faraona 4|||7zx|1cv0|mo
+Chalet (nom non renseigné)|ch||||||7jb|1cwa|mo
+Hôtel (nom non renseigné)|h|||Grodzka 36a|20-112||83n|1d5f|mo
+Maison d'hôtes (nom non renseigné)|mh||||||7ys|1d79|mo

@@ -1,0 +1,4 @@
+@pl_nowahuta|50.6|20.8|pl|Nowa Huta
+Kuźnia|mh||4|20|26-035||19u|142|o
+Pod Zamczyskiem|mh||4|28a|26-035||180|11y|o
+Igrzycznia|mh||2||||11m|14g|o

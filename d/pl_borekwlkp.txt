@@ -1,0 +1,4 @@
+@pl_borekwlkp|51.8|17.1|pl|Borek Wlkp
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Impresja|mo|3||Powst.Wlkp 26A|63-810||vr|101||1
+Stajenka|h||||||wd|w7|o

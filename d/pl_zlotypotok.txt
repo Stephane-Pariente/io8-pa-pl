@@ -1,0 +1,9 @@
+@pl_zlotypotok|52.1|15.2|pl|Złoty Potok
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Kmicic|h|2|35|35|42-253|||||1
+Gawra w Niedźwiedziu|mh||||||10q|v3|o
+Kalinowe Pola Golf Village|mh||||||tm|1b0|o
+Leśniczówka Złoty Potok|h|||2|||wc|1ap|o
+2|ch||||||wa|1ay|mo
+5|ch||||||w9|1av|mo
+6|ch||||||w9|1at|mo

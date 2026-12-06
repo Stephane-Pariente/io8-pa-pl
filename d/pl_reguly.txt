@@ -1,0 +1,8 @@
+@pl_reguly|49.9|19.8|pl|Reguły
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Villa Estera|h|4|20|Al. Jerozolimskie 331|05-816||16c|14d||1
+Aparthotel Delta|ap||||||160|146|o
+Aparthotel Oberża|h||||||16f|14d|o
+Hotel Perfect|h||||||165|14j|o
+Hotel Warszauer|h||||||16f|14k|o
+Privilege Suites|ap||||||169|14l|mo

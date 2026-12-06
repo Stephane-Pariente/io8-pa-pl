@@ -1,0 +1,4 @@
+@pl_wylatkowo|52.3|17.8|pl|Wylatkowo
+Gościniec Nad Stawem|mh||||||1lt|1l1|o
+Maison d'hôtes (nom non renseigné)|mh|||52|62-430||1ds|v5|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1e9|ut|mo

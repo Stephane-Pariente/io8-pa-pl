@@ -1,0 +1,6 @@
+@pl_czerniki|53.9|21.3|pl|Czerniki
+Ferienhof Hermannshof|mh||||||15g|22t|o
+Maison d'hôtes (nom non renseigné)|mh||4||||10h|1b4|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1e4|1hz|mo
+Glemuria|ap|||21c|11-400||1fj|192|mo
+Hôtel (nom non renseigné)|h||||||1ch|1d0|mo

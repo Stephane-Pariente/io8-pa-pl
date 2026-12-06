@@ -1,0 +1,55 @@
+@pl_miedzyzdroje|53.8|14.3|pl|Międzyzdroje
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Vienna House Amber Baltic Międzyzdroje|h|4|192|Promenada Gwiazd 1|72-500||113|15v||1
+Wolin|h|3|156|Nowomyśliwska 76|72-500||xq|12b||1
+Vestina Wellness & Spa|h|3|100|Promenada Gwiazd 36|72-500|||||1
+Aurora Family & SPA|h|4|98|Boh. Warszawy 17|72-500|||||1
+Vestina|h|3|93|Promenada Gwiazd 30|72-500|||||1
+Trofana|h|3|37|Zdrojowa 9|72-500|||||1
+Marina|h|3|35|Gryfa Pomorskiego 1|72-500|||||1
+Nautilus|h|2|15|Promenada Gwiazd 8|72-500||10y|162||1
+Aurora Spa|h||||||10e|14y|o
+Baltic Luxury Residence|h|||Bohaterów Warszawy 14|72-500||101|13z|o
+Bel mare aqua ressort|h||||||z0|14j|o
+Cliff House|mh||||||yf|138|o
+Golden Tulip Międzyzdroje Residence|h|||Gryfa Pomorskiego 79|72-500||ye|zv|o
+Grunwald|h||||||zp|14h|o
+Hotel Trofana Wellness & SPA|h|||Zdrojowa 9|72-500||105|154|o
+Kwatery u Janiny|mh|||Nowomyśliwska 64|72-500||y5|130|o
+Mors|mh||||||103|15s|o
+Ośrodek "Stilo"|mh|||Gryfa Pomorskiego 78|72-500||yg|10c|o
+Pension Villa Bravo|h||||||zi|15k|o
+Pensjonat Pingwin|h||||||10z|164|o
+Playa Baltis|h||||||zc|123|o
+Pod Winnym Gronem|mh||||||z6|161|o
+Rezydencja 5 Dębów|mh|||Gryfa Pomorskiego 55|72-500||z1|134|o
+SPA Bagiński & Chabinka|h|||Gryfa Pomorskiego 74|72-500||yp|10z|o
+Villa Astra Baltica|mh|||Nowomyśliwska 26a|72-500||yu|13i|o
+Villa Baltic Sand|mh|||Orla 14|72-500||y4|11i|o
+Villa Martini|h||||||11d|177|o
+Villa-Stella-Maris|h||||||zy|13u|o
+Wave|h|||Gryfa Pomorskiego 70|72-500||yz|116|o
+Willa Basia|mh||||||zq|13u|o
+Willa Dusia|mh||||||zs|13r|o
+Willa Papaj|mh|||Nowomyśliwska 12|72-500||z6|13x|o
+Willa Sarna|mh|||Plażowa 3|72-500||zo|13h|o
+Appartement touristique (nom non renseigné)|ap||||||11z|181|mo
+Aquamarina Międzyzdroje|ap|||Gryfa Pomorskiego 80|72-500||y5|zb|mo
+Aquamarina Prima|ap|||Bohaterów Warszawy 16A|72-500||109|146|mo
+Chalet (nom non renseigné)|ch||||||yi|11b|mo
+Chalet (nom non renseigné)|ch||||||yc|12f|mo
+Chalet (nom non renseigné)|ch||||||xy|167|mo
+Chalet (nom non renseigné)|ch||||||s9|12k|mo
+Chalet (nom non renseigné)|ch||||||x0|11l|mo
+Chalet (nom non renseigné)|ch||||||z0|13p|mo
+Darz Bór|ch|||Gryfa Pomorskiego 80a|72-500||xw|yd|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rybacka 1|72-500||zp|13x|mo
+Maison d'hôtes (nom non renseigné)|mh|||Pomorska 3A|72-500||117|172|mo
+Maison d'hôtes (nom non renseigné)|mh|||Książąt Pomorskich 20|72-500||10s|16u|mo
+Maison d'hôtes (nom non renseigné)|mh||||||y6|12p|mo
+Maison d'hôtes (nom non renseigné)|mh||||||x5|11n|mo
+OW Gromada Międzyzdroje|ch||||||z4|11r|mo
+Royal|ap||||||116|17a|mo
+Willa Joka|ap|||Wczasowa 3|72-500||z8|129|mo
+Willa Lazur|ap|||Myśliwska 1|72-500||zd|13i|mo
+Willa Olga|ap||||||z1|12n|mo

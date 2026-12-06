@@ -1,0 +1,13 @@
+@pl_limanowa|49.5|20.2|pl|Limanowa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Limanova Hotel|h|3|32|Sikorskiego 28|34-600||1k7|1mt||1
+Dom Weselny "Ślazyk"|h||10|Krakowska 42|34-600||1ow|1f5|o
+Apartament Leśna|mh||||||1n7|1ug|o
+Dom Pielgrzyma|h|||Jana Pawła II 1C|34-600||1lj|1oz|o
+Pod Smrekiem|mh|||Graniczna 24|34-600||1qc|1pv|o
+Pokoje gościnne Wrona Maria|mh|||Józefa Piłsudskiego 11|34-600||1mm|1pv|o
+U Bzyka|mh|||Lipowa 18B|34-600||1ov|1kb|o
+Na Wesołej|x|3|7|Tarnowska 48|34-600||||m|1
+Auberge de jeunesse (nom non renseigné)|ah||||||1ox|1lr|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1j6|1pd|mo
+Chalet (nom non renseigné)|ch||||||1oh|16y|mo

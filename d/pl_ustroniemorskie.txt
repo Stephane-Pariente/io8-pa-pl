@@ -1,0 +1,164 @@
+@pl_ustroniemorskie|54.0|15.6|pl|Ustronie Morskie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Lambert Medical Spa|h|4|89|Kościuszki 14|78-111|||||1
+Ośrodek Rehabilitacyjny ORW „Zagłębie”|h||69|Bogusława XIV 3|78-111||1nt|16w|o
+Cechsztyn|h||60||||1o5|18x|o
+Skal|h|4|55|Bolesława Chrobrego 80|78-111|||||1
+Wodnik|h|3|49|Kościuszki 5|78-111|||||1
+Borgata|h|3|32||||1ow|1ay|o
+Trymas Wczasy|mh||16|Graniczna 4|78-111||1ox|1bh|o
+Murena|h|2|13|B. Chrobrego 2|78-111||1my|14q||1
+Margaret|mh||12|Osiedlowa 7|78-111||1mn|16j|o
+Bursztynowa Przy Morzu|mh||8|Tadeusza Kościuszki 10|78-111||1oa|17s|o
+Zielony Zakątek|mh||6|Kołobrzeska 33|78-111||1je|15l|o
+Kabaczek|mh||3|Bolesława Chrobrego 13a|78-111||1ng|15q|o
+7 Niebo|mh|||Osiedlowa 3c|78-111||1mz|16d|o
+Abelard|mh||||||1nl|1b1|o
+Agnes|mh|||Wiejska 63|78-111||1kx|16f|o
+Akwamaryn|mh|||Górna 1c|78-111||1n7|1bp|o
+Alibaba|ah||||||1nj|1bj|o
+Alka Sun Resort|h||||||1nu|17c|o
+Alte Farm|mh||||||1d8|1fz|o
+Amadeusz|mh||||||1n7|14h|o
+Amelia|mh||||||1mv|175|o
+Anbeno|mh||||||1o4|18a|o
+Apartamenty Baltic JET|h||||||1pe|1c4|o
+Apartamenty Lambert|mh||||||1mf|15f|o
+Apartamenty Na Nadmorskiej|mh||||||1lr|13h|o
+Atena|h|||Kolejowa 5|78-111||1mc|14r|o
+Azalia|mh|||Bolesława Chrobrego 11|78-111||1nd|15h|o
+Azyl|mh|||Bolesława Chrobrego 2a|78-111||1mx|14o|o
+Bajka|mh|||Jantarowa 12|78-111||1mw|13w|o
+Bali 22|mh|||Wiejska 22|78-111||1m5|15l|o
+Biulux|mh|||Kolejowa 49|78-111||1ln|152|o
+Boulevard Residence|mh||||||1ol|193|o
+Bumerang|mh||||||1ly|134|o
+Burco|mh||||||1ky|12a|o
+Bursztyn|mh||||||1nz|18g|o
+Bursztynek|mh|||Osiedlowa 3b|78-111||1n1|16c|o
+Błękitna Laguna|mh|||Wiejska 2C|78-111||1mz|15a|o
+Chata Rybaka|mh|||Rolna 22|78-111||1m6|13e|o
+Cztery Pory Roku s.c. Hotelik|mh|||Rolna 16|78-111||1mn|13p|o
+Dobra Przystań|mh||||||1ne|1b3|o
+Dom Gościnny Alicja|mh||||||1m6|130|o
+Dom Wariatów 16/22|mh|||Rolna 16/22|78-111||1mi|12e|o
+Dom Wczasowy "Bałtyk"|h|||Spokojna 1|78-111||1oi|1b7|o
+Dom Wczasowy Amber|h||||||1oc|1ak|o
+Domki Letniskowe Hals|h||||||1kt|15f|o
+Domki Letniskowe Holiday|ah||||||1ks|159|o
+Dworzysko|mh|||Spokojna 2|||1oy|1b2|o
+Edana|mh|||Jantarowa 10|78-111||1mv|13u|o
+Gacek|mh||||||1ow|1b6|o
+Gościniec - Agnieszka Medwecka|mh||||||1ih|16o|o
+Grand Kapitan|h|4|||||1on|1b9|o
+Góral|mh|||Wypoczynkowa 11|78-111||1nh|180|o
+Hoplanka|mh||||||1mn|168|o
+Hotel Lambert|h|4||Tadeusza Kościuszki 14|78-111||1of|18g|o
+Hotel Planeta|h|||Wojska Polskiego 14b|78-111||1nx|18r|o
+Hotel Rafa|h|||Kolejowa 2|78-111||1mq|14a|o
+Iwona|mh||||||1nj|1b2|o
+Janosik|mh|||Bolesława Chrobrego 40|78-111||1nz|180|o
+Janosik II|mh||||||1nu|181|o
+Jolanta|mh||||||1ni|1as|o
+Kasia|mh|||Rolna 34|78-111||1ln|12u|o
+Klif|mh|||Bolesława Chrobrego 9b|78-111||1na|156|o
+Klimczok|h||||||1o7|19w|o
+Korab|mh|||Bolesława Chrobrego 15|78-111||1nm|15t|o
+Kwatery Centrum|mh||||||1nv|184|o
+Kwatery prywatne DANA|mh||||||1nc|1bb|o
+Lawenda|mh||||||1lt|14f|o
+Lazurowe domki|mh||||||1mt|163|o
+MAX Health Resort SPA|h||||||1oi|18p|o
+Mati|mh||||||1ni|1aq|o
+Morska Dolina|ah||||||1ni|16r|o
+Morskie Chatki|mh||||||1mj|1ar|o
+Motylek|mh||||||1ml|16g|o
+Muszelka|mh|||Wiejska 17|78-111||1mr|15j|o
+NIRVANA – Domki nad Bałtykiem|mh|||Górna 30a|78-111||1n4|17x|o
+Na Klifie|mh||||||1oi|18g|o
+Natura Park|mh|||Spokojna 1A|78-111||1on|1b5|o
+Nemo|mh||||||1n7|17z|o
+Noclegi u Oliwera|h||||||1ol|1ec|o
+O.W. Lazur|mh||||||1o4|17k|o
+O.W. Raj|ah||||||1l7|11z|o
+ORW Wiki|mh||||||1kr|12c|o
+OW Tekila|mh|||Rolna 21-23|78-111||1lg|132|o
+OWR Wiktoria|mh|||Bolesława Chrobrego 7|78-111||1n6|14y|o
+Orla Góra|mh|||Górna 55|78-111||1ms|16k|o
+Osada|mh|||Górna 5a|||1n6|1ar|o
+Ośrodek Wypoczynkowy Gwarek|h||||||1os|19p|o
+Pensjonat "Dolce Vita"|mh||||||1nd|16x|o
+Pensjonat Kaszubianka|mh|||Stefana Okrzei 9|78-111||1ou|19r|o
+Pod Dmuchawcem|mh||||||1nn|16v|o
+Pod Modrzewiem|mh|||Bolesława Chrobrego 1|78-111||1n0|14e|o
+Pokoje Chrobrego|mh|||Bolesława Chrobrego 9a|78-111||1n8|156|o
+Pokoje Gościnne Bryza|mh|||Kolejowa 18|78-111||1ma|14i|o
+Pokoje Gościnne Marta|mh|||Osiedlowa 5|78-111||1mw|16e|o
+Pokoje Konik Morski|mh|||Bolesława Chrobrego 2C|78-111||1mu|14x|o
+Pokoje gościnne|mh|||Wiejska 8a|78-111||1ml|15i|o
+Pokoje gościnne Joanna|mh||||||1ne|1b1|o
+Pokoje gościnne RADOMIANKA|mh||||||1lp|151|o
+Port M...|mh|||Kolejowa 26|78-111||1m3|14m|o
+Posejdon|mh|||Osiedlowa 8c|78-111||1mt|15y|o
+Ranczo w Dolinie Wodnik|mh|||Ku Słońcu 97|78-111||1ha|17f|o
+Relax Inn|h|3||Bolesława Chrobrego 45|78-111||1o5|17q|o
+Rezydencja Zenit|mh|||Wiejska 51|78-111||1lq|165|o
+Rybak|mh||||||1md|15m|o
+Solaris|mh|||Osiedlowa 10b|78-111||1mp|168|o
+Solaris Grala|mh|||Osiedlowa 10a|78-111||1mq|16b|o
+Stokrotka|mh||||||1ny|18c|o
+Summer Lofts|mh|||Wojska Polskiego 1|78-111||1nq|16h|o
+Surga Apartament|mh|||Bolesława Chrobrego 2d|78-111||1mw|14q|o
+Słoneczna Osada|mh|||Morska 3|78-111||1m1|13r|o
+U Alicji|mh||||||1np|16r|o
+U Andrzeja|mh||||||1o0|18h|o
+U Anety|mh||||||1na|19t|o
+U Dastina|mh|||Osiedlowa 10|78-111||1ms|16b|o
+U Gosa|mh||||||1lv|14y|o
+U Gosi|mh||||||1n9|168|o
+U Juliana|mh||||||1nh|1ba|o
+U Kasi|mh|||Osiedlowa 3|78-111||1n6|16a|o
+U Macieja|mh||||||1nx|18i|o
+U Mariana|mh||||||1mr|17p|o
+U Natalii|mh||||||1nd|1be|o
+U Sylwii|mh||||||1nf|1bb|o
+Viki|mh||||||1nl|1b9|o
+Villa Adare|mh|||Kolejowa 32|78-111||1lv|14o|o
+Villa Anna|mh|||Tadeusza Kościuszki 1|78-111||1om|18v|o
+Villa Delfin|mh|||Kolejowa 15|78-111||1m4|14u|o
+Villa Garden|mh||||||1nw|16h|o
+Villa Labellevie|mh|||Kolejowa 22|78-111||1m6|14l|o
+Villa Magda|mh||||||1lt|157|o
+Villa Marie|mh||||||1o8|17g|o
+Villa Marlena|mh|||Jantarowa 2|78-111||1mr|140|o
+Wakacyjna Wioska|mh|||Rolna 20|78-111||1mb|13b|o
+Wiki|mh|||Krótka 12|78-111||1lv|15h|o
+Willa Martika|mh|||Kolejowa 20|78-111||1m8|14j|o
+Willa Riwiera|mh|||Kolejowa 16|78-111||1mc|14h|o
+Willa Ustronie|mh|||Wiejska 49|78-111||1lt|161|o
+Willa Venus|mh||||||1lj|166|o
+Za Klifem|mh||||||1ni|16n|o
+Zacisze|mh|||Rolna 18|78-111||1mb|13i|o
+Zacisze|mh|||Kołobrzeska 35|78-111||1jf|15q|o
+Zbyszko|mh|||Wiejska 2b|78-111||1mv|15c|o
+Aga|ch||||||1nw|160|mo
+Appartement touristique (nom non renseigné)|ap||||78-111||1o0|16t|mo
+Appartement touristique (nom non renseigné)|ap||||78-111||1nf|1cn|mo
+Boulevard Ustronie Morskie|ap|||Tadeusza Kościuszki|78-111||1od|17u|mo
+Camping AWF|x|2||Wojska Polskiego 26|78-111||||m|1
+Chalet (nom non renseigné)|ch||||||1ks|157|mo
+Dom Wypoczynkowy Markus|ap||||||1om|198|mo
+Domki letniskowe Jolka|ch||||||1l9|16g|mo
+Dwie Sosny|ap||||||1p2|1bc|mo
+Ewa|ap||||||1nd|1a5|mo
+Holiday Park & Resort|ch|||Polna 4a|78-111||1nm|192|mo
+Hôtel (nom non renseigné)|h|||Wojska Polskiego 13|78-111||1ny|17p|mo
+Hôtel (nom non renseigné)|h|||Ku Słońcu 97|78-111||1hc|177|mo
+Maison d'hôtes (nom non renseigné)|mh|||Górna 3a|78-111||1nb|1ba|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1m2|13s|mo
+Panorama|ap||||||1nb|147|mo
+Perłowe Wzgórze|ch|||Polna 14|78-111||1ll|1a7|mo
+Pod Brzozami|x|4||Targowa 2a|78-111||||m|1
+Sailor Apartamenty|ap||||||1o3|16t|mo
+Saranda Domki Letniskowe|ch||||||1mm|1aq|mo
+Zatoka|ch|||Rolna 11a|78-111||1m3|13x|mo

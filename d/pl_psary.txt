@@ -1,0 +1,5 @@
+@pl_psary|50.0|18.9|pl|Psary
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Wena|h|3|12|Główna 20|51-180|||||1
+Domek Cioci|mh|||Modrzewiowa 1|32-545||1cf|4v7|o
+Dublet 1 Wit Magula|ah|||Graniczna 20|42-512||2we|1ek|o

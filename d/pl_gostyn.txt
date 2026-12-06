@@ -1,0 +1,7 @@
+@pl_gostyn|51.7|16.8|pl|Gostyń
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Cukropol|h|3|57|Hutnika 14|63-800|||||1
+Agroturystyka Pod Jodłami|mh||||||1ax|1gq|o
+ApartHotel Gostyń|h|||Księdza Franciszka Olejniczaka 2|63-800||1d6|1o0|o
+Cukropol - Hotel Restauracja|h||||||1ei|1kg|o
+Absolwent|x|3|7|St. Helsztyńskiego 3|63-800||||m|1

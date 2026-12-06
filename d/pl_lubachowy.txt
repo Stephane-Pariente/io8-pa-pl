@@ -1,0 +1,4 @@
+@pl_lubachowy|50.5|19.8|pl|Lubachowy
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Petromil|mo|1|14|Lubachowy 68|29-130|||||1
+Żmuda|mo|||68a|29-130||14v|16r|o

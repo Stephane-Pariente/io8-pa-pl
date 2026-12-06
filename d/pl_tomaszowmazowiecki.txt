@@ -1,0 +1,8 @@
+@pl_tomaszowmazowiecki|51.4|19.8|pl|Tomaszów Mazowiecki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Mazowiecki|h|3|43|Św. Antoniego 19|97-200|||||1
+BP Motel|mo||||||1b9|17p|o
+Hotel "Alabastro"|h|||Dzieci Polskich 6/8|97-200||14d|1mt|o
+Noclegi Pokoje Gościnne|ah|||Żurawia 21|97-200||17e|1nx|o
+OSiR "Przystań"|h|||Pck 2/4|97-200||wz|1rx|o
+RAV Hostel|ah|||Szeroka 47|97-200||12r|1k8|o

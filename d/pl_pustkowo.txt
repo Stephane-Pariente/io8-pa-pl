@@ -1,0 +1,16 @@
+@pl_pustkowo|53.9|14.8|pl|Pustkowo
+Dom Gościnny "Alicja"|mh|||Magdaleny 2|72-345||1at|1c1|o
+Dom Gościnny ALLAN|mh|||Słoneczna 11|72-333||1b4|1bv|o
+Dom Gościnny Matex|mh||||||1b1|1b6|o
+Dom Gościnny Stokrotka|mh|||Handlowa 6|72-345||1ag|1aq|o
+Magda|mh|||Słoneczna 20|72-334||1ar|1bh|o
+O.W. Solar I|mh||||||1b6|1b5|o
+O.W. Solar II|mh||||||1ar|1av|o
+Pensjonat Anna|mh|||Akacjowa 21|72-344||1b0|1ch|o
+Willa Perła|mh|||Nadmorska 5|72-344||1b4|1b2|o
+Willa Rosa|mh|||Sportowa 6|72-344||1aa|1aq|o
+Willa „Konik Morski”|mh|||Nadmorska 8|72-345||1bg|1c2|o
+ZEM-Tourist|h|||Słoneczna 25|72-344||1ao|1a9|o
+Domki letniskowe Motylek|ch|||Nadmorska|72-345||1be|1cj|mo
+OW Alex|ch||||||1bg|1bx|mo
+Słoneczne Domki Pustkowo|ch|||Słoneczna 9|72-344||1b5|1c0|mo

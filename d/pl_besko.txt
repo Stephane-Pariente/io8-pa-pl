@@ -1,0 +1,7 @@
+@pl_besko|49.4|21.8|pl|Besko
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Kandefer|h|2|11|Bieszczadzka 35|38-524||1fo|18x||1
+Jar Wisłoka|mh|||Skałki 2|38-524||1f9|15b|o
+Chalet (nom non renseigné)|ch|||Spokojna 2a|||14i|194|mo
+Chalet (nom non renseigné)|ch|||Przelotowa 164|38-524||1jb|17m|mo
+Lawendowy Dom|ap||||||1fi|1au|mo

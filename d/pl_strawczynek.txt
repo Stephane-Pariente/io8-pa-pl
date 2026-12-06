@@ -1,0 +1,3 @@
+@pl_strawczynek|50.8|20.3|pl|Strawczynek
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Szafranowy Dwór|h|2|13|Turystyczna 8|26-067||14t|10u||1

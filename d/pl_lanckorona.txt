@@ -1,0 +1,11 @@
+@pl_lanckorona|49.7|19.5|pl|Lanckorona
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Modrzewiówka|h|3|31|Legionistów 28|34-143|||||1
+Ayur Garden Lanckorona|mh||10|Świętego Jana 16|34-143||14s|1mw|o
+Agroturystyka Aga|mh|||Konfederatów Barskich 556|34-143||15v|1rc|o
+Dwór w Lanckoronie|ah||||||148|1n5|o
+Szkolne Schronisko Młodzieżowe w Lanckoronie|ah||||||149|1n6|o
+Willa "Bajka"|mh||||||152|1o1|o
+Willa Tadeusz|h|||Legionistów 1|34-143||15r|1o8|o
+Willa Zamek|mh||||||15a|1oi|o
+Maison d'hôtes (nom non renseigné)|mh||||||15e|1ht|mo

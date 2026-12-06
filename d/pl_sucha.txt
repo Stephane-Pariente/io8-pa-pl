@@ -1,0 +1,11 @@
+@pl_sucha|50.9|15.1|pl|Sucha
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zodiak|mo|2|15|Radomska 18|26-800||5k4|19b9||1
+Zajazd Jagielloński|h|2|10|Radomska 1|26-800|||||1
+Agroturystyka "Gościniec u Buckich"|mh||||||ye|1oh|o
+Dom Weselny Krystyna|mh||||||5dg|19h0|o
+Gospodarstwo Agroturystyczne „Nad Strumykiem”|mh||||||y2|1of|o
+Hôtel (nom non renseigné)|h||50||59-820||10a|1kl|mo
+Chalet (nom non renseigné)|ch||||||10g|1g1|mo
+Chalet (nom non renseigné)|ch||||||10s|1hi|mo
+Chalet (nom non renseigné)|ch||||||10j|1i8|mo

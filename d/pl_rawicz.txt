@@ -1,0 +1,7 @@
+@pl_rawicz|51.5|16.7|pl|Rawicz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Diament|h|2|16|Sarnowska 18a|63-900||wu|1c9||1
+Diament Ii|h|3|10|sarnowska 18a|63-900|||||1
+Hotel Brylant|h|||Sarnowska 18a|63-900||wt|1bw|o
+Hotel Lotos|h|||Transportowców 2|63-900||x4|1cl|o
+Sportowa|h|||Władysława Broniewskiego 1a|63-900||t9|16j|o

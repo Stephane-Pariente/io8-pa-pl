@@ -1,0 +1,7 @@
+@pl_braniewo|54.2|19.7|pl|Braniewo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Warmia Ii|h|3|28|Kościuszki 100|14-500|||||1
+Hotel Kristal|h|2|20|Skośna 7|14-500|||||1
+Warmia|h|3|18|Gdańska 18|14-500||1ek|yq||1
+Internat Wojskowej Agencji Mieszkaniowej|h|||Gererała Stefana Grota-Roweckiego 14|14-500||1bi|ya|o
+Pałacyk Potockiego|mh|||Botaniczna 11|14-500||1e5|z8|o

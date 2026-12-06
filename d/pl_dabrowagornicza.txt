@@ -1,0 +1,29 @@
+@pl_dabrowagornicza|50.2|19.0|pl|Dąbrowa Górnicza
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Holiday Inn Dąbrowa Górnicza|h|4|160|Aleja Róż 1a|41-300|||||1
+Pogoria Residence|h|3|35|piłsudskiego 13|41-300||zz|1mx||1
+Shuma|h|3|20|żeglarska 20|41-303|||||1
+Dąbrowiak|h|2|19|Wybickiego 1|41-303||12r|1q0||1
+Astra|h|2|10|Morcinka 14|41-303|||||1
+Gościniec Biznesowy|h|||Walentego Roździeńskiego 9|41-303||170|21a|o
+Holiday Inn|h|4|||||ww|1i1|o
+Hotel Malta|h|||Marcina Kasprzaka 84|41-303||12a|1yt|o
+Hotel Standard|h|||Magazynowa 1a|41-300||u3|280|o
+Kotwica|mh|||Żeglarska 22|41-300||175|1t8|o
+Motel Kwadrat|mo||||||wm|28e|o
+Oberża Żar|h|||Stanisława Staszica 34|41-300||wj|1mv|o
+PW Mateo|mo||||||15r|1zo|o
+Pałac Dąbrowa Górnicza|h|||Henryka Dąbrowskiego 21|41-300||xk|1e6|o
+Pod Brzozami|mo|||Armii Krajowej 42|41-300||1ac|20i|o
+Pod Jesionem|mh|||Witolda Uklańskiego 10|41-300||148|1rz|o
+Rybaczówka|mh|||Pogoria 30|41-300||18t|1tt|o
+Zajazd Bachus|h|||Stanisława Staszica 42|41-300||wi|1nc|o
+Zajazd Kwadrat|mo||||||wm|28e|o
+Agroturystyka Na Polanie|ch||||||zx|37f|mo
+Chalet (nom non renseigné)|ch||||||16p|1tm|mo
+Chalet (nom non renseigné)|ch||||||146|3g1|mo
+Chalet (nom non renseigné)|ch||||||187|1s9|mo
+Chalet (nom non renseigné)|ch||||||18c|1uv|mo
+Chalet (nom non renseigné)|ch||||||15u|1up|mo
+Eurocamping|x|2||Żołnierska 130|41-300||13z|3fy|m|1
+Maison d'hôtes (nom non renseigné)|mh|||Świętego Antoniego 161|41-300||16x|1wr|mo

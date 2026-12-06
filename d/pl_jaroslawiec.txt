@@ -1,0 +1,106 @@
+@pl_jaroslawiec|54.4|16.4|pl|Jarosławiec
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Nat Jarosławiec|h|3|81|Uzdrowiskowa 11|76-107|||||1
+Farma Talentów|mh||6||||ue|18z|o
+"Pod Dębem" Danuta Budzich|mh|||Nadmorska 19|76-107||130|11e|o
+4 Strony Swiata|mh|||Uzdrowiskowa 53|76-107||10j|165|o
+Amber Domki|mh|||Spokojna 7|76-107||123|176|o
+Apartamenty Alan|mh|||Letniskowa 29|76-107||11n|15e|o
+Constans|mh|||Admiralska 4|76-107||12e|11i|o
+Domki U Adriana|mh|||Morska 13|76-107||127|12s|o
+Domki U Moniki|mh|||Morska 15|76-107||126|12u|o
+Domki drewniane Maks|mh|||Morska 17|76-107||125|12w|o
+Fajne Miejsce|mh|||Bałtycka 65a|76-107||12r|12z|o
+Gościniec Max|mh|||Morska 8|76-107||129|12a|o
+Gwiazda Morza|mh|||Dorszowa 6|76-107||12j|12f|o
+Holiday Home|h|||Morska 4-6|76-107||12c|126|o
+Hotel Król Plaza Spa&wellness|h|4||Bałtycka 16|76-107||131|13m|o
+Iwa|mh|||Chabrowa 16|76-107||11y|14p|o
+Katani|mh|||Nadmorska 11|76-107||136|12d|o
+Klif SPA|mh|||Nadmorska 17|76-107||134|11p|o
+Ośrodek Słoneczko|mh|||Kwiatowa 3|76-107||12c|13j|o
+Ośrodek Wczasowo-Rehabilitacyjny Arka|ah|||Bałtycka 103|76-107||12b|10b|o
+Ośrodek Wypoczynkowy Bryza Morska|mh|||Nadmorska 23|76-107||12u|10t|o
+Ośrodek Wypoczynkowy Młynarz|mh||||||133|153|o
+Pensjonat Gryf|mh|||Dorszowa 8|76-107||12h|12i|o
+Pensjonat Orka|mh|||Morska 24|76-107||11y|12u|o
+Pokoje Gościnne Anna|mh|||Szkolna 4|76-107||12c|13n|o
+Pokoje Gościnne Cztery Wiatry|mh|||Morska 9|76-107||12a|12k|o
+Pokoje Gościnne U Adriana|mh|||Dorszowa 24|76-107||127|133|o
+Pokoje gościnne Fala|mh|||Admiralska 12|76-107||125|11r|o
+Solar Jarosławiec|ah||||||137|14l|o
+Stefania|mh|||Uzdrowiskowa 14|76-107||11q|14y|o
+Szlak Bursztynowy|h||||||12z|131|o
+Słoneczna Plaża|mh|||Leśna 2|76-107||12e|zf|o
+Słoneczna Polana - Stara Chata|mh|||Nadmorska 15|76-107||136|11v|o
+Tanie noclegi|mh||||||121|14m|o
+U Grażyny|mh|||Pogodna 6|||11y|16w|o
+U Moniki|mh|||Dorszowa 22|76-107||128|131|o
+Villa Fus|mh|||Bałtycka 81|76-107||12n|120|o
+Wichrowe Wzgórze|mh|||Dorszowa 14|76-107||12d|12r|o
+Willa Admiralska|mh|||Admiralska 19|76-107||123|129|o
+Willa Amber|mh|||Łososiowa 8|76-107||12h|120|o
+Zacisze|mh||||||vk|13i|o
+Łososiowa 3 -pokoje hotelowe|ap|||Łososiowa 3|76-107||12j|129|o
+Appartement touristique (nom non renseigné)|ap||||||12q|162|mo
+Appartement touristique (nom non renseigné)|ap||||||12c|15y|mo
+Chalet (nom non renseigné)|ch||||||zg|yk|mo
+Chalet (nom non renseigné)|ch||||||zy|zt|mo
+Chalet (nom non renseigné)|ch||||||zt|10n|mo
+Chalet (nom non renseigné)|ch||||||z3|yq|mo
+Chalet (nom non renseigné)|ch||||||yt|z7|mo
+Chalet (nom non renseigné)|ch||||||zg|zj|mo
+Chalet (nom non renseigné)|ch||||||vf|13j|mo
+Chalet (nom non renseigné)|ch||||||yh|yr|mo
+Chalet (nom non renseigné)|ch||||||12b|10q|mo
+Chalet (nom non renseigné)|ch||||||12k|zo|mo
+Chalet (nom non renseigné)|ch||||||11y|12h|mo
+Chalet (nom non renseigné)|ch||||||139|11s|mo
+Chalet (nom non renseigné)|ch||||||12t|11h|mo
+Chalet (nom non renseigné)|ch||||||12z|12h|mo
+Chalet (nom non renseigné)|ch||||||10v|13o|mo
+Chalet (nom non renseigné)|ch||||||124|139|mo
+Chalet (nom non renseigné)|ch||||||10u|10k|mo
+Chalet (nom non renseigné)|ch||||||11m|11k|mo
+Chalet (nom non renseigné)|ch||||||12v|10k|mo
+Chalet (nom non renseigné)|ch||||||10r|14c|mo
+Chalet (nom non renseigné)|ch||||||12i|15q|mo
+Chalet (nom non renseigné)|ch||||||10l|16n|mo
+Chalet (nom non renseigné)|ch||||||121|171|mo
+Chalet (nom non renseigné)|ch||||||134|156|mo
+Chalet (nom non renseigné)|ch||||||118|15t|mo
+Chalet (nom non renseigné)|ch||||||13b|16k|mo
+Chalet (nom non renseigné)|ch||||||13c|15u|mo
+Chalet (nom non renseigné)|ch||||||13p|16f|mo
+Chalet (nom non renseigné)|ch||||||12x|18e|mo
+Chalet (nom non renseigné)|ch||||||11h|150|mo
+Chalet (nom non renseigné)|ch||||||12k|16z|mo
+Chalet (nom non renseigné)|ch||||||13g|177|mo
+Chalet (nom non renseigné)|ch||||||v8|18t|mo
+Chata Marzenie|ch|||Morska 19|76-107||123|12y|mo
+Delfin|ch|||Piaskowa 13|76-107||125|112|mo
+Domki Drewniane Rozgwiazda|ch||||||12w|11x|mo
+Domki Letniskowe Bursztynek|ch||||||11z|12i|mo
+Domki Nikolka|ch|||Admiralska 5|76-107||12c|11s|mo
+Domki Słoneczna Polana|ch||||||12x|121|mo
+Domki drewniane La Jolla|ch|||Morska 21|76-107||122|130|mo
+Domki drewniane Wojciechowski Bogdan|ch|||Admiralska 6|76-107||12a|11j|mo
+Hôtel (nom non renseigné)|h||||||12e|15b|mo
+Hôtel (nom non renseigné)|h||||||12r|16a|mo
+Laguna|ch|||Piaskowa 11|76-107||127|119|mo
+Lorelai Domki Drewniane|ch|||Bałtycka 40|76-107||12v|11t|mo
+Maison d'hôtes (nom non renseigné)|mh||||||137|130|mo
+Maison d'hôtes (nom non renseigné)|mh||||||124|11x|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12n|127|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bałtycka 62|76-107||12k|109|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12d|zb|mo
+Maison d'hôtes (nom non renseigné)|mh||||||10w|13t|mo
+Maison d'hôtes (nom non renseigné)|mh||||||13c|16w|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12t|18x|mo
+Marina Green|ch||||||13b|136|mo
+Ośrodek Tomasz|ch||||||129|12x|mo
+Ośrodek Wczasowy Bryza Morska|ch||||||12r|10x|mo
+Ośrodek domków drewnianych Fajne Miejsce|ch|||Morska 20|76-107||121|12p|mo
+Ośrodek domków letniskowych Martynka|ch|||Łososiowa 10|76-107||12g|11v|mo
+Ośrodek wypoczynkowy Diora|ch||||||12g|110|mo
+Pensjonat Słoneczny Brzeg|ch|||Łososiowa 6|76-107||12i|124|mo

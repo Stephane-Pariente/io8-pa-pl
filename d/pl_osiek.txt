@@ -1,0 +1,12 @@
+@pl_osiek|49.8|18.3|pl|Osiek
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Molo Resort|h|4|34|Główna 231 a|32-608||153|7j0||1
+Agroturystyczna Stanica Żeglarska Lena Andrzej Firyn|mh|||Wyzwolenia 8|83-221||u9d|1hp|o
+Aprim|mh||||||1bm|737|o
+Dom Pielgrzyma|mh||||||u9c|1hh|o
+Hotel Jura|h|||Zimnodolska 48|32-300||3f9|a39|o
+Wichrowe Wzgórze|mh|||Browarna 56|32-608||19r|7bq|o
+Hôtel (nom non renseigné)|h||||||ub6|1ib|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wyzwolenia 10a|83-221||u9d|1hv|mo
+Maison d'hôtes (nom non renseigné)|mh||||||u7m|1at|mo
+Molo Camping|x|3||Stawowa 2A|32-608||||m|1

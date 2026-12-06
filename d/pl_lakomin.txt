@@ -1,0 +1,4 @@
+@pl_lakomin|52.6|14.6|pl|Łąkomin
+Pałacyk Łąkomin|h||17|1|66-433||19x|207|o
+Młyn|h||11|2|66-433||19x|1zg|o
+Pensjonat W Sam Las|mh||||||1hb|1al|o

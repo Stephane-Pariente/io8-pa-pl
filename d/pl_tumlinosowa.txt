@@ -1,0 +1,5 @@
+@pl_tumlinosowa|50.8|20.4|pl|Tumlin-Osowa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pod Jaskółką|h|2|13|Sosnowa 56|26-050||1f4|1hm||1
+Abies Villa|mh||||||1bi|1yw|o
+Agroturystyka Grago|mh||||||1i0|1j2|o

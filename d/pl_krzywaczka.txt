@@ -1,0 +1,7 @@
+@pl_krzywaczka|49.7|19.6|pl|Krzywaczka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Komfort|h|3|28|Krzywaczka 991|32-442|||||1
+Pod Kogutkiem|h|3|14|Krzywaczka 7|32-442||1hh|1rt||1
+Hotel Gala|h|3|||||193|1in|o
+Krakowiacy i Górale|mo||||||1e8|292|o
+Wilczy Głód|h||||||1bu|2d7|o

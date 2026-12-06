@@ -1,0 +1,6 @@
+@pl_gogolin|50.3|17.9|pl|Gogolin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Karolinka|h|3|29|Kasztanowa 30|47-320||1is|uf|o
+Zajazd Karolinka|h|3|29|Kasztanowa 30|47-320|||||1
+Vertigo|h|3|17|Plac Benedyktyński 1|47-320||1gx|xu||1
+Joanna|h||||||1hc|yd|o

@@ -1,0 +1,56 @@
+@pl_sarbinowo|54.0|15.8|pl|Sarbinowo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Nat Sarbinowo|h|3|113|Nadmorska 65|76-034|||||1
+Nadmorskie Klimaty|h||32||||1w4|1bg|o
+Pałac Morski|mh||25||||1tu|yp|o
+Pensjonat Nad Stawem|mh||10||||1w8|113|o
+ATRIUM apartamenty|h||||||1wo|13v|o
+Apartamenty Morze|mh||||||1vs|11n|o
+Apartamenty Plaża|mh||||||1vr|11h|o
+BE-VI dom letniskowy|mo|||Południowa 72|76-034||1w9|13n|o
+Baltin Blu Aparthotel Sarbinowo|h|||Marynarska 4|76-034||1vu|18c|o
+Biała Perła|mh||||||1uu|185|o
+Czarna Perła|mh||||||1vq|13b|o
+Domki & Apartamenty KORALIA|mh|||Południowa 27|76-034||1w8|18n|o
+Domki Kalipso|mh|||Urlopowa 4|76-034||1w5|186|o
+Domki Morska Przygoda|mh|||Krokusowa 2|76-034||1tz|1ag|o
+Hotel JAWOR|h|3|||||1wl|153|o
+LaMar|mh||||||1w0|15e|o
+Lido spa|h||||||1w8|14u|o
+Nad Stawem 2|mh||||||1vp|11b|o
+ORW Flisak|h||||||1ww|16q|o
+Ośrodek Rehabilitacyjno-Wczasowy PROMYCZEK|mo|||Nadmorska 61|76-034||1wl|159|o
+Ośrodek Wczasowo - Rehabilitacyjny "BESKID"|mh||||||1w7|10j|o
+Ośrodek Wypoczynkowy Politechniki Warszawskiej|h||||||1wt|18i|o
+Ośrodek wczasowo-rechabilitacyjny JAGODA|h|||Wczasowa 1a|76-034||1wy|186|o
+Pensjonat POD BRZÓZKĄ|mh|||Nadmorska 112|76-034||1wq|12r|o
+Pensjonat Srebrne Tarasy|mh|||Piaskowa 12|76-034||1wd|129|o
+Pod Gruszą|mh||||||1iz|17u|o
+Pokoje Gościnne MARLEN|mh|||Nadmorska 83|76-034||1wp|13c|o
+Polna Sarbinowo|mo||||||1v5|1cz|o
+Sarbinowo Port|mh|||Koralowa 17|76-034||1v2|12r|o
+Sophia Bryza - Centrum Rehabilitacji i Wypoczynku|h|||Plażowa 4|76-034||1vo|10l|o
+Sunrise-Sarbinowo|mh|||Urlopowa 5|76-034||1w5|18d|o
+Słoneczna Sarbinówka|mh|||Południowa 21|76-034||1w7|18u|o
+Tomaszówka|mh|||Ratowników 2|76-034||1vt|10w|o
+Villa Dune|mh|||Nadmorska 120|76-034||1wo|124|o
+Villa Maja|mh|||Nadmorska 116|76-034||1wp|12g|o
+Willa Galeon|mh|||Nadmorska 59a|76-034||1wr|15e|o
+Willa Kaja|mh|||Letnia 14|76-034||1vn|14t|o
+Chalet (nom non renseigné)|ch||||||1ws|1ah|mo
+Domki Summer Camp|ch||||||1vv|11h|mo
+Domki letniskowe Słoneczna Zatoka|ch|||Rumiankowa 31|76-034||1wx|1cx|mo
+Flisak|ap||||||1wy|16t|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1uu|182|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1vh|1av|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1we|117|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1vc|18c|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1w9|173|mo
+Marco|ch||||||1uj|18a|mo
+Margeritka|ch|||Południowa 81|76-034||1vx|13l|mo
+Mauro Białogon|ch|||Plażowa 3|76-034||1wa|117|mo
+Ośrodek "Niebiańska Plaża" Domki letniskowe nad morzem|ch|||Piaskowa 19|76-034||1w8|122|mo
+Relax|ch|||Północna 15|76-034||1wh|195|mo
+Ross Domki Ośrodek nr. 4 VIP|ch||||||1w1|12a|mo
+Tola - Domki letniskowe|ch|||Rumiankowa 33|76-034||1wz|1cw|mo
+Willa AL MARE|ap||||||1x0|15n|mo

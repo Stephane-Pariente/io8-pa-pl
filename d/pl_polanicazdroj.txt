@@ -1,0 +1,56 @@
+@pl_polanicazdroj|50.2|16.4|pl|Polanica-Zdrój
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Nowy Zdrój|h|1|133|ZDROJOWA 34a|57-320|||||1
+Polanica Resort & Spa|h|3|95|Górska 2|57-320||1ly|ty||1
+Dr Irena Eris SPA|h||85|Dębowa 19B|57-320||1mr|si|o
+Hotel Spa Dr Irena Eris Polanica Zdrój|h|5|85|DĘBOWA 19b|57-320|||||1
+Bukowy Park Hotel Medical Spa|h|4|39|Parkowa 11|57-320|||||1
+Hotel Bukowy Park ****|h|4|38||||1lu|un|o
+Alpejski|h|3|27|Zdrojowa 89|57-320||1pp|tt||1
+Europa|h|2|19|Zdrojowa 15|57-320|||||1
+Sara|h|1|16|Sikorskiego 13|57-320||1q4|ug||1
+Dom na Końcu Świata|mh||||||1ad|wi|o
+Dworek Genny|mh||||||1ki|us|o
+Gazda|mh||||||1qr|w4|o
+Góralka|mh||||||1kz|t2|o
+Jantar|mh||||||1m3|u5|o
+Ms-Apart Apartamenty Nowy Zdrój|h||||||1oi|us|o
+Nowy Zdrój Centrum Zdrowia i Wypoczynku|h|||Zdrojowa 34a|57-320||1na|v9|o
+Pansjonat Panorama|h||||||1kq|vl|o
+Pension "Polonia"|mh|||Wojska Polskiego 4|57-320||1kr|v8|o
+Pensjonat Beata|mh||||||1kf|tx|o
+Pensjonat Małgosia|mh|||Zygmunta Krasińskiego 10|57-320||1mn|w1|o
+Pensjonat Nova|mh||||||1l8|v9|o
+Pensjonat Przy Deptaku|mh|||Bystrzycka 23a|57-320||1la|v3|o
+Sanatorium "Korab"|mh||||||1lm|u8|o
+Sanatorium "Szarotka"|mh||||||1lt|uh|o
+Sanatorium „Wielka Pieniawa”|h|||Parkowa 4|57-320||1m8|uv|o
+Villa Aleks|mh||||||1jv|tu|o
+Villa Tilia|mh||||||1lc|vm|o
+Willa "Górski Widok"|mh||||||1jk|we|o
+Willa Alina|mh|||Doktora Józefa Matuszewskiego 10|57-320||1lv|tt|o
+Willa Helena|mh||||||1k1|vv|o
+Willa Lawenda|mh||||||1kb|tg|o
+Willa Pan Tadeusz|mh||||||1l8|v2|o
+Willa Wolność|h|||Warszawska 16|57-320||1k0|vg|o
+Willa Zameczek|mh||||||1mm|ui|o
+Zającówka|mh||||||1at|wj|o
+Beata|x|3|45|Rybna 9|57-320||||m|1
+Villa Polanica|x|4|32|Matuszewskiego 8|57-320||1ly|ty|m|1
+Przy Deptaku|x|1|18|Bystrzycka 23a|57-320||||m|1
+Villa Alina Medical&spa|x|4|17|Matuszewskiego 10|57-320||||m|1
+Panorama|x|2|16|Mariańska 3|57-320||||m|1
+Dom Solny|ap||13|Aleja Róż 11|57-320||1o0|tu|mo
+Perła Polanicy|x|3|13|Ogrodowa 4|57-320||||m|1
+Miranda|x|1|11|Mariańska 17|57-320||1kc|vz|m|1
+Nova|x|2|10|Lipowa 08-cze|57-320||||m|1
+Willa W Parku|x|3|10|Matuszewskiego 14|57-320||1lr|to|m|1
+Willa W Parku|x|3|10|Matuszewskiego 14|57-320||1lr|to|m|1
+Kapitan|x|3|8|Górska 22|57-320||1nl|sz|m|1
+Bliss|x|2|7|Wojska Polskiego 8a|57-320||1ko|uw|m|1
+Domki Michałki|ch||4||||1gw|yv|mo
+Apartament Deptak 1|ap||3|Bystrzycka 17|57-320||1lg|v5|mo
+Apartamenty Parkowa Polana|ap|||Aleja 1000-lecia 2|57-320||1ly|t9|mo
+Chalet (nom non renseigné)|ch||||||1a0|xf|mo
+Kemping OSiR|x|2||Sportowa 7|57-320||||m|1
+Myweek Polanica Apartamenty|ap|||Zwycięzców 3|57-320||1jf|v5|mo

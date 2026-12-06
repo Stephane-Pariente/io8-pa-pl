@@ -1,0 +1,12 @@
+@pl_podgorzyn|50.7|15.5|pl|Podgórzyn
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Chojnik|h|3|27|Zachełmie 24|58-562||xl|15a||1
+Wesoły Skrzat|mh||3|Żołnierska 73B|58-562||wa|1ch|o
+Gospodarstwo agroturystyczne AGRO RANCHO|mh|||Kazimierza Pułaskiego 7a|||11l|1au|o
+Nad Stawami|mh||||||127|1du|o
+Pan Twardowski|mh||||||xq|163|o
+Willa Polanka|mh|||Dolina Czerwienia 3|58-562||w6|1ca|o
+Chalet (nom non renseigné)|ch||||||yr|1fa|mo
+Domek w Karkonoszach|ch|||Żołnierska 81c|||xd|1eh|mo
+Maison d'hôtes (nom non renseigné)|mh|||Żołnierska 6|||11v|1dn|mo
+Ostoja Karkonoska|ch|||Jana Pawła II 33|58-562||zk|1g7|mo

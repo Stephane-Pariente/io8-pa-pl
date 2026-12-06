@@ -1,0 +1,4 @@
+@pl_chalupki|49.8|18.2|pl|Chałupki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zamek|h|2|20|Bogumińska 1|47-460|||||1
+Pałac Rotszyldów - Hotel i Restauracja|h|||Bogumińska 30|47-460||xk|yd|o

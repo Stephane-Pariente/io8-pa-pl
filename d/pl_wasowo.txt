@@ -1,0 +1,6 @@
+@pl_wasowo|52.2|16.1|pl|Wąsowo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pałac W Wąsowie|h|4|32|parkowa 12|64-316|||||1
+Pałac Wąsowo|h|||Parkowa 1|64-316||1a8|15l|o
+Maison d'hôtes (nom non renseigné)|mh||||||18t|1hl|mo
+Maison d'hôtes (nom non renseigné)|mh||||||195|1gf|mo

@@ -1,0 +1,5 @@
+@pl_maszewoduze|52.4|19.4|pl|Maszewo Duże
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Podkowa|h|3|35|Wesoła 14|09-400||1c8|1wf||1
+Zajazd Niva|mo||||||14y|1bq|o
+Maison d'hôtes (nom non renseigné)|mh||||||1m5|1ne|mo

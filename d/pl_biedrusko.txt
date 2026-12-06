@@ -1,0 +1,4 @@
+@pl_biedrusko|52.4|16.8|pl|Biedrusko
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zespół Pałacowo-parkowy Biedrusko|h|3|24|1 maja 82|62-003|||||1
+Pałac Biedrusko|h|||1 Maja 82|62-003||13i|15t|o

@@ -1,0 +1,15 @@
+@pl_sierakow|49.8|15.9|pl|Sieraków
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Ośrodek Szkoleniowo-wypoczynkowy „kama”|h|3|41|orla|64-410|||||1
+Gościniec Jaroszewskie Wzgórze|mh||9||||ls1|1j1|o
+Chata Zbójców|mh||||||m9a|1tw|o
+Dom Nad Wodospadem|mh||||||ma0|219|o
+Dworek Sieraków|h|||233|||vj|w8e|o
+Energo-Tour|mh||||||lt4|1jd|o
+Gawęda|h||||||vo|vvi|o
+Kama Park|h|3||Orla 13|64-410||lvl|1kf|o
+Ośrodek Słoneczna|mh||||||lu8|1jo|o
+Zielona Skrzynia|mh||||||m18|18x|o
+Zielony Dom|mh||||||ly7|1ft|o
+Chalet (nom non renseigné)|ch||||||lts|1ju|mo
+Lutomska przystań|ch||||||lr5|1sw|mo

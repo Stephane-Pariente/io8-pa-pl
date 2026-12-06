@@ -1,0 +1,38 @@
+@pl_polanczyk|49.2|22.3|pl|Polańczyk
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Willa Nova|mh||10|Zdrojowa 10E|38-610||1b1|z6|o
+Bałabanówka Bed&Breakfast|mh||9||||1ck|12o|o
+Liść Klonu|mh||7|Bieszczadzka 8|38-610||1bb|xn|o
+Noclegi Rezydent Polańczyk|mh||4|Bieszczadzka 5|38-610||1bo|xd|o
+Anielski Zakątek|mh||||||1ci|11u|o
+Czarowne Wzgórze|mh|||Widokowa 6|38-610||1aa|yn|o
+Domiwera|mh|||Zdrojowa 11A|38-610||1ba|zf|o
+Dworek Julia|mh|||Wiejska 7|38-610||1ao|x2|o
+Ewa|mh|||Wiejska 10|38-610||1ai|x3|o
+Gospodarstwo agroturystyczne|mh|||Wiejska 23|38-610||1a8|xo|o
+Hotel Skalny SPA Bieszczady|h|||Zdrojowa 11|38-610||1bc|zq|o
+Hotel Zefir|h|||Dworska 13|38-610||19c|109|o
+Mironówka|mh|||Wiejska 11|38-610||1ak|x9|o
+Noclegi|mh||||||1bq|102|o
+Noclegi Nad Bieszczadzkim Morzem|mh|||Dworska 7|38-610||192|zz|o
+Ośrodek Szkoleniowo-Wypoczynkowy Jawor|h|||Zdrojowa 21|38-610||1c2|10o|o
+Pensjonat Giecówka|mh||||||1ce|12g|o
+Przystań Caryńska|h|||Równa 19|38-610||1a0|zv|o
+Reda|mh||||||1bo|zx|o
+Szeptucha|mh||||||1am|102|o
+U Wiki|mh|||Wiejska 21|38-610||1ad|xn|o
+Werlasowy Źbyr|mh||||||1at|14u|o
+Willa Diana|mh|||Zdrojowa 1A|38-610||1b1|ys|o
+Willa Zdrojowa|mh|||Zdrojowa 10A|38-610||1b9|z8|o
+Alkmena|x|2|9|Spokojna 36|38-610||||m|1
+Bieszczadzka Przystań na Cyplu|ch||||||18r|15l|mo
+Chalet (nom non renseigné)|ch||||||19m|154|mo
+Chalet (nom non renseigné)|ch||||||18c|103|mo
+Chalet (nom non renseigné)|ch|||Równa 23|38-610||1a1|10c|mo
+Chalet (nom non renseigné)|ch||||||1bl|x1|mo
+Chalet (nom non renseigné)|ch||||||1al|11e|mo
+Chalet (nom non renseigné)|ch||||||183|y3|mo
+Hôtel (nom non renseigné)|h||||||1ay|xn|mo
+Kryjówka Ichuna|ch||||||18p|15f|mo
+Osada Wikingów|ch||||||18t|15j|mo
+Werlasówka|ch||||||18m|15d|mo

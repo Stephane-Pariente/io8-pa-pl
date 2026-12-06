@@ -1,0 +1,5 @@
+@pl_zieleniec|50.2|16.2|pl|Zieleniec
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Chata Góralska|mh|||10a|57-340||12e|1gp|o
+Orlicka Skała|x|3|13|ZIELENIEC 3a|57-340||12c|1g9|m|1
+Apartamenty Zieleniec|x||10|Zieleniec 89|57-340||||m|1

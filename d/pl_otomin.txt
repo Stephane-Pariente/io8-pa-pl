@@ -1,0 +1,4 @@
+@pl_otomin|54.2|18.4|pl|Otomin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Otomin|h|1|10|Żurawia 2|80-174||x5|s0||1
+Ośrodek Tabun|h|||Konna 29|80-174||xq|yq|o

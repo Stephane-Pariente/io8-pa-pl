@@ -1,0 +1,2 @@
+@pl_swiatniki|50.4|20.0|pl|Świątniki
+Pałac Koronny|h|||5|28-330||v2|1gp|o

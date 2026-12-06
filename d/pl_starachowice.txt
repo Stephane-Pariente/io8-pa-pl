@@ -1,0 +1,8 @@
+@pl_starachowice|50.9|20.9|pl|Starachowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Europa|h|4|150|Radomska 76A|27-200||1a7|1be||1
+Senator|h|3|94|Krywki 18|27-200|||||1
+Bursa|h||||||19u|1be|o
+Hostel Starachowice|ah|||Radomska 53C|||1c0|1am|o
+Pensjonat „Lubianka”|mh|||Podlesie 93|27-200||106|13o|o
+Stajnia pod Dębem|h|||Podlesie 78|27-200||10a|13j|o

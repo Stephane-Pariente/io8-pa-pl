@@ -1,0 +1,3 @@
+@pl_besiekiery|52.0|18.8|pl|Besiekiery
+Dom Górnika|h||||||1wt|vm|o
+Siedlisko Besiekiery|ap|||34|||16e|19s|mo

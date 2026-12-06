@@ -1,0 +1,12 @@
+@pl_zgierz|51.7|19.2|pl|Zgierz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+San Remo|h|3|27|Chemików 6|95-100||14z|1ja||1
+Folwark|h|3|22|Aleksandrowska 63A|95-100|||||1
+Stacja Nowa Gdynia|h|3|19|Sosnowa 1|95-100||10h|1oh||1
+Diament|h|2|16|Piątkowska 92|95-100|||||1
+Lemoniada|h||||||1fz|1fc|o
+Topolowa|h|||Topolowa 30/32|95-100||11t|1w2|o
+Usługi Hotelowe Zacisze|mh|||Sadowa 11a|95-100||12k|1q7|o
+WORD OF LIFE Centrum Młodzieżowe|x||23|Łanowa 24/26|95-100||||m|1
+Chalet (nom non renseigné)|ch||||||1if|280|mo
+Hôtel (nom non renseigné)|h||||||164|1g4|mo

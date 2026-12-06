@@ -1,0 +1,14 @@
+@pl_myslenice|49.7|19.7|pl|Myślenice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Black & White|h|3|23|Leśna 1|32-400|||||1
+Krak|h|3|11|Szkolna 2|32-400|||||1
+Willa Wisła|ah||5|Górna 7|32-400||vv|1v8|o
+Dom Wycieczkowy PTTK|mh||||||xm|1w6|o
+Dwór Bysina|mh||||||zo|1b9|o
+Pokoje Gościnne Pod Brzozą|mh|||Parkowa 1,E|32-400||xf|1vx|o
+Rekliniec noclegi|mo|||Jodłowa 2a|32-400||wf|1ty|o
+Route 7 Hostel|ah|||Jana Sobieskiego 19A|||13o|1ri|o
+Willa Beskidzka|mh||||||yr|18t|o
+Za Rabą|mh|||Parkowa 1B|||xi|1w3|o
+Stek|x|3|7|Jordana 5|32-400||||m|1
+Hôtel (nom non renseigné)|h||||||130|287|mo

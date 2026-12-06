@@ -1,0 +1,3 @@
+@pl_ksiazenice|51.9|20.5|pl|Książenice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Cyprus|h|3|39|Mazowiecka 121A|05-825||1ff|1fp||1

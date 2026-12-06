@@ -1,0 +1,20 @@
+@pl_tarnow|49.8|20.8|pl|Tarnów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Tarnovia|h|3|111|Kościuszki 10|33-100||1m4|1ck||1
+Cristal Park|h|3|91|Traugutta 5|33-101||1mh|104||1
+Gal|h|3|33|Dworcowa 5|33-100||1lc|1ce||1
+Pod Dębem|h|3|24|Heleny Marusarz 9B|33-100|||||1
+Krzyski|h|3|21|Krzyska 52b|33-100||1s4|1i4||1
+Bristol|h|4|17|Krakowska 9|33-100||1mr|1ev||1
+Kantoria|h|3|12|Piłsudskiego 28 A|33-100||1q1|1g7||1
+Aparthotel Zakątna|h|||Zakątna 19|33-100||1n1|1gx|o
+Aurora Restauracja & Pokoje|mh|||Czerwona 49A|33-100||1jb|12r|o
+Błękitni|h|||Józefa Piłsudskiego 32|||1qb|1fm|o
+DS Karabela|h|||Aleja Piaskowa 10|||1q0|1eo|o
+Dom Nauczyciela|ah|||Juliusza Słowackiego 7|||1op|1ep|o
+Dom studenta|h|||Juliusza Słowackiego 7|33-100||1ol|1en|o
+Hotel Ochrony Zdrowia|ah|||Lwowska 178|||1n7|1rr|o
+U Jana|h|3||Rynek 14|||1n1|1gl|o
+Willa Strusińska|mo|||Ojca Józefa Marii Bocheńskiego 22|33-100||1mv|18m|o
+Zajazd Pod Debem|ah|||Heleny Marusarz 9B|||1nc|1qg|o
+Camping 202 Pod Jabłoniami|x|3||Piłsudskiego 28a|33-100||||m|1

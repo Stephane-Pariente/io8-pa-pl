@@ -1,0 +1,9 @@
+@pl_dobra|49.5|20.1|pl|Dobra
+Dobra Chata|mh||6|635|34-642||1kx|12o|o
+Agroturystyka|mh||||||1dx|11i|o
+Gospodarstwo Agroturystyczne "Pod Groniem"|mh||||||1di|15f|o
+Gospodarstwo Agroturystyczne Janina|mh||||||1un|1rq|o
+Karczma Baranówka|mh||||||1e5|11m|o
+Zajazd Mogielica|h||||||1ei|119|o
+Zajazd Ryś|ah|||752|34-642||1pr|1cn|o
+Zajazd „Joniec Małgorzata”|mo|||397|34-642||1ki|11x|o

@@ -1,0 +1,4 @@
+@pl_chodow|52.1|22.0|pl|Chodów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zajazd Chodowiak Hotel ***|h|3|11|Nowowiejska 1|08-110||x9|1t8||1
+Augustówka - Kisielany|mh||||||11a|1b1|o

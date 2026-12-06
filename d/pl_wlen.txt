@@ -1,0 +1,4 @@
+@pl_wlen|50.9|15.5|pl|Wleń
+Kuźnia Nad Bobrem|h|||Przeździedza 25|59-610||16d|1cn|o
+Pies i Kot|mh||||||10d|1r1|o
+Polna Zdrój|mh|||Polna 5|59-610||xg|1ec|o

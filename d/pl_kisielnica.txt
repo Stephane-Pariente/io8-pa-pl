@@ -1,0 +1,4 @@
+@pl_kisielnica|53.1|22.0|pl|Kisielnica
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Domowy Gościniec|mo|2|23|2b|18-421|||||1
+JHB Motel|mo|||20a|18-421||184|xz|o

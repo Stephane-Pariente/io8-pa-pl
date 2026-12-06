@@ -1,0 +1,3 @@
+@pl_baranowo|52.3|16.6|pl|Baranowo
+Diamond|h||||||119|1ht|o
+inter NOCLEGI|h|||Poznańska 1|62-081||116|1i4|o

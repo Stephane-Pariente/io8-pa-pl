@@ -1,0 +1,4 @@
+@pl_radomierowice|50.8|17.9|pl|Radomierowice
+Agroturystyka Uroki Lasu|mh|||Szkolna 3c|46-030||10l|10i|o
+Pod Winogronami|h||||||1p0|15j|o
+Zamek Bożejów|h|||6|46-030||z2|177|o

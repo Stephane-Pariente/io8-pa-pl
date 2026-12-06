@@ -1,0 +1,8 @@
+@pl_sila|53.6|20.2|pl|Siła
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Marina Club|h|5|98|100|11-036||uk|1dc||1
+Chalet (nom non renseigné)|ch||||||ti|1aj|mo
+Chalet (nom non renseigné)|ch||||||tt|1bd|mo
+Chalet (nom non renseigné)|ch||||||tb|1bg|mo
+Chalet (nom non renseigné)|ch||||||t5|1c1|mo
+Chalet (nom non renseigné)|ch||||||to|1cc|mo

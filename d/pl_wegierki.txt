@@ -1,0 +1,3 @@
+@pl_wegierki|52.2|17.5|pl|Węgierki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Węgierki|h|3|20|Lipowa 11|62-302||xx|18n||1

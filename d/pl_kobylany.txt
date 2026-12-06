@@ -1,0 +1,7 @@
+@pl_kobylany|51.8|23.4|pl|Kobylany
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pod Dębami|h|3|24|Warszawska 1|21-540||1yd|194||1
+Dolina Zapomnienia|mh||||||wz|1jt|o
+Dom Pielgrzyma|ah||||||vv|1lp|o
+Hotel Pod Lwami|h|||Warszawska 29|||1uc|u7|o
+Noclegi Tereza|mh||||||x1|1lg|o

@@ -1,0 +1,9 @@
+@pl_sedziszowmalopolski|49.9|21.5|pl|Sędziszów Małopolski
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Ines|h|3|44|Wesoła 12A|39-120||1at|1dz||1
+Jartel|h||||||1az|1h6|o
+Motel Super 6|mo|2|||||169|x2|o
+Stary Młyn|h|||Księżomost 22|39-120||1b2|1va|o
+Zajazd Pod Górą|mo||||||195|1gv|o
+Motel (nom non renseigné)|mo||||||19u|1g7|mo
+Motel (nom non renseigné)|mo|||Sportowa 32|39-120||19z|1j3|mo

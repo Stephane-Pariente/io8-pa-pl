@@ -1,0 +1,3 @@
+@pl_bobliwo|50.8|22.9|pl|Bobliwo
+Gościniec Na Górce|mh||10|2|22-375||sz|16a|o
+Gościniec Na Stoku|mh||7|1|22-375||su|16x|o

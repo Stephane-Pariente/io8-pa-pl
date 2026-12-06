@@ -1,0 +1,14 @@
+@pl_lubliniec|50.4|18.5|pl|Lubliniec
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zamek  Lubliniec|h|3|45|Grunwaldzka 48|42-700||21x|1dm||1
+Alhar|h|3|22|Lisowicka 25|42-700|||||1
+Hostel Posmyk|ah||20||||1mt|1j8|o
+Motel - Posmyk Leśne Ustronie|mh||9||||1mx|1j9|o
+Blis Apartamenty|h|||Posmyk 13|42-700||1m6|1l4|o
+Hotel Alhar Lubliniec|h|3||Lisowicka 25|42-700||235|1ag|o
+Hotel Lubex|h|||Zwycięstwa 2|42-700||240|1ei|o
+Oblacka Przystań|ah|||Posmyk 5|42-700||1lr|1la|o
+Pokoje „Pod Pałacem”|ah|||Zamkowa 1|||1t6|2mq|o
+Restauracja Sielankowe Klimaty|mh|||Kokotek 16|42-700||1hf|1jz|o
+Sleep&go|mo|||Plebiscytowa 43|42-700||232|1ht|o
+Hôtel (nom non renseigné)|h|||Marszałka Józefa Piłsudskiego 3A|42-700||22e|1e8|mo

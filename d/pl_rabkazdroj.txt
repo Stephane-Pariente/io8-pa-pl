@@ -1,0 +1,45 @@
+@pl_rabkazdroj|49.4|19.8|pl|Rabka-Zdrój
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+San Vita|h||27|Sądecka 62|34-700||1p5|175|o
+Wiosna|h|3|15|Poniatowskiego 54|34-700|||||1
+U Guta|h|2|12|Rdzawka 114 A|34-700||13d|1cr||1
+ChapRab|mh||1||||1kp|183|o
+Anna Bylina|mh|||Jana Kasprowicza 9|34-700||1nw|175|o
+Apartamenty Lawenda|mh||||||1mv|16p|o
+Apartamenty Pod Różami|mh|||Roztoki 9|34-700||1m0|17v|o
+Chata w Rabce - Chata u Władusia|mh|||Zaryte 18|34-700||1r2|1bl|o
+Domki Zielony Raj|mh||||||1qf|14l|o
+Ela|mh|||Na Banię 3a|34-700||1mz|186|o
+Katolicka Szkoła Podstawowa im. Najświętszej Rodziny z Nazaretu|mh|||Brzozowa 2|34-700||1m1|18e|o
+Kubuś|mh|||Kazimierza Przerwy-Tetmajera 17a|34-700||1nx|18q|o
+Oddział Szpitala "Olszówka"-"Wierchy"|mh|||Juliusza Słowackiego 10|34-700||1mm|1be|o
+Ow Ela|mh|||Kręta 13A|34-700||1nh|187|o
+Parkowy Dworek|h||||||1lx|18l|o
+Pensjonat Villa Medica|mh|||Słoneczna 52|34-700||1ni|1c7|o
+Pokoje gościnne Biały Bizon|mh|||Podhalańska 26a|34-700||1kk|16w|o
+Pokoje u Łucji|mh|||Słoneczna 9a|34-700||1me|1c3|o
+Rabczański Zdrój Medical Spa|h|||Roztoki 7|34-700||1m4|17y|o
+Royal|mh||||||1na|18l|o
+Sanatorium Cegielski|mh|||Na Banię 42|34-700||1nb|19j|o
+Villa Gorczańska|mh||||||1k0|1ca|o
+Willa Hanusia|mh|||Bystra 18|34-700||1kt|12z|o
+Willa Pod Dębami|mh|2||Na Banię 37b|34-700||1n8|192|o
+Zabornia|mo||||||1lw|ze|o
+pokoje gościnne|mh||||||1ms|1bu|o
+Prezydent|x|3|23|Na Banię 16 A|34-700||1nh|194|m|1
+Pocieszna Woda|x|3|19|Do Pociesznej Wody 17 c|34-700||1jq|18q|m|1
+Śnieżynka|x|1|10|Nowy Świat 9|34-700||||m|1
+Pensjonat Zdrojowy|x|2|8|Poniatowskiego 254|34-700||1js|1if|m|1
+Schronisko Górskie "bacówka Na Maciejowej"|x||4|Maciejowa|34-700||||m|1
+Schronisko Pttk Na Luboniu Wielkim|x||1|Rabka Zaryte|34-701||||m|1
+Chalet (nom non renseigné)|ch||||||1mv|134|mo
+Chalet (nom non renseigné)|ch||||||1gz|19k|mo
+Chalet (nom non renseigné)|ch||||||1kx|1k5|mo
+Chalet (nom non renseigné)|ch||||||1pn|16m|mo
+Chalet (nom non renseigné)|ch||||||1l7|1kz|mo
+Chata w Rabce Bajkowa Osada|ch|||Zaryte 19 e|34-700||1qr|1bt|mo
+Domek pod Maciejową|ch|||Poniatowskiego 276B|34-700||1ij|1j8|mo
+Domki Dobre Miejsce|ch|||Bystra 18A|34-700||1l0|12y|mo
+Maison d'hôtes (nom non renseigné)|mh|||Juliusza Słowackiego 6|34-700||1mg|1bf|mo
+Maison d'hôtes (nom non renseigné)|mh|||Spokojna 1|34-700||1m1|16v|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1n2|1f9|mo

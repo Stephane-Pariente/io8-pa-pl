@@ -1,0 +1,5 @@
+@pl_marianowka|50.1|16.6|pl|Marianówka
+Dom Geologa|mh||5|20|57-512||18j|110|o
+Agroturystyka "Pod Śnieżną"|mh||||||17f|11g|o
+Agroturystyka "Szczygłówka"|mh||||||180|10d|o
+Baza Hufca ZHP Bystrzyca Kłodzka|mh||||||16c|12q|o

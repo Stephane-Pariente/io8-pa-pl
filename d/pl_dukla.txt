@@ -1,0 +1,13 @@
+@pl_dukla|49.4|21.5|pl|Dukla
+Motello|ah|||Trakt Węgierski 66h|||13y|1gp|o
+R2 - Rynek 2|h|||Rynek 2|||177|1f5|o
+Szkolne Schronisko Młodzieżowe|ah|||Rynek|38-450||173|1fd|o
+Zajazd Galicja|mh|||Trakt Węgierski 32A|38-450||16o|1en|o
+Zajazd pod akacjami|h|||97|38-450||1a8|1hb|o
+Agroturystyka Lawendowa Dolinka Domki Beskid Niski|ch|||Chyrowa 6|38-450||11k|w6|mo
+Apartamenty Dukla|ap||||||16z|1f5|mo
+Apartamenty Mazal Dukla|ap||||||17v|1cm|mo
+Chalet (nom non renseigné)|ch||||||12o|1ox|mo
+Oleńka|ap||||||119|vs|mo
+Pod Gruszą|ap||||||11q|vw|mo
+Wiola|ap||||||128|w0|mo

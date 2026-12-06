@@ -1,0 +1,10 @@
+@pl_staramorawa|50.1|16.7|pl|Stara Morawa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Holimo Hotel Restauracja & Wellness|h|3|49|Stara Morawa 11a|57-550|||||1
+Domek w górach "Polna Mięta"|mh||4|24f|57-550||18i|1ho|o
+Morawa|h||||||1bi|1g8|o
+Pensjonat Ostoja|mh|||40|57-550||1aq|1d6|o
+Resort Morawa|h|||13|57-550||1ab|1gl|o
+Słoneczne Wzgórze|mh||||||19r|1hc|o
+Górski Promyk|ap||||||1cu|1lo|mo
+Uspokój Ducha|ap|||Stara Morawa 22|||18w|1hb|mo

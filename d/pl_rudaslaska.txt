@@ -1,0 +1,9 @@
+@pl_rudaslaska|50.1|18.7|pl|Ruda Śląska
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Adria|h|3|26|Wolności 1|41-700|||||1
+Hostel Diament|mo|||Czarnoleśna 39|41-709||1e8|19c|o
+Hostel Rudzki|ah|||Kokotek 58|41-700||1l5|1a3|o
+Hostel24|ah|||Kokotek 36|41-700||1l3|1as|o
+Hotel Dymarka|h||||||1lr|19o|o
+Tanie pokoje Rymarczyk|mo|||Oświęcimska 89|41-707||16a|1lx|o
+Twój Hostel|ah||||||1lv|19p|o

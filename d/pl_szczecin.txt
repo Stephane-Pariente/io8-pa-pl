@@ -1,0 +1,94 @@
+@pl_szczecin|50.2|14.4|pl|Szczecin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Radisson  Blu|h|4|364|pl. Rodła 10|70-419||oxt|17g||1
+Ibis Styles Stare Miasto|h|3|161|Panieńska 10|70-535||ovu|18r|o
+Courtyard Szczecin City|h|3|134||||ovr|15i|o
+Panorama Hotel|h|3|132|Radosna 60|70-752||oez|1ns||1
+Jantar|h|1|127|10|71-246|||||1
+Ibis Budget Szczecin|h|1|120|Prof. Ludwika Janiszewskiego 2|71-004|||||1
+Focus|h|3|119|Małopolska 23|70-515||owk|19f||1
+Novotel Szczecin Centrum|h|4|117|3-go Maja 31|70-215|||||1
+Vulcan|h|3|110|Franciszka Ksawerego Druckiego-Lubeckiego 6a|71-643||p27|1d0||1
+Ibis Szczecin Centrum|h|2|103|Dworcowa 16|70-206|||||1
+Dana|h|4|100|aleja Wyzwolenia 50|||ozj|16l|o
+Dana Business & Conference|h|4|100|al. Wyzwolenia 50|71-500|||||1
+Grand Focus Hotel Szczecin|h|4|89|3 Maja 22|||oum|15n|o
+Płonia|h|1|89|3|70-893||od7|2mw||1
+Campanile|h|2|85|Wyszyńskiego 30|70-203|||||1
+Bursa Towarzystwa Salezjańskiego|ah||61||||ouq|st|o
+Dom św. Józefa|h|2|48|Strzałowska 26a|||p7l|1h0|o
+Kapitan|h|1|42|Narutowicza 17d|70-240||ouq|12q||1
+Stacja Grand|h||40||||p2a|16t|o
+Zbyszko|h|3|40|Rydla 92|70-783|||||1
+Victoria|h|3|39|pl. Batorego 2|70-207|||||1
+Atrium|h|4|30|Wojska Polskiego 75|70-481|||||1
+Halo|h|4|30|Potulicka 1A|70-230||ovn|14o|o
+Rycerski|h|3|29|Potulicka 1a|70-230||xr|108d||1
+Grand Park Hotel|h|4|28|Juliusza Słowackiego 18|71-434||p18|135|o
+Park Hotel|h|4|28|Plantowa 1|70-527||oxr|18e||1
+Bończa|h|3|26|A. Krzywoń 18|70-820||ona|217||1
+Bosak|h|2|22|Podbórzańska 3|71-784|||||1
+Willa Flora|h|3|21|Wielkopolska 18|70-451||oyg|138||1
+Hostel ENERSA|ah||19||||orn|14h|o
+Hotel 7|h|2|14|Dąbska 7|70-789|||||1
+Podzamcze|h|2|13|Sienna 1,2,3|70-542|||||1
+Zamek Centrum|h|4|13|Panieńska 15|70-535|||||1
+Pokoje nad Regalicą|mh||9||||ofu|1hr|o
+West Baltic City|h||8|Madalińskiego 9|70-101||osp|11y|o
+Szkolne Schronisko Młodzieżowe Nr 4|ah||7||||oew|1yh|o
+Apartamenty Sedinum|h|||Śląska 44/11|70-432||oxc|14u|o
+Apartamenty Sedinum|h||||||ovo|16f|o
+Apartamenty Sedinum|h|||Adama Mickiewicza 30|||oz3|10b|o
+Bukowy Park|h|||Radosna 66|||of1|1oy|o
+Bursztyn|ah||||||ozc|11h|o
+City Aparthotel Szczecin|h||||||owf|143|o
+City Hostel|ah||||||ozr|19k|o
+Firlik|ah|||Teofila Firlika 43|||p0h|1c9|o
+Gościniec Rym@Ro|ah|||Tczewska|||oo8|257|o
+Hostel Gryf|ah|1||aleja Wojska Polskiego 49|70-473||oxj|13h|o
+Hostel Szwejk|ah||||||ouw|u6|o
+Hostel w Koszarach Wiktorii|ah|||aleja Piastów 40a|||ou5|117|o
+Hostel, Cuma|ah|||Monte Cassino 19a|70-467||ozr|12i|o
+Hotel Zamek|h|||Panieńska 15|||ow2|18v|o
+Hotel asystencki|h||||||p3e|12p|o
+Hotelik Slowianski|h||||||ovs|14t|o
+Ibis|h|2||Dworcowa 16|70-206||ov9|165|o
+Internat ZCEMiP|ah||||||p6f|1dn|o
+Internat ZSB im. Kazimierza Wielkiego|ah||||||oze|15f|o
+Internat Zespołu Szkół Centrum Kształcenia Rolniczego|ah|||Batalionów Chłopskich 118|||oim|1ou|o
+Internat Zespołu Szkół Elektryczno-Elektronicznych|ah|||Księcia Racibora 61|||p04|18t|o
+Internat Zespołu Szkół Samochodowych|ah||||||p34|sr|o
+Internat przy ZS nr 4|ah||||||oub|13e|o
+Internat przy ZS nr 6|ah|||Józefa Sowińskiego 3|70-236||ou7|12y|o
+JTB Aparthotel|h||||||owc|133|o
+Migrand|h|||Robotnicza|||p4s|1eq|o
+Moxy Szczecin City|h||||||ovr|15e|o
+Noclegi Agape|mh|||Deszczowa 4|70-893||obz|2k0|o
+Noclegi RAFAELE|mh|||Mączna 11C|70-780||oh0|1w5|o
+Novotel|h|4||3 Maja 31|||ovb|15z|o
+Paul's Fantasia Boutique Suites|mh||||||p58|186|o
+Państwowa Bursa Szkół Artystycznych|ah|||Księdza Piotra Wawrzyniaka 7b|70-392||ozo|zz|o
+Pokoje INTEGRO|mh||||||oz6|108|o
+Przystań Cysterska|mh||||||o8d|313|o
+Silesia|h|||Śląska 26|||oyw|15a|o
+Stary Folwark w Ustowie|h||||||oki|x9|o
+Sztukateria|ah||||||ox6|14y|o
+Villa Vivian|mh||||||ojb|w9|o
+Zajazd Ustowo|mh||||||oj2|w1|o
+Zielona Przystań|mh||||||o97|2xz|o
+matejki8|h|||Jana Matejki 8|||oz4|18k|o
+Szkolne Schronisko Młodzieżowe ,, CUMA " Hostel|x||31|Monte Cassino 19a|70-467||||m|1
+CENTRUM ŻEGLARSKIE Schronisko Młodzieżowe|x||14|Przestrzenna 19|70-800||||m|1
+Szkolne Schronisko Młodzieżowe Nr 4 Przy Sp Nr 74|x||7|Seledynowa 50|70-781||||m|1
+Szkolne Schronisko Młodzieżowe Nr2|x||6|Grodzka 23|70-543||||m|1
+5 Stars Apartments - Studio Deluxe|ap||||||ow7|196|mo
+Apartamenty Centrum Szczecin|ap||||||ow4|13z|mo
+Camping Marina Pttk|x|4||Przestrzenna 23|70-800||||m|1
+Carpe Diem|ap||||||op9|21u|mo
+Comfort Studio Bogusława|ap||||||ox2|142|mo
+Comfort Studio Central|ap||||||oul|15u|mo
+Comfort Studio Nova2|ap||||||ouz|12y|mo
+Holiday house|ap||||||ox9|145|mo
+Hôtel (nom non renseigné)|h||||||oi6|1za|mo
+Plenty|ap||||||ovk|187|mo
+Pokoje na Jasełkowej|ap||||||pch|1fn|mo

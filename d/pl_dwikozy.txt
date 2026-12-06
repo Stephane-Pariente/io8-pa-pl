@@ -1,0 +1,12 @@
+@pl_dwikozy|50.6|21.6|pl|Dwikozy
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dwór Dwikozy|h|3|22|Spółdzielcza 12|27-620||12f|1fc||1
+Ceglane kąty|h||||||128|1gv|o
+Gospodarstwo agroturystyczne|mh||||||12i|11y|o
+Gospodarstwo agroturystyczne|mh||||||1rn|1cs|o
+Gospodarstwo agroturystyczne|mh||||||1se|1cd|o
+Hotel Pałac Czyżów Szlachecki|h||||||1pv|1eh|o
+Kilian Horse Team|mh||||||14t|y3|o
+Kwatera prywatna|mh||||||10l|1fm|o
+Przystań nad Sanną|mh||||||1h8|2ef|o
+Winnica Sandomierska|mh||||||11z|1aa|o

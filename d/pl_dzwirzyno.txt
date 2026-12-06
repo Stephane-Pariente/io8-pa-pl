@@ -1,0 +1,91 @@
+@pl_dzwirzyno|54.0|15.2|pl|Dźwirzyno
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Havet Resort & Spa|h|5|132|Wyzwolenia 29|78-131|||||1
+Senator|h|4|124|Wyzwolenia 35|78-131|||||1
+Światowid|mh||13|Piastowska 11|78-131||17n|1ng|o
+11 Dębów|ah||||||16u|1jv|o
+4 strony świata|mh|||Żeglarska 14|78-131||17l|1ht|o
+Adax|mh||||||17m|1ij|o
+Akces Medical Spa|h||||||189|1la|o
+Alba Baltica|mh||||||17r|1jd|o
+Ania|mh||||||18b|1od|o
+Anna Maria|mh|||Żeglarska 16|78-131||17k|1hv|o
+Apartamenty Vesuvio|mh|||Wyzwolenia 40j|78-131||185|1nd|o
+Astoria|mh||||||18x|1qb|o
+Bałtyk|mh||||||18k|1ko|o
+Bielbaw|h||||||18w|1mw|o
+Bryza|mh|||Piastowska 6|78-131||17u|1kf|o
+D.W.Irena|mh||||||178|1i5|o
+DW. Antom|mh||||||16g|1j8|o
+Danusia|mh||||||17w|1io|o
+Dom Misia Ratownika|mh||||||18m|1pu|o
+Domino|h||||||17z|1mt|o
+Domino Bis|mh||||||17x|1lg|o
+Domki Letniskowe MARYSIEŃKA|mh|||Piastowska 11A|78-131||17o|1n0|o
+Dorwit|h||||||188|1lt|o
+Duet|mh|||Piastowska 12|78-131||17z|1l5|o
+Four Suns|mh|||Wyzwolenia 9|||18f|1l5|o
+Gardenia|mh||||||17s|1in|o
+Geo - Sea|ah||||||17n|1ml|o
+Geovita|h||||78-131||18t|1pj|o
+Goma|mh||||||17j|1i9|o
+Gorzelanny|h|||Jachtowa 42|78-131||161|1jo|o
+Hasco-Lek S.A.|h||||||18f|1mw|o
+Hotel Shellter|h||||||17b|1bw|o
+Irena II|mh||||||172|1io|o
+Justa|mh|||Żeglarska 21|78-131||17g|1i1|o
+Komandor|mh||||78-131||18e|1nu|o
+Koral|mh|||Wyzwolenia 40k|78-131||185|1ng|o
+Kwatery Kasprowicz|mh|||Rybacka 6|78-131||180|1in|o
+Ludwisia|mh||||||17l|1ih|o
+Maja|mh|||Żeglarska 25|78-131||17b|1i3|o
+Majed|ah||||||18p|1nl|o
+Mat|mh||||||17r|1ia|o
+Mera- Zap|mh||||||17i|1hz|o
+Morskie klimaty|mh||||||174|1iy|o
+Motelik Magnolia|mo||||||18z|1uh|o
+Muszelka|mh|||Wyzwolenia 40ł|78-131||185|1ni|o
+Naturana|mh||||||17x|1la|o
+Neptuno Resort|h||||||18n|1oz|o
+O W Słoneczko domki|ah||||||17t|1kv|o
+O W Słoneczko ośrodek|mo||||||17e|1il|o
+OW Posejdon|h||||||18v|1n0|o
+Oliwia|mh|||Wyzwolenia 22|78-131||188|1lv|o
+Omega-Drzewiarz|h||||||18a|1k5|o
+Ośrodek wypoczynkowo-leczniczy Społem|h||||||188|1nr|o
+Pasja|mh||||||17q|1ht|o
+Perła|h||||||17w|1my|o
+Plejady|ah||||||17n|1n4|o
+Pokoje Palicki|mh||||||17m|1o6|o
+Pokoje gościnne Monika|mh|||Kołobrzeska 24|78-131||17o|1j4|o
+Promyk Resort|mh|||Wyzwolenia 33|78-131||196|1qi|o
+Rejal|h||||||17t|1mx|o
+Rybitwa|h||||||18e|1mg|o
+Tropicana|mh||||||17u|1hs|o
+U Bożeny|mh||||||16k|1jt|o
+U Macieja|mh||||||17a|1ie|o
+U Moniki|mh||||||16y|1h5|o
+U Rybaka|mh||||||170|1h6|o
+U Wandy|mh||||||17f|1i7|o
+U Wiesia|mh||||||16q|1jr|o
+Villa Sylvia|mh||||||17p|1o4|o
+WSP Opole|h||||||189|1nv|o
+Willa Ogrodowa|mh||||||17r|1ii|o
+Zacisze|mh||||||172|1j3|o
+apartamenty U Gorgona|mh||||||17p|1hp|o
+pensjonat U Gorgona|mh||||||17h|1hu|o
+pokoje U Gorgona|mh||||||17f|1hx|o
+Camping 88 ""biała Mewa""|x|3||Wyzwolenia 48h|78-131||18n|1qm|m|1
+Chalet (nom non renseigné)|ch||||||18n|1qe|mo
+Chalet (nom non renseigné)|ch||||||165|1io|mo
+Cztery Pory Roku|ch|||Spacerowa|78-131||18q|1nt|mo
+Domki Maris|ch||||||17u|1jo|mo
+Domki Pod Wydmami|ch|||Spacerowa|78-131||18y|1nb|mo
+Domki pod Brzozami|ch||||||17k|1nv|mo
+Hôtel (nom non renseigné)|h|||Wyzwolenia 29|78-131||191|1pt|mo
+Maison d'hôtes (nom non renseigné)|mh|||Piastowska 9a|78-131||17v|1m5|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kołobrzeska 1|78-131||17l|1ic|mo
+Maison d'hôtes (nom non renseigné)|mh||||||192|1nn|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17x|1nu|mo
+Maison d'hôtes (nom non renseigné)|mh||||||197|1qm|mo
+Pensjnt paulina|ap|||Klonowa 7|78-131||16r|1j5|mo

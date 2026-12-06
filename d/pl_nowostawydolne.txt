@@ -1,0 +1,4 @@
+@pl_nowostawydolne|51.8|19.5|pl|Nowostawy Dolne
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Nowostawy|h|1|17|Nowostawy Dolne 141D|95-061||rx|1lg||1
+Roszczypała Bartłomiej|mo||||||zy|15o|o

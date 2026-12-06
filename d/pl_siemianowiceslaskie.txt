@@ -1,0 +1,5 @@
+@pl_siemianowiceslaskie|50.2|18.9|pl|Siemianowice Śląskie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Diament Vacanza|h|3|44|4|41-100||si|xd||1
+Kołodziej|h|3|18|Powstańców 16|41-100||rx|11u||1
+Gościniec Siemianowicki|h|||Stanisława Moniuszki 1|41-100||rt|11t|o

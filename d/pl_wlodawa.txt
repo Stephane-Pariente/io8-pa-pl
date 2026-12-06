@@ -1,0 +1,10 @@
+@pl_wlodawa|51.4|23.4|pl|Włodawa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Rusałka|h|3|55|Okuninka VIII/10|22-200|||||1
+Gościniec Podkowa|mh|||Józefa Ignacego Kraszewskiego 3|22-200||142|152|o
+Hotelik Delikatesy|mo||||||171|16w|o
+Noclegi SLAWEX|ah||||||161|14j|o
+Noclegi przy Ogrodowej|ah||||||16y|16i|o
+Szkolne Schronisko Młodzieżowe nr 1 we Włodawie|ah|||Szkolna 3|22-200||159|17o|o
+Szkolne Schronisko Młodzieżowe nr 3 we Włodawie|ah|||Partyzantów 13|22-200||14n|15a|o
+Szkolne Schronisko Młodzieżowe we Włodawie|ah|||Modrzewskiego 24|22-200||16z|17r|o

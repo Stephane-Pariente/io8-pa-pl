@@ -1,0 +1,7 @@
+@pl_kuznicastrobinska|51.1|18.7|pl|Kuźnica Strobińska
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Łasuch|mo|1|18|30|98-320|||||1
+Domek Pilota|mh||||||1zn|yk|o
+Motel Łasuch|mo|||30|98-320||1ha|114|o
+Maison d'hôtes (nom non renseigné)|mh||||||1w5|vh|mo
+Motel (nom non renseigné)|mo||||||1hk|111|mo

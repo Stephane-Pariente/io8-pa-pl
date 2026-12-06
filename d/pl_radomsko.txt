@@ -1,0 +1,9 @@
+@pl_radomsko|50.9|19.3|pl|Radomsko
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Porto|h|3|72|Portowa 14-20|97-500|||||1
+Ted|h|3|37|Kołłątaja 46|97-500|||||1
+Zameczek|h|1|28|Batorego 18|97-500||1ap|zz||1
+Zodiak|h|3|17|Ks. Karola Kościowa 22|97-500||1dr|y6||1
+Apartamenty Las|h||||||1at|133|o
+Hostel|ah|||Majora Henryka Sucharskiego 49|||1hu|yx|o
+Hotel Radomsko|h||||||18g|16n|o

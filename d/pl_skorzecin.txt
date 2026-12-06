@@ -1,0 +1,8 @@
+@pl_skorzecin|52.3|17.6|pl|Skorzęcin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Biały|h|3|56|Skorzęcin 52|62-215||192|2au||1
+Agroturystyka Bocheńscy|mh||||||12o|2cg|o
+Domek Tramp Skorzęcin|h|||Aleja Okrężna 12|62-215||182|2b3|o
+Hôtel (nom non renseigné)|h||||||12o|1aa|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17o|2a8|mo
+Skorzęcin Rybakówka Resort|ch||||||19b|21t|mo

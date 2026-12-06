@@ -1,0 +1,5 @@
+@pl_piatnicapoduchowna|53.1|22.0|pl|Piątnica Poduchowna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zacisze|mo|2|28|Stawiskowska 51|18-421|||||1
+Hotel Belfort|h|||Stawiskowska 32|18-421||s8|s2|o
+Internat przy ZSCKR w Marianowie|ah||||||ux|sf|o

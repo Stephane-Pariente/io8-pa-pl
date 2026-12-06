@@ -1,0 +1,8 @@
+@pl_koscierzyna|54.0|17.8|pl|Kościerzyna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Bazuny|h|3|30|Kościuszki 17|83-400|||||1
+Gryf|h|2|30|Ogrodowa 2|83-400||x8|1cv||1
+Browar Kościerzyna|h|3|18|Słodowa 3|83-400|||||1
+Gospodarstwo Agroturystyczne "Gościna"|mh||||||14x|1qj|o
+Hotelik|h|||Długa 26|83-400||xq|1cs|o
+Stary Browar|h|||Słodowa 3|83-400||y0|1d4|o

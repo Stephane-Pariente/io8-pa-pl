@@ -1,0 +1,8 @@
+@pl_bartoszyce|54.1|20.7|pl|Bartoszyce
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel "bartis"|h|3|30|Pl. Konstytucji 3 Maja 5|11-200||164|v1||1
+Hotel przy restauracji Stodoła|h||||||16d|uh|o
+Hotelik Wikola|h|||Feliksa Nowowiejskiego 37|11-200||18i|wr|o
+Spichlerz|mh|||Pawła Strzeleckiego 2|11-200||166|v8|o
+Motel (nom non renseigné)|mo||||||11j|v2|mo
+Motel (nom non renseigné)|mo||||||13e|u4|mo

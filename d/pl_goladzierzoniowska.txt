@@ -1,0 +1,4 @@
+@pl_goladzierzoniowska|50.6|16.6|pl|Gola Dzierżoniowska
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Uroczysko Siedmiu Stawów Luxury Hotel|h|4|33|21|58-217|||||1
+Uroczysko Siedmiu Stawów|h|||21|58-217||12c|1i2|o

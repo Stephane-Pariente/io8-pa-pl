@@ -1,0 +1,19 @@
+@pl_bystre|49.2|22.1|pl|Bystre
+Natura Park|h||||||ub|1s2|o
+Ośrodek wypoczynkowy Bystre|h||||||vt|1c3|o
+Wisan|h||||||wl|19p|o
+Appartement touristique (nom non renseigné)|ap|||10|38-606||v2|1do|mo
+Chalet (nom non renseigné)|ch||||||wl|19a|mo
+Chalet (nom non renseigné)|ch|||25|38-606||uq|1dg|mo
+Chalet (nom non renseigné)|ch||||||vg|1bj|mo
+Chalet (nom non renseigné)|ch||||||vu|1br|mo
+Chalet (nom non renseigné)|ch|||37|38-606||t1|1cf|mo
+Chalet (nom non renseigné)|ch||||||yy|1ey|mo
+Chalet (nom non renseigné)|ch||||||v0|1rh|mo
+Chalet (nom non renseigné)|ch||||||ty|1sj|mo
+Chalet (nom non renseigné)|ch||||||vr|1q8|mo
+Chalet (nom non renseigné)|ch||||||vu|1pj|mo
+Chalet (nom non renseigné)|ch||||||xf|1qh|mo
+Hôtel (nom non renseigné)|h||||||wb|1c6|mo
+Rodis|ap|||11|38-606||v2|1db|mo
+Żubrowe Wzgórze|ch||||||xa|1q8|mo

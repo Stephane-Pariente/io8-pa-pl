@@ -1,0 +1,10 @@
+@pl_zaniemysl|52.0|17.0|pl|Zaniemyśl
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Ośrodek Wczasowo-Rekreacyjny „Niezamyśl”|h||45||||13q|1bq|o
+Belfer|h|2|17|Zwola, ul. Główna 38|63-020||142|18d||1
+Niepubliczne Szkolne Schronisko Młodzieżowe PTSM|ah||10||||18q|182|o
+Dom wczasowy „Inka”|mh||||||142|1bp|o
+Hotelik|mh||||||14z|19p|o
+Zagroda Kotowo|mh||||||si|11v|o
+Chalet (nom non renseigné)|ch||||||14q|19p|mo
+Chalet (nom non renseigné)|ch||||||16i|18t|mo

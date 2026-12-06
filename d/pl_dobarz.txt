@@ -1,0 +1,5 @@
+@pl_dobarz|53.2|22.4|pl|Dobarz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Agroturystyka pod Starym Młynem|mh||||||14e|25s|o
+Karczma Dobarz|h||||||1ay|1hk|o
+Dwór Dobarz|x|2|9|09-sie|19-104||||m|1

@@ -1,0 +1,10 @@
+@pl_frombork|54.2|19.5|pl|Frombork
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Kopernik|h|3|37|Kościelna 2|14-530||181|1f9||1
+Magazyn zbożowy z XIXw.|h||||||18d|1dq|o
+Schronisko Młodzieżowe|mh||||||17a|1e5|o
+Villa Varmia|mh|||Parkowa|||17o|1do|o
+Zielony Dom|mh||||||18e|1dg|o
+Hôtel (nom non renseigné)|h||||||17z|1fx|mo
+Maison d'hôtes (nom non renseigné)|mh||||||185|1e8|mo
+Pokoje Gościnne Ewa Nowicka|ap|||Ogrodowa 24|14-530||18g|1f9|mo

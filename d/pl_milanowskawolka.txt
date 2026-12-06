@@ -1,0 +1,5 @@
+@pl_milanowskawolka|50.6|20.9|pl|Milanowska Wólka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel&restauracja Świętokrzyski Dwór|h|3|17|Milanowska Wólka 64|26-006|||||1
+Zajazd dla ciebie|h||||||1fk|1q3|o
+Hôtel (nom non renseigné)|h|||64|26-006||1ya|1fs|mo

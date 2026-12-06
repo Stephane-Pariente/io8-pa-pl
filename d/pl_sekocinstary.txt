@@ -1,0 +1,5 @@
+@pl_sekocinstary|51.9|20.7|pl|Sękocin Stary
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Groman|h|3|65|Krakowska 76|05-090||1mh|1g9||1
+Via Appia|h|3|28|Krakowska 116|05-090||1kw|1fs||1
+Zajazd Bąk|h||||||1j2|1fk|o

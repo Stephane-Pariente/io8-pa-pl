@@ -1,0 +1,5 @@
+@pl_pestkownica|52.9|15.9|pl|Pestkownica
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Rezydencja nad jeziorem Pestkownica|h|3|20|1|64-763||xn|143|o
+Rezydencja Nad Jeziorem|h|3|18|pestkownica 1|64-761|||||1
+Oberża Kniejówka|h||||||16s|17x|o

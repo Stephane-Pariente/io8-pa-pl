@@ -1,0 +1,7 @@
+@pl_nieporet|52.3|20.9|pl|Nieporęt
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Folwark|h|3|49|Zegrzyńska 10A|05-126|||||1
+Parasol|h|3|24|Zegrzyńska 10E|05-126|||||1
+Ross|mo||||||sc|127|o
+Chalet (nom non renseigné)|ch||||||11t|106|mo
+Maison d'hôtes (nom non renseigné)|mh|||Zegrzyńska 10|05-126||11k|10y|mo

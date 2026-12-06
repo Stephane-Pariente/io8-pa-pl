@@ -1,0 +1,6 @@
+@pl_wyszowate|53.7|21.7|pl|Wyszowate
+Hotel-Park Ublik|h||||||1g0|1gm|o
+Ośrodek Wypoczynkowy Politechniki Warszawskiej|h||||||1gl|1gf|o
+Calma House Ublik|ch|||41j|11-513||1g2|1db|mo
+Wiatr w kominie|ch||||||1ig|1ia|mo
+Z_Widokiem_Na_Relaks|ch||||||1if|1co|mo

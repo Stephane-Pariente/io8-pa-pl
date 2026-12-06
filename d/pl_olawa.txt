@@ -1,0 +1,12 @@
+@pl_olawa|50.7|17.1|pl|Oława
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Jakub Sobieski|h|3|37|Św.rocha 1|55-200||1ux|1j0||1
+Oławian|h|4|28|Sikorskiego 6|55-200||1su|1k2||1
+Marta|h|2|17|Gazowa 2|55-200|||||1
+Marta|h|3|17|Gazowa 2|55-200|||||1
+19|mh|||Lwowska 19|55-200||1xx|1gd|o
+Drukarnia Smaku **|h||||||25k|112|o
+Hotel MOP|mo||||||14i|176|o
+Hotel Winna Góra|h||||||246|1gt|o
+Młyn Jana|mo||||||14e|13o|o
+Viktor|mh|||Oleśnicka 5|55-200||1wn|1m8|o

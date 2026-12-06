@@ -1,0 +1,6 @@
+@pl_czarnypiec|53.4|20.4|pl|Czarny Piec
+Skarb Sołtysa|mh||2|Czarny Piec 3|12-122||14x|1qd|o
+Dłużek 12|mh||||||11h|23t|o
+Ośrodek Wypoczynkowy w Nowej Kaletce|h||||||1dm|1f4|o
+Domki Gim|ch||||||1e1|163|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12i|1k8|mo

@@ -1,0 +1,22 @@
+@pl_rucianenida|53.5|21.4|pl|Ruciane-Nida
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel "nidzki"|h|3|61|Nadbrzeżna 1|12-220||135|1bd||1
+Mazurski Kubryk|mh||6|Guzianka 10|12-220||18b|1a3|o
+Cezar|mh|||Mazurska 14|12-220||16w|19z|o
+Dom Wczasowy Cezar|mh|||Mazurska 16|12-220||174|1a3|o
+Gościniec Mazurski|mh|||Spacerowa 6|12-220||154|196|o
+Mazurska Gajówka|mh|||Spacerowa 15|12-220||14z|191|o
+Ow Nbp|mh|||Guzianka 7|12-220||19g|1a6|o
+Pensjonat janus|h|||Guzianka 1|12-220||18c|19u|o
+Perła Jezior|mh|||Aleja Wczasów 14|12-220||13g|15j|o
+Pod Dębem|h|||Żeglarska 15|12-220||10h|zd|o
+Ruciane Park|mh|||Wrzosowa 3|12-220||18n|1d0|o
+Janus|x|2|19|Guzianka 1|12-220||||m|1
+Chalet (nom non renseigné)|ch||||||17g|1fq|mo
+Chalet (nom non renseigné)|ch||||||172|1fp|mo
+Chalet (nom non renseigné)|ch||||||16y|1gc|mo
+Maison d'hôtes (nom non renseigné)|mh||||||18j|1d0|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wrzosowa 1|12-220||17h|1fu|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1dz|16n|mo
+Maison d'hôtes (nom non renseigné)|mh|||Nadbrzeżna 1a|12-220||13o|1au|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16z|1a1|mo

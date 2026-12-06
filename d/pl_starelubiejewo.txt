@@ -1,0 +1,5 @@
+@pl_starelubiejewo|52.7|21.7|pl|Stare Lubiejewo
+Usługi Hotelowe 17|h|3|31|Lubiejewska 158|||zg|1eb|o
+Lech|h||||||xu|1gh|o
+Maciejowa Chata|h|||Łomżyńska 3|07-300||11n|1bn|o
+Zajazd Orion|h|||Słoneczna 2|07-300||12j|1bq|o

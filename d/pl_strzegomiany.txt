@@ -1,0 +1,13 @@
+@pl_strzegomiany|50.7|16.6|pl|Strzegomiany
+Centrum Konferencyjno-Hotelowe SOBOTEL|h||||||1h5|13g|o
+Mieszko i Jagienka|mh||||||14a|rt|o
+Villa Sobótka|h|||Wrocławska 50|55-050||1fu|14k|o
+2|ch||||||15g|13r|mo
+M1|ch|||Wypoczynkowa|||15l|13l|mo
+M12|ch|||Wypoczynkowa|||15d|13l|mo
+M3|ch|||Wypoczynkowa|||15l|13j|mo
+M4|ch|||Wypoczynkowa|||15j|13i|mo
+M5|ch|||Wypoczynkowa|||15k|13g|mo
+M6|ch|||Wypoczynkowa|||15j|13f|mo
+M7|ch|||Wypoczynkowa|||15k|13e|mo
+M8|ch|||Wypoczynkowa|||15i|13e|mo

@@ -1,0 +1,22 @@
+@pl_czarnagora|49.2|20.0|pl|Czarna Góra
+To Tu|mh||4|Tatrzańska 21|34-532||17j|10z|o
+Chatka na Skalnym Brzyzku|mo|||Nadwodnia 52|34-532||18e|11e|o
+Domek na Skarpie|mo|||Sołtystwo 26C|34-532||1c4|10c|o
+Domki Sarnówka|mh|||Tatrzańska 85F|34-532||19a|103|o
+Dworek nad Białką|mo|||Tatrzańska 4|34-532||184|101|o
+Kościelec|mh|||Sołtystwo 29|34-532||1ch|10d|o
+Montenero Resort&Spa|mo|||Nadwodnia 190|34-532||1ar|107|o
+Noclegi "U Gieni"|mh|||Potok Bryjów 39A|||17k|16y|o
+Pokoje Gościnne Budzowie|mh|||Tatrzańska 27|34-532||17g|11f|o
+Pokoje Gościnne Sarenka|mh|||Nadwodnia 86|34-532||19e|z9|o
+Pokoje U Lucyny|mo|||Sołtystwo 26A|34-532||1cf|10a|o
+Pokoje gościnne Małgorzata Sarna|mh|||Nadwodnia 151|34-532||1al|y7|o
+Skalny Brzeg|mo|||Tatrzańska 67A|34-532||191|z0|o
+Villa Krzesanica|mo|||Sołtystwo 27G|34-532||1bx|115|o
+W Murowanicy|mh|||Nadwodnia 87|34-532||19j|z9|o
+Widokowy Raj nad Białką|mh|||Sołtystwo 41B|34-532||1ct|zk|o
+Willa Misiowa Chata|mh|||Nadwodnia 85K|34-532||19g|10n|o
+Willa Widokowa- Czarna Góra|mo|||Cicha 21|34-532||188|11o|o
+Willa Zielona Polana|mh|||Tatrzańska 33|34-532||17k|11r|o
+Willa pod Kozińcem|mh|||Tatrzańska 25|34-532||17i|11a|o
+Zbójnik Na Klinie|mh|||Potok Bryjów 45|||17p|172|o

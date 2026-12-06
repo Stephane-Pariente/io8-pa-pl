@@ -1,0 +1,8 @@
+@pl_goczalkowicezdroj|49.8|18.8|pl|Goczałkowice-Zdrój
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Kuban|h|2|17|Spokojna 72|43-230|||||1
+Maria|mh||||||13x|1bt|o
+Sabi|h|||Szkolna 30a|43-230||14a|1b0|o
+Villa Miriam|mh|||Uzdrowiskowa 31|43-230||13r|1cy|o
+Willa Anna|h|||Uzdrowiskowa 36|43-230||135|1d9|o
+Apartament na Starym Dworcu|ap|||Uzdrowiskowa 74|43-230||11n|1d8|mo

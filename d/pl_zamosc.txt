@@ -1,0 +1,54 @@
+@pl_zamosc|50.6|17.7|pl|Zamość
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Artis|h|4|62|Sitaniec 1|22-400|||||1
+Zamojski|h|4|54|Kołłątaja 2002-04-06|22-400||wp|16u7||1
+Jubilat|h|3|49|Grecka 6|22-400||vz|171j||1
+Koronny|h|4|36|Koszary 7|22-400||10a|16uk||1
+Alex|h|3|31|Okrzei 32|22-400|||||1
+Junior|h|2|30|Generał Władysława  Sikorskiego 6|22-400||12g|16um||1
+Renesans|h|3|30|Grecka 6|22-400||wj|16v7||1
+Hotel 77|h||23|Ludwika Zamenhofa 7|22-400||wr|16v3|o
+Senator|h|3|23|Rynek Solny 4|22-400||wu|16un||1
+Wojto|h|3|23|Wólka Panieńska 21D|22-400|||||1
+Carskie Koszary|h|3|22|Koszary 11|22-400||109|16uu||1
+Karczma Zamojszczyzna|h|3|14|Sitaniec Wolica 217|22-400||1e2|16kj||1
+"saga"|h|2|12|Bydgoska 32|89-203||j2t|z3||1
+Hostel Zamość|ah||12|Szczebrzeska 9|22-400||vr|16ra|o
+Polak|h||10|Orla 3a|22-400||ur|16yv|o
+Gościniec Kanclerz|h||7|Partyzantów 6|22-400||vw|16vf|o
+Apartamenty Łozówka|mh||6||||wb|16uz|o
+Noclegi 10a|mh||4|Szczebrzeska 10a|22-400||w4|16rl|o
+Apartament Skarbiec Wina|mh||1||||wc|16u8|o
+Akademicka Apartament|mh|||Akademicka 6|22-400||wq|16tz|o
+Apartament|mh|||Elizy Orzeszkowej 19|22-400||z8|16th|o
+Apartament "Kamienica"|mh||||22-400||yr|16u2|o
+Apartament Grazia|mh|||Radziecka 13|22-400||ux|16vw|o
+Apartament Ormiańska|mh|||Ormiańska 7|22-400||wj|16v0|o
+Apartament na Starówce|mh||||||wu|16v7|o
+Apartamenty Urban Concept|mh|||Partyzantów 8|22-400||vt|16w5|o
+Arte|h|||Rynek Wielki 9|22-400||wm|16u7|o
+Bursa Międzyszkolna nr 1|ah||||||102|16tp|o
+Bursa Międzyszkolna nr 2|ah||||||vl|16md|o
+Gościniec u Hermana|mh||||||uv|16w1|o
+Hostel Starówka|ah|||Solna 9|22-400||wz|16ug|o
+Hotel Sukcesor|h||||||w7|16uu|o
+Królewska Kwatera|mh||||||xl|16py|o
+Motel Korona|mo|||Generała Władysława Sikorskiego 7|22-400||12q|16ue|o
+Noclegi "Przy Barze"|mh||||||12t|16wn|o
+Noclegi pracownicze|mh||||||11j|16tr|o
+Pod Bastionem|mh|||Podwale 4b|22-400||vj|16v6|o
+Pokoje gościnne|mh|||Wiśniowa 2|22-400||us|16wy|o
+Pokoje gościnne "U Lucyny"|mh||||||12l|16yo|o
+Pokoje gościnne OSiR|h||||||xc|16s2|o
+Pokoje nad arkadami|mh||||22-400||wm|16us|o
+Przy Fontannie|mh||||||12v|16w5|o
+Sosnowe Poddasze|mh|||Generała Władysława Sikorskiego 16a|||128|16wt|o
+Staromiejskie Pokoje & Apartamenty|mh|||Ormiańska 12|22-400||wl|16uu|o
+Zacisze|mh||||||132|16xi|o
+Zajazd "Orzeł"|h|||Lipska 63c|22-400||sn|16v1|o
+Myka|x|3|8|Starowiejska 25a|22-400||10j|170e|m|1
+Apartament Ala|ap|||Jaworowa 9|22-400||u3|16m7|mo
+Apartament Klaudia|ap|||Jana Kiepury 10|22-400||vx|16yd|mo
+Apartament Kropla Mleka|ap|||Marszałka Józefa Piłsudskiego 1|22-400||xe|16u9|mo
+Duet|x|1||Królowej Jadwigi 14|22-400||||m|1
+Maison d'hôtes (nom non renseigné)|mh|||43|05-155||d8x|lih|mo

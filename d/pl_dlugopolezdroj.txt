@@ -1,0 +1,7 @@
+@pl_dlugopolezdroj|50.1|16.5|pl|Długopole-Zdrój
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Spa Medical Dwór Elizy|h|3|49|Zdrojowa 22|57-520|||||1
+Dwór Elizy|h|||Zdrojowa 22|57-520||13s|10j|o
+Fortuna|ah||||||14g|10i|o
+Kot Pocztowy|h||||||14l|10u|o
+Pod gadającym kotem|mh||||||14n|10m|o

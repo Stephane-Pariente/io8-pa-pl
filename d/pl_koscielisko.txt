@@ -1,0 +1,83 @@
+@pl_koscielisko|49.1|19.7|pl|Kościelisko
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Eco Tatry|h|3|25|Strzelców Podhalańskich 6|34-511||1d8|1g6||1
+Kiry 9 Pokoje Gościnne|mh||15|Kiry 9|34-511||1db|19n|o
+Willa Majówka|mh||7|Karpielówka 51|34-511||1g8|1mc|o
+Apartamenty Góralska Rezydencja|h|||Stanisława Nędzy-Kubińca 192|34-511||1g3|1g7|o
+Apartamenty Pod Słońcem|mh|||Stanisława Nędzy-Kubińca 177|34-511||1gy|1h2|o
+Apartamenty Velvet|mh|||Stanisława Nędzy-Kubińca 10A|||1h2|1nu|o
+Apartementy Taterka|mh|||Pod Blachówką 1|34-511||1h6|1n6|o
+Chata MTB Hostel Kościelisko|ah|||Strzelców Podhalańskich 11|||1d0|1eq|o
+Chata u Geologa|mh|||Stanisława Nędzy-Kubińca 296|34-511||1e7|1fu|o
+DW Harnaś 2|mh||||||1gn|1kp|o
+DW Rewita|mh|||Stanisława Nędzy-Kubińca 103|34-511||1gb|1km|o
+Domek na Gubałówce|mh|||Polana Pająkówka 16c|34-511||1k5|1ob|o
+Dworek pod Giewontem|mh|||Rysulówka 33|34-511||1g2|1dq|o
+Filipowe Chaty|mh||||||1dv|1iy|o
+Giewont Residence|mh|||Mocarni Boczna 8|34-511||1hx|1ju|o
+Gospoda "Harnaś"|mh|||Dolina Kościeliska 1|34-511||1cp|1ar|o
+Gościniec Góralski Dwór|h||||||1he|1jj|o
+Góreccy|mh||||||1dy|1fe|o
+Górski Dworek|mh||||||1kh|1ol|o
+Górski Pałacyk|mh|||Salamandra 16|34-511||1hb|1k1|o
+Halit|h|||Groń|34-511||1cu|1av|o
+Kirowy Gościniec|mh|||Groń 6|34-511||1d5|1bf|o
+Liliowe Turnie|mh|4|||||1hq|1k0|o
+Liliowe Turnie|mo|||Salamandra 15c|||1ic|1kb|o
+Marta|mh|||Czajki 71|||1ix|1o4|o
+Ośrodek Wypoczynkowy Siwarna (nieczynny)|h|||Sywarne 32|34-511||1fk|1j6|o
+Panorama Kościelisko|mh|||Rysulówka 138|||1ho|1ak|o
+Pensjonat Orzeł|h||||||1f4|1gc|o
+Pensjonat Reymontówka|mh|||Stanisława Nędzy-Kubińca 170|34-511||1h0|1fi|o
+Pensjonat Tatry|mh|||Stanisława Nędzy-Kubińca 182|34-511||1go|1fz|o
+Pokoje|mh|||Stanisława Nędzy-Kubińca 197|34-511||1gk|1g3|o
+Pokoje Gościnne Mocarny|mh|||Gronik 8C|34-511||1dv|1jo|o
+Pokoje u Dudy|mh|||Sywarne 49A|34-511||1fg|1ju|o
+Pokoje u Krzeptowskich|mh|||Stanisława Nędzy-Kubińca 191|34-511||1gp|1g6|o
+Rich Witch Villa&SPA|mh|||Sywarne 27|34-511||1fo|1ij|o
+Shelter House|mh|||Stanisława Nędzy-Kubińca 174|34-511||1gw|1fi|o
+Siedlisko Kościelisko|mh||||||1e1|1jn|o
+Spanie po Zbóju|mh|||Stanisława Nędzy-Kubińca 111|34-511||1gv|1k6|o
+Tatra Slow|h|3||Chotarz Bór 3|34-511||1fm|1hc|o
+Villa Jaś i Małgosia|mh||||||1hw|1kj|o
+Villa Relax|h|||Gronik 7|34-511||1dr|1jd|o
+Willa Anna|h|||Pitoniówka 3|34-511||1hb|1hi|o
+Willa Cztery Pory Roku|mh|||Królewska 41|34-511||1ha|1dv|o
+Willa Izydor|mh|||Rysulówka 32a|||1gm|1ec|o
+Willa Kościeliska|mh|||Groń 2|34-511||1d1|1b8|o
+Willa Magnus|mh|||Polana Pająkówka 6|34-511||1k9|1od|o
+Willa Maria|mh|||Królewska 30|34-511||1ey|1by|o
+Willa Siarosia|mh|||Stanisława Nędzy-Kubińca 207|34-511||1g8|1gf|o
+Willa Sosna|h|||Stanisława Nędzy-Kubińca 89A|34-511||1h0|1ku|o
+Willa w Dolinie Małej Łąki|mh||||||1dj|1js|o
+ZAKOmity|mh|||Strzelców Podhalańskich 2|||1di|1jl|o
+Zakątek Pod Smrekami|mh||||||1ed|1fn|o
+udanypobyt Apartamenty Słoneczne|mh|||Stanisława Nędzy-Kubińca 118a|34-500||1hk|1iq|o
+Świerkowa Chata|h|||Karpielówka 93|34-511||1fw|1mv|o
+Tatry|x|3|18|Nędzy Kubińca 182 A|34-511||||m|1
+Reymontówka|x|3|14|Nędzy Kubińca 170|34-511||||m|1
+SCHRONISKO Górskie PTTK Na Hali Ornak|x||12|skr. poczt. 191|34-511||||m|1
+Salamandra 11 Apartamenty|ap||11|Salamandra 11|34-511||1hk|1jp|mo
+Chalet (nom non renseigné)|ch||||||1fm|1ca|mo
+Chalet (nom non renseigné)|ch|||Kierpcówka|34-511||1ic|1ei|mo
+Dom North & South|ch|||Kierpcówka 12|34-511||1ic|1ek|mo
+Domek North & South Cabin 1|ch|||Kierpcówka 12|34-511||1ic|1eg|mo
+Hôtel (nom non renseigné)|h||||||1ef|1g5|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1d5|1dj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1dt|1g2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ei|1fx|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1d6|1bc|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1gk|1ex|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1hg|1bx|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1kg|1oj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1gq|1gz|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1hg|1pc|mo
+Maison d'hôtes (nom non renseigné)|mh|||Sobiczkowa Bór 1|34-511||1h1|1qg|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1gv|1ld|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1hj|1eo|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1hs|1jc|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1j5|1lv|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1h2|1ns|mo
+Residence Tatra Vista|ch||||||1ia|1c8|mo
+Sywarne Chalet|ch||||||1gb|1iz|mo
+Zakopane|ap||||||1hg|1pc|mo

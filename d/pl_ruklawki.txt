@@ -1,0 +1,4 @@
+@pl_ruklawki|53.7|20.7|pl|Rukławki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Słoneczny Brzeg|h|3|17|100|11-300||17j|1g2||1
+Domek u Charnasia|ch|||106f|11-300||164|1f9|mo

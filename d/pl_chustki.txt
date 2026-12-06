@@ -1,0 +1,3 @@
+@pl_chustki|0|0|pl|Chustki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Ballaton|mo|2|11|64b|26-500|||||1

@@ -1,0 +1,4 @@
+@pl_glinka|49.3|19.0|pl|Glinka
+Hotel w strażnicy|h||||||1el|12p|o
+Romanówka|mh||||||16v|14a|o
+Chromcówka|ch|||3e|34-371||19t|175|mo

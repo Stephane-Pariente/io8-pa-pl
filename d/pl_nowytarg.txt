@@ -1,0 +1,23 @@
+@pl_nowytarg|49.3|19.9|pl|Nowy Targ
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Ibis Styles Nowy Targ|h|3|106|Kolejowa 165|34-400||1cd|w8||1
+B & B Hotel Nowy Targ Centrum|h|3|76|Królowej Jadwigi 17|34-400|||||1
+B&B Hotel|h||76|Królowej Jadwigi 17|34-400||1dk|z6|o
+Góralski Raj|h|3|27|os. Szuflów 12 B|34-400||1ku|133||1
+Rancho Lot|h|3|25|Lotników 2|34-400||19n|12c||1
+Skalny Dworek|h|3|25|Krakowska 7a|34-400|||||1
+Gorce|h|3|11|al. Tysiąclecia 74|34-400||1d8|11c||1
+Pod Cupryną|mh||3|Gazdy 1a|34-400||1mm|17w|o
+Hostel Nowy Targ|ah|||Nad Czerwonką 30|34-400||1ea|17r|o
+Nocleg pod Turbaczem|mh|||Osiedle Oleksówki 19|34-400||1lq|1b1|o
+Noclegi U Anny|mh|||Ogrodowa 108|34-400||1e1|120|o
+Noclegi „Pod Brzózką”|ah|||Świętej Doroty 13A|34-400||1e9|122|o
+Przystanek Gorce|mh|||Osiedle Buflak 12|34-400||1mz|v9|o
+U Gazdy|mh|||Osiedle Gazdy 15|34-400||1m7|16z|o
+Schronisko Pttk Na Turbaczu Im. Wł. Orkana|x||27|Kowaniec, Turbacz, skr. poczt. 102|34-400||||m|1
+Pod Długą Polaną|x|3|8|os. Oleksówki 4b|34-400||||m|1
+Appartement touristique (nom non renseigné)|ap|||Ustronie Górne 113|34-400||1i3|w9|mo
+Appartement touristique (nom non renseigné)|ap||||||1e7|122|mo
+Chalet (nom non renseigné)|ch||||||1wh|1cq|mo
+Hôtel (nom non renseigné)|h|||Kokoszków 36|34-400||1ft|13a|mo
+Motel (nom non renseigné)|mo|||Osiedle Nowe 48e|34-400||1ln|wa|mo

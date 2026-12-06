@@ -1,0 +1,3 @@
+@pl_opolelubelskie|0|0|pl|Opole Lubelskie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zacisze|h|1|22|Przemysłowa 42A|24-300|||||1

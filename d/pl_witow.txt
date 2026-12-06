@@ -1,0 +1,15 @@
+@pl_witow|49.1|19.7|pl|Witów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zbójeckie Spanie|mh||8||||1tz|xz|o
+"Pod Lipami" Agroturystyka|mh||||||1kl|16h|o
+Apartmenty Witów|mh|||112b|34-512||1t8|xw|o
+Bajeczny Wypoczynek|mh|||92a|34-512||1ue|xy|o
+Góralska Chata|mh|||315|34-512||1fo|174|o
+Noclegi u Kolegi|mh||||||1wh|y6|o
+Pensjonat Płazowianka Sp. z.o.o.|mh||||||1kq|165|o
+Pod Zielonym Bykiem|mh|||211|34-512||1pg|z9|o
+Pokoje nad Termami "u Gabi"|mh|||2|34-512||1xj|y4|o
+Truchanówka|ah|||314|34-512||1fe|175|o
+Schronisko Górskie Pttk Na Polanie Chochołowskiej|x||31|dolina Chochołowska|34-512||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1hn|184|mo
+Noclegi U Krysi|ap|||24a|34-512||1wt|xs|mo

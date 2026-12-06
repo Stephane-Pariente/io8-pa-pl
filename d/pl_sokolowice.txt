@@ -1,0 +1,7 @@
+@pl_sokolowice|50.0|20.3|pl|Sokołowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Huzar|h|2|10|Sokołowice 46b|32-130|||||1
+Dworek Niedziela|h||||||221|1h3|o
+Huzar. Restauracja, pizza, hotel|h|||46b|32-130||1ab|29a|o
+Pałac Lacon - Hotel 3-gwiazdkowy|h||||||22c|1gz|o
+Pałac w Śmiłowicach|h|4|||||14f|14q|o

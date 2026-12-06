@@ -1,0 +1,6 @@
+@pl_rumunkiskepskie|52.7|19.2|pl|Rumunki Skępskie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel "kama Kowalski"|h|3|18|28a|87-630||1en|1ev||1
+Diana|h||||||1dc|1bs|o
+u Krzyśka|h||||||1hs|1tf|o
+Maison d'hôtes (nom non renseigné)|mh||||||1g5|154|mo

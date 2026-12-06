@@ -1,0 +1,9 @@
+@pl_kartuzy|54.2|18.0|pl|Kartuzy
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Miłosz|h||41|Słoneczna 36|83-300||12s|1lx|o
+Pod Orłem|h|3|28|3 Maja 10|83-300||11m|1kd||1
+Miłosz Kaszuby|h|1|17|3 maja 36|83-300|||||1
+Zakątek Reja|mh||7|Mikołaja Reja 16A|83-300||11k|1eq|o
+Gościniec Kaszubski|h|||Parkowa 4|83-300||110|1ja|o
+Pokoje u Gosi|mh|||Mikołaja Reja 16|83-300||11j|1f0|o
+Dzikie Domki|ch||||||16h|1uk|mo

@@ -1,0 +1,4 @@
+@pl_zelechow|51.7|21.7|pl|Żelechów
+Pałac Żelechów|h|4|75|Marszałka Józefa Piłsudskiego 36a|08-430||vp|1kc|o
+spa|h||||||vt|1k6|o
+Łabędzi Dwór|h|||Kazimierza Pułaskiego 20|08-430||sa|1fp|o

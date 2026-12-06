@@ -1,0 +1,9 @@
+@pl_dziemiany|53.8|17.5|pl|Dziemiany
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Janta|h|2|11|Wyzwolenia 29|83-425||1kz|23n||1
+Słoneczny Zakątek|mh||||||1ud|146|o
+Chalet (nom non renseigné)|ch||||||1a3|29k|mo
+Domki W Sercu Kaszub|ch|||Leśna 17|83-425||1m3|20x|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1a4|29q|mo
+Ośrodek Wypoczynkowy i Stadnina Koni Kaszubski Bór|ch||||||1te|162|mo
+Wakacje Na Kaszubach - Domki|ch|||Leśna 6|83-425||1mf|1zx|mo

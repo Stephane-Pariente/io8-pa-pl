@@ -1,0 +1,6 @@
+@pl_kozieglowy|50.5|16.9|pl|Koziegłowy
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Stary Młyn|h|2|22|Częstochowska 66|42-350|||||1
+Czardasz|h|3|16|Częstochowska 64|42-350||th|hes||1
+Poleczka|h|||Generała Stanisława Taczaka 7|62-028||f0r|sd|o
+Motel (nom non renseigné)|mo||||||vr|hds|mo

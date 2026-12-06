@@ -1,0 +1,8 @@
+@pl_krutyn|53.5|21.3|pl|Krutyń
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel "habenda"|h|2|21|42|11-710|||||1
+Mazur|h||||||1fb|zq|o
+Pensjonat "magda"|x|2|11|74|11-710||||m|1
+Gościniec Krutyński|ap|||56a|||1fr|117|mo
+Kompleks Wypoczynkowo-Konferencyjny „Mazur Syrenka”|ap||||||1gk|zp|mo
+Kurtynianka|ch|||34|11-710||1fg|zh|mo

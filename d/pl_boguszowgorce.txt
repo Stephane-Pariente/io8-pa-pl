@@ -1,0 +1,6 @@
+@pl_boguszowgorce|50.6|16.0|pl|Boguszów-Gorce
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Piotr|h|3|26|Kościuszki 4|58-371|||||1
+Dom Gościnny RODAR|h||||||17j|1kl|o
+Hotel Piotr SPA&Wellness|h|||Tadeusza Kościuszki 4|58-371||19k|1bt|o
+Misiówka|mh||||||1eu|vi|o

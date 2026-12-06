@@ -1,0 +1,16 @@
+@pl_charzykowy|53.6|17.4|pl|Charzykowy
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Na Skarpie|h|3|19|Bytowska 2|89-606|||||1
+Bellevue|h|1|15|Długa 23a|89-606||11c|ui||1
+Agroturystyka Paradise|mh||||||12v|v4|o
+Budynek D|h||||||1gg|xi|o
+Nad jeziorem|mh|||Długa 75|89-606||12q|vc|o
+Notera Hotel SPA|h|4||Wczasowa 1|89-606||13f|v7|o
+Turysta|h||||||10m|sv|o
+Vega|h||||||10g|sp|o
+Villa Otton|h||||||10v|t1|o
+Zagroda|mh||||||12g|vf|o
+Chalet (nom non renseigné)|ch||||||13q|vf|mo
+Chalet (nom non renseigné)|ch||||||1gf|xj|mo
+Chalet (nom non renseigné)|ch||||||15g|vt|mo
+Hôtel (nom non renseigné)|h||||||13e|vd|mo

@@ -1,0 +1,10 @@
+@pl_wdzydze|53.9|17.8|pl|Wdzydze
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Niedźwiadek|h|3|45|Wąglikowice|83-406||wb|yu||1
+Danuta|mh|||Róży Ostrowskiej 9|||vq|116|o
+Gabriela|mh|||Róży Ostrowskiej 11|||vs|115|o
+Helena|mh|||Róży Ostrowskiej 7|||vn|116|o
+Zacisze|mh|||Róży Ostrowskiej 15|||vy|115|o
+Maison d'hôtes (nom non renseigné)|mh||||||wu|y5|mo
+Maison d'hôtes (nom non renseigné)|mh||||||ty|1bh|mo
+Maison d'hôtes (nom non renseigné)|mh||||||wf|1fv|mo

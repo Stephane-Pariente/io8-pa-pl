@@ -1,0 +1,11 @@
+@pl_rytro|49.3|20.5|pl|Rytro
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Perła Południa|h|3|87|Rytro 380|33-343|||||1
+Janina|h|2|32|Rytro 11|33-343||1ix|1e1||1
+Zajazd PTTK pod Roztoką|mh||11|186|33-343||1gp|1e4|o
+Apartamenty Harnaś|mh|||349|33-343||1h7|1en|o
+Dom Wczasów Dziecięcych w Rytrze|ah|||99|33-343||1gq|1d3|o
+Noclegi u Beaty|mh||||||1gv|1a5|o
+Willa Poprad|h|||306|33-343||1h0|1en|o
+Chata na Groniku|ch||||||1c9|1nv|mo
+Maison d'hôtes (nom non renseigné)|mh|||138|33-343||1gr|1dt|mo

@@ -1,0 +1,14 @@
+@pl_bialobrzegi|51.5|20.8|pl|Białobrzegi
+Bar Motel|mo||||||1w9|v0|o
+Hotel Korte|h|||Krakowska 1A|26-800||16v|16r|o
+Motel 24|mo||||||1wo|u9|o
+Ośrodek Edukacyjno-Charytatywny Diecezji Radomskiej “EMAUS”|h||||||17b|1ee|o
+Betania|ch|||Iv|||17c|1ea|mo
+Betlejem|ch|||Ii|||17b|1ef|mo
+Hôtel (nom non renseigné)|h||||||17t|1f3|mo
+Hôtel (nom non renseigné)|h||||||16q|16p|mo
+Jerycho|ch|||Vi|||17d|1eg|mo
+Kafarnaum|ch|||V|||17d|1ed|mo
+Kana Galilejska|ch|||Iii|||17c|1ei|mo
+Nazaret|ch|||I|||17b|1ec|mo
+Sychem|ch|||Vii|||17d|1ej|mo

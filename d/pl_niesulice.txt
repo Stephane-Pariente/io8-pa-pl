@@ -1,0 +1,13 @@
+@pl_niesulice|52.0|15.2|pl|Niesulice
+Hotel Pielęgniarski|h||||||14i|1kb|o
+Veranda Apartamenty|mh|||Jeziorowa 3|66-211||1n7|1le|o
+Kormoran Niesulice Ośrodek Wypoczynkowy|ch||45|17e|66-213||1os|1hn|mo
+Chalet (nom non renseigné)|ch||||||1of|1i9|mo
+Chalet (nom non renseigné)|ch||||||1n9|1na|mo
+Chalet (nom non renseigné)|ch||||||1nm|1jh|mo
+Chalet (nom non renseigné)|ch||||||1n9|1mj|mo
+Chalet (nom non renseigné)|ch||||||1nm|1is|mo
+Lago|ch||||||1n9|1n1|mo
+Maison d'hôtes (nom non renseigné)|mh|||17d|66-211||1ol|1i8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1nh|1kf|mo
+ST Niesłysz|ch||||||1om|1ii|mo

@@ -1,0 +1,4 @@
+@pl_cierzpiety|53.6|21.2|pl|Cierzpięty
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Agroturystyka "Pod Kogutem" - Cierzpięty nad jeziorem Mokrym|mh||5|37b|11-710||us|1cy|o
+Phu Stanica Wodna Ośrodek Sportowo-turystyczny|x|2||50|11-710||||m|1

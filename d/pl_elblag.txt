@@ -1,0 +1,29 @@
+@pl_elblag|54.0|19.2|pl|Elbląg
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Elbląg|h|4|85|Stary Rynek 54-59|82-300||18e|1ic||1
+Arbiter Hotel|h|3|81|Pl. Słowiański 2|82-300||182|1je||1
+Hotel Pod Lwem|h|3|35|Kowalska 10|82-300||186|1iu||1
+Hotel Europa|h|3|32|Królewiecka 219|82-300||1f3|1tl||1
+Hotel Żuławy|h|3|28|Królewiecka 124-126|82-300||1bk|1n7||1
+Hotel Młyn Aqua Spa|h|3|24|Kościuszki 132|82-300|||||1
+Hotel Nowa Holandia|h|3|24|Nowe Pole 1B|82-310|||||1
+Hotel Sowa|h|2|24|Grunwaldzka 49|82-300||16o|1nn||1
+Hotel Młyn Aqua Spa Biblioteka|h|4|20|Kościuszki 132|82-300|||||1
+Hotel MOSiR|h|2|18|Brzeska 41|82-300||1dh|1j4|o
+Hotel Atrium|h|3|15|Mostowa 13|82-300|||||1
+Barbara|h|||Druska 17A|82-300||12y|1vi|o
+Dom Pod Cisem|ah|||Stawidłowa 3|||197|1gq|o
+Duchówka|ah||||||17y|1ne|o
+Dwór Bieland|h|||Haliny Poświatowskiej 1|82-300||1hk|1sm|o
+Elko|h|||Łęczycka 29|82-300||18j|1yl|o
+Galeona|h|||Krótka 5|82-300||18k|1jn|o
+Gemini Dom|ah||||||160|1o1|o
+Hotel Młyn|h|3||Tadeusza Kościuszki 132|82-300||1c6|1qi|o
+MOSiR|h|||Związku Jaszczurczego 17|82-300||17z|1mm|o
+Modrzewina|mo|||Pułkownika Stanisława Dąbka 215|82-300||1h8|1ld|o
+Pensjonat u Aktorów|mh|||Dębowa 1C|82-300||14a|1t0|o
+Vivaldi|h||||||18d|1ih|o
+Willa Bellevue|h|||Generała Józefa Bema 53|82-300||18k|1q0|o
+Wodnik|h|||Radomska 29|82-300||1d2|1fa|o
+Pensjonat M. F.|x|3|8|Świętego Ducha 26|82-300||17s|1hw|m|1
+Camping Nr 61|x|2||Panieńska 14|82-300||16i|1hw|m|1

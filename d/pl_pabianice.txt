@@ -1,0 +1,24 @@
+@pl_pabianice|51.5|17.8|pl|Pabianice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Fabryka Wełny|h|4|54|Zamkowa 2|95-200||199|c16||1
+Aviator|h|3|39|Św.Rocha 10-sie|95-200||1a3|c07||1
+Włókniarz|h|2|21|Stefana "Grota" Roweckiego 3|95-200||16v|c14||1
+Rj Hotel|h|3|18|Jutrzkowicka 52/54|95-200|||||1
+Piemont|h|3|15|Jana Kilińskiego 25|95-200|||||1
+For You|h|2|13|Ksawerowska 5|95-200||pkk|1aq||1
+Willa Impresja|h|2|11|Stefana Żeromskiego 20A|95-200||1aw|bxo||1
+Dremm|mh||||||pkj|1bh|o
+Hotel ForYou|h|||Ksawerowska 5|||1b3|cbo|o
+Iskierka|mh||||||pkj|1bm|o
+Maja|mh||||||pkn|1aq|o
+Na Jałowcowej|mh||||||pkn|1ay|o
+Prezydencja|mh||||||pkn|1aj|o
+Willa Sailor|h||||||19i|c8h|o
+pod dębami|h||||||ua|c38|o
+Chalet (nom non renseigné)|ch||||||pkn|1c2|mo
+Hôtel (nom non renseigné)|h||||||1bb|c9l|mo
+Klonova|ch||||||pkq|1b4|mo
+Klonowa 30|ch||||||pkp|1c3|mo
+Przystań|ch||||||pkh|1a1|mo
+Siedlisko|ch||||||pkv|1bm|mo
+Zacisze|ch||||||pki|1aq|mo

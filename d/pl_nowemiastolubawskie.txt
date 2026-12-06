@@ -1,0 +1,5 @@
+@pl_nowemiastolubawskie|53.3|19.4|pl|Nowe Miasto Lubawskie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Tiffany Hotel & Restauracja|h|2|11|3 Maja 18|13-300|||||1
+Hotel Sportowy|h|||Jagiellońska 20|||x7|1hn|o
+Stajnia Brata Jana|mh||||||ys|1nv|o

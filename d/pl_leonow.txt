@@ -1,0 +1,4 @@
+@pl_leonow|52.2|19.8|pl|Leonów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Kawallo|h|4|63|7a|09-533||1ji|t5||1
+Zajazd Reczyn|mh||||||1xt|1lq|o

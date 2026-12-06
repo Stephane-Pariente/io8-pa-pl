@@ -1,0 +1,16 @@
+@pl_pszczew|52.3|15.6|pl|Pszczew
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Nad Jeziorem Kochle|mh||4|Poznańska 12A|66-330||1dy|1e8|o
+Agrosara|mh||||||1ec|16c|o
+Folwark Pszczew|mh||||||1cf|1ey|o
+Gospodarstwo Agroturystyczne Pod Dębem|mh||||||1ga|122|o
+Motel Przystań|mo||||||1ct|1c0|o
+Ośrodek Edukacji Przyrodniczej|mh||||||1hr|1b3|o
+Ośrodek Wypoczynkowy Jeziorak|mh||||||1fz|19i|o
+Ośrodek Wypoczynkowy Karina|h||||||1hy|14i|o
+Ośrodek Wypoczynkowy Wodnik|mh||||||1ft|188|o
+Pensjonat Roma|mh|||Rekreacyjna 1|66-330||1dk|1at|o
+Pszczew|ah|||Władysława Sikorskiego 19A|66-330||1ev|1cp|o
+Schronisko Młodzieżowe|ah||||||1db|1dt|o
+Roma|x|1|7|Pszczew dz. nr  1309|66-330||||m|1
+Appartement touristique (nom non renseigné)|ap|||Świechocińska 24a|||1e1|1o3|mo

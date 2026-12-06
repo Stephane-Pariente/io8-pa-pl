@@ -1,0 +1,13 @@
+@pl_lukecin|53.9|14.7|pl|Łukęcin
+Arkadia|mh|||Spacerowa 4|||150|1di|o
+Arkadia Ignis|mh||||||14y|1dj|o
+Arkadia Mare|mh||||||15h|1es|o
+Arkadia Sol|mh||||||15j|1eu|o
+Mamma Mia Resort|mh||||||13b|1cc|o
+Paraiso|mh||||||13b|1cq|o
+Pionier|h||||||141|1b1|o
+Wielki Błękit|h|||Spacerowa 3|72-400||15g|1el|o
+Wrzos|h||||||148|1b6|o
+Chalet (nom non renseigné)|ch||||||13l|1c1|mo
+Chalet (nom non renseigné)|ch||||||14c|1ca|mo
+Na Skraju ,Ap. Niebieski|ap||||||14t|1do|mo

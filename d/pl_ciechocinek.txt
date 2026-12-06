@@ -1,0 +1,53 @@
+@pl_ciechocinek|52.7|18.6|pl|Ciechocinek
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Austeria Conference &spa|h|3|64|Bema 32|87-720||1bq|1ee||1
+Villa Park Med. & Spa|h|4|50|Warzelniana 10|87-720|||||1
+Hotel Amazonka|h|4|39|Traugutta 5|87-720|||||1
+Hotel Amazonka Conference & SPA ****|h|4|39|Romualda Traugutta 5|87-720||1gg|1ki|o
+Hotel Uzdrowiskowy St. George|h|3|20|Wojska Polskiego 2|87-720||1dr|1jk||1
+Pensjonat Tężniowa 6|mh||16|Tężniowa 6|87-720||1f1|1ep|o
+"abrava"|h|3|14|Zdrojowa 18|87-720||1dp|1gm||1
+Daglezjowy Dwór|h||13||||1sh|234|o
+Abidar Hotel Spa & Wellness|h|3|12|Broniewskiego 15c|87-720|||||1
+"kopernik"|h|3|11|Kopernika 15|87-720||1ds|1fd||1
+Willa "Pod Jedlicą"|mh||7|Władysława Broniewskiego 23|87-720||1df|1g0|o
+Abidar|h||||||1dq|1g8|o
+Akacja Medical Resort|h|||Adama Mickiewicza 6|87-720||1d9|1iv|o
+Apartamenty Zdrojowe|mh|||Leśna 8A|87-720||1d3|1j7|o
+Biały domek|mh|||Wołuszewska 39A|87-720||1ek|1en|o
+Dom Wypoczynkowy Mały Chemik|mh|||Widok 18|87-720||1cq|1hg|o
+Dworek Aleksandria|mh|||Armii Krajowej 10|87-720||1d5|1j3|o
+Dworek Zgromadzenia Sióstr Honoratek|mh|3||Warzelniana 5|87-720||1ff|1hm|o
+Hotel Villa Park|h|4|||||1f9|1hu|o
+Kamienica LOFT|ah||||||1eg|1i9|o
+Neapol|h||||||1dd|1gc|o
+Ośrodek Sanatoryjno–Wypoczynkowy Spółdzielczości Pracy "Perełka"|h|||Profesora Jana Lorentowicza 8|87-720||1co|1is|o
+Ośrodek Wypoczynkowy Janówka|h|3||Profesora Jana Lorentowicza 5|87-720||1cz|1il|o
+Ośrodek dziennego pobytu dla seniorów "Niezapominajka"|mh|||Adama Mickiewicza 10|87-720||1dj|1j3|o
+Ośrodek wypoczynkowy "Kameralna"|mh|||Adama Mickiewicza 10a|87-720||1dl|1j8|o
+Pałac Łazienki II|h||||||1dh|1hn|o
+Pod Jemiołą|h|||Widok 7|87-720||1cw|1hj|o
+Pod Orłem|mh||||||1eh|1ft|o
+Pokoje gościnne "Angela"|mh|||Władysława Jagiełły 3|87-720||1dx|1do|o
+Rezydencja Green Park|h|||Profesora Jana Szmurły 14|87-720||1cs|1j8|o
+Villa Andalucia|h|||Zdrojowa 18|87-720||1dn|1gf|o
+Villa Gemini|h|||Mikołaja Kopernika 16|87-720||1dx|1fb|o
+Willa "Niva"|mh|||Kolejowa 23|87-720||1dz|1dv|o
+Willa ''Dafne''|mh|||Zdrojowa 52|87-720||1cp|1fj|o
+Willa Agat|mh|||Kolejowa 6B|87-720||1dz|1e1|o
+Willa Kazimierz|mh|||Wołuszewska 43|87-720||1en|1el|o
+Willa Nowa|h|3||Tężniowa 1|87-720||1en|1gk|o
+Willa Solanka|mh|||Tężniowa 31|87-720||1eu|1f5|o
+Zajazd Kogel Mogel|h||||||1w7|2n5|o
+Zajazd Rytkówka|h||||||21v|22v|o
+pokoje-benio.pl|mh|||Solna 6|87-720||1gr|1jp|o
+Pensjonat Pod Jemiołą|x|3|29|Widok 7|87-720||||m|1
+Pensjonat Odyseja|x|5|20|Mickiewicza 40a|87-720||1fg|1lw|m|1
+Apartamenty Kujawskie|ap|4|||||1dm|1g3|mo
+Apartamenty Villa Park|ap||||||1fo|1ic|mo
+Camping|x|3||Kolejowa 4|87-720||||m|1
+Maison d'hôtes (nom non renseigné)|mh|||Sadowa 4|87-720||1d1|1en|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wojska Polskiego 25|87-720||1cq|1m4|mo
+Maison d'hôtes (nom non renseigné)|mh|||Mikołaja Kopernika 42|87-720||1d7|1dr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1dk|1jb|mo
+Zielony Liść|ap||||||1ex|1iw|mo

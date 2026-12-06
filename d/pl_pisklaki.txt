@@ -1,0 +1,4 @@
+@pl_pisklaki|0|0|pl|Pisklaki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pisklaki|x|1|12|Pisklaki 39|23-412||||m|1
+Roztoczańskie Centrum Konferencyjne|x|2|8|Pisklaki 39|23-412||||m|1

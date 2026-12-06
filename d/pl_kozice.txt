@@ -1,0 +1,2 @@
+@pl_kozice|51.5|21.7|pl|Kozice
+Stacja Działka|ch|||34|08-455||1d8|sh|mo

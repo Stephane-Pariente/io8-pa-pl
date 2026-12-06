@@ -1,0 +1,12 @@
+@pl_grywald|49.3|20.2|pl|Grywałd
+Willa Grywałd|mh||5|Zamkowa 47|34-450||16i|1fp|o
+Domki czterech braci|mh|||Zamkowa 43|34-450||16o|1fi|o
+Domki u Bronki|mh|||Zamkowa 41|34-450||16p|1fc|o
+Dydusiowe Tarasy|mh||||||1f6|1k8|o
+Loft & Hill|mh|||Wymyśle|34-450||168|1b4|o
+Na Chmielniku|mh||||||15q|1ah|o
+Noclegi u Knutelskich|mh||||||14a|19a|o
+Perła Pienin|mh|||Podzagonie 12|34-450||15c|1bt|o
+Pod Lubaniem|mh|||Żarnowiecka 24|34-450||15s|19k|o
+U Jawora|mh|||Wybraństwo 7|34-450||16z|19r|o
+Villa Małgośka|mh||||||13j|18v|o

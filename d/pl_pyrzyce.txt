@@ -1,0 +1,3 @@
+@pl_pyrzyce|53.0|14.7|pl|Pyrzyce
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Salvador|h|3|13|Lipiańska 30|72-200||yy|1g4||1

@@ -1,0 +1,6 @@
+@pl_staniszow|50.7|15.6|pl|Staniszów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Młodzieżowe Schronisko w Staniszowie|mh|||59|58-500||167|116|o
+Termy Karkonosze Resort & Spa|h|||Zdrojowa 2|58-500||199|104|o
+Schronisko Młodzieżowe|x||7|Staniszów 59|58-500||||m|1
+Dom Bernardo|ap|||116f|58-500||136|129|mo

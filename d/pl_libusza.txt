@@ -1,0 +1,3 @@
+@pl_libusza|0|0|pl|Libusza
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Mimoza|h|2|18|Libusza 1|38-306|||||1

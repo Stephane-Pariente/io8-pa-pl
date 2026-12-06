@@ -1,0 +1,4 @@
+@pl_staremarzy|53.3|18.5|pl|Stare Marzy
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Inter-Bar-Motel|mo|2|44|Świecka 34|86-134||1d8|14k||1
+Motel (nom non renseigné)|mo||||||1im|1do|mo

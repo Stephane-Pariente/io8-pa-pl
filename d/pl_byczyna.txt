@@ -1,0 +1,4 @@
+@pl_byczyna|50.9|18.0|pl|Byczyna
+Hotel Adler|h||13|Rynek 17|46-220||1nc|1ng|o
+Gród Rycerski|mh||||||1fd|18o|o
+Stara Izba|mh||||||15r|wv|o

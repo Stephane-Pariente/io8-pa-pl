@@ -1,0 +1,4 @@
+@pl_kornik|52.1|16.9|pl|Kórnik
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Daglezja|h|2|36|St.Woźniaka 7|62-035||16c|1cy||1
+Chalet (nom non renseigné)|ch||||||15h|1dd|mo

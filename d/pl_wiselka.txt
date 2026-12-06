@@ -1,0 +1,31 @@
+@pl_wiselka|53.8|14.4|pl|Wisełka
+Perła|mh||20|Nowowiejska 15|72-513||19z|1bv|o
+Ceglana Chata|mh|||Bociania 4b|72-513||1bk|1gn|o
+Domek nad morzem Wisełka|h|||Łąkowa 6A|72-513||19q|1ci|o
+Eden|h||||||19y|1b1|o
+Glar Conference & SPA|h|||Sosnowa 15|72-514||18v|1b3|o
+Hortensja|mh||||||19r|1b1|o
+Keja|mh|||Warnowska 9a|||195|1bs|o
+Muszelka|mh|||Leśna 5b|72-513||1a8|1bc|o
+Nad Dziwną|mh||||||z8|235|o
+Ośrodek Wczasowy "Łowiczanka"|mh|||Leśna 21|72-513||1ae|1aj|o
+Pałacyk|mh||||||1a6|1bc|o
+Pod Kołem Sterowym|mh||||||1ae|1bg|o
+Pokoje gościnne Beata Kapłon|mh|||Leśna 8|72-513||1ae|1ba|o
+Szkolne Schronisko Młodzieżowe Siedemdziesiątka|ah|||Nowowiejska 19|72-514||1a0|1be|o
+U Rybaka|mh|||Świerkowa 1|72-513||19r|1a4|o
+Villa Madre Golf & Family ****|h|4||Leśna 7|72-513||1ab|1bb|o
+Villa Miód Malina|mh||||||1ae|1bn|o
+Villa Park|h||||||1a0|1ac|o
+Chalet (nom non renseigné)|ch||3||||1ac|1oa|mo
+Appartement touristique (nom non renseigné)|ap||2||||1ag|1o3|mo
+Chalet (nom non renseigné)|ch||||||1ad|1an|mo
+Maison d'hôtes (nom non renseigné)|mh||||||190|1r4|mo
+Maison d'hôtes (nom non renseigné)|mh|||Nadmorska 7a|72-514||1a4|1ah|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17n|1cd|mo
+Nemo|ch||||||19u|19e|mo
+Nemo Blue|ch||||||19v|193|mo
+Przy Parku|ch||||||19s|19p|mo
+Tabatówka|ap|||Nadmorska  7|72-513||1a3|1ak|mo
+Willa Wisełka|ap|||Nowowiejska 16|72-513||1a2|1bn|mo
+Wisełka Apartamenty Sea & Lake|ap||||||1a8|1b8|mo

@@ -1,0 +1,73 @@
+@pl_bukowinatatrzanska|49.2|19.9|pl|Bukowina Tatrzańska
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Bukovina|h|4|154|Sportowa 22|34-530||z1|1hv||1
+Harnaś|h|3|73|Wierch Buńdowy 11|34-530||10n|1h0||1
+Zbójnicówka|h|3|39|Wierch Olczański 99a|34-530||12v|1e9||1
+Nat Bukowina Tatrzańska|h|3|34|Olczański Wierch 7|34-530|||||1
+Natura Bukowina Tatrzańska|mh||4|Tatrzańska 26|34-530||z2|1k8|o
+Alicja|mh|||Tatrzańska 7A|34-530||z8|1iw|o
+Anna Wilczek|mh|||Wierch Kurucowy 74|34-530||14j|1i1|o
+Apartamenty Regle|mh|||Wierch Olczański 125|34-530||13k|1dj|o
+Bacówka u Malorza|mh|||Wierch Rusiński 34|34-530||15b|1gb|o
+Bukowiańska Ostoja|mh|||Leśna 45a|34-530||z5|1li|o
+Dom Pod Smokami|mh|||Leśna 41|34-530||zm|1m2|o
+Dom Wypoczynkowy "Rusiński"|mh|||Wierch Rusiński 3B|||15n|1j5|o
+Dom na Rusińskim 11|mh||||||15f|1l2|o
+Grand Stasinda|h|||Karpęciny 5a|34-530||yi|1lp|o
+Harmatówka|mh|||Leśna 44|34-530||zv|1m5|o
+Irena|mh|||Leśna 29|34-530||z5|1l8|o
+Jaśmin|mh|||Tatrzańska 10A|34-530||yz|1j7|o
+Klon|mh|||Tatrzańska 33|34-530||yt|1km|o
+Lidka|mo||||||z6|1jx|o
+Miodowy Dworek|mh|||Wierch Olczański 144|34-530||149|1e4|o
+Misia Łapa Apartamenty|mh|||Wierch Rusiński 5A|34-530||15i|1k5|o
+Miś|mh|||Leśna 36|34-530||z9|1ld|o
+Na wierchu|mh|||Wierch Olczański 109A|34-530||13b|1dq|o
+Nad lasem|mh|||Wierch Olczański 118A|34-530||13i|1e8|o
+Nat|h|3||Wierch Olczański 34|34-530||10a|1i7|o
+Orlik|mh|||Tatrzańska 24a|34-530||yr|1k3|o
+Ośrodek Wczasowy "ANNA"|mh||||||15g|1kv|o
+Pensjonat Sekuła- Rodzice|mh|||Wierch Olczański 108|34-530||13a|1dl|o
+Pod Ciupagą Noclegi Bukowina Tatrzańska|mh|||Tadeusza Kościuszki 150|34-530||11j|1jf|o
+Pod Tatrami|mh|||Wierch Buńdowy 19|34-530||10x|1gh|o
+Pokoje Gościnne "Willa Turnia"|mh||||||z0|1jy|o
+Pokoje gościnne VIOLA|mh|||Tatrzańska 29A|34-530||yi|1ke|o
+Rysy|h|||Leśna 20|34-530||z2|1ki|o
+Ryś|mh|||Słoneczna 2|34-530||zv|1ii|o
+Scala Dom wypoczynkowo - rekolekcyjny|mh|||Wierch Buńdowy 12|34-530||113|1gy|o
+Smycerek|mh|||Tadeusza Kościuszki 25|34-530||13e|1lf|o
+Stasinda|h|||Karpęciny 5|34-530||y2|1lj|o
+Tybet|mh|||Słoneczna 21|34-530||10e|1hf|o
+U Beaty|mh||||||12e|1g2|o
+U Groszka|mh||||||12e|1g7|o
+U Jakuba|h|||Długa 142|||17b|1qj|o
+U Jana i Agnieszki Czerników|mh|||Wierch Głodowski 11C|34-530||16u|1nf|o
+Wanta|mh|||Leśna 24|34-530||z5|1kv|o
+Widok|mh|||Leśna 15|34-530||z7|1k6|o
+Willa Bukowina|mh|||Tadeusza Kościuszki 128|34-530||12d|1j9|o
+Willa Bukowinka|mh|||Leśna 35|34-530||ze|1lo|o
+Willa Grandeus|mh|||Tadeusza Kościuszki 103A|34-530||12t|1jl|o
+Willa Góralski Styl|mh|||Wierch Kurucowy 94|34-530||155|1g8|o
+Willa Góralskie Klimaty|mh|||Wierch Kurucowy 67|34-530||14e|1gy|o
+Willa Huragan|mh|||Tadeusza Kościuszki 176|34-530||10q|1it|o
+Willa Krzesiwko|mh|||Wierch Kurucowy|34-530||14j|1hg|o
+Willa Limba|mh||||||10l|1i4|o
+Willa Marysin|mh|||Tatrzańska 35|34-530||yi|1ks|o
+Willa Mnich|mh||||||12z|1kc|o
+Willa Pachówka|mh|||Wierch Olczański 122|34-530||13r|1e6|o
+Willa Pod Miedzą|mh|||Sportowa 15|34-530||zb|1ii|o
+Willa Pod Wierchem|mh|||Wierch Kurucowy 96|34-530||157|1g9|o
+Willa Roztoka|mh|||Wierch Olczański 11A|34-530||10e|1hw|o
+Willa Silene|h|||Tadeusza Kościuszki 174|34-530||116|1is|o
+Willa Słoneczna|mh|||Słoneczna 12|34-530||101|1ho|o
+Willa na Olczańskim Wierchu|mh|||Wierch Olczański 118|34-530||13g|1e2|o
+Willa u Tomali|mh|||Wierch Głodowski 70A|34-530||16n|1po|o
+Za lasem|mh|||Leśna 39|34-530||zo|1lm|o
+Śtadraj|mh|||Sportowa 21|34-530||z1|1i6|o
+""orlik"" Mountain Resort And Spa|x|4|24|Tatrzańska 24A|34-530||||m|1
+Zbójecki Dwór|x|3|19|18b|34-530||10s|1i5|m|1
+Sekuła|x|3|13|Wierch Olczański 108|34-530||||m|1
+Hôtel (nom non renseigné)|h|||Leśna 20|34-530||yz|1kl|mo
+Maison d'hôtes (nom non renseigné)|mh|||Słoneczna 10|34-530||zv|1hu|mo
+Maison d'hôtes (nom non renseigné)|mh||||||za|1jp|mo
+Pokoje Gościnne u Hanki|ap|||Wierch Rusiński 52|34-530||16d|1mo|mo

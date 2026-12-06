@@ -1,0 +1,4 @@
+@pl_poraj|54.5|17.4|pl|Poraj
+Domek na Koziej|mh|||Kozia Górka 1|84-352||1i5|1rl|o
+Pałac Poraj|h|||5|84-352||17w|1fs|o
+Pałac w Charbrowie|mh||||||1dp|1j5|o

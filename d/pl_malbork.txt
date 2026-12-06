@@ -1,0 +1,24 @@
+@pl_malbork|53.1|18.9|pl|Malbork
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dedal|h|2|119|Generała Charles'a de Gaulle'a 5|82-200||75j|146|o
+Parkowy|h|1|42|Parkowa 3|82-200||17v|6yy||1
+Majewski|h|3|38|Daleka 125|82-200||78c|17n||1
+Stary Malbork|h|3|32|17 Marca 26 27|82-200||775|zg||1
+Centrum Malbork|h|3|24|Al. Rodła 7|82-200||783|11a||1
+Piast|h|2|19|Piastowska 3|82-200||78g|10h||1
+Grot|h|3|18|Kościuszki 22|82-200|||||1
+EdMar|mh||11|Wałowa 19|82-200||78u|xt|o
+B&B vis a vis Zamku|h|||Wałowa 11|82-200||79a|y6|o
+Danusia I|ah||||||17e|6x0|o
+Danusia II|ah||||||176|6vr|o
+Dar Serca|ah||||||17o|6zb|o
+Dom Turysty Na Skarpie|mh|||Na Skarpie 4b|82-200||72c|tr|o
+Hotel Malbork|h|||Parkowa|||7am|11y|o
+Pokoje Gościnne Na Zamkowej|mh|||Zamkowa 8|82-200||7an|va|o
+Pokoje Gościnne Przy Zamkowej|mh|||Zamkowa 5|82-200||7a3|wl|o
+Saturn|ah||||||77c|z6|o
+Welski|h|3|||||178|7n8|o
+Schronisko Młodzieżowe|x||8|Żeromskiego 45|82-200||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||16z|7gt|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1j2|6x3|mo
+Nogat Nr 197|x|2||Portowa 3|82-200||||m|1

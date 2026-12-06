@@ -1,0 +1,8 @@
+@pl_zubrzycagorna|49.4|19.5|pl|Zubrzyca Górna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pensjonat "Orawski Dwór"|h|||329a|34-484||1fl|vm|o
+Pensjonat Paholski|mh|||132b|34-484||1al|16d|o
+Zakamionkiem|mh|||379|34-484||1af|uu|o
+Orawski Dwór|x|3|23|Zubrzyca Górna 329A|34-484||||m|1
+Chalet (nom non renseigné)|ch||||||1dj|z3|mo
+Chalet (nom non renseigné)|ch||||||1k1|182|mo

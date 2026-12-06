@@ -1,0 +1,4 @@
+@pl_puchly|52.8|23.3|pl|Puchły
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dawne Podlasie|mh|||58|17-210||vo|rz|o
+Narva|x|1||62|17-210||||m|1

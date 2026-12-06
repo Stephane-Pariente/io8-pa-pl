@@ -1,0 +1,51 @@
+@pl_krasnobrod|50.4|23.0|pl|Krasnobród
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+"Staś" Lidia Gielmuda|h||||||12m|1m8|o
+Agroturystyka|mh|||Partyzantów 20|22-440||14d|1lt|o
+Atis|mh|||Partyzantów 41|22-440||14e|1kv|o
+Centrum Szkolenia i Rekreacji Krasnobród|mh|||Tadeusza Kościuszki 73|22-440||122|1lv|o
+Chata|mh|||Zamojska 3|22-440||158|1l5|o
+Domek do wynajęcia|mh|||Targowa 1|22-440||13q|1l7|o
+Domek na Świerkowej|mh|||Świerkowa 47|22-440||10n|1ml|o
+Domek opodal zalewu E. Bodys|mh|||Partyzantów 23|22-440||14a|1lj|o
+Gościniec "Celina"|mh|||Cicha 13|22-440||140|1mv|o
+Gościniec Pod Bocianem|mh|||Targowa 23A|22-440||146|1l7|o
+Hubal|h||||||13l|1fw|o
+Joanna|mh|||Tadeusza Kościuszki 12|22-440||14d|1mo|o
+Lato Leśnych Ludzi|mh||||||13e|1ke|o
+Marta|mh|||Joachima Lelewela 14|22-440||13k|1o5|o
+Michaś|mh|||Targowa 8|22-440||13y|1li|o
+Nad zalewem|mh|||Partyzantów 45A|22-440||14g|1ko|o
+Noclegi C. Margol|mh|||Partyzantów 24|22-440||14g|1lq|o
+Noclegi D. Bosak|mh|||Wczasowa 10|22-440||13q|1jq|o
+Noclegi H. Olszewska|mh|||Sosnowa 51|22-440||124|1mb|o
+Noclegi M. Gęśla|mh|||Tadeusza Kościuszki 57|22-440||12m|1ls|o
+Noclegi Pod Różą|mh|||Partyzantów 25a|22-440||14c|1lb|o
+Ośrodek Wypoczynkowy Anna|mh|||Targowa 7|22-440||13x|1l8|o
+Pensjonat "Natura"|mh|||Zamojska 23|22-440||155|1m0|o
+Pensjonat Dominikański|mh||||||12x|1ry|o
+Pokoje "U Katarzyny"|mh|||Partyzantów 21|22-440||148|1ll|o
+Pokoje gościnne|mh|||Targowa 3A|22-440||13t|1l7|o
+Pokoje gościnne|mh|||Partyzantów 25|22-440||14c|1ld|o
+Pokoje gościnne|mh|||Partyzantów 8|22-440||14b|1mc|o
+Pokoje gościnne "U Donaty"|mh|||Targowa 12|22-440||143|1lf|o
+Pokoje gościnne A. Kościński|mh|||Partyzantów 33|22-440||14e|1l1|o
+Pokoje gościnne B. Kowalczuk|mh|||Targowa 14|22-440||147|1lf|o
+Pokoje u Puszka|mh|||Nadrzeczna 9|22-440||14s|1n1|o
+U Buzunów|mh|||Joachima Lelewela 60|22-440||121|1nr|o
+U Gromków|mh|||Sosnowa 47|22-440||126|1mf|o
+U Lucyny|mh|||Partyzantów 38|22-440||14j|1kv|o
+U Zosieńki|mh|||Partyzantów 32|22-440||14f|1ld|o
+Zielnik|h|||Sanatoryjna 2A|22-440||15g|1kl|o
+Natura|x|2|22|Zamojska 23|22-440||||m|1
+Chalet (nom non renseigné)|ch||||||144|1ko|mo
+Chalet (nom non renseigné)|ch||||||168|1i6|mo
+Chalet (nom non renseigné)|ch||||||14g|1l7|mo
+Chalet (nom non renseigné)|ch||||||15d|1lb|mo
+Domki G. Borkowicz|ch|||Partyzantów 30|||14f|1lj|mo
+Maison d'hôtes (nom non renseigné)|mh|||Zamojska 5|22-440||158|1l8|mo
+Maison d'hôtes (nom non renseigné)|mh|||Joachima Lelewela 163A|22-440||zu|1oi|mo
+Maison d'hôtes (nom non renseigné)|mh|||Joachima Lelewela 129|22-440||107|1os|mo
+Noclegi u Krysi|ch||||||14j|1l9|mo
+Ośrodek Rekreacyjno-Wypoczynkowy "Leśny Raj" Recepcja|ch|||Władysława Sikorskiego 40|22-440||13t|1k8|mo
+ZDW Jeżyk|ch|||Młyńska 2|22-440||155|1ir|mo

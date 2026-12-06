@@ -1,0 +1,7 @@
+@pl_klepnica|53.5|15.5|pl|Klępnica
+Ranczo Bonanza|mh||2|14|73-150||1sd|12v|o
+Hotel Świdwin|h||||||24k|254|o
+Młyn nad Starą Regą|mh||||||1df|1ts|o
+Piotroogródek|mh||||||2ca|2i1|o
+Zajazd Wiktor|h||||||24j|28t|o
+Maison d'hôtes (nom non renseigné)|mh||||||1vk|1fp|mo

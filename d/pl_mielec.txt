@@ -1,0 +1,15 @@
+@pl_mielec|50.1|21.3|pl|Mielec
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Polski|h|3|68|Biernackiego 12|39-300||1jv|11o||1
+Atena|h|4|42|Przemysłowa 67|39-300|||||1
+Iskierka Economy Class|h|2|34|Wojska Polskiego 3|39-300|||||1
+Iskierka Business & Spa|h|3|16|Wojska Polskiego 3|39-300|||||1
+Atena|h|2|15|Przemysłowa 67|39-300|||||1
+Reg Benz|h|2|15|80|39-300||1g6|sr||1
+Bulwary|h||14||||1eq|xo|o
+GlobalHome|h||||||1g6|15e|o
+Hostel Premium|h|||Racławicka 6|39-300||1et|11s|o
+Hotel *** Iskierka|h|3|||||1lu|16x|o
+Roza|ah||||||1f5|y6|o
+Aparthause|ap|||Henryka Sienkiewicza 121|39-300||1kp|zq|mo
+Oxygen|ap||||||1ew|19y|mo

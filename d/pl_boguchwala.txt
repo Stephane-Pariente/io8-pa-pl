@@ -1,0 +1,4 @@
+@pl_boguchwala|49.8|21.8|pl|Boguchwała
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Podkarpacki|h|2|61|Suszyckich 9|36-040||1ev|13r||1
+Odeon|h|3|13|Techniczna 1|36-040|||||1

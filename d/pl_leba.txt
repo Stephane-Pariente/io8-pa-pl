@@ -1,0 +1,122 @@
+@pl_leba|54.2|17.4|pl|Łeba
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Fregata|h||157|Brzozowa 22|84-360||4ce|1az|o
+Diuna|h||100|Nadmorska 14|84-360||4cw|1bm|o
+Wodnik|h|3|86|Nadmorska 10|84-360||4cy|19v||1
+Łeba|h|3|58|Nadmorska 9b|84-360||4d2|1c8||1
+SeaPort Resort|h||32|Jachtowa 11|84-360||4bv|14a|o
+Nadmorski|h|2|26|Nadmorska 9|84-360||4d2|1bs||1
+Gołąbek|h|3|23|Wybrzeże 10|84-360||4bg|15z||1
+Villa Verdi Pleasure & SPA|h|3|19|Obrońców Westerplatte 20|84-360||4cq|19q|o
+Spinaker|h|2|13|Turystyczna 5a|84-360||4bn|13e||1
+Agra Zielony Ogród|mh|||Wojska Polskiego 17|84-360||4c7|17k|o
+Alkudia|mh||||||49p|1ab|o
+Apartamenty Costa Blanka|mh|||Brzozowa 20|84-360||4cf|1al|o
+Apartamenty Ostryga|mh|||Nad Ujściem 3|84-360||4bn|17h|o
+Baltic Star|mh|||Nadmorska 6|||4d0|195|o
+Baranbas Pokoje goscinne|mh|||Bolesława Chrobrego 1|84-360||494|182|o
+Chomiczówka|mh||||||4cg|18b|o
+D.W.KaMil|h|||Tadeusza Kościuszki 116|84-360||49h|17z|o
+Dalia|mh|||Topolowa 1|84-360||4by|18e|o
+Dom Atalia|mh|||Zielona 4|84-360||49x|17j|o
+Dom Wczasowy Aga|mh|||Szkolna 5A|84-360||4c2|185|o
+Dom Wczasowy Natalia|mh|||Tadeusza Kościuszki 38|84-360||4bb|16z|o
+Dom turysty PTTK|h|||Tadeusza Kościuszki 66|84-360||4at|17i|o
+Domki i pokoje|mh|||Brzozowa 16A|84-360||4c5|1a4|o
+Dune Resort|h|||Tadeusza Kościuszki 21a|84-360||4bi|177|o
+Elan|mh|||Olszewskiego 6|84-360||4bt|15q|o
+Gościnny Dom U Elżbiety|mh|||Obrońców Westerplatte 15C|84-360||4cu|19y|o
+Gracja|mh|||Szkolna 10|84-360||4c5|180|o
+Helios|mh|||Szkolna 3|84-360||4c4|185|o
+Lech Recreation Center|h|3||Brzozowa 18|84-360||4cg|1aa|o
+Maxim|mh|||Aleja Świętego Mikołaja 11|84-360||4aa|15l|o
+Morski Tygiel|h|||Nadmorska 5a|||4d1|18o|o
+Nice Rooms|mh||||||17c|9d2|o
+Nova Fala|mh|||Nadmorska 11a|84-360||4d2|1d3|o
+OW "Chemar 2"|mh|||Nadmorska 16|84-360||4cr|1cv|o
+OW Relaks|h||||||4d5|1dc|o
+OW Star Łeba|h|3|||||4cc|19v|o
+OW Zdrowotel Łeba|h||||||4dd|1ds|o
+OWK Słoneczko Łeba|mh||||||4cb|19f|o
+Opz "górnik"|mh||||||4db|1cr|o
+Ośrodek Ania|h|3|||||48h|19q|o
+Ośrodek Wypoczynkowy "Słowiniec"|mh||||||4dd|1eg|o
+Ośrodek Wypoczynkowy Uniwersytetu Ekonomicznego we Wrocławiu|mh|||Szkolna 6|84-360||4ca|17z|o
+Panda|mh|||Bolesława Chrobrego 6|84-360||48y|186|o
+Pensjonat Eurybia|mh||||||4c1|197|o
+Plaża Resort|h||||||4d8|1b4|o
+Pokoje Gościnne Grzegorz|mh|||Generała Józefa Bema 1|84-360||49z|195|o
+Przystań Łeba Resort & Restaurant|mh||||||4cx|15d|o
+Rejs|mh|||Brzozowa 24|84-360||4ci|1b2|o
+Rezydencja nad Jeziorem Łebsko|h|3|||||41l|zd|o
+Rezydencja nad rzeką|mh|||Tysiąclecia 22|84-360||4bz|1ax|o
+Sailor|h|||Jachtowa 13|84-360||4c1|14c|o
+Saltic Resort & Spa Łeba|h||||||4dk|1ga|o
+Skrawek Nieba|h|||Władysława Grabskiego 10|84-360||49l|19r|o
+Surfvilla|h|||Powstańców Warszawy 25|84-360||4ac|17i|o
+Twardowski Łeba|h|||Brzozowa 10|84-360||4ch|18m|o
+Villa Karawela|mh|||Obrońców Westerplatte 4B|||4co|18b|o
+Villa Novum|mh||||||49p|1a8|o
+Villa Sovita|h|||Kościelna 8|84-360||4ag|17l|o
+Wakacje u Oli|mh||||||4d4|1d9|o
+Willa Apartt Apartamenty Łeba|h|5||Tadeusza Kościuszki 99|84-360||4a5|183|o
+Willa Helena|mh|||Hieronima Derdowskiego 4a|84-360||4c0|165|o
+Willa Roza|mh|||Henryka Sienkiewicza 5|||4aw|15i|o
+Zamek Łeba|h|4|||||4ds|19f|o
+Angela|x|3|20|Plac Dworcowy 2a|84-360||17c|9dj|m|1
+A|ch||||||4d2|1bh|mo
+Ambre Nr 41|x|4||Nadmorska 9|84-360||||m|1
+Apartamenty NAUTILUS|ap|||Słowińska 1C|84-360||4ao|145|mo
+Apartment Domki|ap||||||4b4|17c|mo
+Aster|ch||||||4d4|1be|mo
+B|ch||||||4d3|1bj|mo
+Biały Lotos|ch||||||4bj|1b2|mo
+C|ch||||||4d2|1bl|mo
+Chalet (nom non renseigné)|ch||||||4bf|1b1|mo
+D|ch||||||4d3|1bn|mo
+Dalia|ch||||||4d9|1br|mo
+Domki Letniskowe By Lider|ch|||Henryka Sienkiewicza 2|84-360||4az|15z|mo
+Domki Letniskowe KAROLINA|ch||||||4b8|160|mo
+Domki Letniskowe Magda|ch|||Kościuszki 93|84-360||4ab|18i|mo
+Domki Letniskowe Natalia|ch|||Aleja Świętego Mikołaja 10|84-360||4ae|165|mo
+Domki letniskowe "Bałtyk"|ch|||Turystyczna 6|84-360||4bk|134|mo
+Domki u Skrzata|ch||||||4bo|169|mo
+E|ch||||||4d2|1bp|mo
+Eurocamp Camping Morski Nr 21|x|3||Turystyczna 3|84-360||||m|1
+F|ch||||||4d4|1bi|mo
+Frezja|ch||||||4d7|1br|mo
+G|ch||||||4d4|1bl|mo
+Gród Księcia|ch|||Słowińska 11|84-360||4ao|12m|mo
+H|ch||||||4d4|1bn|mo
+Hôtel (nom non renseigné)|h|||Nadmorska 23A|84-360||4dl|1g7|mo
+Hôtel (nom non renseigné)|h||||||4di|1fd|mo
+I|ch||||||4d4|1bq|mo
+Intercamp`84 Holiday Resort & Camping|x|3||Turystyczna 10 do 12|84-360||||m|1
+Kaper Łeba|ch||||||4bt|19z|mo
+Leśny Nr 51|x|4||Brzozowa 16A|84-360||||m|1
+Lilia|ch||||||4d6|1br|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rąbka 3|84-360||49w|wt|mo
+Maison d'hôtes (nom non renseigné)|mh|||Nadmorska 7B|84-360||4d2|19a|mo
+Maison d'hôtes (nom non renseigné)|mh||||||4cn|194|mo
+Maison d'hôtes (nom non renseigné)|mh|||Brzozowa 23|||4cw|1ar|mo
+Maison d'hôtes (nom non renseigné)|mh|||Brzozowa 5B|||4ck|18a|mo
+Maison d'hôtes (nom non renseigné)|mh|||Brzozowa 2C|84-360||4ca|17m|mo
+Maison d'hôtes (nom non renseigné)|mh|||Tysiąclecia 4|84-360||4bu|17o|mo
+Maison d'hôtes (nom non renseigné)|mh|||Tysiąclecia 19|84-360||4c0|18o|mo
+Maison d'hôtes (nom non renseigné)|mh|||Mikołaja Kopernika 6|84-360||4b8|15m|mo
+Maison d'hôtes (nom non renseigné)|mh||||||48x|184|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ignacego Paderewskiego 19|84-360||492|1af|mo
+Maison d'hôtes (nom non renseigné)|mh|||Eugeniusza Kwiatkowskiego 17|84-360||49r|1a1|mo
+Marco Polo Nr 81|x|2||Wspólna 6|84-360||||m|1
+Morskie Zacisze|ch|||Genewska 14|84-360||4bh|1b9|mo
+O.w.c. Pkp Energetyka Częstochowa|ch||||||4b0|1cj|mo
+OW Albatros|ch||||||4ct|1aw|mo
+Ośrodek Wczasowy FILARÓWKA sp.j.|ch||||||4cb|1bj|mo
+Ośrodek Wczasowy Posejdon|ch|||Nadmorska 13B|84-360||4d6|1dl|mo
+Ośrodek Wypoczynkowy "Milicz"|ch||||||4bj|1bz|mo
+PRZYMORZE Nr 48|x|3||Nadmorska 9|84-360||||m|1
+Perła Bałtyku|ch||||||4cu|1de|mo
+Rezydencja Wind Rose|ap|||Nad Jarem 20|||16u|9dn|mo
+Róża|ch||||||4da|1bo|mo
+Szarotka|ch||||||4cv|1dl|mo
+Willa A.D. 1894|ap|||Powstańców Warszawy 35A|84-360||4a2|17u|mo

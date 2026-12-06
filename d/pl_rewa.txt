@@ -1,0 +1,12 @@
+@pl_rewa|54.5|18.3|pl|Rewa
+Błękitna Laguna|mh||||||10i|1lm|o
+LeVilla|mh|||Surfingowa 9|81-198||10j|1m6|o
+Niebieska Kajuta|mh||||||zz|1is|o
+Pensjonat Krystyna|mh|||Wczasowa 6|81-198||105|1kf|o
+Port Rewa|mh|||Plażowa 14|81-198||10d|1ka|o
+Rewa|h||||||10n|1l8|o
+Rezydencja Lux|h|||Morska 88|81-198||z7|1ij|o
+Willa Aster|h|||Rybacka 26|81-198||10y|1m1|o
+Willa Bursztynowa|mh|||Bursztynowa 2|81-198||10l|1mr|o
+Willa La-Nel|mh|||Morska 17|81-198||10r|1m7|o
+Apartamenty Rewianka|ap|||Rybacka 20|81-198||10z|1mc|mo

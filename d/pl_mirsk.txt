@@ -1,0 +1,5 @@
+@pl_mirsk|50.8|15.2|pl|Mirsk
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zagroda Alpakoterapii|mh||4|24|59-630||z5|166|o
+Halny - B|x||11|Kamień 22|59-870||||m|1
+Halny - A|x||5|Kamień 22|59-870||||m|1

@@ -1,0 +1,17 @@
+@pl_gorakalwaria|51.7|21.0|pl|Góra Kalwaria
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Koszary Arche Hotel|h|3|82|Dominikańska 11|05-530||25k|1o4||1
+Podzamcze Hotel Restauracja|h|3|24|Wojska Polskiego 43|05-530|||||1
+Agro-Glamping na Koziej Farmie|mh||||||1wm|1g5|o
+Agrokarolina|mh||||||1ye|1iy|o
+Dworek Czersk|mh||||||1z2|1u9|o
+Euromotel 2|mo|||Rybie 4A|05-530||27l|1h2|o
+Gospodarstwo Agroturystyczne Jabłonka|mh||||||201|1ry|o
+Hostel Pracowniczy Point of View|ah||||||28x|1hb|o
+Hotel Babik|mh|||Towarowa 3|05-530||28d|1g6|o
+Ostoja Czersk|mh||||||1zv|1za|o
+Podzamcze|h|||Wojska Polskiego 43|05-530||21n|1nl|o
+Willa Sokole Gniazdo|ah||||||2d0|17c|o
+Złote Runo|h||||||1yj|1mw|o
+Motel (nom non renseigné)|mo||||||1ii|1pk|mo
+Pokoje z łazienkami|ap||||||25p|1nx|mo

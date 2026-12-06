@@ -1,0 +1,4 @@
+@pl_mscice|54.1|15.9|pl|Mścice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Verde|h|3|79|Koszalińska 1|76-037||wb|1nb||1
+Motel (nom non renseigné)|mo||||||x4|1fw|mo

@@ -1,0 +1,16 @@
+@pl_opoczno|51.2|20.1|pl|Opoczno
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Park|h|2|32|Kolberga 2 B|26-300|||||1
+Opoczyński|h|1|10|Graniczna 7|26-300||1f4|1en||1
+Bursa Szkolna|ah|||Adama Mickiewicza|||1cd|1ey|o
+Bursa Szkolna|ah|||Aleja Sportowa 1|||1cs|1im|o
+Camping Nad Drzewiczką|mo||||||1vo|2tl|o
+Hotel Restauracja Park|h|||Oskara Kolberga 2b|26-300||1b2|1iq|o
+Hotel Restauracja Savana|h|||Piotrkowska 61|26-300||1cd|1ce|o
+Hotel Restauracja Słoneczny Dwór|h|||Inowłodzka 29a|||1g2|1fi|o
+Internat I LO|ah|||Armii Krajowej 2|||1d9|1bd|o
+Kwatery Piasta Malik|mh|||Plac Tadeusza Kościuszki 5|26-300||1cx|1gi|o
+Noclegi Pod Klonem|h|||Wałowa 13|26-300||1bc|1g5|o
+Pokoje Do Wynajęcia|mh|||Mikołaja Kopernika 2c|26-300||1cz|1ct|o
+Pokoje Gościnne "Ustronie"|ah|||Modrzewiowa 3|26-300||1g0|1cy|o
+Pokoje Gościnne Anna Górska|mh|||Adama Mickiewicza 7|26-300||1cj|1f0|o

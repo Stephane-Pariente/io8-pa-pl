@@ -1,0 +1,12 @@
+@pl_ropki|49.3|21.0|pl|Ropki
+Beskid Masala|mh||||38-316||186|y5|o
+Biały Dom|mh|||1|||189|xt|o
+Bziany Las|mh|||11|||19f|112|o
+Dwór Rajdany|mh|||18|38-316||17z|xz|o
+Gospodarstwo Agroturystyczne Siwejka|mh|||20|38-316||1aj|10b|o
+Manichatki|mh|||24|38-316||1as|101|o
+Ośrodek Edukacyjny Ropki|ah||||||16e|zt|o
+Pod kątem ostrym|mh|||9|||15v|ze|o
+Schronisko Paryjówka im. Generała Wędzidełko|ah|||31|38-316||14v|11j|o
+Stara Farma|h|||22|38-316||178|ys|o
+Swystowy Sad|mh||||||16a|115|o

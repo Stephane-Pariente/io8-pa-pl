@@ -1,0 +1,4 @@
+@pl_tegoborze|49.6|20.5|pl|Tęgoborze
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Litwiński|h|3|28|Świętego Krzysztofa 5|33-312||to|135||1
+Agroturystyka Grażyna i Andrzej Pierzchała|mh||||||yg|16b|o

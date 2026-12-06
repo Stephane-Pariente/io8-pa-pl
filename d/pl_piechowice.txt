@@ -1,0 +1,20 @@
+@pl_piechowice|50.7|15.4|pl|Piechowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Las|h|2|142|Turystyczna 8|58-573||11q|19o||1
+Pałac Pakoszów|h|5|18|Zamkowa 3|58-573|||||1
+Barok|h|1|10|Jeleniogórska 1|58-573|||||1
+Hotel - Restauracja Barok|h||10|Jeleniogórska 1|58-573||15u|1bo|o
+u Bazyla|mh||3||||153|1d1|o
+Apartament Szklarka|mo||||||15t|1hg|o
+Domki nad Stawem|mh||||||y8|1gp|o
+Pensjonat Grzybowiec|mh||||||yk|1kt|o
+Restauracja Odnova|mo||||||15d|1hx|o
+Szkolne Schronisko Młodzieżowe PLUM|mh||||58-573||15c|1bf|o
+Szkolne Schronisko Młodzieżowe ZŁOTY WIDOK|mh||||58-573||11x|1f7|o
+Uroczysko|ah|||Wczasowa 6|||14h|1h0|o
+Willa Bawarka|mh|||Plac Wczasowy 6|||11s|1fk|o
+Willa DREWNIANA RÓŻA|h|||Sudecka 24|58-573||ya|1gu|o
+Kochanówka|x||5|Piechowice|58-573||||m|1
+Hôtel (nom non renseigné)|h||||||15n|1br|mo
+Michalina|ap|||Kolonijna 22|||126|1gb|mo
+Motel (nom non renseigné)|mo|||Kryształowa 112|||15b|1cv|mo

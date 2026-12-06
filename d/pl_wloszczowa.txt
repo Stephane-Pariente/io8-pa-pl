@@ -1,0 +1,9 @@
+@pl_wloszczowa|50.7|19.7|pl|Włoszczowa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Villa Aromat|h|3|30|Jędrzejowska 81|29-100||148|2bw||1
+Mariage|h|2|19|Rolnicza 4|29-100||162|294||1
+Chata u Brata|mh||||||26b|10a|o
+Dojo Stara Wieś|mh||||||2bf|285|o
+Dworek Belina|h||||||17p|2iv|o
+Hotel Lilia|h|||Bartosza Głowackiego 7|29-100||16i|20b|o
+Maison d'hôtes (nom non renseigné)|mh||||||1ze|143|mo

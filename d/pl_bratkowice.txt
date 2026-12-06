@@ -1,0 +1,4 @@
+@pl_bratkowice|50.0|21.7|pl|Bratkowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zacisze|h|1|12|277|36-055|||||1
+Hotel & Restauracja "Zacisze"|h|||277|36-055||wk|1dr|o

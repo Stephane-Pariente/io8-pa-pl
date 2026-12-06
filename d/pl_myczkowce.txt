@@ -1,0 +1,22 @@
+@pl_myczkowce|49.3|22.2|pl|Myczkowce
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Solina Spa|h|3|38||38-623||10h|1n7||1
+Bieszczady, Osrodek wypoczynkowy|h|||120a|38-623||zz|1ol|o
+Chata nad Sanem|mh||||||14u|1ep|o
+Domki nad Sanem|mh|||80|||10z|1lv|o
+Dusza Chata|mh||||||10w|1mz|o
+Wierzbowy Zakątek|mh||||||10y|1n4|o
+Bieszczadzki Zakamarek|ch|||18a|38-623||12r|1l5|mo
+Chalet (nom non renseigné)|ch||||||yt|1mg|mo
+Chalet (nom non renseigné)|ch||||||14p|1ea|mo
+Chalet (nom non renseigné)|ch||||||123|1l3|mo
+Chalet (nom non renseigné)|ch||||||14h|1dh|mo
+Chalet (nom non renseigné)|ch||||||14k|1gv|mo
+Chalet (nom non renseigné)|ch||||||10x|1or|mo
+Chalet (nom non renseigné)|ch||||||zq|1p1|mo
+Chalet (nom non renseigné)|ch||||||105|1o1|mo
+Chalet (nom non renseigné)|ch||||||106|1ng|mo
+Chalet (nom non renseigné)|ch|||9a|38-623||157|1ho|mo
+Maison d'hôtes (nom non renseigné)|mh||||||yf|1n8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||yd|1nu|mo
+Ośrodek ZHP Berdo|ch||||||yh|1nf|mo

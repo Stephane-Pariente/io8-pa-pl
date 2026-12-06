@@ -1,0 +1,18 @@
+@pl_pulawy|49.3|21.7|pl|Puławy
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Oskar|h|4|38|Dęblińska 1|24-100|||||1
+Pikul|h|3|28|Lubelska 65|24-100||gb1|2ck||1
+Trzy Korony|h|3|21|6 Sierpnia 43b|24-100|||||1
+Olimpic|h|2|18|Hauke-Bosaka 1|24-100||ge2|247||1
+Agroturystyka Pod Dębem|mh||||||1jd|1rr|o
+Dom w Puławach|mh|||27|38-480||1ia|1lh|o
+Gospodarstwo Agroturystyczne|h|||20|38-480||1jf|1ug|o
+Hotel Sybilla|h|3|||||gbb|21d|o
+Izabella|h||||||gc1|231|o
+Prima Nova|h||||||ge3|26p|o
+SCSK "Pół Ławy"|h|||Czartoryskich 6|24-100||gbr|1zr|o
+Salamander nocleg & spa|mh||||||1jj|1ss|o
+Szkolne Schronisko Młodzieżowe|ah||||||g7h|23i|o
+Willa Puławianka|mh|||Henryka Dąbrowskiego 14|||ge2|24n|o
+Chalet (nom non renseigné)|ch||||||gdm|ug|mo
+Marina Puławy|x|3||Portowa 3|24-100||gba|1xw|m|1

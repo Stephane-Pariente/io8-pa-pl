@@ -1,0 +1,4 @@
+@pl_smolarnia|52.9|16.2|pl|Smolarnia
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Smolarnia|h|3|26|Smolarnia 27|64-980||zu|18x||1
+Chalet (nom non renseigné)|ch||||||10b|17m|mo

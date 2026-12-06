@@ -1,0 +1,4 @@
+@pl_koszuty|52.1|17.0|pl|Koszuty
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Podróżnik|h|2|36|Koszuty 16a|63-000||113|1cu||1
+Cezar|h|2|27|Koszuty 7|63-000|||||1

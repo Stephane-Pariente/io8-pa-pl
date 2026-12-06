@@ -1,0 +1,4 @@
+@pl_woznice|53.7|21.5|pl|Woźnice
+Miodowe Łoże|mh||4|29|11-730||169|zf|o
+Strażnica Komtura|h|||74|11-730||190|157|o
+Maison d'hôtes (nom non renseigné)|mh||||||1fm|1ap|mo

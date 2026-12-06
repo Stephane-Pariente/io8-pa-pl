@@ -1,0 +1,5 @@
+@pl_sielec|49.9|21.6|pl|Sielec
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Platan|h|3|25|79a|39-120|||||1
+Pod Platenem|h|||79a|39-120||19d|10d|o
+Motel (nom non renseigné)|mo||||||tm|y2|mo

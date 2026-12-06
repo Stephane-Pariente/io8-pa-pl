@@ -1,0 +1,12 @@
+@pl_pulanki|49.7|21.4|pl|Pułanki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pod Herbami|h|1|22|110|38-130||14i|1md||1
+Barbara Malikowska|mh||||||14f|13b|o
+Gospodarstwo Agroturystyczne Kucyk|mh||||||13c|1rl|o
+Gospodarstwo Agroturystyczne u Anki|mh||||||1ci|1fo|o
+Jakub Malikowski|mh||||||11w|xs|o
+Magdalena Malikowska|mh||||||144|yp|o
+Marek i Zofia Matyas|mh||||||1bb|1gm|o
+Małgorzata Suska|mh||||||136|1rp|o
+Stępinka|mh||||||1cq|18x|o
+Teresa Agnieszka Ziarnik|mh||||||1c8|1ct|o

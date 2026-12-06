@@ -1,0 +1,51 @@
+@pl_kielce|50.7|20.4|pl|Kielce
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Best Western Grand Hotel|h|4|150|Henryka Sienkiewicza 78|25-501||1ce|1p8|o
+Grand Hotel|h|4|122|Sienkiewicza 78|25-501|||||1
+B&B Hotel|h||114||||1ck|1so|o
+Ibis Kielce Centrum|h|2|114|Warszawska 19|25-516|||||1
+Binkowski|h|4|112|Szczepaniaka 42|25-043||16r|1m1||1
+Tęczowy Młyn|h|4|100|Zakładowa 4|25-670||1iz|1gl||1
+Qubus|h|4|90|Składowa 2|25-505||1cp|1qg||1
+Dal|h|3|52|Piotrkowska 12|25-510||1c3|1rr||1
+Kongresowy|h|3|42|Al. Solidarności 34|25-323||1ec|1ym||1
+Hotel Dyminy|h|2|40|Ściegiennego 264|25-116||sa|1p0||1
+S7 Hotel|h|2|39|Przęsłowa 4|25-671|||||1
+La Mar|h|3|34|Sikorskiego 2|25-414||1ik|20x||1
+Sill|h|1|34|Urzędnicza 13|25-729||1be|1mf||1
+Pod Strzechą|h|2|31|Łódzka 187|25-655|||||1
+Binkowski Dworek|h|3|29|Szczepaniaka 40|25-043|||||1
+Bristol|h|3|29|Sienkiewicza 21|25-007|||||1
+Karczówka|h|3|29|Karczówkowska 64|25-713||1ar|1i0||1
+365|h|3|25|Al. Na Stadion 365|25-127|||||1
+Stadion|h|2|25|Ściegiennego 8|25-033||18m|1qh||1
+Kameralny|h|3|23|Tarnowska 7|25-394|||||1
+Pod Złotą Różą|h|4|23|Pl. Moniuszki 7|25-334||1an|1to||1
+Maraton|h|2|22|Leszka Drogosza 1|25-043||179|1mw||1
+Faraon|h|2|14|Stara 6|25-544||1ga|1vf||1
+Wena|h|2|12|Zakładowa 9|25-665|||||1
+Tara|h|2|11|Kościuszki 24|25-310|||||1
+Willa Hueta|h|4|11|Słowackiego 25|25-365||19i|1sa||1
+Podomek|mh||7|Pomorska 155|25-349||1a9|20u|o
+Royal Motel|mo||5|Malików 150|25-639||1il|1da|o
+Anna|mh||||||1i6|1z2|o
+Art|ah||||||1ax|1tc|o
+Etap|mh||||||1hg|1lo|o
+Gospodarstwo Agroturystyczne Pszczeli Dworek|mh||||||t2|1yg|o
+Hostel Stowarzyszenia Monar|ah|||Malików 150|25-639||1ij|1d9|o
+Hotel "Stella"|h|1||Krakowska 374|||114|11q|o
+Hotel Kielce|h||||||1b2|1pr|o
+Incom|ah||||||1en|1o2|o
+Medison Family Boutique B&B|mh||||||1km|235|o
+My Home|mh||||||1bk|1ry|o
+Noclegi Kielce Centrum|h|||Wesoła 3|25-305||1bq|1t5|o
+Noclegi MOSiR Kielce|mh|||Krakowska 72|25-701||18w|1i4|o
+Noclegi u Czarownic|mh||||||1cq|1mo|o
+ONRest|ah||||||1b3|1p9|o
+SSM Ventus|ah|||Gimnazjalna 1a|||yb|12v|o
+Schronisko PTSM Wędrownik|ah|||Karola Szymanowskiego 5|25-361||19n|1x6|o
+Shoemaker Irish Pub|h||||||1bm|1px|o
+Ustronie Leśne|x|3|9|Ściegiennego 208|25-116||xv|1pc|m|1
+Auberge de jeunesse (nom non renseigné)|ah||||||1a2|226|mo
+Chalet (nom non renseigné)|ch||||||142|10r|mo
+Golden Apartment Expo|ap||||||1gx|1ms|mo

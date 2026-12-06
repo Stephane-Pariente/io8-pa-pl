@@ -1,0 +1,5 @@
+@pl_zembrzyce|49.6|19.4|pl|Zembrzyce
+Dwór|h||12|1|34-210||1cw|1k6|o
+Schronisko w Zembrzycach|ah||7|558|34-210||1cw|1l0|o
+Gryglówka Noclegi|mh|||436|34-210||1bf|1g9|o
+Mariacki Dom Rekolekcyjny|h||||||1ef|1kq|o

@@ -1,0 +1,5 @@
+@pl_miloslaw|52.0|17.3|pl|Miłosław
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Boss|h|3|22|Plac Wiosny Ludów 16|62-320||1k3|1ga|o
+Hotel Restaurant Boss|h|3|21|pl. Wiosny Ludów 16|62-320|||||1
+Darz Bór|h||||||1j9|1m9|o

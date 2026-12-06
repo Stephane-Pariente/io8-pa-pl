@@ -1,0 +1,5 @@
+@pl_mieczyslawka|51.3|22.4|pl|Mieczysławka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hr Mieczysławka|h|2|39|Mieczysławka 43|21-100||1hx|1bu||1
+Lubelska Przystań Motocyklowa|mh||||||1kr|1av|o
+U Cichasza|ap||||||1jj|z2|mo

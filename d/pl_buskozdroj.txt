@@ -1,0 +1,61 @@
+@pl_buskozdroj|50.3|20.5|pl|Busko-Zdrój
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Słoneczny Zdrój Medicalspa & Wellness|h|4|120|Bohaterów Warszawy 115|28-100|||||1
+BRISTOL ART & Medical SPA|h|4|71|1 Maja 1|28-100||18w|1p9||1
+Sanatorium Słowacki Spa|h|3|67|1 Maja 33|28-100||17q|1ps||1
+Pensjonat "Zbyszko"|mh||54|Parkowa 2|28-100||18o|1pq|o
+Gromada|h|3|50|Waryńskiego 10|28-100||18v|1o7||1
+Brzozówka|h|2|24|1 Maja 9|28-100||18m|1po||1
+Pod Świerkiem|h|1|20|Waryńskiego 38|28-100||18u|1mh||1
+Willa Elżbieta|mh||5|Janusza Kusocińskiego 4|28-100||191|1o3|o
+Bristol Aparthotel|h|3||Mikołaja Kopernika 5|28-100||191|1oj|o
+Hotel Polonia Park|h|4||Słoneczna 3|28-100||18g|1pz|o
+Hotelik Golden Sun|ap|||Bajkowa 9|28-100||18j|1q8|o
+Klara ***|h|3||Parkowa 14|28-100||18q|1qe|o
+Kwatery prywatne Urszula Korczak|mh|||Parkowa 3|28-100||18u|1q0|o
+Moćkówka|mh|||Słoneczna 8|28-100||18d|1q5|o
+Pensjonat "Millenium"|mh|||Ludwika Waryńskiego 15|28-100||18p|1mx|o
+Pensjonat Bajkowy|mh|||Bajkowa 19|28-100||18j|1pt|o
+Pensjonat Zacisze II|mh|||Słoneczna 5|28-100||18f|1q2|o
+Pokoje Gościnne "Pod Palmami"|h|2||Bohaterów Westerplatte 22|28-100||19m|1qb|o
+Pokoje Gościnne Jadwiga Bałaga|mh|||Spacerowa 9|28-100||198|1px|o
+Pokoje u Dzidki|mh|||Sole 9|28-100||18i|1mu|o
+Sanatorium Astoria|h|||Szymona Starkiewicza 19|28-100||168|1pv|o
+Sanatorium Nida|mh|||Generała Feliksa Rzewuskiego 9|28-100||16u|1pn|o
+Słoneczny Zdrój **** Hotel Medical Spa&Wellness|h|||Bohaterów Warszawy 115|28-100||1bg|1gy|o
+Terma "Słowacki" Resort Medical Spa|h|||Profesora Józefa Wacława Grotta 35|28-100||17p|1qj|o
+Willa "Anna"|mh|||Słoneczna 9|28-100||18f|1q9|o
+Willa "Bolesław"|mh|||Parkowa 9|28-100||18u|1q8|o
+Willa "Dorotka"|mh|||Jana Rokosza 11|28-100||17n|1mt|o
+Willa "Helena"|mh|||Lipowa 2|28-100||18d|1n4|o
+Willa "Pola"|mh|||Słoneczna 1|28-100||18g|1pw|o
+Willa "Ryś"|mh|||Janusza Kusocińskiego 8|28-100||196|1o3|o
+Willa "Solaris"|mh|||Parkowa 11|28-100||18u|1qb|o
+Willa "Ula"|mh|||Janusza Kusocińskiego 16|28-100||19e|1o4|o
+Willa "Viola"|mh|||Jana Rokosza 33|28-100||17o|1m4|o
+Willa Bagatela|mh|||1 Maja 13|28-100||18f|1pq|o
+Willa Cyprys|mh|||Słoneczna 2|28-100||18d|1pv|o
+Willa Danuta|mh|||Parkowa 4|28-100||18p|1py|o
+Willa Ewusia|mh|||Henryka Wieniawskiego 4|28-100||19b|1oi|o
+Willa Gosia|h|||1 Maja 23|28-100||183|1px|o
+Willa Henczel|mh|||Słoneczna 11|28-100||18f|1qc|o
+Willa Honoratka|mh|||Słoneczna 10|28-100||18d|1q9|o
+Willa Pod Papugami|mh|||Kwiatowa 12|28-100||19j|1od|o
+Willa Sole|mh|||Sole 6|28-100||18l|1n1|o
+Willa Słoneczna|mh|||Słoneczna 18|28-100||18d|1qn|o
+Willa Wiślica|mh|||1 Maja 23|28-100||184|1pq|o
+Willa Zdrojowa Park|mh|||Profesora Józefa Wacława Grotta 23|28-100||18i|1qm|o
+Zacisze|mh|||1 Maja 25|28-100||180|1pr|o
+Bajkowy|x|3|27|Bajkowa 19|28-100||||m|1
+Sanato|x|3|25|1 Maja 29|28-100||17v|1pr|m|1
+Zamek Dersława|x|3|11|Al. Mickiewicza 18|28-100||19h|1oz|m|1
+Dormed Medical Spa Klinika Zdrowia I Urody Dr N.mmed. Dorota Sagan|x|3|10|Rokosza 5|28-100||||m|1
+Apartament Grey|ap||1|Osiedle Tadeusza Kościuszki 5|28-100||1aj|1o2|mo
+Apartament u Źródła|ap||1|Źródlana 6A|28-100||1d2|1r3|mo
+Apartament Natalia|ap|||Janusza Kusocińskiego 5e|28-100||1a0|1n4|mo
+Apartamenty Busko|ap|||Janusza Kusocińskiego 5g|28-100||19x|1n2|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ludwika Waryńskiego 13|28-100||18p|1n0|mo
+Maison d'hôtes (nom non renseigné)|mh|||Juliusza Słowackiego 7|28-100||195|1q3|mo
+Maison d'hôtes (nom non renseigné)|mh|||Parkowa 12|28-100||18q|1qb|mo
+Maison d'hôtes (nom non renseigné)|mh|||1 Maja 23B|28-100||182|1ps|mo
+Willa Rokoszanka|ap|||Jana Rokosza 20|28-100||17s|1mh|mo

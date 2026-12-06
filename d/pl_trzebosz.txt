@@ -1,0 +1,7 @@
+@pl_trzebosz|51.5|16.5|pl|Trzebosz
+Hotel Dębina|h||||||1k1|1vt|o
+Motel|mo||||||1uo|1iz|o
+Pałac Trzebosz|h|||72|63-940||1ee|1sj|o
+Pensjonat w Bojanowie|mo||||||1m1|1xj|o
+Hôtel (nom non renseigné)|h||||||1u8|2gt|mo
+Motel (nom non renseigné)|mo||||||1nk|1wg|mo

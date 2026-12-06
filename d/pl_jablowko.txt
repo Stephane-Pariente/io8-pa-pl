@@ -1,0 +1,5 @@
+@pl_jablowko|53.7|18.4|pl|Jabłówko
+Rezydencja Leśna Jabłówko|h||6||||1l6|1dj|o
+Zajazd Hacjenda|h||||||14z|10w|o
+Hôtel (nom non renseigné)|h|||42b|83-212||1md|1c4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ln|191|mo

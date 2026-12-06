@@ -1,0 +1,5 @@
+@pl_domaslaw|50.8|16.7|pl|Domasław
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Eclipse|h|3|42|Kwiatowa 75|55-040||1kw|1z3||1
+Renesans|h||||||1eh|2kg|o
+Appartement touristique (nom non renseigné)|ap|||Tarnopolska 36|55-040||15a|1hq|mo

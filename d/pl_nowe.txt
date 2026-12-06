@@ -1,0 +1,4 @@
+@pl_nowe|53.5|18.5|pl|Nowe
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dowhań|h|3|16|Tczewska 9|86-170||15n|1r1||1
+Hotel Zdrojewo|h||||||104|1dm|o

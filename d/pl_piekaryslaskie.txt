@@ -1,0 +1,8 @@
+@pl_piekaryslaskie|50.2|18.8|pl|Piekary Śląskie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Rezydencja|h|4|66|1|41-940||18u|120||1
+Pałac  Wiśniewski|h|3|19|Księdza Jerzego Popiełuszki 13|41-940|||||1
+Stara  Kamienica|h|2|16|Bytomska 61|41-940|||||1
+Komfort  Inn|h|2|11|Inwalidów Wojennych 72|41-943|||||1
+Apogeum|h|2|10|Żwirki 16|41-940|||||1
+Imperium|h|2|10|Marii Curie-Skłodowskiej 65a|41-949|||||1

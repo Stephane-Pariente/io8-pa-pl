@@ -1,0 +1,9 @@
+@pl_janowpodlaski|52.0|23.0|pl|Janów Podlaski
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zamek Janów Podlaski|h|4|79|Zamkowa 1|21-505||1iz|1jq||1
+Dom Gościnny Wygoda ***|h|||2|21-505||1m0|1qe|o
+Nadbużańska Przygoda|mh|||Kolonia 48|21-505||1fo|1i4|o
+Pensjonat "Uroczysko Zaborek"|mh|||Kolonia 28|21-505||1dp|1le|o
+Uroczysko Zaborek|x|3|14|Kolonia Janów Podlaski 28|21-505||||m|1
+Chalet (nom non renseigné)|ch||||||1i5|1k0|mo
+Chalet (nom non renseigné)|ch||||||1cy|1ml|mo

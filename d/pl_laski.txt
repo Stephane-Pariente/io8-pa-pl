@@ -1,0 +1,11 @@
+@pl_laski|49.6|16.6|pl|Łaski
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Eltan|mh|2||15|57-251||6mm|1kc|o
+Widokovo|h||||||6k1|1hg|o
+Złote Wzgórza|h||||||6jw|1hb|o
+El-tan|x|2|8|15|57-251||||m|1
+Appartement touristique (nom non renseigné)|ap|||220|38-200||wu|11ue|mo
+Appartement touristique (nom non renseigné)|ap|||218|38-200||v6|11us|mo
+Appartement touristique (nom non renseigné)|ap|||37|38-200||vr|11qy|mo
+Chalet (nom non renseigné)|ch|||Księdza Stanisława Bełcha 16|38-200||yn|11r4|mo
+Rolnicza 34|ap|||Rolnicza 34|||xc|11pt|mo

@@ -1,0 +1,29 @@
+@pl_gorzowwielkopolski|52.6|15.0|pl|Gorzów Wielkopolski
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Mieszko|h|3|116|Kosynierów Gdyńskich 82|66-400||11q|1s4||1
+Qubus Hotel Gorzów Wlkp.|h|4|89|Orląt Lwowskich 3|66-410|||||1
+Azyl|h|2|50|Chopina 45|66-400||11e|1q8||1
+Gracja|h|4|38|Dąbrowskiego 20B|66-400||12s|1th||1
+Fado|h|3|32|Al. Konstytucji 3 Maja 12|66-400||10d|1pv||1
+U Marii|h|2|29|Walczaka 8|66-400||11o|1vd||1
+Terminal Gorzów Hotel|h|2|28|8|66-400|||||1
+Bulvar|h|3|23|Łużycka 35|66-400||107|1u1||1
+Mcm Plus|h|3|16|Grobla 8|66-400||zj|1wd||1
+Huzar|h|2|12|Husarska 2|66-400||xf|1dh||1
+Hotel Gorzów|h|||Franciszka Walczaka 22|66-400||14r|1y8|o
+Lord|h||||||wm|1dj|o
+Metalowiec|h||||||13w|16k|o
+Motel Pintal|mo|||Franciszka Walczaka 111|||1ar|26i|o
+Villa 82|h|||Warszawska 82|66-400||11b|1zd|o
+Dobry Nocleg|ap||10|Władysława Jagiełły 15|66-400||110|1vf|mo
+Appartement touristique (nom non renseigné)|ap|||Walerego Wróblewskiego 69a|66-400||17a|1uu|mo
+Appartement touristique (nom non renseigné)|ap|||Lazurytowa 18|66-400||192|1l5|mo
+Appartement touristique (nom non renseigné)|ap|||Świerkowa 8|66-400||193|1mm|mo
+Appartement touristique (nom non renseigné)|ap|||Alabastrowa 3|66-400||189|1kk|mo
+Appartement touristique (nom non renseigné)|ap|||Kardynała Stefana Wyszyńskiego 242|66-400||1b1|1st|mo
+Appartement touristique (nom non renseigné)|ap|||Kardynała Stefana Wyszyńskiego 250 besmo|||1bh|1rx|mo
+Appartement touristique (nom non renseigné)|ap|||Jaworowa 10|66-400||1ca|1gu|mo
+Appartement touristique (nom non renseigné)|ap|||Granitowa 25a|66-400||18x|1kf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1gd|1n7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1w3|2qu|mo
+Polna 13 Kłodawa|ap||||||1fh|1jy|mo

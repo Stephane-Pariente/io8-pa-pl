@@ -1,0 +1,10 @@
+@pl_nowasol|51.6|15.6|pl|Nowa Sól
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Nadodrzański Dwór|h|3|63|Al. Wolności 8|67-100||1jm|yt||1
+Sjesta|h|3|21|Sidorskiej 3|67-100|||||1
+Aparthotel Junior|h|||Bartosza Głowackiego 8|67-100||1kn|w5|o
+Hotel Kelman|h|||Południowa 2a|67-100||1gm|yc|o
+Pensjonat Korona|h||||||1t8|xc|o
+Pod Kotwicą|mh|||Aleja Wolności 15|67-100||1k8|yq|o
+Złoty Łan|h|||Zielonogórska 134|67-100||1u4|uh|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1jg|wl|mo

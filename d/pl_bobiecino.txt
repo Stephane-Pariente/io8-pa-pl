@@ -1,0 +1,7 @@
+@pl_bobiecino|53.8|16.6|pl|Bobięcino
+Manufaktura u Romeckich|mh||5||||17p|1bt|o
+Agroturystyka Gostkowo|mh||||||1mp|1d7|o
+Agroturystyka Głusza|mh||||||1uh|1c7|o
+Auberge de jeunesse (nom non renseigné)|ah|||14|77-222||1oc|1rq|mo
+Chalet (nom non renseigné)|ch||||||1zr|1tv|mo
+Maison d'hôtes (nom non renseigné)|mh||||||257|27i|mo

@@ -1,0 +1,34 @@
+@pl_opole|50.5|17.6|pl|Opole
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Opole DeSilva Inn|h||127|Technologiczna 3|45-839||1fq|23a|o
+Desilva Premium Opole|h|4|109|powolnego 10|45-078||19j|2hz||1
+Mercure|h|3|103|Krakowska 57-59|45-018|||||1
+Festival|h|3|56|Oleska 86|45-222||1dp|2m8||1
+Hotel Szara Willa|h|3|34|Oleska 11|45-052||1bt|2in||1
+Hotel Opole Centrum|h|3|30|Ludwika Waryńskiego 17|45-701|||||1
+Weneda|h|3|29|1 Maja 77|45-355||19j|2lo||1
+Hotel&browar Słociak|h|3|28|Księżycowa 2A|45-960|||||1
+Piast|h|3|25|Piastowska 1|45-081|||||1
+Zajazd U Dziadka|h|3|24|Strzelecka 55|45-525||13f|30t||1
+Hotel Kamienica|h|3|23|Kopernika 14|45-040|||||1
+Opolanka|h|3|22|Dworska 2|45-843|||||1
+Pod Złotą Koroną|h|3|22|oświęcimska 136|45-641||rv|2vo||1
+Młyńska 8|mh||21||||xw|2b6|o
+Restauracja I Hotel ""starka""|h|3|20|ostrówek 19|45-088|||||1
+Zaodrze|h|3|12|Spychalskiego 25|45-716||1ag|2e7||1
+Hotel Piano|h|4|10|Barlickiego 21|45-083|||||1
+Arenda|h|||Władysława Jagiełły 2|46-020||1pf|2c3|o
+Arkadia Gościniec-Klima|mh||||||yy|2rq|o
+Bristol|ah||||||16b|2n7|o
+HS Hostel Opole Główne|ah||||||193|2io|o
+Hotel Zacisze|h||||||1bi|2ki|o
+Hygge|h|||Dworcowa 20|||14m|21x|o
+Mercure Opole|h|||Krakowska 57|45-018||19f|2ik|o
+Olimp|h|||Stanisława Dubois 39a|45-067||1ah|2k6|o
+SSM Niezapominajka|ah|||Torowa 7|||181|2kr|o
+Starka|h||||||1ax|2gb|o
+Szkolne Schronisko Młodzieżowe|mo||||||1b5|2i0|o
+Słociak|h|3|||||1ix|251|o
+Urban|h||||||139|1ht|o
+Villa Park|x|4|7|Czogały 1|45-625||||m|1
+Kimanoclegi|ap||||||1ea|2n2|mo

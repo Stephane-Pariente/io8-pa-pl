@@ -1,0 +1,9 @@
+@pl_suchowola|53.4|23.0|pl|Suchowola
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Rico - pokoje nad Biebrzą|mh||6|28|16-150||1yb|u0|o
+Na skarpie|h||||||1yi|2q7|o
+Pensjonat Poniatowski|mh|3|||||1cm|tc|o
+Poniatowski|x|3|7|Białostocka 21|16-150||||m|1
+Baza Harcerska "Kamionek" Hufiec ZHP Sokółka|ch||||||2ch|1uj|mo
+Chalet (nom non renseigné)|ch||||||22i|uq|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1uw|2me|mo

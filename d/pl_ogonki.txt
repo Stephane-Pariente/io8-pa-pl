@@ -1,0 +1,6 @@
+@pl_ogonki|54.0|21.6|pl|Ogonki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Ognisty Ptak|h|3|25|Sztynorcka 6|11-600||1cr|1ll||1
+Maison d'hôtes (nom non renseigné)|mh||||||1cp|1me|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1e5|1ne|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1fl|1je|mo

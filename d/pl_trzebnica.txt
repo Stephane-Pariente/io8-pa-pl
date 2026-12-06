@@ -1,0 +1,8 @@
+@pl_trzebnica|51.1|16.9|pl|Trzebnica
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Trzebnica|h|4|67|Leśna 2|55-100||1jm|1ax||1
+Pod Platanami|h|1|18|Kilińskiego 2|55-100|||||1
+Nowy Dwór|h|1|10|Nowy Dwór 2|55-100||1pb|18p||1
+Miłocin|h||||||17h|1hh|o
+Zdrój|x||26|Tadeusza Kościuszki 14-16|55-100||||m|1
+Auberge de jeunesse (nom non renseigné)|ah||||||1m7|18j|mo

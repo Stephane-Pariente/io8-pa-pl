@@ -1,0 +1,10 @@
+@pl_bilgoraj|50.4|22.5|pl|Biłgoraj
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dodo|h|3|42|Krzeszowska 61|23-400||ya|1kc||1
+Db|mo|2|10|Włosiankarska 2|23-400|||||1
+Sitarska|h|3|10|3 Maja 21|23-400||136|1q1||1
+Aparthotel|ah|||Krzeszowska 61|23-400||y7|1k9|o
+Motel "Pod Gajem"|mo|||Włosiankarska 4d|23-400||114|1ly|o
+Motel DB2000|mo|||Włosiankarska 2b|23-400||113|1m9|o
+Szkolne Schronisko Młodzieżowe "Sitareczka"|ah|||Zamojska 2|23-400||13r|1qf|o
+Zajazd NADRZECZE|h||||||1i5|1i6|o

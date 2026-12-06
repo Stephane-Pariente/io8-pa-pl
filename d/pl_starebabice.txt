@@ -1,0 +1,4 @@
+@pl_starebabice|52.1|20.7|pl|Stare Babice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Stawisko|h|2|36|Ciećwierza 14|05-082||1d8|19o||1
+Hedera|h|||Warszawska 344|05-082||15z|yw|o

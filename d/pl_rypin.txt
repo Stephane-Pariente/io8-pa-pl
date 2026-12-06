@@ -1,0 +1,6 @@
+@pl_rypin|52.9|19.2|pl|Rypin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Level|h|1|18|Mławska 48|87-500||19w|1tu||1
+MOSiR|h||||||19d|1jr|o
+Wewbud|h|||Lipnowska 21B|||19v|1il|o
+Zajazd Karczówka|mo|||Warszawska 142|87-500||157|1tk|o

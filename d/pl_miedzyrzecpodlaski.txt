@@ -1,0 +1,11 @@
+@pl_miedzyrzecpodlaski|51.8|22.5|pl|Międzyrzec Podlaski
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Chrobry|h|2|31|Drohicka 62|21-560|||||1
+Hesperus|h|3|30|Radzyńska 4|21-560|||||1
+Cud Miód|mh||||||1b2|28u|o
+Las Vegas|h||||||1f5|26m|o
+Chalet (nom non renseigné)|ch||||||1ak|296|mo
+Chalet (nom non renseigné)|ch||||||1tj|15z|mo
+Hôtel (nom non renseigné)|h||||||1pz|1oc|mo
+Hôtel (nom non renseigné)|h||||||1jd|22a|mo
+Hôtel (nom non renseigné)|h|||Drohicka 62|21-560||1jf|275|mo

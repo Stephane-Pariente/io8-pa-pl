@@ -1,0 +1,3 @@
+@pl_paczoltowice|50.0|19.5|pl|Paczółtowice
+Agroturystyka Przy Dolinie|mh|||302|32-063||1dd|1bg|o
+Green Village|ch|||344|||1ff|14s|mo

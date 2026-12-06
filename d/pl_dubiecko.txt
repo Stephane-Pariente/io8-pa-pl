@@ -1,0 +1,6 @@
+@pl_dubiecko|49.6|22.2|pl|Dubiecko
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel - Zamek Dubiecko|h|2|16|Zamkowa 1|37-750||1po|1hv||1
+Stanica Ułańska|mh||||||191|1fv|o
+Agro-Słonne|ch||||||1id|179|mo
+Ośrodek Wypoczynkowy Zielona Polana|ch||||||1er|15m|mo

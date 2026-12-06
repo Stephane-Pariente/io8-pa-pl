@@ -1,0 +1,3 @@
+@pl_tuszownarodowy|0|0|pl|Tuszów Narodowy
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+"rado"|h|4|22|56b|39-333|||||1

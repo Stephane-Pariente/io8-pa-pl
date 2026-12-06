@@ -1,0 +1,10 @@
+@pl_przewoz|51.3|14.8|pl|Przewóz
+Bike Hostel|ah|||Kościelna 6|68-132||1cy|158|o
+Kaszebsko Checz. Gospodarstwo agroturystyczne.|mh|||Plażowa 22A|83-324||n10|p0c|o
+Ośrodek Rekreacyjny Duszpasterstwa Ludzi Morza Gdynia|mh|||Raduńska 10|83-324||n08|p0i|o
+Auberge de jeunesse (nom non renseigné)|ah||||||mvl|oqn|mo
+Chalet (nom non renseigné)|ch||||||1cz|158|mo
+Chalet (nom non renseigné)|ch||||||mv7|oqe|mo
+Chalet (nom non renseigné)|ch||||||mvk|oqz|mo
+Maison d'hôtes (nom non renseigné)|mh||||||mus|ouo|mo
+Maison d'hôtes (nom non renseigné)|mh||||||mvn|oqq|mo

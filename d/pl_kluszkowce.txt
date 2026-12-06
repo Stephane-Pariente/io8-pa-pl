@@ -1,0 +1,29 @@
+@pl_kluszkowce|49.3|20.1|pl|Kluszkowce
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pod Wulkanem|h|3|29|Kamieniarska 30A|34-440||18d|1nw||1
+Apartamenty Willa Pienińska|h|||Pienińska 11|34-440||16y|1jy|o
+Domek i Pokoje Gościnne – Basia|h|||Podhalańska 18|34-440||16c|1kd|o
+Domki na Osadą|h||||||144|1hj|o
+Na Winklu|mh||||||184|1iv|o
+Noclegi nad Zatoką|mh||||||13v|1jb|o
+Pensjonat "Korpałówka"|h|||Karpacka 8|34-440||164|1io|o
+Pensjonat "U Benedykta"|mh|||Kamieniarska 21a|34-440||17v|1mn|o
+Pensjonat** Willa Szarotka|h|||Pienińska 16|34-440||173|1jq|o
+Willa Jaroszówka|h|||Pienińska 3|34-440||16z|1je|o
+Willa nad Jeziorem|h|||Przedszkolaków 11|34-440||13u|1kw|o
+Willa ŻeglarSki|h|||Karmelicka 3A|34-440||15q|1k8|o
+Szarotka|x|2|19|Pienińska 16|34-400||||m|1
+Gościniec Pieniński|x|2|18|Karpacka 1|34-440||162|1i8|m|1
+U Benedykta|x|2|18|21a|34-440||||m|1
+Wolski|x|1|17|Mizerna 114|34-440||||m|1
+Korpałówka|x|2|14|Karpacka 8|34-440||||m|1
+Willa Jordanówka|x|3|9|Stylchyn 32|34-440||||m|1
+Apartamenty "Janosik"|ap|||Podhalańska 45a|34-440||170|1kr|mo
+Apartamenty Czorsztyn Panorama|ch||||||148|1gu|mo
+Apartamenty Vito|ap||||||13e|1h6|mo
+Apartamenty Zielone Skałki|ch||||||12o|1id|mo
+Domek Pod Limbami|ch||||||13k|1i3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12d|1mu|mo
+Osada Brzezia|ch||||||12q|1ib|mo
+Pasja II|ch||||||14a|1he|mo
+Stylchyn 90 Apartamenty nad Jeziorem Czorsztyńskim|ap||||||13c|1h8|mo

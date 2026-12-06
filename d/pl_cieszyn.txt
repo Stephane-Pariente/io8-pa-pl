@@ -1,0 +1,17 @@
+@pl_cieszyn|49.4|18.5|pl|Cieszyn
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Mercure Cieszyn|h|3|78|Motelowa 21|43-400||2tj|118||1
+Gambit|h|2|68|Bucewicza 18|43-400||2rm|10c||1
+Liburnia|h|3|47|Liburnia 10|43-400||2pt|11k||1
+Graniczny|h|2|30|Graniczna 46|43-400||s2|3n6||1
+3 Bros' Hostel|ah||||||2p5|10s|o
+Brama Wyższa|h||||||2ob|11x|o
+Fundacja|h||||||2qp|12a|o
+Gościniec Błogocice|mh||||||2kh|11i|o
+Hotel 500|h||||||2tu|16r|o
+Hotel Cieszyński|h||||||2oi|10z|o
+Kasztanowy Dwór|mh||||||2mv|12c|o
+Noclegi "Marek i Karolina"|mh||||||2ms|169|o
+Szkolne Schronisko Młodzieżowe|ah|||Błogocka 24|43-400||2mq|11d|o
+Zajazd "Academicus"|ah|||Ignacego Paderewskiego 6|43-400||2p1|14x|o
+Schronisko  Młodzieżowe|x||14|Błogocka 24|43-400||||m|1

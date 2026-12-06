@@ -1,0 +1,11 @@
+@pl_pilawki|53.6|19.7|pl|Piławki
+Pokoje w lesie - apartament sosnowy|mh||||||17s|1et|o
+Pokoje w lesie - apartament świerkowy|mh||||||17t|1er|o
+Zajazd Przystanek Piławki|mh|||3|14-140||13g|1i5|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1a8|20g|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1aj|20y|mo
+Chalet (nom non renseigné)|ch||||||1ac|21h|mo
+Chalet (nom non renseigné)|ch||||||1ap|20u|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1a8|20c|mo
+Maison d'hôtes (nom non renseigné)|mh||||||162|1j3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1an|20t|mo

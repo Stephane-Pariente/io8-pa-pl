@@ -1,0 +1,5 @@
+@pl_kowale|54.2|18.4|pl|Kowale
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Cztery Brzozy|h|3|32|Skromna 1|80-180||ub|18g||1
+Stone Villa|mh|||Skromna 2|80-180||ug|18e|o
+Willa Promyk|mh|||Sadowa 17|80-180||vb|19m|o

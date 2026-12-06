@@ -1,0 +1,8 @@
+@pl_biecz|49.6|21.0|pl|Biecz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Restauracja Grodzka|h|2|16|Kazimierza Wielkiego 35|38-340|||||1
+Hotel i Restauracja Grodzka|h|||Kazimierza Wielkiego 35|38-340||117|204|o
+Szkolne Schronisko Młodzieżowe w Bieczu|ah|||Parkowa 1|38-340||11d|1z4|o
+Villa Historia|mh||||||103|1x2|o
+Chalet (nom non renseigné)|ch||||||1ne|1vt|mo
+Roznowice 99|ch|||roznowice 99|||180|1fc|mo

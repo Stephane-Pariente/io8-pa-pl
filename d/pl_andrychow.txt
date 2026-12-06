@@ -1,0 +1,9 @@
+@pl_andrychow|49.7|19.2|pl|Andrychów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Ośrodek Konferencyjno -  Wypoczynkowy Kocierz|h|3|63|Targanice ul. Beskidzka 206|34-120|||||1
+Park Hotel Łysoń|h|4|43|Wadowicka 169A|34-120||1ao|1mb||1
+Restauracja i noclegi "Nad Basenem"|h||10|Aleja Adama Wietrznego|34-120||15l|14s|o
+Leskowiec|h||||||176|14b|o
+Wisteria|mh|||Włókniarzy 1c|34-120||17d|158|o
+Wypoczynek Pod Dębem|mh|||Powstańców Warszawy 15|34-120||18z|uz|o
+Chalet (nom non renseigné)|ch||||||14z|zc|mo

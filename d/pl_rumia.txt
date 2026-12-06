@@ -1,0 +1,10 @@
+@pl_rumia|54.4|18.2|pl|Rumia
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Faltom|h|4|60|Grunwaldzka 7|84-230||1by|1ew||1
+Hotel 107|h|3|44|Henryka Dąbrowskiego 107|84-230|||||1
+Business Faltom Hotel|h|3|36|Sobieskiego 125|84-230||16u|1nv||1
+Adria|h|2|31|Piaskowa 13|84-230|||||1
+Falko|h|3|30|Chrobrego 1|84-230||1ci|1hy||1
+Diamond W Białym Dworku|h|1|26|Sobieskiego 16|84-230||19h|1hc||1
+J.j. Darboven|h|3|10|Kolejowa 54|84-230||17o|1na||1
+Maison d'hôtes (nom non renseigné)|mh|||Jana III Sobieskiego 21|84-230||19c|1hy|mo

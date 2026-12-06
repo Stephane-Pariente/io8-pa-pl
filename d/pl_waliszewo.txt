@@ -1,0 +1,5 @@
+@pl_waliszewo|52.4|17.2|pl|Waliszewo
+MatMar|mh||12|12|62-270||16w|1ge|o
+Gospodarstwo Agroturystyczne "Pod Lipami"|mh|||11|62-270||16y|1ge|o
+Chalet (nom non renseigné)|ch||||||19r|1f0|mo
+Umywalnia|ch||||||19p|1f2|mo

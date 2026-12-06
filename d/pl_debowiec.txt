@@ -1,0 +1,7 @@
+@pl_debowiec|49.5|18.5|pl|Dębowiec
+Pod Kobylą Górą|mh||2||||1g0|mno|o
+Bar Babilon|h||||||2hg|1aw|o
+Dwór Dębowiec|h||||||2df|1pg|o
+Willa Słoneczna|mh|||Słoneczna 16|43-426||2dy|1k6|o
+Chata Miła Agroturystyka|ap|||Dębowiec 338|38-220||1b9|mlw|mo
+Mroczkówka 390|ap|||390|38-220||1fb|mvf|mo

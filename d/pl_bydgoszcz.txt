@@ -1,0 +1,65 @@
+@pl_bydgoszcz|52.9|17.8|pl|Bydgoszcz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+"brda"|h|3|200|Dworcowa 94|85-010|||||1
+City Hotel|h|4|168|3 Maja 6|85-016||1qd|1m8||1
+Hotel Holiday Inn Bydgoszcz|h|4|134|Grodzka 6|85-109|||||1
+Qubus Hotel|h|4|134|Grodzka 36|85-109||1pi|1l2|o
+Hotel Campanile Bydgoszcz|h|3|119||||1pz|1pf|o
+Hotel Campanile|h|3|117|Jagiellońska 59|85-027|||||1
+Hotel ""ikar""|h|3|99|Szubińska 32|85-312||1ng|17m||1
+Słoneczny  Młyn|h|4|96|Jagiellońska 96|85-027||1p8|1sp||1
+Mercure Bydgoszcz Sepia|h|4|90|Focha 20|85-070||1qh|1jj||1
+Focus Premium "pod Orłem"|h|4|75|Gdańska 14|85-006|||||1
+Hotel Zawisza|h|3|75|Gdańska 163|85-915|||||1
+Hotel Maraton|h|3|74|Powstańców Warszawy 13|85-683||1vn|1ls||1
+Hotel Pozyton|h|3|57|I.Romanowskiej 2|85-796||1wl|2e0||1
+Hotel Silver|h|3|50|Fordońska 26A|85-085||1p6|1vf||1
+Akor|h|2|49|Ludwikowo 1|85-502||1we|1js||1
+Hotel Amelia ***|h|3|39|Energetyczna 2|85-871||1la|287||1
+"hotel Pomorski"|h|3|36|Fordońska 112|85-739||1p8|216||1
+Agat & Spa|h|2|36|Nad Torem 17|85-409||1v6|18z||1
+Hotel Logan|h|2|35|Siedlecka 8b|85-403|||||1
+"chemik"|h|2|34|Wojska Polskiego 48|85-825||1ju|20x||1
+""ratuszowy""|h|2|29|Długa 37|85-037||1pf|1ji||1
+Park Hotel|h|3|27|Wrocławska 3|85-211||1qy|1dw||1
+Hotel Best Inn Restauracja|h|3|26|Łochowska 69|85-372|||||1
+Hotel Restauracja Wodnik|h|4|25|Nakielska 86|85-358|||||1
+Elda|h|2|24|Fordońska 26|85-085|||||1
+Atmosfera|mh||20|Żupy 2|||1p9|1ov|o
+Bohema|h|5|20|Stanisława Konarskiego 9|85-066||1qq|1lf||1
+Elda 2|h|2|20|Fordońska 399|85-085|||||1
+Hotel Kresowianka|h|3|17|Fordońska 21|85-085|||||1
+Klub Tenisowy "centrum"|h|2|15|Nowotoruńska 8|85-840|||||1
+Hotel Hawana|h|2|14|Boczna 29|85-734||1rl|214||1
+Kuźnia|h|3|14|Gdańska 67|85-005|||||1
+Hotel Chopin|h|3|13|Fryderyka Chopina 10|85-092|||||1
+Hotel  Pegaz|h|2|11|Marii Skłodowskiej-Curie 10a|85-094|||||1
+E-Stay|h||3|Sanatoryjna 52|||299|197|o
+Apartamenty Sowa Bydgoszcz|h|||Długa 57|85-034||1pc|1k3|o
+Focus|h|2||Modrzewiowa 1|85-631||1wb|1qk|o
+Focus Hotel Premium|h|||Stary Port 21|||1ps|1lc|o
+Homer|h|||Aleja Powstańców Wielkopolskich 33|85-090||1s8|1th|o
+Hostel24|ah|||Joachima Lelewela 35|||1sz|1ry|o
+Hotel Pod Orłem|h|4||Gdańska 14|85-006||1qr|1ko|o
+Hotel Restauracja Pałac|h|||Konna 10|85-687||22b|1uq|o
+Hotel Wodnik|h||||||1sg|14x|o
+Marcus|ah||||||1qq|1cw|o
+Mega Hostel & Apartamenty|ah|||Marii Skłodowskiej-Curie 18|85-094||1qp|1rh|o
+Opera Hostel|ah|||Marszałka Ferdynanda Focha 22|85-070||1qg|1jf|o
+Pokoje Gościnne Tossta|h||||||1nh|16h|o
+Przystań|h|||Tamka 2|85-112||1q4|1i8|o
+Rezydencja Sowa|h|||Grodzka 12|85-109||1pu|1k1|o
+SEHO Noclegi|ah|||Racławicka 17|85-041||1tu|1kb|o
+Schronisko PTSM|ah||||||1sw|1iv|o
+Softly Residence|mh|||Długa 70|85-034||1p9|1k4|o
+Willa Alicja|h|||Sanatoryjna 52|85-474||29a|197|o
+Apartament Sowińskiego 12|ap||1|Józefa Sowińskiego 12|85-083||1sw|1j0|mo
+Apartamenty Stary Port|ap||||||1q2|1ke|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1tv|1kb|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1v9|1io|mo
+Hôtel (nom non renseigné)|h|||Fryderyka Chopina 10|||1qb|1pi|mo
+Hôtel (nom non renseigné)|h||||||1rm|214|mo
+Hôtel (nom non renseigné)|h||||||1qq|1le|mo
+Hôtel (nom non renseigné)|h||||||1v5|18y|mo
+Maison d'hôtes (nom non renseigné)|mh||||||ta|1xz|mo
+Pokoje Śródmieście|ap|||Plac Poznański 3|85-129||1pq|1ge|mo

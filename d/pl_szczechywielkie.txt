@@ -1,0 +1,6 @@
+@pl_szczechywielkie|53.5|21.7|pl|Szczechy Wielkie
+Villa Village|h||||||1fu|165|o
+Wnukowo - domy mazurskie nad Jeziorem Roś|mh||||||1fz|175|o
+Zajazd Wiejski|mh|||15|12-200||1hs|vi|o
+Maison d'hôtes (nom non renseigné)|mh|||14a|12-200||1ho|vg|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1hl|1ks|mo

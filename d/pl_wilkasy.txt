@@ -1,0 +1,5 @@
+@pl_wilkasy|53.9|21.6|pl|Wilkasy
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Tajty|h|3|44|Przemysłowa 17|11-500||y0|10a||1
+Gościniec YAGA|mh|||Szkolna 25|11-500||w8|110|o
+Maison d'hôtes (nom non renseigné)|mh||||||tf|12x|mo

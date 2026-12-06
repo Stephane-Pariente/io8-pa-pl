@@ -1,0 +1,12 @@
+@pl_janowlubelski|50.5|22.2|pl|Janów Lubelski
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Duo|h|4|41|Turystyczna 10A|23-300|||||1
+Hotel Myśliwski|h|2|32|Jana Zamoyskiego 88|23-300|||||1
+Rezydencja Sosnowa|h|4|29|Turystyczna 8D|23-300||1ga|1kf||1
+Hotel Duo**** SPA & Wellness|h|4||Turystyczna 10a|23-300||1go|1jv|o
+Hotel Restauracja "Myśliwska"|h|||Jana Zamoyskiego 88|23-300||1jr|1po|o
+Noclegi Anatol|h|||Partyzantów 13|23-300||1jt|1o9|o
+Ośrodek Edukacji Ekologicznej - Noclegi|h|||Bohaterów Porytowego Wzgórza 35h|23-300||1gv|1pt|o
+Szkolne Schronisko Młodzieżowe Przy Zespole Szkół Zawodowych w Janowie Lubelskim|ah|||Ogrodowa 20|23-300||1lb|1p9|o
+Zoom Przygody|ah||||||1h5|1jo|o
+Maison d'hôtes (nom non renseigné)|mh||||||1g7|1it|mo

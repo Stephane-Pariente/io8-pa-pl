@@ -1,0 +1,6 @@
+@pl_biskupin|52.6|17.6|pl|Biskupin
+Hostel Wenecja|ah||12||||1j7|16f|o
+Dom muzealnika|mh||||||1f3|143|o
+Zajazd w Biskupinie|mh|||6|88-410||1fa|13g|o
+Maison d'hôtes (nom non renseigné)|mh||||||1l5|12v|mo
+Motel (nom non renseigné)|mo|||6|88-410||1f9|13f|mo

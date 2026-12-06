@@ -1,0 +1,5 @@
+@pl_ossa|51.7|20.2|pl|Ossa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Ossa Conference & Spa|h|4|522|1|96-200|||||1
+Hotel Ossa|h|4|||96-200||sy|1ee|o
+Winnica Bracia Petrasz|mh|||Lisna 9b|||1d6|10t|o

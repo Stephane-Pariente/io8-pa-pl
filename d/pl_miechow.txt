@@ -1,0 +1,6 @@
+@pl_miechow|50.2|19.8|pl|Miechów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zajazd Miechus|h|2|16|Konopnickiej 28|32-200||18b|1vh||1
+Bursa szkolna|ah|||Henryka Sienkiewicza 27A|32-200||17f|1pk|o
+Karczma Siedlisko|mo||||||1dy|1wl|o
+Hôtel (nom non renseigné)|h||||||1iq|15g|mo

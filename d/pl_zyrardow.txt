@@ -1,0 +1,9 @@
+@pl_zyrardow|51.9|20.3|pl|Żyrardów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Aqua|h|3|13|Pileckiego 25/27|96-300||1am|14n||1
+Apart Hotel "Stara przędzalnia"|h|3|||||17a|11y|o
+Hotel M4|h|||1 Maja 37a|96-300||16t|12t|o
+Noclegi przy Browarnej|mo|||Browarna 2|||15s|13v|o
+Wesoła Zagroda|mh||||||1qt|13r|o
+Wierzbowe Ranczo|mh||||||17e|1t0|o
+Maison d'hôtes (nom non renseigné)|mh||||||185|16c|mo

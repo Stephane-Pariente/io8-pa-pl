@@ -1,0 +1,5 @@
+@pl_malanieszawka|52.7|18.3|pl|Mała Nieszawka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dwa Księżyce|h|2|13|Bydgoska 44|87-103||24v|1sg||1
+Agroturystyka - Kujawska Zagroda|mh||||||17v|1en|o
+Rancho Pasek Club Bistro&Hotel|h|||Prosta 8|87-103||27i|1od|o

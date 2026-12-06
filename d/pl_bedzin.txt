@@ -1,0 +1,15 @@
+@pl_bedzin|50.2|19.0|pl|Będzin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Cumulus|h|3|49|3|42-500||yi|z1||1
+Anna|h|1|28|Usługowa 4|42-504||14b|18m||1
+Marco|h|2|23|Retingera 1|42-500|||||1
+Antares|ah|||Siemońska 4|42-500||zq|18s|o
+Czarci Młyn|h|||Stefana Żeromskiego 11|42-500||tb|wt|o
+Hostel Karolinka|ah|||Odkrywkowa 129|42-500||14w|105|o
+Hotel Black Jack|h|||Partyzantów 3a|42-500||za|ya|o
+Hotel Robotniczy - Banimex|h||||||164|15s|o
+Noclegi|mh||||||yi|12l|o
+Orange Tree Hotel|ah|||Modrzejowska 27|42-500||yk|10j|o
+Siedlisko|mh|||Podzamcze 51|42-500||zo|10q|o
+Auberge de jeunesse (nom non renseigné)|ah|||Odkrywkowa 129|42-500||14w|104|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Modrzejowska 27|42-500||yk|10l|mo

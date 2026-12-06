@@ -1,0 +1,5 @@
+@pl_barcice|49.4|20.5|pl|Barcice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Rezydencja Las Vegas|x|3|7|Barcice Górne 550|33-342||z6|17m|m|1
+Czarni Górale|ap||||||w7|13b|mo
+Maison d'hôtes (nom non renseigné)|mh||||||yw|17i|mo

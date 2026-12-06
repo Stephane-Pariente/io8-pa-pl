@@ -1,0 +1,6 @@
+@pl_jankowice|49.9|18.2|pl|Jankowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Spa Laskowo|h|3|20|Raciborska 62|47-430||21k|1dr||1
+U Gosi|mh||3|Podlesie 4|32-551||13a|9jg|o
+Leśna Nuta|mh|||Podlesie 11|32-551||13f|9jc|o
+Noclegi - Gospoda Spyrówka|mh||||||212|1cc|o

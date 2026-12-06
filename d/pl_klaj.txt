@@ -1,0 +1,5 @@
+@pl_klaj|49.8|20.2|pl|Kłaj
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Savana|h|3|14|Łężkowice 109|32-015||1as|u4||1
+Skorpion|h|2|11|Grodkowice 107|32-015|||||1
+Graal|h|3|10|Targowisko 499|32-015|||||1

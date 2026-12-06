@@ -1,0 +1,3 @@
+@pl_brzezinki|0|0|pl|Brzezinki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+"margaretka Świętokrzyska"|x|3|20|Brzezinki 83|26-001||||m|1

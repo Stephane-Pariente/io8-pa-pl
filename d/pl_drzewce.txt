@@ -1,0 +1,3 @@
+@pl_drzewce|51.2|22.0|pl|Drzewce
+Drzewiecka Chata|mh|||Aleja Kasztanowa 15|24-150||104|1if|o
+Appartement touristique (nom non renseigné)|ap||||||11o|1dj|mo

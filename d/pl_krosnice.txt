@@ -1,0 +1,6 @@
+@pl_krosnice|51.3|17.2|pl|Krośnice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Szkolne Schronisko Młodzieżowe w Krośnicach|ah|||Parkowa 14A|56-320||1dp|12t|o
+Szkolne Schronisko Młodzieżowe|x||34|Parkowa 14|56-320||1d8|17j|m|1
+Szkolne Schronisko Młodzieżowe|x||19|Kwiatowa 4|56-320||1d8|17j|m|1
+Motel (nom non renseigné)|mo||||||1dd|13p|mo

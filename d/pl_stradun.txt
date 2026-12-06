@@ -1,0 +1,5 @@
+@pl_stradun|52.9|16.2|pl|Straduń
+Hotel Półwysep Trzcianka|h||||||175|1l8|o
+Ranczo w Dolinie|mh|||20a|64-980||15v|1dt|o
+Maison d'hôtes (nom non renseigné)|mh||||||15w|1bt|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17c|1l7|mo

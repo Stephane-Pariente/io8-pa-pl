@@ -1,0 +1,62 @@
+@pl_bialystok|53.0|22.9|pl|Białystok
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Gołębiewski|h|4|200|7|15-064||10q|232||1
+Hotel Ibis Styles|h|3|129|Aleja Józefa Piłsudskiego 25|15-444||11x|20r|o
+Ibis Styles Białystok|h|3|129|Piłsudskiego 25|15-444|||||1
+Hampton by Hilton Białystok|h||122|Wisławy Szymborskiej 2|15-424||10z|1x4|o
+Mercure Hotel|h|4|92|Hetmańska 46|15-727||103|1oe|o
+Cristal|h|4|86|Lipowa 3 5|15-424||10s|1z4||1
+Podlasie|h|3|83|42 Pułku Piechoty 6|15-181|||||1
+Turkus|h|2|81|Al. Jana Pawła II 54|15-703||12e|1p4||1
+3trio|h|3|70|Hurtowa 3|15-399|||||1
+Hotel Opera|h|4|50|Kijowska 5|15-410||zn|1x4|o
+Leśny|h|3|50|Al. Jana Pawła II 77|15-703||13n|1f6||1
+Royal & Spa|h|5|42|Rynek Kościuszki 11|15-001||10n|1zz||1
+Bosir|h|2|38|Wołodyjowskiego 5|15-272||xc|1zr||1
+Esperanto|h|3|36|Legionowa 10|15-099||10d|203||1
+Pokoje gościnne WANS|mh||34||||134|22q|o
+Branicki|h|4|32|Ludwika Zamenhofa 25|15-435||11d|20b||1
+Turystyczny|h|1|31|Transportowa 4|15-399||vf|1q3||1
+Silver|h|3|30|Kopernika 97|15-396||y8|1q6||1
+Hotel Traugutta3|h|4|25|Romualda Traugutta 3|15-145||13r|25t|o
+Aristo|h|3|24|Kilińskiego 15|15-089||10p|21m||1
+Traugutta 3|h|4|23|Romualda Traugutta 3|15-145|||||1
+Santana|h|2|21|Baranowicka 55|15-554||y0|2bo||1
+Pod Herbem|h|2|19|Wiejska 49|15-351||w8|1w6||1
+Apartamenty City|mh||17|Artyleryjska 8|15-875||12d|1wl|o
+Villa Alris|mh||8|Wołyńska 23|15-208||z8|287|o
+Kamienica|h|2|6|Henryka Sienkiewicza 24|15-092||11a|20z|o
+Apartamenty 1000-lecia PP|h|||Aleja Tysiąclecia Państwa Polskiego 1|||13k|1zh|o
+Apartamenty w Domu|mh|||Onufrego Zagłoby 4|||xp|2ca|o
+Aparthotel|ap|||Jurowiecka 60|15-101||13a|1zu|o
+Doba Rent Wysockiego|mh|||Władysława Wysockiego 104|15-167||19b|27n|o
+Hostel Adeo|ah|||Żwirki i Wigury 26|15-244||vy|233|o
+Hostel Białystok Centrum|ah|||Księdza Adama Abramowicza 1|||11k|1w4|o
+Hostel VOIZPOL|h|||Antoniuk Fabryczny 22|15-762||14z|1pk|o
+Hotel 3 Trio|h|3||Hurtowa 3|||wd|1qp|o
+Hotel Arche Garnizon|h|||Depowa 9A|||yg|1sy|o
+Hotel Titanic|h|||Pogodna 16D|15-354||w6|1tp|o
+ILONA noclegi|mh|||Produkcyjna 47|||17b|1k0|o
+Noclegi u Marty|mh|||Andrzeja Kmicica 12|15-562||xj|2cm|o
+Pokoje Gościnne w WSE|mh|||Zwycięstwa 14/3|15-703||121|1s2|o
+Villa Margo|mh|||Baranowicka 21A|15-554||xx|2ab|o
+Villa Nova|mh|||Kawaleryjska 52|||t5|1us|o
+Villa Tradycja|h|||Włókiennicza 5|15-464||126|1zn|o
+Villa Turysta|h|||Turystyczna 13|15-503||x8|2h0|o
+Willa Marcella|mh|||Zwierzyniecka 64|15-247||wc|23o|o
+Willa Pastel|h|||Jerzego Waszyngtona 24A|15-274||yq|1yl|o
+Willa Tanona Chaber|mh|||Skalna 1|15-157||19a|2c7|o
+Willa Wygoda|mh|||Wasilkowska 30|||14p|26q|o
+Zajazd Bursztyn|mh|||Bursztynowa 8|15-157||19e|2ck|o
+Zajazd Irina|mh|||Kawaleryjska 58|15-325||st|1u9|o
+Zajazd Koluch|mo|||Władysława Wysockiego 100|||196|27n|o
+Apartament Alfa|ap||||||xk|1zn|mo
+Apartamenty Hubertus|ap|||Boruty 17|||19d|2c2|mo
+Apartamenty VIP Gold|ap|||Jurowiecka 21|15-101||12x|1zx|mo
+Apartamenty Wygoda|ap|||Kapralska 2|||13d|27e|mo
+Apartamenty w Domu Delux|ap|||Siewna 8|15-183||14j|291|mo
+Appartement touristique (nom non renseigné)|ap||||||159|20d|mo
+Hôtel (nom non renseigné)|h||||||wc|23o|mo
+Kamienica Zamenhofa|ap||||||11f|20f|mo
+PK Apartments|ap|||Henryka Sienkiewicza 44|15-004||11z|226|mo
+White Home Apartament|ap|||Aleksandra Węgierki 8|||189|286|mo

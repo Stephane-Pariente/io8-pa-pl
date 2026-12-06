@@ -1,0 +1,14 @@
+@pl_debno|49.3|14.4|pl|Dębno
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Agawa|h|2|5|Wola Dębińska 278|32-852||555|1cux||1
+Agroturystyka Dzikowiec|mh||||||fly|g9y|o
+Agroturystyka Emilia|mh||||||ren|23p|o
+Agroturystyka, Turystyka i Wypoczynek|mh||||||frk|ge0|o
+Dom weselny "Bocarlo"|mh||||||6pk|1qtc|o
+Dyszno Las|mh||||||r0o|2ox|o
+Gospodarstwo Agroturystyczne "Kraina Trzech Stawów "|mh|||46|56-100||foe|gbs|o
+Gospodarstwo Agroturystyczne „EKOZAGRODA”|mh||||||6xc|1qn3|o
+Hostel Willa Lila|ah|||Jana Baczewskiego 3|74-400||qjj|2dz|o
+Walcownia nad Myślą|mh||||||q2n|1iw|o
+Apartamenty Przy Ścieżce|ap|||Kościelna 77|34-434||19n|18vg|mo
+Motel (nom non renseigné)|mo||||||54j|1d00|mo

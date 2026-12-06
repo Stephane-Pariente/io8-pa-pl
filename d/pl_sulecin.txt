@@ -1,0 +1,7 @@
+@pl_sulecin|52.3|15.0|pl|Sulęcin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Kormoran|h|4|32|Daszyńskiego 57|69-200|||||1
+Hotel Chrobry|h|||Tadeusza Kościuszki 10|69-200||12v|vh|o
+Hotel Hetman|h|||Stefana Żeromskiego 72|69-200||13w|vj|o
+Pensjonat Kacper|ah|||Plac Kościelny 4|69-200||13f|vj|o
+Motel (nom non renseigné)|mo|||Dikusa Ekkela 14|69-200||14q|w8|mo

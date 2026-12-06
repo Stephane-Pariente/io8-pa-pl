@@ -1,0 +1,14 @@
+@pl_sromowcenizne|49.2|20.2|pl|Sromowce Niżne
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Nad Przełomem|h|3|45|Trzech Koron 34|34-443||1j6|1n7||1
+Willa Magdalena|mh||5|Trzech Koron 59|34-443||1jx|1n0|o
+Domki Trzy Korony|mh|||Pod Brzegami 18|34-443||1iu|1ly|o
+Kwatera pod Trzema Koronami|mh||||||1jb|1mz|o
+Pienińska Przygoda|mh||||||1js|1mt|o
+Pod pstrągiem|mh||||||1iv|1lw|o
+Pokoje u Basi|mh||||||1ib|1ep|o
+Trzy Korony Apartamenty i Pokoje Gościnne|mh|||Trzech Koron 55|34-443||1jr|1mt|o
+Willa Magiera|mh|||Trzech Koron 64|||1k4|1mo|o
+Maison d'hôtes (nom non renseigné)|mh|||Trzech Koron 55a|34-443||1js|1mt|mo
+Maria Magiera|ap|||Pod Brzegami 18|34-443||1iy|1lw|mo
+Willa Wójcik|ap|||Sobczańska 9A|34-443||1in|1m0|mo

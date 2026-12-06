@@ -1,0 +1,3 @@
+@pl_kochanow|50.0|19.6|pl|Kochanów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Kochanów|h|3|16|Lubomirskich 61|32-064||vz|17b||1

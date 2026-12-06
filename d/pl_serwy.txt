@@ -1,0 +1,20 @@
+@pl_serwy|53.7|23.0|pl|Serwy
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Albatros&spa|h|3|48|18|16-326||1pn|1jo||1
+Zajazd u Lecha|mh||||||1he|1gs|o
+Chalet (nom non renseigné)|ch|||Leśna|16-326||1n6|1j0|mo
+Chalet (nom non renseigné)|ch|||Leśna|16-326||1n5|1i7|mo
+Chalet (nom non renseigné)|ch|||Wypoczynkowa 19A|16-326||1qi|1ks|mo
+Chalet (nom non renseigné)|ch||||||1mv|1ko|mo
+Chalet (nom non renseigné)|ch|||Turystyczna 6A|16-326||1o8|1ky|mo
+Chalet (nom non renseigné)|ch||||||1q3|1kw|mo
+Chalet (nom non renseigné)|ch||||||1rl|1lu|mo
+Chalet (nom non renseigné)|ch||||||1p2|1jn|mo
+Chalet (nom non renseigné)|ch||||||1nl|1kz|mo
+Chalet (nom non renseigné)|ch||||||1p4|1kh|mo
+Chalet (nom non renseigné)|ch||||||1i0|1go|mo
+Chalet (nom non renseigné)|ch||||||1pi|1km|mo
+Chalet (nom non renseigné)|ch||||||1nt|1kb|mo
+Chalet (nom non renseigné)|ch||||||1rc|1l8|mo
+Domek Serwy|ch|||Wypoczynkowa 42|16-326||1r2|1lh|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1nc|1kp|mo

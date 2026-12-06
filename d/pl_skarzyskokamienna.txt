@@ -1,0 +1,17 @@
+@pl_skarzyskokamienna|50.9|20.6|pl|Skarżysko-Kamienna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Komes|h|2|31|Legionów 130|26-110||1ik|23f||1
+Promień|h|1|20|Legionów 105|26-110||1kf|1zv||1
+Aramis|h|2|12|Szkolna 13|26-110||9xd|3gk||1
+AgroPiotr|mh|||Organizacji Orzeł Biały 21|26-110||1oc|2ds|o
+Bursa|ah||||||1hv|224|o
+Centrum Ostra Brama|mh||||||1pg|200|o
+Marathon Noclegi|ah||||||1oz|26j|o
+Pod Sosnami|mh|||Partyzantów 39|26-110||1i4|1qf|o
+Restauracja i hotel „Pod Kominem”|h|||Ignacego Mościckiego 18|26-110||1it|20w|o
+Zagroda Królów|mh||||||1lb|1ho|o
+kwatery prywatne|mh|||Młodzawy 4|26-110||1i9|23z|o
+Hôtel (nom non renseigné)|h||||||1qh|20z|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1fm|1yk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1g4|1xx|mo
+TuDomek|ap||||||1hf|1ab|mo

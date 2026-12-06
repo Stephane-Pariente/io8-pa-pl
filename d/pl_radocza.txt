@@ -1,0 +1,5 @@
+@pl_radocza|49.8|19.3|pl|Radocza
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+"radocza Park" Hotel Active & Spa|h|3|36|Parkowa 1|34-100||xv|16h||1
+Bakos|mo|||Jana Pawła II 31|34-100||wx|1e6|o
+Chalet (nom non renseigné)|ch||||||xn|161|mo

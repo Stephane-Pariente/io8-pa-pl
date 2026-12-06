@@ -1,0 +1,4 @@
+@pl_krajnodrugie|50.7|20.7|pl|Krajno Drugie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Anioł Wita|x|3|13|Krajno Drugie 200|26-008||1gx|1am|m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1aw|1bv|mo

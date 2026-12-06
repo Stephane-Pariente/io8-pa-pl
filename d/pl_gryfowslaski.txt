@@ -1,0 +1,5 @@
+@pl_gryfowslaski|50.9|15.3|pl|Gryfów Śląski
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Stacja Nad Kwisą|h|3|27|Kolejowa 31|59-620||113|zl||1
+Agromurena|mh|||Nad Stawami 2|59-620||10f|10w|o
+Agroryb|mh|||Nad Stawami 1|59-620||118|11p|o

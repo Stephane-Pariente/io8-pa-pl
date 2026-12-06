@@ -1,0 +1,8 @@
+@pl_zakrzow|49.8|17.9|pl|Zakrzów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pałac Lucja|h|3|27|Stawowa 9|47-330||59h|1do||1
+Zajazd Celtycki|h|3|24|Zakrzów 343|32-003||1ne|h9k||1
+Dwór Senator|h|1|14|Stronie|34-145|||||1
+Pod Dębem|mo||||||1i3|ho5|o
+Łowisko Młyn|ah|||64|28-360||7k1|hdd|o
+Chalet (nom non renseigné)|ch||||||1rt|h54|mo

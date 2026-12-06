@@ -1,0 +1,16 @@
+@pl_spala|51.4|20.0|pl|Spała
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Mościcki|h|4|56|Nadpiliczna 2|97-214||134|11a||1
+Prezydent|h|3|38|Hubala 15|97-214|||||1
+Rezydencja Spalska|h||32|Prezydenta Stanisława Wojciechowskiego 15|97-215||13l|129|o
+COS Spała Champion Hotel|h||||||13p|14s|o
+COS Spała Junior Hotel|h||||||13l|152|o
+COS Spała Olimpyjczyk Hotel|h||||||13b|14r|o
+Dwór Carski|h|||Nadpiliczna 3|97-215||12y|111|o
+Hotel Zacisze|h||||||15m|11q|o
+Ośrodek Wypoczynkowy "Zacisze"|h|3||Marszałka Józefa Piłsudskiego 20|97-215||15l|11q|o
+Pensjonat Karczma Spalska|h|||Majora Henryka Dobrzańskiego "Hubala" 2|97-215||12x|12n|o
+Spalskie Pokoje Gościnne|h||||||13l|12b|o
+Willa Jelonek|h|||Aleja Prezydenta Ignacego Mościckiego 9|97-215||136|11q|o
+Karczma Spalska|x|4|31|Hubala 2|97-215||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||15r|11n|mo

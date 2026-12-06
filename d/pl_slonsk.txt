@@ -1,0 +1,6 @@
+@pl_slonsk|52.4|14.7|pl|Słońsk
+Biuro Turystyki Przyrodniczej Dudek|mh||4|Stacja Pomp 2|66-436||1ff|xo|o
+Hotel-ik Slowianski|h||||||195|t1|o
+Marago|mo|||Ignacego Jana Paderewskiego 10|66-436||19b|sy|o
+Zajazd Hubertus|h|||3 Lutego 17|66-436||19a|ub|o
+Zajazd Ramzes|h||||||197|xx|o

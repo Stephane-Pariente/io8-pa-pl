@@ -1,0 +1,4 @@
+@pl_korzecko|50.6|20.3|pl|Korzecko
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Okrąglak|h|2|12|Korzecko 88b|26-060||1k3|vt||1
+Agroturystyka|ah|||3a|26-060||1hp|14a|o

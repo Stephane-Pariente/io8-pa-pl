@@ -1,0 +1,12 @@
+@pl_nielisz|50.6|22.9|pl|Nielisz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Marina  Hotel&resort|h|3|19|Nielisz 210A|22-413||1g0|12l||1
+Agroturystyka "Fanaberia"|mh||||||1gl|12v|o
+Agroturystyka "Krzyś"|mh|||72a|22-413||1jk|13p|o
+Agroturystyka "Kucyk"|mh|||252a|22-413||1e4|10g|o
+Agroturystyka "Nad brzegiem"|mh|||60a|22-413||1jo|13x|o
+Agroturystyka "Tęcza"|mh||||||1gx|12s|o
+Kwatera agroturystyczna "Pod Dębiną"|mh||||||1ge|146|o
+Noclegi|mh||||||1i5|13i|o
+Noclegi|mh|||248|22-413||1ep|zs|o
+Noclegi|mh|||59|22-413||1jo|13g|o

@@ -1,0 +1,7 @@
+@pl_zyciny|50.5|20.9|pl|Życiny
+Big Farma|mh||3||||151|s2|o
+Życiny 17|mh||2||||14y|s4|o
+Brzozowe Uroczysko|ch||||||17n|117|mo
+Chalet (nom non renseigné)|ch||||||158|116|mo
+Leśny Czar|ch||||26-035||14j|10e|mo
+Sosnowy Gaj|ch||||||17l|115|mo

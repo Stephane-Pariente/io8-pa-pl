@@ -1,0 +1,6 @@
+@pl_klomnice|50.7|19.2|pl|Kłomnice
+Dwór Prastara|h||||||1gu|2v8|o
+Gospodarstwo Agroturystyczne Niezapominajka|mh||||||1ga|1w5|o
+Noclegownia|ah||||||y8|2jn|o
+Nova Stodoła|h|||Częstochowska 2F|42-270||1ny|10f|o
+Pałac Nieznanice|h|||Jana III Sobieskiego 22A|||1p3|ue|o

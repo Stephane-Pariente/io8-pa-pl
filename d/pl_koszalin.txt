@@ -1,0 +1,27 @@
+@pl_koszalin|54.0|16.0|pl|Koszalin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Gromada Koszalin|h|3|74|Zwycięstwa 20-24|||1go|1cn|o
+Gromada|h|3|48|Zwycięstwa 20-24|75-035|||||1
+Gromada Arka Lux|h|4|26|Zwycięstwa 20-24|75-035|||||1
+Victoria|h|3|21|ul. Gnieźnieńska 38a|75-736||1cr|1j1||1
+Sport|h|2|20|Sportowa 14|75-503|||||1
+Arkadia Motel Restauracja|mo|2|18|Władysława IV 115-117 115-117|75-347|||||1
+Arkadia Restauracja|mo|2|18|Władysława IV 115-117|75-347|||||1
+Szkolne Schronisko Młodzieżowe Hostelling International|ah||15|Gnieźnieńska 8|75-736||1e4|1gx|o
+Club 2 Cv|h|3|12|Piastowska 1|75-400|||||1
+City Hotel|h|2|10|Wenedów 3a 3a|75-847|||||1
+2cv|h||||||1hq|1fc|o
+Arkadia|mo|||Władysława IV 117|||1m5|1em|o
+Czarny Tulipan|mo||||||1cd|xy|o
+Hotel Marton|h|||Szczecińska 12|75-135||1fz|19h|o
+Hudson|h||||||1fj|1ex|o
+Nocleg 62|h|||Zdobywców Wału Pomorskiego 62|||1hq|1tj|o
+Pensjonat Gold Rooms|mh|||Szczecińska 25|||1fl|18u|o
+Pokoje4you|h|||Szczecińska 8|||1g1|19n|o
+Stara Drukarnia Aparthotel|ap||||||1gm|1g8|o
+Verde City|h||||||1ft|1ew|o
+Gościniec|x||15|Gnieźnieńska 8|75-735||||m|1
+0409|ch|||Łużycka 55 PZW biura|||1ee|1cv|mo
+Chalet (nom non renseigné)|ch||||||1rm|1kq|mo
+Chalet (nom non renseigné)|ch||||||1r7|1hh|mo
+Villa Anastazja|ap|||Franciszkańska 62|75-256||1ki|1a5|mo

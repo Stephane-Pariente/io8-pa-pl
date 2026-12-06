@@ -1,0 +1,4 @@
+@pl_rodowomale|53.7|19.1|pl|Rodowo Małe
+Pałac Rodowo|mh|||27|82-550||vy|150|o
+Chalet (nom non renseigné)|ch||||||19p|18h|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1px|1xc|mo

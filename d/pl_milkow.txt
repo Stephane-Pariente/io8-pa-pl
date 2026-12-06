@@ -1,0 +1,11 @@
+@pl_milkow|50.7|15.6|pl|Miłków
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pałac Restauracja Spiż|h|3|16|Wiejska 218|58-535|||||1
+Ariston|h|||250|58-535||ul|1av|o
+DW Przystań|mh||||||xt|1en|o
+Karczma Skalna|h||||||v1|1b7|o
+Pałac Spiż|h||||||un|18p|o
+Willa|h|||219|58-535||ut|17z|o
+Maison d'hôtes (nom non renseigné)|mh||||||sq|168|mo
+U Lessiego|ap|||Sudecka 20|58-535||u2|182|mo
+Wiśniowa Polana|x|2||Miłków 260|58-535||||m|1

@@ -1,0 +1,20 @@
+@pl_siedlce|52.0|22.1|pl|Siedlce
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Ibis Styles Siedlce|h|3|100|Jana Pawła II 10|08-110|||||1
+Janusz|h|3|54|Pusta 15|08-110||1bb|1dw||1
+Arche (stara część)|h|2|47|Brzeska 134|08-110|||||1
+Arche (nowa część)|h|2|33|Brzeska 134|08-110|||||1
+Hotel Hetman|h|2|30|Warszawska 133|08-103||1b2|11e||1
+Hotel Garden|h|3|20|Jana Kilińskiego 38|08-110||193|1ce||1
+Hotel Panorama BH|h|2|20|Okrężna 25|08-110|||||1
+Aleksandria|h|3|17|Artyleryjska 33|08-110|||||1
+Hotel Villa Park|h|3|17|Nauczycielska 12|08-110|||||1
+Hotel Kamienica|h|3|16|Wojska Polskiego 60|08-110||19v|1ar||1
+Arche|h|2|||||168|1j9|o
+Hotelik Siedlce|h||||||16f|1fv|o
+Panorama|h|||Okrężna 25|08-110||19l|15h|o
+Villa Park Hotel Siedlce|h||||||1cb|1fb|o
+Chalet (nom non renseigné)|ch||||||1ns|1ts|mo
+Hôtel (nom non renseigné)|h||||||19i|1bs|mo
+Hôtel (nom non renseigné)|h|||Biskupa Ignacego Świrskiego 56|08-110||1b7|1ci|mo
+Hôtel (nom non renseigné)|h|||Konstantego Ildefonsa Gałczyńskiego 4|08-110||19c|17d|mo

@@ -1,0 +1,8 @@
+@pl_kowary|50.6|15.6|pl|Kowary
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Jelenia Struga Medical Spa|h|4|34|Podgórze 55|58-530||182|1wr||1
+Amelkowa chata|mh|||Na Przełęczy Okraj 3|58-530||157|1q4|o
+Pałac Smyrna w Kowarach|h|||Ogrodowa 21|58-530||1iz|1s4|o
+Platan|mh||||||1h8|1k3|o
+Chalet (nom non renseigné)|ch||||||1kx|1r3|mo
+Maison d'hôtes (nom non renseigné)|mh|||Widokowa 10A|58-530||1h3|1im|mo

@@ -1,0 +1,8 @@
+@pl_wejsuny|53.5|21.5|pl|Wejsuny
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Camping Wejsunek|mh|||13b|12-220||1ex|wk|o
+Dom MaZURy Artur|ah||||||1ou|1ht|o
+Klub Mazurski|h|||27b|12-220||1fw|wh|o
+Pensjonat Wejsunek|x|3|11|13b|12-220||||m|1
+Auberge de jeunesse (nom non renseigné)|ah||||||1ou|1hu|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1g7|x8|mo

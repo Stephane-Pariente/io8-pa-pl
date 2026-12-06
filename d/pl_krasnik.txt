@@ -1,0 +1,15 @@
+@pl_krasnik|50.7|22.0|pl|Kraśnik
+Agroturystyka u Bożenki|mh||||||1h9|1oc|o
+Agroturystyka “Pod Żurawiem”|mh||||||1gi|28p|o
+Agrovilla|mh||||||1vw|1bl|o
+Dworek Modrzewiowy|h|||Gabriela Narutowicza 29|23-200||1pe|1q7|o
+Hotel Kraft Kraśnik|h|||Kolejowa 6|||1rk|1y2|o
+Iwona|h|||Jagiellońska 14|23-200||1qb|1qn|o
+Kmicic|h|||Przemysłowa 24|||1rb|1xj|o
+Lux Resort|h|||Kolejowa 10b|||1rc|1z8|o
+Szkolne Schronisko Młodzieżowe Dom Sportowca|ah|||Księdza Jerzego Popiełuszki 1|23-204||1zv|18v|o
+Wotel Grand|h|||Lubelska 2|||1ru|1yi|o
+Zajazd Primavera|mo|||Oboźna 34|23-200||1qg|1nu|o
+Hôtel (nom non renseigné)|h|3|||||217|2ap|mo
+Hôtel (nom non renseigné)|h|||Lubelska 2|||1ru|1yj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1vz|1fx|mo

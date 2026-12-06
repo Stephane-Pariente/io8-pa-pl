@@ -1,0 +1,85 @@
+@pl_mielno|52.5|15.9|pl|Mielno
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Medical Spa  Unitral|h|3|108|Piastów 6|76-032|||||1
+Ferry Resort|h||102|Wakacyjna 4|76-032||dj5|16d|o
+Baltivia Sea Resort|h|4|67|Cicha 9|76-032||dlo|177||1
+Medical Spa  Unitral|h|3|49|Piastów 4|76-032|||||1
+Royal Park Hotel &spa|h|3|42|Wakacyjna 6|76-032||dj0|16h||1
+Meduza|h|3|29|Nadbrzeżna 2|76-032||dle|15t||1
+Planeta|h|3|22|Wojska Polskiego 4|76-032|||||1
+Willa Błękit|mh||11||||dl0|15y|o
+Uzarówka|mh||6||||dl2|1af|o
+Adamon|mh||||||dms|1e3|o
+Albatros Medical Spa|ah||||||dku|16j|o
+Anastazja|h||||||dla|177|o
+Astoria|mh||||||dl4|1a8|o
+Bajka (2)|mh|||Księżycowa 2|76-032||dmj|1el|o
+Blue Marine|h||||||dpe|1nh|o
+Delfin|mh|||6 Marca 45 A|76-032||dn1|1fe|o
+Domki Wakacyjne Wybrzeże|mh||||||diw|176|o
+Domki na wodzie Grand Ht houseboats|mh|||pontonierów 20|76-032||dp1|1os|o
+Dune Resort|h|||Pionierów 18|76-032||dls|18j|o
+Dworek Morski SPA & Wellness|h|4|||||dl1|19t|o
+Eden|h||||||dng|1g2|o
+Emocja SPA|h|3||6 Marca 16|76-032||dm7|1dp|o
+Fiord|mh|||Jeziorna 6|76-032||djp|195|o
+Helios|mh|||6 Marca 25a|76-032||dmm|1dx|o
+Hotelik Europa|h||||||dm9|1dt|o
+Houseboat "Arka"|mh|||6 Marca 4i|76-032||dla|1ch|o
+Koral|mh|||Bałtycka 10|76-032||dna|1f4|o
+Marina Mielno|h||||||dkr|18s|o
+Mieleńsky|h||||||dl7|17r|o
+Mielno Holiday Apartments|h|||Generała Stanisława Maczka 34|76-032||dpl|1nz|o
+Mister|mo||||||did|184|o
+Morska Polana|mh||||||diq|1a2|o
+Nadmorskie Zacisze|mo||||||dhp|1bc|o
+Nomada|mh||||||dms|1dy|o
+O.R.W. Syrena|h||||||dld|17o|o
+Ośrodek Bałtyk|h||||||dmk|1cm|o
+Ośrodek Rehabilitacyjno-Wczasowy "SOFRA" Sp. z o.o.|h||||||dmz|1e2|o
+Ośrodek Wczasowy Irena|mh||||||djs|15h|o
+Pension Villa Mariner|h||||||dlg|1a0|o
+Pod żaglami|mh|||Pogodna 9|||dm7|1ck|o
+Pokoje Gościnne Ibiza|mh|||Azaliowa 10|76-032||djm|18k|o
+Reda|mh|||Lechitów 14|76-032||dj8|16y|o
+Unitral Medical Spa|h|4||Piastów 6|76-032||dl1|17q|o
+Villa Christina-SPA|mh||||||djj|17m|o
+Villa Milano|mh||||||dju|18h|o
+Villa Over Lake|mh|||Jeziorna 8|76-032||djr|195|o
+Villa Verona Mielno|mh||||||dm8|1ct|o
+Wierzbowa Dolina|mh||||||dix|1a7|o
+Willa Adamów|mh|||Kościelna 50|76-032||dj1|12b|o
+Willa Alexander|h||||||dlb|19m|o
+Willa FOCUS|mh|||Pionierów 7|76-032||dl6|18b|o
+Willa Hanna|mh|||Kwiatowa 8|76-032||djr|17n|o
+Willa Pokusa|mh||||||dk7|16k|o
+Zaciszny|mh||||||djo|196|o
+Zajazd Drogorad|mo||||||165|dc1|o
+Zatoka Słońca|mh|||Okrężna 31|76-032||dip|13b|o
+pałac Wilhelma von Wendorffa|h|||8|62-212||189|d8p|o
+Żółty Dworek|ah|||Generała Stanisława Maczka 24|76-032||dov|1lo|o
+Czarny Staw|x|2|13|B. Chrobrego 11|76-032||||m|1
+Pod Parasolami|ap||2|Wojska Polskiego 6/1|76-032||dl9|16x|mo
+Apartament Perła Pomorza|ap|||Szafirowa 11|||dnl|1j8|mo
+Camping BRAWO|x|4||Północna 1|76-032||||m|1
+Camping Rodzinny Nr 105|x|4||Chrobrego 51|76-032||||m|1
+Chalet (nom non renseigné)|ch||||||dmx|1hg|mo
+Chalet (nom non renseigné)|ch||||||dih|1ai|mo
+Chalet (nom non renseigné)|ch||||||dls|19j|mo
+HT Houseboats GRAND|ap|||pontonierów 20/2|76-032||dp7|1ol|mo
+Maison d'hôtes (nom non renseigné)|mh|||Klonowa 21|76-032||dib|10z|mo
+Maison d'hôtes (nom non renseigné)|mh|||Orła Białego 7|76-032||dlc|19a|mo
+Maison d'hôtes (nom non renseigné)|mh||||||do2|1jm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||dmi|1br|mo
+Maison d'hôtes (nom non renseigné)|mh||||||dmj|1ep|mo
+Maison d'hôtes (nom non renseigné)|mh||||||dn6|1ej|mo
+Maison d'hôtes (nom non renseigné)|mh|||Sosnowy Las 2|76-032||dnr|1lf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||dj6|14g|mo
+Maison d'hôtes (nom non renseigné)|mh||||||dja|16l|mo
+Maison d'hôtes (nom non renseigné)|mh||||||dku|163|mo
+Na Granicy|x|4||6 Marca 4"i"|76-032||||m|1
+Ośrodek wczasowy Zielone Wzgórze|ch||||||dit|139|mo
+RESET Mielno|ap|||Pontonierów 2|76-032||dpi|1o4|mo
+Sea&Lake|ap|||Sosnowy Las 15|76-032||dnt|1m3|mo
+Strefa Mielno|ap|||Pontonierów 4|76-032||dpg|1o3|mo
+Zachód Słońca|ap|||Tadeusza Kościuszki 15/31|76-032||dlf|165|mo

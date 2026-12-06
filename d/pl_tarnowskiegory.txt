@@ -1,0 +1,16 @@
+@pl_tarnowskiegory|50.3|18.7|pl|Tarnowskie Góry
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Na  Podzamczu|h|4|37|Pyskowicka 39|42-612|||||1
+Drabek|mo|1|35|Skośna 13|42-600|||||1
+Neo|h|3|29|Obwodnica 6|42-600|||||1
+Aslan|h|3|27|Sojki 1|42-600|||||1
+Opera|h|3|27|Zamkowa 1|42-600||13t|16w||1
+Gościniec u Gwarka|h||19|Czarnohucka 24|42-600||182|1ab|o
+Olimpijski|h|1|19|Korczaka 23|42-600||16t|173||1
+Młotek i Perlik|ah||||||13y|16v|o
+Pałac Ogrodowa|h||||||12z|17k|o
+Restauracja Danusia|mh|||Szczęść Boże 85|42-605||ys|164|o
+Villa Mirage|h||||||10i|13g|o
+Gwarek|x||12|Gliwicka 2|42-600||||m|1
+Hôtel (nom non renseigné)|h||||||135|uo|mo
+Sky View Condo|ap|||Częstochowska 4|42-600||15e|19s|mo

@@ -1,0 +1,34 @@
+@pl_korbielow|49.4|15.2|pl|Korbielów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+FERO - LUX Ewa Mrózek|h|2|39|Szczyrbok 62|34-335|||||1
+Granica|h|2|12|Graniczna 17|34-355||vlo|2ym||1
+Dom Wczasowy Feniks|mh||7|Wspólna 1|34-335||1bj|w00|o
+Agro Chatka|mh||||||1br|vxs|o
+Agroturystyka Pod Dębem|mh||||||waz|1ho|o
+Agrozibi|mh|||Baców 1|34-335||1bh|vzd|o
+Aparthotel|h|||Narciarska 2|34-335||18g|w04|o
+Bogdaniec|mh||||||vtk|2a6|o
+DW Lidia|h|||Beskidzka 113|||1au|w0w|o
+Diuna|h||||||1bv|vxk|o
+Fero Active|h|||Graniczna 17|34-335||19o|w1t|o
+Fero Lux|h|||Szczyrbok 62|||18j|w01|o
+Fraitags Ranczo|h||||||vh9|357|o
+Koliba|mh|||Beskidzka 77|34-335||1bx|vzf|o
+Kompleks Pilsko Jontek|h|||Sitki 8|34-335||17h|vz3|o
+Kordon Ośrodek Wypoczynkowy|mh||||||17h|vgk|o
+Na Borach|mh||||||1bm|vxo|o
+Ostoja Szamana|mh||||||vie|2gs|o
+Pilsko|h||||||1ck|vyb|o
+Pod Pilskiem|mh||||||1f8|vyz|o
+Pod Pstrągiem|mh|||Szczyrbok 38|||19y|vzq|o
+Schronisko SSM Korbielów|ah|||Beskidzka 42|34-335||1eo|vz1|o
+U Stasia i Małgosi|mh|||Wspólna 22|||1b3|w16|o
+Willa 7|mh|||Baców 7|34-335||1bm|vz3|o
+Zajazd Smrek|mh|||Beskidzka 82|34-335||1cr|vz4|o
+Hala  Miziowa|x||26||33-395||||m|1
+Basikowe Wzgórze|ch|||Czarny Groń 13|||1az|vvg|mo
+Bunny Glamp|ch|||Graniczna 45|34-335||14p|w5p|mo
+Chalet (nom non renseigné)|ch||||||14o|w5s|mo
+Eskapada|ap||||||1b5|w0j|mo
+Maison d'hôtes (nom non renseigné)|mh||||||vyi|2w1|mo
+Maison d'hôtes (nom non renseigné)|mh|||Pod Buczynką 7|34-335||18u|vz7|mo

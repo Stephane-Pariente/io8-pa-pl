@@ -1,0 +1,4 @@
+@pl_baniocha|0|0|pl|Baniocha
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Solec|h|2|30|Solec 28D|05-532|||||1
+Euro Hotel|h|2|15|Solec 157|05-532|||||1

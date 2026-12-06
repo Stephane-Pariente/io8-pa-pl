@@ -1,0 +1,6 @@
+@pl_niedomice|49.9|20.7|pl|Niedomice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Gospoda Szlachecka|h|3|13|Niedomicka 43|33-132||1ki|1iu||1
+Chalet (nom non renseigné)|ch||||||1bs|14f|mo
+Chalet (nom non renseigné)|ch||||||1by|13k|mo
+Domek nad Niwką|ch||||||15i|16g|mo

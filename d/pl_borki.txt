@@ -1,0 +1,5 @@
+@pl_borki|53.1|23.4|pl|Borki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Lipowy Most Golf Park|h|3|42|29|16-030|||||1
+Hotel Lipowy Most|h|||29|16-030||w6|y9|o
+Hôtel (nom non renseigné)|h||||||w7|yd|mo

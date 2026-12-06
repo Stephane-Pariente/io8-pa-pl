@@ -1,0 +1,5 @@
+@pl_dobrzyca|53.1|16.6|pl|Dobrzyca
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Celmar|h|2||Dobrzyca|64-970|||||1
+Kozia Baba|mh||||||1ac|sc|o
+Stary Młyn|h|||20|64-930||xr|1he|o

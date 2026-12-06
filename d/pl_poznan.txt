@@ -1,0 +1,218 @@
+@pl_poznan|52.2|16.6|pl|Poznań
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Novotel Poznań Centrum|h|4|480|plac andersa 3|61-898||1k0|2i1||1
+Mercure Poznań Centrum|h|4|228|Roosevelta 20|60-829|||||1
+Sheraton Poznan Hotel|h|5|181|Bukowska 09-mar|60-813|||||1
+Ibb Andersia Hotel|h|4|171|Plac Andersa 3|61-894||1jv|2ik||1
+Park Inn|h|4|166|Szyperska 22|61-754||1m5|2m6|o
+B&B Poznań Old Town|h||156||||1ly|2it|o
+Apart Hostel|ah||155|Forteczna 17B|61-362||1az|2le|o
+Novotel Malta|h|3|149|Warszawska 64/66|61-028|||||1
+Hotel Ibis|h|2|146|Kazimierza Wielkiego 23|61-863|||||1
+Ikar|h|3|145|Solna 18|61-736||1nc|2i6||1
+Moxy Poznań Airport|h|3|120|Bukowska 303|60-189||1ne|1qb||1
+Hampton by Hilton Poznań Old Town|h|3|117|Święty Marcin 6|61-803||1l9|2jn|o
+Altus|h|3|109|Św. Marcina 40|61-806||1lf|2i8||1
+Hotel Lechicka|h|3|101|Lechicka 101|61-619||1vq|2jx||1
+Ibis Poznań Centrum|h|3|100|Pl. Andersa 1|61-898||1k1|2i2||1
+Ibis Poznań Centrum|h|3|100|Pl. Andersa 1|61-898||1k1|2i2||1
+Hp Park|h|3|97|abpa. A. Baraniaka 77|61-131||1jk|2vc||1
+Nh Poznań|h|4|93|Św. Marcin 67|61-806||1lg|2h7||1
+Focus|h|3|92|Serafitek 4|61-144||1it|2o6|o
+Focus Hotel Poznań|h|3|92|Serafitek 4|61-144|||||1
+Moderno|h|4|88|kolejowa 29|60-718||1gu|2cg||1
+Rzymski|h|3|87|al.Karola Marcinkowskiego 22|61-827|||||1
+Campanile|h|2|80|Św.Wawrzyńca 96|60-541||1ps|258||1
+Ilonn|h|4|77|Szarych Szeregów 16|60-462||1zy|262||1
+Gromada|h|3|73|Babimojska 7|60-161||1h8|20j||1
+Włoski|h|3|68|Dolna Wilda 8|61-552||1iw|2io||1
+Centrum Kongresowe Instytutu Ochrony Roślin|h|3|63|Węgorka 20|60-318|||||1
+Grand Royal Hotel|h|4|62|Głogowska 358a|60-004||1a8|1zd|o
+Twardowski|h|4|62|głogowska 358|60-004|||||1
+Liberte 33|h|3|60|Karola Libelta 33|61-707||1n3|2g4|o
+Hotele De Silva Sp. z o.o.|h|4|57|Piekary 5|61-823|||||1
+Gaja|h|3|54|Gajowa 12|60–815|||||1
+Naramowice|h|2|54|Naramowicka 150|61-619|||||1
+222|h|2|51|Grunwaldzka 222|60-179|||||1
+Vivaldi|h|4|48|Winogrady 9|61-663||1py|2hv||1
+Korel|h|3|41|28 czerwca 1956r 209|61-485|||||1
+Topaz|h|3|38|przemysłowa 34a|61-579||1iu|2gc||1
+Hotel Olimpia|h|3|37||||1je|27v|o
+City Park Hotel & Residence|h|5|35|Wyspiańskiego 26a|61-751||1jp|29i||1
+Meet Poznań|h|3|31|Wagrowska 6a|61–369||1dk|2o6||1
+Safir|h|3|31|Zmigrodzka 41/49|60-171|||||1
+Hotel Kaskada|h|1|27|Międzyzdrojska 37|60-456||1uz|1ip||1
+Hotel Royal|h|3|27|Św. Marcin 71|61-808||1lh|2h2||1
+Hotel Ramka|h|3|26|Wejherowska 10|60-446||1s8|1pq|o
+Mats|h|3|26|Bułgarska 115|60-378|||||1
+Feniks|h|3|25|Czeremchowa 26|61-474|||||1
+U Mocnego|h|3|25|złotowska 81|60-184||1jj|1mb||1
+Śródka|h|3|25|śródka 6|61-125||1mm|2q7||1
+Forza|h|3|24|Dworska 1|61-619||1vo|2oi||1
+Kolegiacki|h|4|24|Pl. Kolegiacki 5|61-841||1lj|2lb||1
+Księcia Józefa|h|3|24|ostrowska 391/393|61-312||18z|32l||1
+Malta|h|3|23|Krańcowa 98|61-036|||||1
+Regatta Hotel Restauracja Spa|h|4|23|chojnicka 49|60-480|||||1
+Rezydencja Solei|h|4|23|Wałecka 2|60-461||21a|1tq||1
+Stare Miasto|h|3|23|Rybaki 36|61-884||1kj|2ki||1
+Blow Up Hall5050|h|5|22|Kościuszki 42|61-891|||||1
+City Solei  Boutique|h|4|22|Wenecjańska 10|61-101||1m0|2mk||1
+Sunny|h|3|22|Kowalewicka|60-002|||||1
+Brovaria|h|3|21|Stary Rynek 73/74|61-772||1lt|2ka||1
+Atlantis|h|2|20|Złotowska 82|60-182|||||1
+Hotel Dorrian|h|3|19|Wyspiańskiego 29|60-751|||||1
+Inter Sport Sobieski|mh||19||||21k|2es|o
+Retro Hostel Poznań|ah||18||||1m7|2ki|o
+T&t|h|3|17|Metalowa 4|60-118|||||1
+Astra|h|2|15|Lutycka 31|60-415|||||1
+Comm|h|3|15|Bukowska 348/350|60-189||1n6|1rf||1
+Zieliniec|h|2|15|Sarnia 15|61-058||1mo|3f3||1
+Zielony|h|3|15|Przełęcz 21|60-115|||||1
+Grodzki|h|2|14|Ostrowska 442|61-324||179|333||1
+Hotel Quay|h|1|14|Karpia 22|61-619||1vz|2pz||1
+Mtj|h|2|13|górecka 108|61-483|||||1
+Sen Hostel|ah||13||||20i|2ov|o
+Hotel HenLex|h|3|11|Spławie 43|61-312|||||1
+Kortowo|h|3|11|kotowa 62|60-009||16v|205||1
+Lizawka HRPC|h||11|Bałtycka 79|61-055||1p8|397|o
+Gold|h|2|10|Bukowska 127|60-567|||||1
+Villa Pallensa|h||10||||1bd|1nx|o
+fairPLAYCE|h|3|10|Bożydara 10|61-607||20c|2p5||1
+Tanie spanie przy City Parku|ah||4||||1j9|2ak|o
+Agat|mo||||||1wf|2ih|o
+Agrikola|h|||Babimojska 9|60-161||1ha|20o|o
+Agroturystyka Za Lasem|mh|3|||||25b|10o|o
+Alphia Hostel|ah|||Marii Rodziewiczówny 27/29|60-545||1or|2a1|o
+Aparthotel Fortune|h|||Święty Marcin 11|61-803||1l4|2je|o
+Aparthotel Wodna|ap||||||1lm|2ll|o
+Apartments J.N.|h||||||1qm|2wp|o
+Art Hostel|ah|||Seweryna Mielżyńskiego 23|61-725||1m2|2hj|o
+Arte Hostel|ah|||Kramarska 4|||1m5|2kj|o
+Atlas House|ah||||||1jo|2jq|o
+Authors Boutique Hotel|h||||||1kf|2c0|o
+Awangarda|ah||||||1kg|2jr|o
+Bezpieczna Woda|ah|||Nad Jeziorem 122|60-480||22l|1hg|o
+Biały Dom Henlex|h|3||Spławie 43A|61-312||170|372|o
+Bimba|ah||||||1uo|2f6|o
+Blooms Boutique Hostel, Inn and Apartments|h||||||1k9|2js|o
+Blow Up Hall 5050|h||||||1k0|2it|o
+Bluszcz|h|||Spławie 30a|||16z|35s|o
+BotanikHostel|ah||||||1p5|24a|o
+Caro|h||||||1so|1s7|o
+Casa Fonte|h||||||1qp|2eh|o
+Centrum Kongresowe Hotel IOR|h||||||1hq|1zq|o
+Cinema|ah||||||1kh|2k2|o
+DeSilva Premium Poznań|h|||Piekary 5|61-823||1l0|2j3|o
+Dobranoc|ah||||||1ki|2km|o
+Dom Rekolekcyjny Towarzystwa Chrystusowego|mh||||||1ne|2oe|o
+Dom gościnny "Pod Brzozami"|mh|||Brzozowa 69|61-432||1ak|296|o
+Don Prestige Residence|h|4||Święty Marcin 2|61-805||1l8|2js|o
+Dorian|ah|3||Stanisława Wyspiańskiego 29|||1jb|29g|o
+Frolic Goats|ah||||||1la|2ke|o
+Fusion Hostel|ah|||Święty Marcin 66/72|61-807||1ll|2he|o
+Garden Boutique|h||||||1m7|2kt|o
+Gosciniec|h||||||1he|1ly|o
+Green|ah|||Franklina Roosevelta 10|60-829||1mo|2f2|o
+GreenPoint Apartments *****|h|||Pamiątkowa 2|61-512||1g0|2ep|o
+Grodzki|h||||||186|32p|o
+Happy House|ah|||Stanisława Wyspiańskiego 14/2|||1j7|2av|o
+Hill Old Town Inn Hostel|ah|||Zamkowa 1/2|||1m4|2k7|o
+Hostel 365|ah||||||1eb|1s8|o
+Hostel 58|ah|||Głogowska 58|||1ip|2bp|o
+Hostel 8|ah|||Długa 8|61-850||1kl|2k8|o
+Hostel Baj|ah|||Wieczorynki 63|||1m1|1v0|o
+Hostel Explorer|ah||||||1l3|2lk|o
+Hostel Jeżyce|ah|||Józefa Kraszewskiego 9|60-501||1mp|2c6|o
+Hostel Mandala|ah||||||1la|2k9|o
+Hostel Poznań|ah|||Juliusza Słowackiego 40|||1mp|2cu|o
+Hostel Poznań Petit|ah|||Górna Wilda 81|61-563||1ij|2ic|o
+Hostel Stonewall|ah|||Klasztorna 2|61-779||1lv|2l7|o
+Hotel Jowisz|h|||Dojazd 34|60-631||1tu|2bz|o
+Hotel Mercure|h|4||Franklina Roosevelta 20|60-829||1ly|2el|o
+Hotel Palazzo Rosso|h|3||Gołębia 6|||1le|2ko|o
+Hotel Pracowniczy Wilda|h||||||1bg|2cl|o
+Hotel Pracowniczy Łozowa|h|||Łozowa 78|61-448||1a7|2dg|o
+Hotel dla gości PKO BP|h||||||1xf|2h9|o
+Jaro|ah|||Andrzeja i Władysława Niegolewskich 24|60-231||1ij|2ah|o
+Kasztan B&B Pokoje Hotelowe|h|||Za Bramką 9|61-842||1kv|2ld|o
+Kaykowo|ah|||Adama Mickiewicza 24|||1mh|2ei|o
+La Guitarra|ah|||Aleje Karola Marcinkowskiego 20A|61-827||1lj|2ix|o
+Lemon Plaza|h|3||Drużbickiego 3|61–693|||||1
+Leo|ah||||||1eu|1ua|o
+Mango|ah|||Gwarna 10|61-703||1ls|2hd|o
+Mcm|h|1||Skośna 1|61-801|||||1
+Melange|ah|||Rybaki 6A|61-883||1ka|2k9|o
+Melody Hostel|ah|||Kozia 16|||1lm|2kd|o
+Metropol|h|||Gminna 7|61-313||15z|3av|o
+Miastkovo|ah|||Miastkowska 45|60-184||1lc|1s8|o
+Moon Hostel|ah||||||1mb|2lc|o
+Mysquash Club & Hotel|h|||Górecka 108|61-483||1d1|29q|o
+Nasz Club|h||||||1ls|2lm|o
+Nest|mh|||Grodziska 117|60-564||1nd|27j|o
+Noclegi Podgórna 12|ah|||Podgórna 12|||1la|2jm|o
+Noclegi Łebska|mh|||Łebska 55|||1u5|1mq|o
+Novotel Poznań Malta|h|||Termalna 5|61-028||1lm|2vu|o
+Opera|ah|||Zygmunta Noskowskiego 2|61-704||1mm|2g6|o
+Orange House|ah|||Gronowa 73|61-655||1ru|2kk|o
+PURO Hotel Poznań|h||||||1mi|2l1|o
+Pension nad Wartą|ah||||||1lm|2oi|o
+Pensjon Polska|h|||Polska 56|60-595||1ob|23i|o
+Pensjonat Ofek|h|||Augustyna Szamarzewskiego 82|60-569||1n5|262|o
+Pensjonat Villa Tabu|ah||||||1lv|35s|o
+Pensjonat Wrzos|mh|||Świętego Antoniego 61|61-359||19j|2lr|o
+Pit Stop|ah|||Stanisława Wyspiańskiego 15|60-750||1j4|2au|o
+Platinum Palace Residence|h|4||Władysława Reymonta 19|||1jn|28i|o
+Poco Loco|ah|||Stanisława Taczaka 23|61-819||1l1|2hy|o
+Pokoje Gościnne Pod Wiatrakiem|mh||||||257|1a1|o
+Pomorski|h|||Sierakowska 36|||1ld|25y|o
+Port Sołacz|h||||||1pm|2by|o
+Poztel|mo||||||1cv|1rk|o
+Puzzle|ah|||Juliusza Słowackiego 41|||1mq|2c6|o
+Regatta|h|4||Chojnicka 49|60-480||253|1et|o
+Residence AM|ah||||||1n1|2df|o
+Rosemary's Hostel|ah|||Wrocławska 13|61-838||1lg|2km|o
+Schronisko Młodzieżowe TPD|ah|||Michała Drzymały 3|60-613||1pw|2ee|o
+Sheraton|h|5||Bukowska 3/9|60-809||1lh|2eb|o
+Sleep In Hostel & Apartments|ah||||||1lv|2k8|o
+Soda hostel & apartments|ah|||Jana Henryka Dąbrowskiego 27A|60-840||1mw|2ds|o
+Szkolne Schronisko Młodzieżowe nr 1 im. Pawła Edmunda Strzeleckiego|ah||||||xz|2o7|o
+Szkolne Schronisko Młodzieżowe „Hanka”|ah|||Biskupińska 27|60-463||1y3|1x4|o
+Tenement House|ah||||||1kt|2j8|o
+Tey|ah||||||1ll|2kv|o
+Traffic Hotel|h|2||Niezłomnych 1C|61-894||1k7|2hp|o
+Very Berry|ah||||||1lm|2ji|o
+Villa Tabu|h||||||1lw|35r|o
+Villa Toscania|h|||Grochowska 23|60-277||1ik|25r|o
+Villavida|mh||||||1by|246|o
+Willa Głogowska|h|||Głogowska 273a|||1c6|22d|o
+Wronka|ah||||||1ma|2ku|o
+ibis Poznań Stare Miasto|h|2||Kazimierza Wielkiego 23|61-863||1k6|2mu|o
+noclegi Kandulski|ah||||||1do|1u6|o
+Ławica Hostel|ah|||Jana Brzechwy 33|||1m1|1u1|o
+Pod Kasztanem|x|1|24|Piołunowa 03-sty|61-680||||m|1
+Saga|x|2|12|Garaszewo 38|61-323||13k|2zf|m|1
+Willa Arkadia|x|4|11|Spławie 48|61-312||16l|37i|m|1
+Apartament Poznańska 1|ap||||||1n8|2cn|mo
+Apartamenty Neptun|ap||||||1lo|2kf|mo
+Appartement touristique (nom non renseigné)|ap||||||1hs|2ap|mo
+Appartement touristique (nom non renseigné)|ap|||4i/224|61-682||1s2|2j0|mo
+Best INN|ap||||||1kb|2bh|mo
+Camping Malta|x|4||Krańcowa 98|61-036||1kk|2yf|m|1
+Chalet (nom non renseigné)|ch||||||1hi|296|mo
+Chalet (nom non renseigné)|ch||||||21o|1r4|mo
+Chalet (nom non renseigné)|ch||||||225|1qx|mo
+City Break Plac Wolności 6|ap|||Plac Wolności 6|61-738||1li|2iq|mo
+Expolis Residence|ap|||Antoniego Małeckiego 25|||1ij|2c9|mo
+Hôtel (nom non renseigné)|h||||||1lp|2jj|mo
+Hôtel (nom non renseigné)|h||||||1so|1s8|mo
+Maison d'hôtes (nom non renseigné)|mh|||Czechosłowacka 96|61-476||1c3|2a2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1fw|1lv|mo
+Maison d'hôtes (nom non renseigné)|mh|||Porzeczkowa 39|||19b|3b5|mo
+Mono Apartamenty|ap|||Śniadeckich 21/3|60-773||1k2|2cf|mo
+Motel (nom non renseigné)|mo||||||1wb|2hf|mo
+Motel (nom non renseigné)|mo|||Koszalińska 15|61-480||20m|1ra|mo
+Noclegi Renters PL|ap||||||1kc|2bh|mo
+Pomarańczarnia|ap|||Rybaki 12|61-883||1k3|2jv|mo
+Poznan Black Red apartment|ap||||||1n8|2cj|mo
+Rest Best|ap||||||1kc|2bl|mo
+Strzałowa 3/10 Noclegi Renters PL|ap|||Strzałowa 3|||1kh|2k7|mo

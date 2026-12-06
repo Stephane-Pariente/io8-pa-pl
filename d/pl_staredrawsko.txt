@@ -1,0 +1,8 @@
+@pl_staredrawsko|53.5|16.0|pl|Stare Drawsko
+Dworek Sikory|mh||||||vd|20o|o
+Folwark na półwyspie|mh||||||11f|161|o
+Stary Drahim|h|||24|78-550||so|1i0|o
+Wiejskie Serce|mh||||||sk|1ph|o
+Chalet (nom non renseigné)|ch||||||y7|1a5|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15i|24r|mo
+Maison d'hôtes (nom non renseigné)|mh||||||14z|24r|mo

@@ -1,0 +1,7 @@
+@pl_puszczykowo|52.1|16.7|pl|Puszczykowo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Leśny Ośrodek Szkoleniowy|h||36|Adama Wodziczki 3|62-040||1he|1e3|o
+Angie|h|2|24|Sobieskiego 50|62-040||1h6|141||1
+Hot_elarnia|h|4|13|morenowa 33|62-040||1ew|11g||1
+Pod Kukułką|mo|||Władysława Stanisława Reymonta 17|62-040||1c0|1ag|o
+Chalet (nom non renseigné)|ch||||||1c3|1ag|mo

@@ -1,0 +1,7 @@
+@pl_sokolowpodlaski|52.3|22.1|pl|Sokołów Podlaski
+Hotel i Restauracja "Bulwar"|h||29||||sr|160|o
+Heveliusz|mh|||Elizy Orzeszkowej 9|08-300||st|14v|o
+Pokoje Gościnne Bar Sokół|h|||Kupientyńska 1|08-300||tz|16x|o
+Stara Drukarnia|h|||Lipowa 82|08-300||vg|yp|o
+Chalet (nom non renseigné)|ch||||||1ax|1fr|mo
+Chalet (nom non renseigné)|ch||||||1bh|1e2|mo

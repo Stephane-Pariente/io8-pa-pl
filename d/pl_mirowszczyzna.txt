@@ -1,0 +1,5 @@
+@pl_mirowszczyzna|51.0|21.1|pl|Mirowszczyzna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zapiecek|mo|1|10|Mirowszczyzna 61A|46-325||1am|13y||1
+Agroturystyka Jan Amrozy|mh||||||15x|zp|o
+Apartamenty Mostowa|ap||||||196|12f|mo

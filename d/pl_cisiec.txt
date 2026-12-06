@@ -1,0 +1,3 @@
+@pl_cisiec|0|0|pl|Cisiec
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zacisze|h|3|20|Turystyczna 1|34-350|||||1

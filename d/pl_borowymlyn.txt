@@ -1,0 +1,17 @@
+@pl_borowymlyn|52.3|15.6|pl|Borowy Młyn
+Agroturystyka Sosenka|mh||||||za|1m0|o
+Chudoba|mh|||29|66-330||zj|1hf|o
+Dom Wakacyjny Wędromierz|mh||||||zn|1mn|o
+Dom pod Lipą|mh||||||14q|1ps|o
+Gospodarstwo Tęcza|mh||||||18a|1ey|o
+Ośrodek Wypoczynkowy Baba nad Chłopem|mh|||8a|66-330||14r|1gq|o
+Ośrodek wypoczynkowy Borowa Zatoka|mh||||||10e|1ky|o
+Appartement touristique (nom non renseigné)|ap||||||15n|1fg|mo
+Appartement touristique (nom non renseigné)|ap|||Silna 35EK|||13a|1t6|mo
+Chalet (nom non renseigné)|ch||||||zc|1jb|mo
+Chalet (nom non renseigné)|ch||||||z4|1jy|mo
+Chalet (nom non renseigné)|ch||||||yv|1km|mo
+Maison d'hôtes (nom non renseigné)|mh||||||c9b|cs9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||10v|1n7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||104|1l5|mo
+Ostoja Bukowo Prime|ch|||Ostoja Bukowo 1|77-138||d0s|cxd|mo

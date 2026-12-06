@@ -1,0 +1,8 @@
+@pl_konstancinjeziorna|51.9|21.0|pl|Konstancin-Jeziorna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Konstancja|h|3|29|Źródlana 08-cze|05-510|||||1
+Borowina|h|3|27|Gruntowa 4|05-520||16d|12c||1
+Dwór Konstancin|h|3|24|Od Lasu 23|05-510||1c2|zy||1
+EVA Park Life & Spa|h|||Henryka Sienkiewicza 2|05-510||1fk|vf|o
+Ivy Healthy Stay|mh||||||1hl|wx|o
+Chalet (nom non renseigné)|ch||||||15k|1s7|mo

@@ -1,0 +1,7 @@
+@pl_pruszkow|52.0|20.6|pl|Pruszków
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel VICTOR Pruszków by De Silva|h|3|68|Andrzeja 1A|05-800|||||1
+Anton|h||64|Bolesława Prusa 1|05-800||1b2|1mr|o
+HOTELik A2|h|||Józefa Cicheckiego 31A|05-800||1dq|1fs|o
+Hotel Victor|h|3||Andrzeja 1A|05-800||195|1ps|o
+Pokoje Noclegowe|ah||||||1aa|1jg|o

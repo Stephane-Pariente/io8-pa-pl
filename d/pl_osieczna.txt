@@ -1,0 +1,7 @@
+@pl_osieczna|51.8|16.5|pl|Osieczna
+Apollo|mh|||Śmigielska 7 A|64-113||t1|1a9|o
+Dworek Jeziorki|h||||||s8|16g|o
+Ośrodek Wypoczynkowy "Kamyk"|mh||||||s5|1g7|o
+Ośrodek wypoczynkowo - szkoleniowy "WAYKIKI"|h||||||s8|1gb|o
+Pałac Drzeczkowo|h||||||10h|198|o
+Relax. Ośrodek wczasowo - kolonijny|h||||||ss|1gl|o

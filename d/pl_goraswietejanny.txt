@@ -1,0 +1,9 @@
+@pl_goraswietejanny|50.3|18.0|pl|Góra Świętej Anny
+Alba|mh|||Rynek 4|47-154||17o|1ak|o
+Anna|mh|||Rynek 2|47-154||17p|1ap|o
+Dom Pielgrzyma|ah|||Aleja Jana Pawła II 7|47-154||16x|1bm|o
+Hotel Robotniczy|h||||||ys|zz|o
+Rose|mh|||Szkolna 6|47-154||172|1ai|o
+Szkolne Schronisko Młodzieżowe|ah|||Szkolna 1|47-154||170|1at|o
+Zajazd Góra św. Anny|mh|||Leśnicka 26A|47-154||168|1a2|o
+Maison d'hôtes (nom non renseigné)|mh|||Leśnicka 7|47-154||16z|1ah|mo

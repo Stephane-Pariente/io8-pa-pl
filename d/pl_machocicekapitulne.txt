@@ -1,0 +1,6 @@
+@pl_machocicekapitulne|50.7|20.6|pl|Mąchocice Kapitulne
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Ameliówka|h|3|74|Bohdana Kosińskiego 2|26-001||1iy|1eg||1
+Przedwiośnie|h|2|67|Bohdana Kosińskiego 20|26-001||1ka|1eh||1
+Lubrzanka|ah||||||1jp|1ej|o
+Noclegi|mh||||||1gy|1a9|o

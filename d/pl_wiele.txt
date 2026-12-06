@@ -1,0 +1,14 @@
+@pl_wiele|53.8|17.7|pl|Wiele
+Dom Pielgrzyma|h|||Hieronima Derdowskiego|83-441||yb|18e|o
+Domki Kamienna Dolina|mh||||||yf|1ad|o
+Gospodarstwo Agroturystyczne Januszewscy|mh||||||180|sw|o
+Kaszubski Sen|h||||||xe|1ad|o
+Pensjonat Eden|mh|||Kościerska 7|83-441||ys|1ae|o
+Pokoje i Domki Przy Leśniczówce|mh|||Leśna 6|83-441||x7|1b0|o
+Wielewiak|h|||Hieronima Derdowskiego 82|83-441||10i|13z|o
+Wielewski Zakątek|mh||||||yi|1ac|o
+Brązowy|ch||||||17t|sv|mo
+Chalet (nom non renseigné)|ch||||||17z|ss|mo
+Domki u Studzińskich|ch|||Wicka Rogali|||xz|1ae|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17k|1g1|mo
+Zielony|ch||||||17w|t2|mo

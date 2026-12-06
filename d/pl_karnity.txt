@@ -1,0 +1,6 @@
+@pl_karnity|53.6|19.5|pl|Karnity
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zamek-hotel Karnity|h|3|29|10|14-140||149|1qh||1
+Letnisko Chmielówka|mh||||||10b|162|o
+Chalet (nom non renseigné)|ch||||||13o|1qw|mo
+Murawki 15a|ch||||||yc|1ji|mo

@@ -1,0 +1,4 @@
+@pl_wiechlice|51.4|15.4|pl|Wiechlice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pałac Wiechlice|h|4|39|Wiechlice 45B|67-300||1ao|1h9||1
+Hotel Chrobry|h|||Brzozowa 2|||16q|1ex|o

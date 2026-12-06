@@ -1,0 +1,6 @@
+@pl_belchatow|51.2|19.2|pl|Bełchatów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Sport|h|3|52|1-go Maja 63|97-400||19l|1f2||1
+Santin|h|3|24|Mielczarskiego 35c|97-400||1ad|18u||1
+Rezydencja Dwór Polski|h||||||1e8|12z|o
+Tanie Noclegi|mh||||||1fc|x6|o

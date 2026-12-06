@@ -1,0 +1,37 @@
+@pl_gliwice|50.1|18.5|pl|Gliwice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Mikulski|h|3|100|Dąbrowskiego 24|44-100||1j3|1gm||1
+Qubus Hotel Gliwice|h|3|89|Dworcowa 27|44-100|||||1
+Malinowski|h|3|82|Portowa 4|44-100|||||1
+Malinowski Economy|h|3|77|Chodkiewicza 33|44-100||1kj|1hf||1
+Hotel Diament  Plaza Gliwice|h|4|66|Zwycięstwa 30|44-100||1il|1bh||1
+Łabędy|h|2|53|Popiełuszki 11|44-109||1ux|z0||1
+Hostel „Argentum” noclegi Gliwice|ah||50|Generała Józefa Sowińskiego 5|44-121||1ie|118|o
+Royal|h|3|50|Matejki 10|44-100|||||1
+Silvia Gold|h|3|37|Studzienna 8|44-100|||||1
+Diament  Economy|h|3|27|Zwycięstwa 42|44-100||1iv|1bw||1
+Ava|h|2|25|Pszczyńska 113|44-100||1f0|1en||1
+Arsenał|h|3|24|Anny Jagiellonki 68|44-109|||||1
+Modrzewiowy Dwór|h|3|20|Mazowiecka 44|44-105|||||1
+Trzy Światy|h|3|19|Kilińskiego 14a|44-100||1cv|1bb||1
+Dom pomocy społecznej|mh||||44-114||1ec|175|o
+Hostel Malinowski City|ah||||||1vq|zn|o
+Hostel „Familia”|ah|||Dolnej Wsi 45a|44-100||1g2|15d|o
+Hotel Leśny|h||||||1rr|166|o
+Hotel Malinowski Business|h|||Portowa 4|44-102||1l8|17t|o
+Hotel Silvia|h|3||Studzienna 8|44-100||1if|1ao|o
+Io Hotel Gliwice|h|||Wybrzeże Armii Krajowej 12|44-102||1jk|1a8|o
+Noclegi pracownicze Gliwice Amber|h|||Kozielska 72B|44-121||1k8|14v|o
+Pokoje -STUDIO Gliwice|mh|||Jana Śliwki 58|44-102||1lt|19s|o
+Qubus|h|3||Dworcowa 27|44-100||1hw|1b4|o
+2, Beata|ch||||||20c|17i|mo
+3, Iwona|ch||||||20b|17g|mo
+4, Kornelia|ch||||||20d|17l|mo
+5, Krysia|ch||||||20b|17n|mo
+6|ch||||||20f|17m|mo
+7,Irena|ch||||||20c|17q|mo
+8, Ewa|ch||||||20e|17p|mo
+9, Klaudia|ch||||||20d|17s|mo
+Chalet (nom non renseigné)|ch||||||20h|17w|mo
+Maison d'hôtes (nom non renseigné)|mh|||Tarnogórska 114c|||1mi|1h5|mo
+noclegi-gliwice.pl|ap||||||1i9|1b6|mo

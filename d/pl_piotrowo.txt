@@ -1,0 +1,6 @@
+@pl_piotrowo|52.3|16.3|pl|Piotrowo
+Agro-noclegi|mh||||||393|176|o
+Biovilla|mh||||||37x|20i|o
+Biovilla|mh|||77|64-520||3b3|1g6|o
+Chalet (nom non renseigné)|ch||||||1dg|laz|mo
+Odpocznij na Kujawach|ap||||87-860||13a|kni|mo

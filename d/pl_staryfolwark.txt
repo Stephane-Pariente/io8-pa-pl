@@ -1,0 +1,14 @@
+@pl_staryfolwark|52.2|17.4|pl|Stary Folwark
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Agroturystyka|mh||||||eef|17qk|o
+Agroturystyka|mh||||||efe|17qn|o
+Agroturystyka u Aureli|mh||||||ef8|17xe|o
+Czapla|mh||||||ehd|17sl|o
+Holiday|h|||106|||ehy|17qq|o
+Ośrodek Wypoczynkowo-Żeglarski Stary Folwark|mh||||||ei9|17v3|o
+U Grzegorza|mh||||||eh2|17qq|o
+Łukowy Kąt|ah|||44|||ehd|17sg|o
+Azymut|x|1|7|48a|16-412||xr|17e|m|1
+Maison d'hôtes (nom non renseigné)|mh||||||eeq|17mu|mo
+Maison d'hôtes (nom non renseigné)|mh|||55a|||eh4|17ur|mo
+Maison d'hôtes (nom non renseigné)|mh|||50b|||egw|17s9|mo

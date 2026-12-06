@@ -1,0 +1,6 @@
+@pl_turek|51.9|18.3|pl|Turek
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Arkady|h|1|21|Sienkiewicza 25|62-700||d08|fcf||1
+Sława|h|2|11|Komunalna 4|62-700|||||1
+Koloseum|h|3|10|Kaliska 14|62-700||w5|1j2||1
+Eden Restauracja Hotel|h|||Kaliska 90|62-700||ts|1dn|o

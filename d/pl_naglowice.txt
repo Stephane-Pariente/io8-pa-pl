@@ -1,0 +1,4 @@
+@pl_naglowice|0|0|pl|Nagłowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+U Reja|mo|1|13|Jana Pawła II 27|28-362|||||1
+Motel Pod Basztą|mo|2|6|Jana Pawła II 25|28-362|||||1

@@ -1,0 +1,5 @@
+@pl_malakamienica|50.8|15.3|pl|Mała Kamienica
+Antoniów 76|mh||||||tf|1hc|o
+Józefówka|mh|||78|58-512||sx|1t2|o
+MałaKamienica80|mh|||80|58-512||sz|1ss|o
+U Świątków|mh||||||zt|24y|o

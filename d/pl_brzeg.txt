@@ -1,0 +1,15 @@
+@pl_brzeg|50.7|17.3|pl|Brzeg
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Best Western Plus Brzeg Centrum|h|4|60|Wrocławska 5|49-300|||||1
+Arte|h|3|10|Chrobrego 17|49-300||19e|1a7||1
+Lawendowy Ogród|h||8||||124|1eo|o
+Agro-Oaza|ah||||||11s|1fg|o
+Agroturystyka Agata Grzybowska|mh|||111|99-235||85m|amh|o
+Agroturystyka Danuta Majewska|mh||||||1j7|22x|o
+Park Hotel Brzeg|h|4|||||19c|19n|o
+Penzjonat Zofia Demska|mh|||Rzemieślnicza 7|49-300||16m|1f3|o
+Superfala|h||||||8ih|agu|o
+Villa Romeo|h|||Władysława Łokietka 26|49-300||177|1dv|o
+Villa Victoria|mh||||||1f3|1e8|o
+Pensjonat Brzeg|x|1|9|Rzemieślnicza 7|49-300||||m|1
+Chalet (nom non renseigné)|ch||||||1rv|1h6|mo

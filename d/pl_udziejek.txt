@@ -1,0 +1,8 @@
+@pl_udziejek|54.1|22.7|pl|Udziejek
+Agroturystyka Camping "W Dolince"|mh||||||yc|1fe|o
+Agroturystyka Zamkowa Góra|mh||||||11m|1hp|o
+Rybakówka|mh||||||18m|1a0|o
+Hôtel (nom non renseigné)|h||||||xi|xm|mo
+Hôtel (nom non renseigné)|h|||11b|16-404||17x|1ee|mo
+Maison d'hôtes (nom non renseigné)|mh||||||wk|16l|mo
+Maison d'hôtes (nom non renseigné)|mh||||||x0|1dm|mo

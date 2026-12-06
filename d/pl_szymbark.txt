@@ -1,0 +1,6 @@
+@pl_szymbark|54.1|18.0|pl|Szymbark
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Szymbark|h|3|66|Szymbarskich zakładników 12|83-315||t8|tx||1
+Kupperówka|mh|1|14|Kolano 74|83-315||11o|v5|o
+Kuczerówka|mh||9||||121|ud|o
+Hostel Wieżyca|ah||||||x4|z1|o

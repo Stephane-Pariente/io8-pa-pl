@@ -1,0 +1,38 @@
+@pl_stegna|54.2|19.0|pl|Stegna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Drywa|h|2|25|Dworek 26|82-103|||||1
+Apartamenty Pier|mh|||Władysława Sikorskiego 1a|82-103||zi|w3|o
+Baltic Park Apartamenty|h|||Lipowa 32|||13e|vy|o
+Bursztynowe Apartamenty|mh|||Brzozowa 4|||127|ux|o
+Darmat|mh|||Powstańców Warszawy 27|82-103||103|tw|o
+Dom Wczasowy "Tawerna Stegna"|mh|||Morska 13|82-103||13v|w4|o
+Dom Wypoczynkowy Zacisze|mh|||Nowa 14|82-103||10y|up|o
+Kameleon. Wynajem pokoi|h|||Słoneczna 11|82-103||zt|v2|o
+Orle Gniazdo|mh|||Władysława Sikorskiego 9|82-103||zt|w5|o
+Ośrodek Kolonijny "Jagódka"|mh||||||10l|t1|o
+Ośrodek Rehabilitacyjno-Wypoczynkowy "Fala"|h||||||10q|tb|o
+Ośrodek Wypoczynkowy "Bałtyk"|h|||Wczasowa 7|82-103||12n|um|o
+Ośrodek Wypoczynkowy "Karolina"|mh||||||10j|t7|o
+Ośrodek Wypoczynkowy "Kazimierzówka"|h|||Morska 32|82-103||141|wd|o
+Ośrodek Wypoczynkowy "Kobalt"|mh|||Świerkowa 6|||11x|ug|o
+Ośrodek Wypoczynkowy "Krakus I"|h|||Morska 24|||12w|xp|o
+Ośrodek Wypoczynkowy "Natura Park"|h|||Morska 18|||zx|yn|o
+Ośrodek Wypoczynkowy "Ogrodnik"|h|||Lipowa 30|82-103||138|vh|o
+Pensjonat "Horyzont"|mh|||Tadeusza Kościuszki 14|82-103||ze|x1|o
+Pokoje Gościnne Roma|mh|||Nowa 6|82-103||10q|uv|o
+Willa "Kryształ"|mh||||||zu|w2|o
+CAMP Nr 159|x|2||Morska 26|82-103||||m|1
+Camping Nr 180|x|2||Morska 15|82-103||||m|1
+Chalet (nom non renseigné)|ch|||Elbląska 9B|82-103||y6|ux|mo
+Domki Muszelka|ch||||||10c|xr|mo
+Holiday Resort Kabylia|ch||||||12w|y6|mo
+Hubertówka|ch|||Morska 28|||13n|wl|mo
+Hôtel (nom non renseigné)|h||||||zx|x2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||14m|vl|mo
+Maison d'hôtes (nom non renseigné)|mh|||Nowa 10|82-103||10u|uv|mo
+Maison d'hôtes (nom non renseigné)|mh||||||10c|wz|mo
+Maison d'hôtes (nom non renseigné)|mh|||Brzozowa 6|82-103||127|uo|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12x|up|mo
+Ośrodek "Blisko Morza"|ch|||Morska 30|||13u|wr|mo
+Ośrodek Wypoczynkowy Baltica|ap|||Powstańców Warszawy 9B|82-103||100|w8|mo
+Stegna Forest|ap|||Grunwaldzka 1E|||10c|wz|mo

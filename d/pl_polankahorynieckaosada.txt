@@ -1,0 +1,5 @@
+@pl_polankahorynieckaosada|50.1|23.2|pl|Polanka Horyniecka Osada
+Agroturystyka Polanka|mh||||37-620||183|19e|o
+Gospodarstwo Agroturystyczne – U Kossaków|mh||||||1mf|16b|o
+Stadnina Koni|ah||||||189|19h|o
+Szkolne Schronisko Młodzieżowe w Werchracie|ah||||||17w|235|o

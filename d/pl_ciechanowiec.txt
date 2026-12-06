@@ -1,0 +1,6 @@
+@pl_ciechanowiec|52.5|22.3|pl|Ciechanowiec
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Nowodwory|h|3|24|Pałacowa 7|18-230|||||1
+Dworska 24|mh||||||1dw|1j6|o
+Gościniec "Jagoda"|h|||Wojska Polskiego 23|18-230||1cq|1m4|o
+Maison d'hôtes (nom non renseigné)|mh||||||1bj|1jt|mo

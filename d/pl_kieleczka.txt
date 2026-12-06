@@ -1,0 +1,5 @@
+@pl_kieleczka|50.3|18.4|pl|Kieleczka
+HG Hotel Restauracja|h||||||176|wl|o
+Prawdzic Pałac ****|h||||||240|1px|o
+Zajazd Astron|mo|||Poznańska 1|44-187||1q4|1ks|o
+Hôtel (nom non renseigné)|h||||||172|x7|mo

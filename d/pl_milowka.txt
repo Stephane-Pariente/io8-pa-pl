@@ -1,0 +1,9 @@
+@pl_milowka|49.4|15.1|pl|Milówka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Tycjan|h|3|24|Plac  Wolności 7|34-360||177|urq||1
+Milena|h|2|21|Dworcowa 22|34-360||mcq|159||1
+Beskid|h|3|12|J. Kazimierza 122|34-360|||||1
+MiLove|mh||3|Długa 15a|34-360||18k|usm|o
+Stodoła 55|mh||3|Jarców 55|||1an|uvo|o
+Agroturystyka Fajkówka|mh||||||1ho|udv|o
+U Kubiców|mh|||Szare 23|34-373||19d|ult|o

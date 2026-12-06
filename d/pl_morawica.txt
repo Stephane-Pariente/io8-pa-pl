@@ -1,0 +1,6 @@
+@pl_morawica|49.9|19.6|pl|Morawica
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+A4|h|3|32|Morawica 285|32-084|||||1
+Hotel Polin|h|3|32|285|32-084||1dl|18r|o
+Chalet (nom non renseigné)|ch||||||1ho|xb|mo
+Cienista Dolina|ch||||||1ho|xb|mo

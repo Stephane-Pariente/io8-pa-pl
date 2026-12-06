@@ -1,0 +1,5 @@
+@pl_nowedolno|53.8|19.3|pl|Nowe Dolno
+Dolina na Żuławach|h|||46|82-325||1r2|19o|o
+Dworzec Cesarza Wilhelma|h||||||yx|2wf|o
+Folwark Karczemka Wellness & Restaurant|h||||||13b|317|o
+Maison d'hôtes (nom non renseigné)|mh||||||133|30w|mo

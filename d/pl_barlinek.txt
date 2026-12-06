@@ -1,0 +1,20 @@
+@pl_barlinek|52.8|15.0|pl|Barlinek
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Alma & Spa|h|3|49|Strzelecka 6a|74-320|||||1
+Barlinek|h|3|25|Jeziorna 14|74-320||1gr|1of||1
+City Park Barlinek|h|4|10|Rynek 11|72-320|||||1
+Agroturystyka Zachód Słońca|mh||||||1fm|xx|o
+Bukowa Przystań|mh||||||1mj|1qd|o
+Dworek w Dolinie|mh||||||1wi|1nz|o
+Hotel Alma Med & SPA|h|||Strzelecka 6A|74-320||1ho|1pf|o
+Hotel City Park|h|3||Rynek 11|74-320||1h9|1o0|o
+Hotel Limba|h|||Gorzowska 63|74-320||1fv|1lu|o
+Leśny Dom|mh||||||1dr|1r0|o
+Pensjonat Pod Sosnami|mh||||||1ge|1qa|o
+Pod bocianim gniazdem|mh||||||1bi|1fa|o
+Riccardo|mh||||||1sc|2ad|o
+Siedlisko Orlik|mh||||||1vx|1mo|o
+Sonno Noclegi|mh||||||1x1|206|o
+Maison d'hôtes (nom non renseigné)|mh||||||1uz|2de|mo
+OW Janowo|ch||||||1dx|1pz|mo
+Ośrodek Wczasowy Pomorskiego Uniwerystetu Medycznego w Barlinku|ch||||||1fp|1r9|mo

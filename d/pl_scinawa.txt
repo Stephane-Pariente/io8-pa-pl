@@ -1,0 +1,3 @@
+@pl_scinawa|51.3|16.3|pl|Ścinawa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Centrum Turystyki I Kultury|x||5|Kościuszki 1|59-330||vx|y2|m|1

@@ -1,0 +1,8 @@
+@pl_lopuszna|49.3|14.8|pl|Łopuszna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Sosnowa Ostoja|h||30||||1h3|1574|o
+Agroturystyka "Pod Małą Górą"|h|||Długa 46|34-432||1ei|1562|o
+Pensjonat Pstrąg|mh||||||1bz|153v|o
+Pstrąg|x|1|10|Gorczańska 14A|34-432||dz9|1sn|m|1
+Auberge de jeunesse (nom non renseigné)|ah||||||df0|1ff|mo
+Maison d'hôtes (nom non renseigné)|mh||||||df1|1fp|mo

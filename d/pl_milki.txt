@@ -1,0 +1,4 @@
+@pl_milki|53.8|21.6|pl|Miłki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Stara Szkoła Architekci|mh|||Jagodne Wielkie 19|11-513||11m|16u|o
+"teresa"|x|3|10|Marcinowa Wola 2A|11-513||||m|1

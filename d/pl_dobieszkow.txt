@@ -1,0 +1,4 @@
+@pl_dobieszkow|51.7|19.4|pl|Dobieszków
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dobieszków|h|2|44|70|95-010||16l|1hl||1
+Hotel '' Kasor ''|h||||||1ei|1mf|o

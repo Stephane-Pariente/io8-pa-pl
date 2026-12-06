@@ -1,0 +1,4 @@
+@pl_szlembark|49.3|20.1|pl|Szlembark
+Agroturystyka "Jagodowa Polana"|mh|||Na Studzionki 65|34-434||1i6|uv|o
+Agroturystyka Widok|mh|||Na Studzionki 30|34-434||1ee|sz|o
+Dom nad smrekami|mh|||Osiedle Studzionki|34-453||1i4|v5|o

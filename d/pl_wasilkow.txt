@@ -1,0 +1,4 @@
+@pl_wasilkow|53.0|23.0|pl|Wasilków
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Nad Zalewem-budynek C|h|1|23|Białostocka 94-98|16-010|||||1
+Jard|h|||Białostocka 94|16-010||1hu|1hl|o

@@ -1,0 +1,5 @@
+@pl_panienszczyzna|51.1|22.3|pl|Panieńszczyzna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+In Between|h|4|87|Panieńszczyzna 15P|21-002|||||1
+Focus Hotel|h|||15p|21-002||1hh|16l|o
+Wotel Jastków|mh||||||1k6|12f|o

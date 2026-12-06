@@ -1,0 +1,12 @@
+@pl_jarnoltowek|50.1|17.3|pl|Jarnołtówek
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Gorzelanny|h|4|36|Pokrzywna 76|48-267|||||1
+Carina|h|3|21|Pokrzywna 76|48-267|||||1
+Hotel Dębowe Wzgórze|h|3|18|Pokrzywna 48|48-267||1ge|1c3||1
+Agroturystyka Oberówka|mh||3|173|48-267||1d4|ud|o
+Pokoje Gościnne Pod Sosnami|mh||||||1fq|zx|o
+Sala weselna|h||||||1gc|1c6|o
+Ziemowit|h|||204|48-267||1dt|12g|o
+u Agnieszki|mh||||||1gt|z3|o
+Maison d'hôtes (nom non renseigné)|mh|||52|48-267||1g3|yw|mo
+Ośrodek Campingowy""złota Dolina""|x|2||Pokrzywna 25b|48-267||||m|1

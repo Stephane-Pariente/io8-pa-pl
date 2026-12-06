@@ -1,0 +1,8 @@
+@pl_antonin|51.4|17.6|pl|Antonin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Górecznik|h|3|31|Wrocławska 7|63-421||1c2|1s2||1
+Ośrodek Wypoczynkowo-Szkoleniowy "Lbn-Huta"|ah||||||167|133|o
+Pałac myśliwski książąt Radziwiłłów|h|||Pałacowa 1|63-421||wf|1xl|o
+Lido|x|3|8|Wrocławska 6|63-421||||m|1
+Hôtel (nom non renseigné)|h||||||163|12q|mo
+Ośrodek Wypoczynkowy Lido Antonin|ch|||Wrocławska 6|63-421||v5|1x0|mo

@@ -1,0 +1,6 @@
+@pl_szczebrzeszyn|50.5|22.8|pl|Szczebrzeszyn
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Perła Roztocza|h|2|14|Zamojska 35|22-460||1j2|1fc||1
+Klemens|mo|||Słodka 1|||1n8|1mq|o
+Noc w Zameczku|mh|||Zamojska 72h|||1j6|1ft|o
+Szkolne Schronisko Młodzieżowe|ah|||Ogrodowa 14|22-460||1ji|1do|o

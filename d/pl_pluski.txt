@@ -1,0 +1,6 @@
+@pl_pluski|53.4|20.3|pl|Pluski
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Warmia Park|h||53||||1n7|w6|o
+Termy Medical Warmia Park|h|4|50|Pluszna 36|11-034|||||1
+Leśniczówka Różana Polana|ap||2|Klonowa 23|11-034||1lt|149|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1bo|1ca|mo

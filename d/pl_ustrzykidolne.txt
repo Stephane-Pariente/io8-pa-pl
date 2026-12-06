@@ -1,0 +1,24 @@
+@pl_ustrzykidolne|49.3|22.4|pl|Ustrzyki Dolne
+Baza Bieszczady|mh|||Generała Józefa Dwernickiego 6c|38-700||yj|1l5|o
+Bieszczadzka|h||||||104|1fv|o
+Boho House|mh||||||yu|1kj|o
+Helvet|h|||Bełska 14|38-700||10c|1fo|o
+Hotel Laworta|h|3||Nadgórna 107|38-700||114|1io|o
+Hotel Strwiąż|h||||||109|1gj|o
+Hotelik Rejman|h|||Przemysłowa 1C|38-700||xr|1d0|o
+Jasionka|mh||||||xg|1nr|o
+Jasionka 2|mh||||||xl|1ns|o
+Lynks Resort|h|||1 Maja 8|38-700||zx|1f6|o
+Mountain House|mh|||Naftowa 30|38-700||yt|1k8|o
+Noclegi pod Lasem|mh|||Wincentego Pola|38-700||125|1en|o
+PodGromadzyniem.Pl|ah|||29 Listopada 26|38-700||101|1j6|o
+Przystań Gromadzyń|mh||||||xn|1kz|o
+SSM Ustrzyki Dolne|ah|||Witolda Gombrowicza 39|38-700||122|1cr|o
+Szkolne Schronisko Młodzieżowe w Ustrzykach Dolnych|ah||||||120|1d3|o
+U Jakuba|mh|||Wincentego Pola|38-700||121|1f8|o
+Villa Kasztelan|mh|||Wincentego Pola 52|38-700||12c|1eu|o
+Apartamenty Cisza|ap||3|Ignacego Łukasiewicza 6|38-700||121|1cf|mo
+Domki "Na Stoku Laworty"|ch||2|Wincentego Pola 50|38-700||12b|1ey|mo
+Domki Wincentego|ch|||Wincentego Pola 77|38-700||11x|1fa|mo
+Maison d'hôtes (nom non renseigné)|mh||||||z3|1lh|mo
+Na Jasieniu|ch|||Jasień 9A|38-700||x6|1n1|mo

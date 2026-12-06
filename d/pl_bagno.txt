@@ -1,0 +1,13 @@
+@pl_bagno|50.5|16.6|pl|Bagno
+Nad rzeką Wieprz|mh||4|22a|22-470||109|1czf|o
+"Akacja" M. i W. Smędra|mh|||3a|22-470||y4|1d1d|o
+"Cichy Domek" I. Olejko|mh|||1c|22-470||xc|1d1k|o
+Agroturystyka Siołki|mh||||||6v0|166|o
+Carino|mh|||Czeremchowa 7|55-120||6ho|1r8|o
+Noclegi E. Brodziak|mh|||80|22-470||zr|1d4v|o
+Roztoczański Domek|mh||||||xx|1d1c|o
+Chalet (nom non renseigné)|ch||||||10a|1czd|mo
+Chyba Śnisz|ch||||||6h3|1n4|mo
+Hôtel (nom non renseigné)|h||||||6gp|1nv|mo
+Pagaj|ch|||Źródlana 9|||w5|1d1m|mo
+Rózin|ch||||||w5|1d1d|mo

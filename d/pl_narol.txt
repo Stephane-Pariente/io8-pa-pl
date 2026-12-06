@@ -1,0 +1,8 @@
+@pl_narol|50.2|23.2|pl|Narol
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Restauracja Pałacowa|h|2|11|Parkowa 2|37-610|||||1
+Agroturystyka Pod Lasem|mh||||||111|1o6|o
+Pałacowa|h|||Parkowa 2|37-610||18l|114|o
+Agroturystyka|ap||||||122|12o|mo
+ORW Tanew|ch||||||103|19f|mo
+Ośrodek Wypoczynkowy Mamczur Pizuny|ch||||||103|18m|mo

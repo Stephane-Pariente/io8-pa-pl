@@ -1,0 +1,4 @@
+@pl_bielskpodlaski|52.6|23.0|pl|Bielsk Podlaski
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Unibus|h|2|51|Widowska 4|17-100||1cg|1is||1
+Motel (nom non renseigné)|mo||||||12r|1a2|mo

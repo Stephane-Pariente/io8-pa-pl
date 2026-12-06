@@ -1,0 +1,5 @@
+@pl_libiaz|49.9|19.1|pl|Libiąż
+Nata|h|||1 Maja 13b|32-590||1kn|1ry|o
+Nowa Stajnia|mo|||Chrzanowska 14 a|||1m1|1u3|o
+Zajazd Na Rozdrożu|h|||Krakowska 86|32-590||1hp|1ja|o
+Hôtel (nom non renseigné)|h|||1 Maja 13b|32-590||1kn|1ry|mo

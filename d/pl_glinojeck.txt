@@ -1,0 +1,4 @@
+@pl_glinojeck|50.7|18.9|pl|Glinojeck
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Casablanca|h|2|14|Płocka 18|06-450||1hi|10r||1
+Złota Rybka|h|2|13|Górka 1A|06-450|||||1

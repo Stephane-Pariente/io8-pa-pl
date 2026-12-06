@@ -1,0 +1,3 @@
+@pl_komorno|0|0|pl|Komorno
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dworek Pod Czerwonym Bukiem|h|3|23|Harcerska 85|47-214|||||1

@@ -1,0 +1,3 @@
+@pl_zlinice|0|0|pl|Źlinice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel&restauracja Antek - Cukiernia Jaglo|h|3|14|krapkowicka 19|46-061|||||1

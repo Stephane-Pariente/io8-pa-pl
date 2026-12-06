@@ -1,0 +1,10 @@
+@pl_nieborow|51.9|19.9|pl|Nieborów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Rozdroże Nieborów|h|3|34|Nieborów 163C|99-416|||||1
+Agroturystyka|mh||||||1bn|1av|o
+Bolimowanka|h|||Rynek Tadeusza Kościuszki 3|||1d4|21c|o
+Dworek Biała Dama|h|||Aleja Legionów Polskich 2|99-416||1az|1bb|o
+ECO Nieborów|h|||142a|||1ag|1eh|o
+Gospodarstwo Agroturystyczne Stajnia "U Kowala"|mh|||233|99-416||1av|1ch|o
+U Basi|mh|||135 B|99-416||1bf|1cv|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1co|21c|mo

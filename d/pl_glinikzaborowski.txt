@@ -1,0 +1,4 @@
+@pl_glinikzaborowski|49.7|21.6|pl|Glinik Zaborowski
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dwór Maria Antonina|h|3|16|181|38-100||1hx|1ld||1
+Różany Dworek|mh||||||1ys|x9|o

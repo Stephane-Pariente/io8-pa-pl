@@ -1,0 +1,5 @@
+@pl_jorawielka|53.7|21.3|pl|Jora Wielka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Mikołajki Resort Hotel & Spa Jora Wielka|h|3|145|54c|11-730|||||1
+Gościniec Jora|mh|||49|11-730||1bu|1il|o
+Wioska pod żaglami|ch|||49a|11-730||1bx|1ii|mo

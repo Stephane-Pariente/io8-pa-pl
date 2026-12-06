@@ -1,0 +1,3 @@
+@pl_wolarebkowska|51.7|21.4|pl|Wola Rębkowska
+Hotel Elmar|h|||Przemysłowa 60|08-410||1jg|1c6|o
+Chalet (nom non renseigné)|ch||||||1ff|1e0|mo

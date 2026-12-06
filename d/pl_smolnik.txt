@@ -1,0 +1,12 @@
+@pl_smolnik|49.0|22.0|pl|Smolnik
+Kolejowy Smolnik|mh||5||||1xh|x8|o
+Bieszczady Smolnik Cottage|mh||||||1pl|5cv|o
+Całoroczne domki z bali|mh|||23|38-713||1nt|5d1|o
+Latarnia Wagabundy|h||||||1ry|1ab|o
+Nad Wołosatką|mh||||||1h8|5a3|o
+Noclegi przy Cerkwi w Smolniku gm. Komańcza|mh|||23|38-543||217|yc|o
+Szczerbanówka na Maniowie|mh||||||1q3|1je|o
+Agroturystyka pod Kosowcem|ch||||||1jo|56v|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1q1|1jm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1nu|5d2|mo
+Maniówka|ch||||||1r0|1hn|mo

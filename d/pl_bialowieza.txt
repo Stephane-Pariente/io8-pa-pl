@@ -1,0 +1,73 @@
+@pl_bialowieza|52.5|23.7|pl|Białowieża
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Żubrówka|h|4|110|Pałacowa 6|17-230||1jb|13v||1
+Białowieski|h|3|86|Stoczek 218 B|17-230||1iq|1df||1
+Agroturystyka "Pokoje Ireny"|mh||||||1iw|13g|o
+Agroturystyka Bialowieski Raj|mh||||||1hv|12i|o
+Agroturystyka Pod Dębem|mh||||||1eb|111|o
+Apartamenty przy Stacji Paliw|mh||||||1hn|115|o
+Apartamenty przy restuaracji Carskiej|mh|||Stacja Towarowa 4|17-230||1gv|1c5|o
+Bierozka|mh||||||1hs|10j|o
+Cichosza - The Sound Of Silence|mh||||||1jf|18z|o
+Domek Pod Skansenem|mh||||||1ju|11q|o
+Gawra|h||||||1j7|13i|o
+Gospodarstwo Agroturystyczne KONIK POLNY|mh||||||1i4|12d|o
+Gospodarstwo agroturystyczne|mh||||||1i7|12j|o
+Gospodarstwo agroturystyczne|mh||||||1jr|121|o
+Gospodarstwo agroturystyczne|mh||||||1jt|1bl|o
+Gospodarstwo agroturystyczne|mh||||||1kg|17c|o
+Gospodarstwo agroturystyczne|mh||||||1q4|ta|o
+Gospodarstwo agroturystyczne "Świtezianka"|mh||||||1i0|zu|o
+Gospodarstwo agroturystyczne ”131”|mh||||||1js|1a8|o
+Gospodarstwo agroturystyczne ”Bajeczny Domek Noclegowy”|mh||||||1ju|18r|o
+Gospodarstwo agroturystyczne ”DOM POD BOCIANEM"|mh||||||1iy|13a|o
+Gospodarstwo agroturystyczne ”Dom Zajezdny”|mh||||||1jy|18b|o
+Gospodarstwo agroturystyczne ”Domek Pod Żubrem”|mh||||||1i7|13f|o
+Gospodarstwo agroturystyczne ”Domek Zapiecek”|mh||||||1jt|1a4|o
+Gospodarstwo agroturystyczne ”Dziki Nikor”|mh|||Stacja Towarowa 2|17-230||1gc|1ci|o
+Gospodarstwo agroturystyczne ”EKO-Sen”|mh||||||1ke|18a|o
+Gospodarstwo agroturystyczne ”HALINÓWKA”|mh||||||1j5|13a|o
+Gospodarstwo agroturystyczne ”Mera”|mh||||||1k8|18d|o
+Gospodarstwo agroturystyczne ”Nad Stawami”|mh||||||1j5|1ak|o
+Gospodarstwo agroturystyczne ”Nocleg u Kołodzieja”|mh||||||1i0|11v|o
+Gospodarstwo agroturystyczne ”Orfika”|mh||||||1k1|178|o
+Gospodarstwo agroturystyczne ”Pod Gruszą”|mh||||||1io|12t|o
+Gospodarstwo agroturystyczne ”Pod Pszczółką”|mh||||||1jk|1cj|o
+Gospodarstwo agroturystyczne ”Sokół”|mh||||||1iz|13m|o
+Gospodarstwo agroturystyczne ”Sosenka”|mh||||||1k3|178|o
+Gospodarstwo agroturystyczne ”Sosnowy Domek”|mh||||||1hu|106|o
+Gospodarstwo agroturystyczne ”U Heleny i Piotra”|mh||||||1i4|127|o
+Gospodarstwo agroturystyczne ”Wiśniowy Sad”|mh||||||1i1|11j|o
+Kama|mh||||||1jw|18z|o
+Kwatera Agroturystyczna CZAR PUSZCZY|mh||||||1ku|180|o
+Kwatera agroturystyczna "Na skraju"|mh||||||1k7|1as|o
+Kwatera agroturystyczna ”Dębowa Dziupla”|mh||||||1kd|1dp|o
+Kwatera agroturystyczna ”Pod Akacją”|mh||||||1is|1e0|o
+Maciejka|mh||||||1hs|11f|o
+Niezapominajka|mh||||||1jl|1bz|o
+Pod Świerkami|mh||||||1jq|1bc|o
+Pokoje Gościnne "Iryda"|mh||||||1kc|191|o
+Pokoje Gościnne "U Teresy"|mh||||||1ip|13d|o
+Pokoje Gościnne "ŻUBR"|mh||||||1jj|1c9|o
+Pokoje Gościnne BPN|mh||||||1ki|14m|o
+Pokoje Gościnne ”BIAŁOWIESKI ZAKĄTEK”|mh||||||1i5|13e|o
+Pokoje Gościnne ”JAWOR”|mh||||||1jf|13k|o
+Pokoje Gościnne ”OLSIK”|mh||||||1h0|101|o
+Pokoje Gościnne ”Romir”|mh||||||1ka|18i|o
+Pokoje gościnne "Pod Szumiacą Topolą"|mh||||||1ij|13s|o
+Pokoje gościnne ,,Cztery Pory Roku"|mh||||||1hu|10z|o
+Przytulny Kąt|mh||||||1kc|17d|o
+Stoczek|mh||||||1jw|188|o
+Słoneczko|mh||||||1jw|18w|o
+U Prababci Olgi - Domek w Białowieży|mh||||||1jp|1ad|o
+Unikat|h||||||1k4|17g|o
+Wejmutka|mh||||||1j5|156|o
+Żubrowe Sioło|mh||||||1kq|1aj|o
+Chalet (nom non renseigné)|ch||||||1jl|1ee|mo
+Gospodarstwo Agroturystyczne ”PL.OUTBACK”|ap|||Graniczna 13|||1ib|16v|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1hv|109|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1jw|18r|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1jm|1bu|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1qh|se|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1q7|uc|mo
+U Michała|x|1||Krzyże 11|17-230||||m|1

@@ -1,0 +1,14 @@
+@pl_nowydwormazowiecki|52.3|20.5|pl|Nowy Dwór Mazowiecki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Royal Hotel|h|4|27|Szpitalna 93|05-160|||||1
+Hotel Sokołowska|h|3|15|Thommee 15|05-102|||||1
+Modlińska Apartaments|h||4|Modlińska 8|05-100||zw|1mu|o
+Hotel Modlin Conference & Spa|h||||||14d|1h8|o
+Hotel Sokołowska Airport Modlin|h|||Generała Wiktora Thommée 15|||13t|1io|o
+Hotel pracowniczy "Magistrat"|h|||Warszawska 6|05-100||109|1nc|o
+Hotelik|mh||||||14f|1ja|o
+Modlin Palace|h|||Gabriela Boduena 2|05-160||113|19e|o
+Pokoje Gościnne Anna Airport Modlin|ah|||Aleja Jana Pawła II 27|05-102||15p|1lq|o
+Quadrans Hostel|ah||||||13q|1kh|o
+Villa Modlin Airport|h|||Mieszka I 116|05-102||152|1mu|o
+Hôtel (nom non renseigné)|h|||Mieszka I 18|05-102||137|1jw|mo

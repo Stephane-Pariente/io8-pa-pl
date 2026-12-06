@@ -1,0 +1,8 @@
+@pl_piaseczno|51.9|20.9|pl|Piaseczno
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel De Silva Piaseczno|h|3|134|Puławska 42|05-500|||||1
+La - musica|h|2|17|Asfaltowa 27|05-500||16i|188||1
+De Silva|h|||Puławska 42|05-500||1fr|xn|o
+Green Town Noclegi|ah||||||1df|11e|o
+Hôtel (nom non renseigné)|h||||||15k|vt|mo
+Motel (nom non renseigné)|mo||||||17t|14p|mo

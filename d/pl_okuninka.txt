@@ -1,0 +1,56 @@
+@pl_okuninka|51.3|23.4|pl|Okuninka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Perłowy|h|3|28|Okuninka IX-6|22-200||1iz|14v||1
+Panorama|h|3|28|Okuninka VIII-12|22-232||1ht|13r||1
+Biały Dwór|h|3|25|Okuninka IV/174|22-200|||||1
+Villa Słoneczna|mh||15||||1kd|11z|o
+Apartamenty Kapitanka|mh|||Turystyczna 209|22-200||1it|14r|o
+Babie Lato Okuninka - Noclegi i Restauracja|h|||Turystyczna 195|22-200||1jo|14p|o
+Czarno & Biało|mh||||||1i1|13v|o
+Domki Sokół II|mh|||Brzegowa 9|22-200||1hj|12a|o
+Hotel Sanvit Lake Resort & Spa|h|||Turystyczna 386|22-200||1hf|zc|o
+Hotel i Spa - Rusałka|h|||Turystyczna 196|22-200||1ik|14a|o
+Mirabelka Ośrodek wczasowy|h||||||1k5|14e|o
+Niebieskie Migdały|mh|||Turystyczna 205|22-200||1j2|150|o
+Niebieskie Migdały - Ośrodek Okuninka nad Jeziorem Białym|mh||||||1j3|156|o
+Noclegi Pod Lipami|mh|||Zaciszna 15|22-200||1l7|11q|o
+Okuninka Noclegi - Zielone Wzgórze|h||||||1kq|10z|o
+Okuninka Noclegi Jezioro Białe ARC-Grup|mh|||Turystyczna 90|22-200||1ks|10y|o
+Okuninka Palace|h||||||1kx|zv|o
+Osada Rybacka|mh|||Turystyczna 193|22-200||1jp|14h|o
+Ośrodek Rehabilitacyjno-Wczasowy Astur|h||||||1i3|xk|o
+Ośrodek Wczasowy Słoneczny Brzeg|mh|||Turystyczna 176|22-200||1jl|14f|o
+Ośrodek Wypoczynkowy PKS|mh|||X-480|22-232||1h3|113|o
+Pensjonat Bankowy|h||||||1hs|13m|o
+Pensjonat Ewelka|mh|||Orchowska 15|22-200||1lk|10z|o
+Pensjonat Świtezianka|mh|||Żeglarska 24|22-200||1hu|yf|o
+Pod Swierkiami|h|||Olszynki 112|22-200||1jv|10h|o
+Pokoje do wynajęcia - ZŁOTY KURCZAK|mh||||||1ju|13i|o
+Sanset APART|mh|||Żeglarska 13|22-200||1hn|xz|o
+Szkolne Schronisko Młodzieżowe Krokodyl w Okunince|ah||||||1l9|xo|o
+ToTu Apartamenty|mh|||Srebrna 12|22-200||1l4|11d|o
+ToTu Domek|h|||Srebrna 8|22-200||1l1|119|o
+Zielona Sowa|h|||Rekreacyjna 4|22-200||1jz|142|o
+"Vanilla" Pokoje i Apartamenty Nad Brzegiem Jeziora Okuninka|ap|||Turystyczna 360C|22-200||1hc|10j|mo
+Apart House Okuninka|ch||||||1ho|y3|mo
+Apartamenty JAMAR|ch|||Perełki 3|22-200||1kx|102|mo
+Apartamenty, pokoje "Pod Świerkami”|ap|||Turystyczna 65|22-200||1kh|125|mo
+Chalet (nom non renseigné)|ch||||||1je|zm|mo
+Chalet (nom non renseigné)|ch|||Perełki 16A|22-200||1ks|zo|mo
+Chalet (nom non renseigné)|ch||||||1jr|14g|mo
+Domki 888|ch|||Orchowska 19|22-200||1ln|114|mo
+Domki Letniskowe "Niezapominajka"|ch||||||1jh|14g|mo
+Domki Letniskowe Bartek|ch|||Turystyczna 197|22-200||1jm|14s|mo
+Domki Letniskowe U Franka|ch|||Zaciszna 7|22-200||1le|119|mo
+Dragon Okuninka|ch|||Turystyczna 336|22-200||1h2|11b|mo
+Maison d'hôtes (nom non renseigné)|mh|||Tarasiuki 14|22-200||1ho|14j|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1h8|16f|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ju|145|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1jf|14q|mo
+OKUNEX - domek nr 1|ch|||Łęgowa 5A|22-200||1jj|zs|mo
+OKUNEX - domek nr 2|ch|||Wodna 9|22-200||1jw|110|mo
+OKUNEX - domek nr 3|ch|||Lazurowa 10|22-200||1k1|110|mo
+Ostoja Okuninka|ch||||||1i7|147|mo
+Pod Filarami Okuninka Noclegi|ch||||||1kh|13r|mo
+Tam Gdzie Zawsze|ch|||Turystyczna 384|22-200||1ha|zj|mo
+WILLA GAJA Apartamenty , pokoje z łazienkami|ch|||Turystyczna 360B|22-200||1h9|10p|mo

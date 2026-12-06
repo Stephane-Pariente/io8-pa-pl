@@ -1,0 +1,3 @@
+@pl_boszkowo|0|0|pl|Boszkowo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Sułkowski Conference Resort|h|3|74|dworcowa 15|64-140|||||1

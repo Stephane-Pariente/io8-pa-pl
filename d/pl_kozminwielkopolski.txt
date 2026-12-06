@@ -1,0 +1,4 @@
+@pl_kozminwielkopolski|51.5|17.3|pl|Koźmin Wielkopolski
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Kosma|h|4|30|klasztorna 70|63-720||2k7|17l||1
+Igloo|h||||||1j3|186|o

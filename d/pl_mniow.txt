@@ -1,0 +1,3 @@
+@pl_mniow|50.9|20.3|pl|Mniów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Dudek|h|3|18|Leśna 2|26-080||u8|1gz||1

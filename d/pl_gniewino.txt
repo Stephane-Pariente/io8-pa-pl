@@ -1,0 +1,4 @@
+@pl_gniewino|54.6|17.9|pl|Gniewino
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Mistral Sport|h|4|113|Sportowa 1|84-250||uv|ww||1
+APartament Piaskowa|mh||2||||vw|tb|o

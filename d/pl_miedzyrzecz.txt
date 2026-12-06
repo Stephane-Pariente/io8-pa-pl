@@ -1,0 +1,12 @@
+@pl_miedzyrzecz|52.3|15.4|pl|Międzyrzecz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Restauracja "tequila"|h|1|30|Stoczniowców Gdańskich 1970 1|66-300|||||1
+Neo|h|1|23|Malczewskiego 2|66-300|||||1
+S3|mo|2|17|Kazimierza Wielkiego 69|66-300|||||1
+Willa Starosty|h|3|10|Mieszka I 24|66-300||13e|1cx||1
+Hostel "NAD OBRĄ"|ah||||||17k|1ph|o
+Jumar|mo|||Kazimierza Wielkiego 69|66-300||18w|1b0|o
+Ośrodek Wypoczynkowy Archimedes-Tourist Hotel|mh||||||1gx|146|o
+Pensjonat Pod Strzechą|mh|3|||||1g6|13f|o
+Tequila|h|||Stoczniowców Gdańskich 1970 1|||13u|1fa|o
+Recepcja "Nad Obrą"|ch|||Leśna 10|66-300||17g|1pk|mo

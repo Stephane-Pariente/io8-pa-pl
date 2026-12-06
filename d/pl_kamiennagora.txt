@@ -1,0 +1,7 @@
+@pl_kamiennagora|50.6|15.8|pl|Kamienna Góra
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Krokus|h|2|26|Słoneczna 7|58-400||1ee|1t4||1
+Karkonosze|h|2|18|Jana Pawła II 33|58-400||1fc|1q8||1
+Zajazd Zachęta|mh||17|Jeleniogórska 41|58-400||1dt|1oe|o
+Krokus|h|2|10|Parkowa 1B|58-400||1ee|1t4||1
+Przystań nad Bobrem|ch||||||16a|1fu|mo

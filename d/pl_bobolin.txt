@@ -1,0 +1,15 @@
+@pl_bobolin|54.2|16.2|pl|Bobolin
+Bursztyn|h|||Bursztynowa 1|76-156||1ga|11h|o
+Pensjonat Jędruś|mh||||||1g0|102|o
+Rafa|h||||||1hm|13y|o
+U Adriana|mh|||Bałtycka 24|76-156||1g3|10m|o
+Willa Quatro|mh|||Darłowska 15|76-156||1hw|162|o
+Chalet (nom non renseigné)|ch||||||1g0|10x|mo
+Domki w kratę|ch|||Bałtycka 18|76-156||1fv|10v|mo
+Gościniec Bobolin|ch|||Bałtycka 26|76-156||1g6|10k|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ht|148|mo
+Marbella Domki nad morzem|ch|||Nadmorska 13|76-156||1gn|10s|mo
+Morza Szum|ch||||||1g5|10q|mo
+O.W. Sunset|ch||||||1fy|10r|mo
+Plaża i Las|ch|||Darłowska 69|76-156||1gl|11g|mo
+Pod Brzozami|ch||||||1g7|10o|mo

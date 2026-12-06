@@ -1,0 +1,8 @@
+@pl_jedlnialetnisko|51.2|21.1|pl|Jedlnia-Letnisko
+Dom Weselny Jagiellonka|mh||||||21m|20j|o
+Dom weselny Pałacyk Mariaż|mh||||||1fz|1gu|o
+Dwór Jakuba|mh||||||21f|21o|o
+Wodnik|mo||||||1tt|1mp|o
+Chalet (nom non renseigné)|ch||||||1r1|1ja|mo
+Maison d'hôtes (nom non renseigné)|mh|||Siczki 1A|26-630||1wp|1pn|mo
+Maison d'hôtes (nom non renseigné)|mh|||Radomska 102|||1tj|1n8|mo

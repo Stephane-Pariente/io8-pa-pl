@@ -1,0 +1,122 @@
+@pl_hel|54.4|18.6|pl|Hel
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Halo Hel|h||64|Boczna 11|84-150||1mn|1jg|o
+Hel|h|4|59|Steyera 48|84-150||1ka|1lq||1
+Domek w parku Hel|mh||3|Komandora Zbigniewa Przybyszewskiego 7|84-150||1m1|1ka|o
+Admirał Nelson|h|||Wiejska 62|84-150||1kp|1kb|o
+Aleksandra|mh|||Portowa|84-150||1lo|1jg|o
+Andrzej Dzikowski|mh|||Wiejska|84-150||1k0|1kx|o
+Apartmany Sun & Snow Cypel Helski|h|||Kuracyjna 11|84-150||1je|1m8|o
+Atol|mh|||Admirała Steyera|84-150||1l4|1li|o
+Baltic Sands Aparthotel - North House|ap|||Stefana Żeromskiego 13|84-150||1kx|1kr|o
+Bartosz i Lato|mh||||||1kq|1kq|o
+Bałtyckie Pokoje|mh|||Leśna 7c/8|84-150||1kk|1le|o
+Bursztyn|mh|||Admirała Steyera 40|84-150||1km|1lm|o
+Chata Konkelów|mh|||Kuracyjna|84-150||1jy|1ky|o
+Claudia|mh|||Leśna|84-150||1ke|1lp|o
+Cypel|mh|||Generała Władysława Sikorskiego|84-150||1mb|1iu|o
+Czarny Kormoran|mh|||Bursztynowa 9|84-150||1nn|1kp|o
+Domek|mh|||Generała Władysława Sikorskiego|||1m4|1je|o
+Domek Latarnika|mh|||Bałtycka 7|84-150||1jn|1mz|o
+Dorjan|mh|||Boczna|84-150||1ma|1jf|o
+Duna|mh|||Morska|84-150||1lc|1jv|o
+Foka|mh|||Leśna 9A|84-150||1ke|1lm|o
+Fregata|mh|||Wiejska 104|84-150||1kc|1ko|o
+Garbiec|mh|||Generała Władysława Sikorskiego|84-150||1ma|1j0|o
+Garbiec|mh|||Stefana Żeromskiego|84-150||1ks|1kv|o
+Green House|mh||||||1ks|1lk|o
+Gwiazda Morza|mh|||Leśna|84-150||1ke|1ln|o
+Hanna Duchnowska|mh|||Leśna 1|84-150||1kc|1ky|o
+Helios|mh|||Lipowa 2|84-150||1lx|1jh|o
+Helmix|mh|||Wiejska|84-150||1lh|1k4|o
+Herta|mh|||Leśna|84-150||1ka|1l0|o
+Irys|mh|||Wiejska|84-150||1l7|1k8|o
+Jadzieńka|mh|||Kuracyjna|84-150||1jv|1l2|o
+Jagoda|mh|||Komandorska|84-150||1ml|1k8|o
+Jolanta Gafka|mh|||Boczna|84-150||1mh|1je|o
+Katarzyna Pietkiewicz|mh|||Wiejska|84-150||1l0|1kk|o
+Korona|mh|||Admirała Steyera 14B|84-150||1l5|1lh|o
+Laguna|mh|||Stefana Żeromskiego 18|84-150||1ks|1l1|o
+Leśna Przystań|mh|||Leśna|84-150||1k7|1mz|o
+Marina|mh|||Wiejska|84-150||1kc|1kr|o
+Marlin|mh|||Lipowa|84-150||1lu|1ji|o
+Marta|mh||||||1lo|1jq|o
+Maximus|mh|||Leśna|84-150||1kn|1li|o
+Mikołajek|mh|||Plażowa|84-150||1ly|1j4|o
+Muszelka|mh|||Wiejska 13|84-150||1le|1k8|o
+Nad Zatoką|mh|||Lipowa|84-150||1lu|1jg|o
+OW Albatros|mh|||Helska|84-150||1y4|17m|o
+Perła Helu|mh|||Plażowa|84-150||1lz|1j6|o
+Pies Morski|mh|||Wiejska 81A|84-150||1km|1ky|o
+Pod Brzózką|mh|||Wiejska|84-150||1ky|1kh|o
+Pod Różą|mh|||Boczna|84-150||1md|1jc|o
+Pokoje gościnne|mh|||Leśna|84-150||1ke|1lq|o
+Pokoje gościnne Hanna Kubicka|mh|||Lipowa|84-150||1lr|1je|o
+Rewita Jurata - Delfin|h||||||24l|zn|o
+Rewita Jurata - Jantar|h||||||241|ym|o
+Rozgwiazda|mh|||Leśna 11B|84-150||1kp|1ld|o
+Ryta|mh||||||1m7|1iv|o
+Różany Ogród|mh|||Leśna|84-150||1k9|1mz|o
+Studencka Baza Socjalna UG|mh||||||1ll|1js|o
+U Latarników|mh|||Bałtycka|84-150||1jc|1mx|o
+U Maryli|mh|||Leśna|84-150||1kr|1lg|o
+U Stasi|mh|||Leśna|84-150||1ke|1ls|o
+U Sylwii|mh|||Wiejska 104|84-150||1kc|1km|o
+Urszula|mh|||Generała Władysława Sikorskiego|84-150||1m3|1jg|o
+Vhm|mh|||Leśna|84-150||1ke|1lt|o
+Villa Kaszub|mh|||Admirała Steyera|84-150||1kp|1lp|o
+Villa Leon|mh||||||1m9|1j6|o
+Villa NOVA|mh|||Admirała Steyera|84-150||1kp|1lp|o
+W.Z.W. "Delfin"|h|||Helska 2|84-150||24s|z8|o
+Wanoga 2|mh|||Wiejska|84-150||1kf|1kl|o
+Willa Cecylia|mh|||Stefana Żeromskiego 17a|84-150||1kx|1l0|o
+Willa Fala|mh|||Generała Władysława Sikorskiego|84-150||1ly|1jc|o
+Willa Sternik|mh|||Admirała Steyera|84-150||1kn|1lr|o
+Willa Urszula|mh|||Generała Władysława Sikorskiego|84-150||1lz|1ji|o
+Willa Wodnik|mh|||Lipowa|84-150||1lv|1jf|o
+Willa Złota|mh|||Stefana Żeromskiego 21|84-150||1kv|1kr|o
+Wynajem pokoi|mh||||||1kv|1kg|o
+Zatoczka|mh|||Wiejska|84-150||1lw|1jn|o
+AMW Rewita Kormoran|ch||||||1ri|1co|mo
+Agnest|ap|||Wiejska|84-150||1kw|1kw|mo
+Apartamentowiec|ap||||||1kl|1la|mo
+Apartamenty|ap||||||1no|1kj|mo
+Apartamenty Na Wydmach|ap|||Wydmowa 1|84-150||1nr|1kx|mo
+Appartement touristique (nom non renseigné)|ap||||||1k5|1lf|mo
+Appartement touristique (nom non renseigné)|ap||||||1l2|1lj|mo
+Appartement touristique (nom non renseigné)|ap||||||1kt|1kd|mo
+Appartement touristique (nom non renseigné)|ap||||||1lz|1km|mo
+Appartement touristique (nom non renseigné)|ap||||||1lf|1ks|mo
+Appartement touristique (nom non renseigné)|ap||||||1kn|1ld|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Szkolna|84-150||1lo|1k3|mo
+Barbara|ap|||Wiejska|84-150||1l0|1kr|mo
+Chalet (nom non renseigné)|ch||||||1n6|1jp|mo
+Chata Rybacka|ap||||||1l2|1ke|mo
+Domek KAROL|ch|||Wiejska|84-150||1l5|1k2|mo
+Domek Na Helu|ap|||Leśna|84-150||1kp|1lh|mo
+Domek Przy Latarni|ch|||Bałtycka|84-150||1jm|1n0|mo
+Domki "Wioska Rybacka"|ch|||Leśna|84-150||1kj|1ln|mo
+Domki Letniskowe "Nad Zatoką"|ch|||Kuracyjna 1|84-150||1j5|1lf|mo
+Domki Pod Czereśniami|ch||||||1l9|1jz|mo
+Domy Rybackie|ch||||||1r8|1d7|mo
+Gola|ap||||||1k4|1lf|mo
+Helanka|ap||||||1kn|1l8|mo
+Helchata|ap||||||1k8|1lm|mo
+Helska Mesa|ap||||||1l0|1kc|mo
+Helski Apt.|ap||||||1ls|1jp|mo
+Helski Brzeg|ap|||Kuracyjna 26|84-150||1j9|1lr|mo
+Helski Domek|ap|||Wiejska|84-150||1kk|1kg|mo
+Kantal|ap||||||1mf|1jk|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wiejska|84-150||1lb|1k7|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wiejska|84-150||1kk|1kn|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wiejska 130|84-150||1k1|1kw|mo
+Maison d'hôtes (nom non renseigné)|mh|||Boczna|84-150||1md|1jg|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kaszubska|84-150||1l4|1ku|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wiejska|84-150||1lp|1jq|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kapitańska|84-150||1mg|1kj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||24l|zj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1rc|1ck|mo
+Oktopus|ap||||||1k6|1ll|mo
+Osada W Helu - Dw Lp.|ap|||Wiejska 75|84-150||1kn|1ko|mo
+Tropic|ap|||Boczna|84-150||1mg|1jj|mo
+apt.Sole|ap||||||1kx|1lc|mo

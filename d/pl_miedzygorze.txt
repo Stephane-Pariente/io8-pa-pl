@@ -1,0 +1,34 @@
+@pl_miedzygorze|50.1|16.6|pl|Międzygórze
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Całoroczny Dom Wczasowy - Gigant|mh|||Sanatoryjna 5|57-514||10a|1a0|o
+Chata Lidia|mh|||Wojska Polskiego 27|57-514||y9|16d|o
+Chatka Puchatka|mh|||Wojska Polskiego 16|57-514||zu|17g|o
+Czarodziejka|mh|||Śnieżna 12|57-514||z2|1c1|o
+Dolina Wilczki|mh|||Śnieżna 7|57-514||za|1b3|o
+Dom Nad Wodospadem|mh|||Wojska Polskiego 12|57-514||zs|18f|o
+Krokus|mh|||Wojska Polskiego 21|57-514||z5|167|o
+Maciejówka|mh|||Wojska Polskiego 20|57-514||103|12l|o
+Noclegi "Kaskada"|mh|||Śnieżna 18|57-514||yi|1ck|o
+Orańska|mh|||Wojska Polskiego 25a|57-514||xg|167|o
+Ośrodek Wczasowy "Słoneczna"|mh|||Sanatoryjna 2|57-514||zw|19v|o
+Pensjonat Sarenka|mh|||Sanatoryjna 6|57-514||10h|1a5|o
+Pod Błękitnym Dachem|mh|||Wojska Polskiego 13|57-514||zs|15x|o
+Pod Dobrym Humorem|mh|||Wojska Polskiego 21A|57-514||z8|167|o
+Pokoje u Daniela|mh|||Śnieżna 4b|57-514||ze|1b0|o
+Rancho u Bolka|mh|||Pocztowa 6|57-514||xf|19q|o
+Schronisko Stodoła|ah||||||122|1bi|o
+Słoneczna Willa|mh|||Śnieżna 27|57-514||xr|1fa|o
+Watra|mh|||Śnieżna 18a|57-514||y6|1cu|o
+Wichrowe Wzgórza|mh|||Wojska Polskiego 11|57-514||zl|167|o
+Willa Millenium|mh|||Wojska Polskiego 9|57-514||zi|19c|o
+Willa Róż|mh|||Śnieżna 14|||yw|1c6|o
+Willa Trebla|mh|||Sanatoryjna 9|57-514||10k|1al|o
+Willa Weronika|mh|||Śnieżna 8|57-514||z5|1be|o
+Złoty Róg|mh|||Wojska Polskiego 3|57-514||zn|19l|o
+Na Śnieżniku|x||11|Śnieżna 37|57-514||||m|1
+Alpejski Dwór|x|2|8|Sanatoryjna 13|57-211||10y|1ax|m|1
+Maison d'hôtes (nom non renseigné)|mh|||Śnieżna 13|57-514||yy|1c2|mo
+Villa Klara|ap|||Sanatoryjna 12|57-514||10j|1aw|mo
+Villa Pepita|ap|||Sanatoryjna 15|57-514||10h|1b6|mo
+Villa Titina|ap|||Sanatoryjna 14|57-514||10j|1b1|mo
+Śnieżna Chatka|ap||||||124|1bw|mo

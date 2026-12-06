@@ -1,0 +1,13 @@
+@pl_konary|50.3|17.0|pl|Konary
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pałac Domaniowski|h|4|35|8|26-432||8lp|tod||1
+Pałac W Konarach|h|3|20|Konary 43|28-130||147|tii||1
+Apartamenty nad Zalewem Domaniowskim|h||||||8n9|tl9|o
+Dom Wędkarza|mh||||||8gq|thz|o
+Dworek Nad Zalewem|mh||||||8mx|tkp|o
+Gospodarstwo Pomocnicze Wojewódzkiego Zarządu Melioracji i Urządzeń Wodnych w Warszawie - ddział w Radomiu|mo||||||8ol|to3|o
+Patchworkowe Siedlisko|ah||||||81b|tj2|o
+Pałac Konary|h|||15|57-130||2q7|16h|o
+Restauracja Hotel Ostoja|h||||||853|tmu|o
+Chalet (nom non renseigné)|ch||||||8hw|tmv|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2uu|1q8|mo

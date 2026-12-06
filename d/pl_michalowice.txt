@@ -1,0 +1,3 @@
+@pl_michalowice|50.0|19.8|pl|Michałowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Szary Residence|h|3|40|Parkurowa 1|32-091||161|1dp||1

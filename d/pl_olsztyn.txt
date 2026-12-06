@@ -1,0 +1,51 @@
+@pl_olsztyn|50.6|16.8|pl|Olsztyn
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Przystań Hotel & Spa|h|4|150|Żeglarska 4|10-160||oju|s60||1
+Warmiński Hotel & Conference|h|3|135|Kołobrzeska 1|10-442||oj2|sh8||1
+Hampton by Hilton Olsztyn|h|3|105|Aleja Marszałka Józefa Piłsudskiego 34|10-450||oi0|sgr|o
+Hotel Hp Park|h|3|100|Warszawska 119|10-701||dw0|1bs||1
+Hotel Omega|h|3|97|Sielska 4a|10-802|||||1
+Hotel Kopernik|h|3|83|Warszawska 39|10-081|||||1
+Hotel Na Skarpie|h|2|82|Gietkowska 6A|10-170||ok4|scp||1
+Focus Hotel Premium|h|4|80|Partyzantów 89|10-527||ojq|sdz|o
+Hotel Pirat|h|2|46|Bałtycka 95|10-180|||||1
+Tiffi Boutique Hotel|h|3|43|Żeglarska 7|10-160|||||1
+Hotel Dyplomat|h|4|28|Dąbrowszczaków 28|10-540||ojs|sgd||1
+Hotel Wileński|h|4|27|Ryszarda Knosały 5|10-015||ohl|sdv||1
+Hotel "pod Zamkiem"|h|2|17|Nowowiejskiego 10|10-162||oiy|scv||1
+Przystań Warmia|h|2|17|Żeglarska 6|10-160|||||1
+Best Western Plus Hotel Olsztyn Old Town|h|3||Aleja Warszawska 37|10-081||oh3|sc4|o
+Bursa Nr 4|ah|||Żołnierska 15|10-558||ohh|shh|o
+Bursa nr 1 w Olsztynie|ah|||Bałtycka 37|10-144||okt|s5s|o
+Bursa nr 2 w Olsztynie|ah|||Bałtycka 37a|10-144||okd|s6q|o
+Bursa nr 3 w Olsztynie|ah|||Wincentego Pstrowskiego 5|10-049||ofr|sg0|o
+Dom Anderssona|ah|||Aleja Warszawska 42/1|10-084||ogu|sbj|o
+Dworek św. Antoniego|mh||||||13i|j0n|o
+Hostel Wysoka Brama|ah|||Plac Jedności Słowiańskiej 1|||oin|sdm|o
+Hotel Kur|h|||Bałtycka 89|||onv|s04|o
+Hotel Manor|h|||Kanarkowa 47|11-041||oqr|rwv|o
+Hotel Żak|h||||||ock|s8f|o
+Hotelik|ap|||Bałtycka 44|||omh|s34|o
+Noclegi Skałka|mh|||Zielona 29|42-256||156|j10|o
+Noclegi u Krzysztofa|ah|||Kłosowa 145|10-818||of2|rvz|o
+Polsko-Niemieckie Centrum Młodzieży Europejskiej|h|||Okopowa 25|||oih|sck|o
+Szkolne Schronisko Młodzieżowe Obiekt nr 1 przy ul. Kościuszki|ah|||Tadeusza Kościuszki 72/74|||oi0|sfw|o
+Szkolne Schronisko Młodzieżowe Obiekt nr 2 "Relaks"|ah|||Żołnierska 13b|10-558||ohg|sgh|o
+Tyrolski|ah||||||oil|sd8|o
+U sąsiada|h|||Dębowa 6|||ok4|s5m|o
+Villa Pallas|h|||Żołnierska 4|||ohg|sg2|o
+Willa Park Apartamenty|h|||Ryszarda Knosały 1a|||ohs|sea|o
+Ziołowa Dolina|mh||||||ovs|rpn|o
+Pensjonat U Jacka|x|3|8|Wodna 1c|10-190||||m|1
+Appartement touristique (nom non renseigné)|ap|||Jana Boenigka 7d|||o9h|sl6|mo
+Appartement touristique (nom non renseigné)|ap||||||om6|sg6|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Żołnierska 15|10-558||ohh|shk|mo
+Camping Pirat|x|2||Bałtycka 95|10-180||||m|1
+Hôtel (nom non renseigné)|h|||Wodna 1c|||omi|s1m|mo
+Hôtel (nom non renseigné)|h|||Żeglarska 7|||ojq|s5i|mo
+Maison d'hôtes (nom non renseigné)|mh|||Górna 7|||ohr|scn|mo
+Maison d'hôtes (nom non renseigné)|mh|||Świętej Puszczy 6|42-256||133|j0n|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12j|j0m|mo
+Na Jurajskim Szlaku|ap|||Kacpra Karlińskiego 24|42-256||14h|j3y|mo
+Nostalgia noclegi|ap||||||omm|s37|mo
+Zacisze|ap||||||15b|j16|mo

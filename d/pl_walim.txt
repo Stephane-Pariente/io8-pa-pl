@@ -1,0 +1,8 @@
+@pl_walim|50.5|16.3|pl|Walim
+Biała Sowa|mh|||Wiejska 21|58-320||1pi|15d|o
+Pod Starym Puchaczem|mh|||Kardynała Stefana Wyszyńskiego 8|58-320||1jd|139|o
+Słoneczna Dolina|mh|||Kolonia Górna 6|58-320||1ie|118|o
+Zajazd Hubert|h||||||1hw|143|o
+Maison d'hôtes (nom non renseigné)|mh|||Kolonia Górna 2|58-320||1i2|11n|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kardynała Stefana Wyszyńskiego 90|58-320||1pl|w5|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wiejska 19|58-320||1pg|15i|mo

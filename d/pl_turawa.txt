@@ -1,0 +1,15 @@
+@pl_turawa|50.6|17.9|pl|Turawa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Zacisze|h|3|23|Biwakowa 2|46-045|||||1
+Zielony|h|2|17|Biwakowa 24|46-045|||||1
+Zajazd Leśny|mo||6||||182|x0|o
+Dworek Jana|h||||||1os|1zu|o
+Ośrodek Wypoczynkowy "WODNIK"|h|||Cicha 1|46-045||te|1ru|o
+Ośrodek wypoczynkowy "Peters"|h|||Spacerowa 2|46-045||u1|1pi|o
+Zajazd Jowisz|h|||Spacerowa 6|46-045||ue|1pk|o
+Chalet (nom non renseigné)|ch||||||122|1vw|mo
+Chalet (nom non renseigné)|ch||||||te|1sv|mo
+Chalet (nom non renseigné)|ch||||||u7|1ql|mo
+Chalet (nom non renseigné)|ch||||||to|1jx|mo
+Chalet (nom non renseigné)|ch|||Wędkarska 5A|46-045||uj|1ln|mo
+Turawa Ostoja / Domki letniskowe nad jeziorem / Noclegi w Turawie|ch|||Pływacka 3|46-045||12e|1qm|mo

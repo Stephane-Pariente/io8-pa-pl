@@ -1,0 +1,4 @@
+@pl_gackiosiedle|50.3|20.4|pl|Gacki-Osiedle
+Gacek|h||11|3b|28-400||15a|1g9|o
+Gościnne Gospodarstwo Agroturystyczne "Nad Nidą"|ah||5||||14z|1fw|o
+Zacisze Ośrodek Szkoleniowo Wypoczynkowy|h||||||16n|15x|o

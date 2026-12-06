@@ -1,0 +1,20 @@
+@pl_wolkowyja|49.2|22.2|pl|Wołkowyja
+Bieszczadzka Przystań|mh||||||120|1l7|o
+Maison d'hôtes (nom non renseigné)|mh||5|Osiedle Jawory 22|38-610||103|1oc|mo
+Chalet (nom non renseigné)|ch|||Zacisze 2|38-610||11j|1ld|mo
+Chalet (nom non renseigné)|ch|||Osiedle Jawory 24A|38-610||102|1og|mo
+Chalet (nom non renseigné)|ch||||||131|1kq|mo
+Chalet (nom non renseigné)|ch|||Bieszczadzka 1F|38-610||145|1mo|mo
+Chalet (nom non renseigné)|ch||||||10h|1o0|mo
+Chalet (nom non renseigné)|ch||||||101|1p3|mo
+Chalet (nom non renseigné)|ch||||||10u|1m8|mo
+Chalet (nom non renseigné)|ch||||||10n|1iw|mo
+Chalet (nom non renseigné)|ch||||||10v|1ji|mo
+Chalet (nom non renseigné)|ch||||||11d|1lx|mo
+Chalet (nom non renseigné)|ch||||||142|1k7|mo
+Chalet (nom non renseigné)|ch||||||134|1k1|mo
+Chalet (nom non renseigné)|ch||||||11p|1kn|mo
+Chalet (nom non renseigné)|ch|||Słoneczna 48C|38-610||123|1lt|mo
+Chalet (nom non renseigné)|ch||||||11v|1mn|mo
+Chalet (nom non renseigné)|ch||||||119|1oa|mo
+Chalet (nom non renseigné)|ch||||||11n|1qj|mo

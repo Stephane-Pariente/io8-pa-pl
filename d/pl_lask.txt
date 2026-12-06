@@ -1,0 +1,8 @@
+@pl_lask|51.4|19.0|pl|Łask
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Columna Medica|h|4|59|Wakacyjna 8|98-100||1mp|1nx||1
+Hotel Graf **|h||||||1mt|1ix|o
+Jamboł|mo||||||1kt|1g7|o
+Kolumna Park|h||||||1nt|1om|o
+Kominek|mo|||Borowikowa 4|98-100||1hw|18n|o
+Zajazd Kolumna|h|||Iglasta 8|98-100||1nj|1mq|o

@@ -1,0 +1,3 @@
+@pl_lobez|53.5|15.5|pl|Łobez
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Świętoborzec|h|3|12|świętoborzec 1|73-150||wh|uu||1

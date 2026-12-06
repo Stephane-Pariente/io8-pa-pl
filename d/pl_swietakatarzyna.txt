@@ -1,0 +1,28 @@
+@pl_swietakatarzyna|50.7|20.7|pl|Święta Katarzyna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Agroturystyka Agro-Jaga|mh||5||||1l9|1dy|o
+Agroturystyka Jolanta|mh||||||1q6|1f3|o
+Agroturystyka Na Polanie|mh||||||1nv|1eu|o
+Agroturystyka Szyszkowska|mh||||||1mx|1fd|o
+Agroturystyka przy stajni|mh||||||1ja|19v|o
+Dom Gościnny Marysieńka|mh||||||1li|1el|o
+Dom Wycieczkowy Jodełka|h||||||1k2|1d6|o
+Domek Bursztyn|mh|||Świętokrzyska 35A|26-010||1mi|1fs|o
+Domek Całoroczny|mh||||||1o9|1ec|o
+Domki W Puszczy|mh||||||1ni|1i5|o
+Gościniec Pod Lasem|mh||||||1lp|1ev|o
+Na Szlaku|mh||||||1jx|1du|o
+Noclegi Świętokrzyskie W Dolinie Wilkowskiej,, Pod Jeleniami " ***|mh||||||1pl|1cu|o
+Ośrodek Wypoczynkowy "Jodełka"|h|||Kielecka 3|26-010||1k3|1d5|o
+Pensjonat Łysica|h|||Kielecka 23a|26-010||1k9|1du|o
+Pensjonat Łysica Wellness & Spa ****|mh||||||1k9|1du|o
+Pokoje Gościnne Lena|mo||||||1kp|1ea|o
+Pokoje Gościnne Matysek Anna|mh||||||1js|1dp|o
+Polana pod Łysicą|mh|||Kielecka 68|26-010||1n6|1hp|o
+Schronisko Młodzieżowe Tanie Spanie|ah|||Świętokrzyska|26-010||1ln|1eo|o
+Willa pod Złotą Morwą|mo||||||1ko|1ez|o
+Zajazd Baba Jaga|mh||||||1l7|1el|o
+Łysica|x|4|11|Kielecka 23A|26-010||||m|1
+Daleko Od Szosy|ch||||||1lh|1c3|mo
+Oaza|ch||||||1ng|15p|mo
+Twórczy Kąt|ch||||||1lh|1dk|mo

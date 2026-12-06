@@ -1,0 +1,8 @@
+@pl_nowaruda|50.4|16.3|pl|Nowa Ruda
+Hotelik Nova Renoma|h||9|Kłodzka 22|57-402||12l|20s|o
+Anaberg Pokoje i Restauracja|mh||||||1aj|1j3|o
+Dom Wypoczynkowy „Sport Centrum”|h|||Kłodzka 16|57-402||12v|20k|o
+Dwór Górny|h|||Kościelna 30|57-400||1di|1in|o
+Jankowa Osada|mh||||||102|1or|o
+Romantika|h|||Plac Grunwaldzki 3|57-400||1ee|1k2|o
+Willa Gutenberg|mh|||Mikołaja Kopernika 10|57-400||1e5|1kl|o

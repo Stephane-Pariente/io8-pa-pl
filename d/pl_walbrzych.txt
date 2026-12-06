@@ -1,0 +1,26 @@
+@pl_walbrzych|50.6|16.1|pl|Wałbrzych
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Ibis Styles Wałbrzych|h|3|130|1 Maja 70|58-300||1a0|18z||1
+Aqua-zdrój|h|3|62|Ratuszowa 6|58-304|||||1
+Maria|h|3|57|Wrocławska 134b|58-306|||||1
+Biały|h|1|53|Piotra Wysockiego 45|58-304|||||1
+Marysieńka|h|4|53|Wrocławska 134b|58-306|||||1
+Książ|h|3|43|ul. Piastów Śląskich 1|58-306|||||1
+A`propos|h|3|20|Wieniawskiego 82|58-309||1od|1d6||1
+Zamkowy|h|3|19|Piastów Śląskich 1|58-306||1vl|1hq||1
+Przy Oślej Bramie|h|3|10|Piastów Śląskich 1|58-300||1vp|1hw||1
+Adamski dworek|mh||||||1qq|1k8|o
+Arkadia|h||||||1od|1jg|o
+Dworek Adamski|mh|||Szymona Fabiana 20|58-306||1qq|1k8|o
+Harcówka|mh||||||1bi|1f6|o
+Hotel Aqua Zdrój Wałbrzych|h|3||Ratuszowa 6|58-304||1fe|16d|o
+Noclegi|mh|||Równoległa 2|58-306||1pi|1f5|o
+Noclegi Andersa|ah|||Generała Władysława Andersa 155|58-304||1hj|16x|o
+Noclegi Poza Szlakiem|mh|||11 Listopada 19a|||1er|1gq|o
+Pieprzyk|h|||Ogrodowa 17|58-306||1o5|1g3|o
+Sezonowe Szkolne Schronisko Młodzieżowe JULIA w Wałbrzychu|ah|||Piotra Wysockiego 11A|58-300||1bi|1c5|o
+villa art|mh|||Czerwonego Krzyża 1|58-300||1ch|1cv|o
+Internat Julia Przy Zespole Szkół Nr 4 W Wałbrzychu|x||14|WYSOCKIEGO 11a|58-300||||m|1
+Apartamenty centrum|ap||||||19x|1d9|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1r0|1l3|mo
+Noclegi Wałbrzych Centrum|ap|||Plac Magistracki 5|58-300||1ai|1ee|mo

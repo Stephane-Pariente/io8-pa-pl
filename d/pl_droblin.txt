@@ -1,0 +1,4 @@
+@pl_droblin|52.0|22.8|pl|Droblin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dwór Droblin|h|4|10|Droblin 80|21-542||11t|1dz||1
+Stanica rowerowa Wygnanki|mh|||Wygnanki 42|08-205||13r|xf|o

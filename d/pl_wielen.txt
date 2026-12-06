@@ -1,0 +1,30 @@
+@pl_wielen|51.8|16.0|pl|Wieleń
+Chatka 1|mh||||||19r|1xs|o
+Chatka 10|mh||||||19m|1yc|o
+Chatka 2|mh||||||19r|1xu|o
+Chatka 3|mh||||||19q|1xw|o
+Chatka 4|mh||||||19q|1xy|o
+Chatka 5|mh||||||19o|1y3|o
+Chatka 7|mh||||||19o|1y5|o
+Chatka 8|mh||||||19n|1y7|o
+Chatka 9|mh||||||19n|1y9|o
+Nad Biedronką|h|||Stanisława Staszica 1|64-730||8f2|1ba|o
+Ośrodek Autentycznego Wypoczynku 'Relaks'|mh|||Wczasowa 52|64-234||16f|1kp|o
+Trzy Jeziora|mh|||Wczasowa|64-234||16l|1jp|o
+Chalet (nom non renseigné)|ch||||||17k|1gu|mo
+Domek 1|ch||||||19g|1xw|mo
+Domek 2|ch||||||19h|1xv|mo
+Domek 3|ch||||||19i|1xu|mo
+Domek 4|ch||||||19i|1xs|mo
+Domek 5|ch||||||19h|1xi|mo
+Domek 6|ch||||||19f|1xk|mo
+Domek 7|ch||||||19g|1xn|mo
+Domek 8|ch||||||19e|1xo|mo
+Hôtel (nom non renseigné)|h||||||199|1y9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||174|1gf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||19c|1xk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||163|1f8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15n|1fa|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17k|1gq|mo
+Maison d'hôtes (nom non renseigné)|mh||||||176|1hn|mo
+Maison d'hôtes (nom non renseigné)|mh||||||171|1ic|mo

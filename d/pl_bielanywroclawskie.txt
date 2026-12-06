@@ -1,0 +1,7 @@
+@pl_bielanywroclawskie|50.9|16.8|pl|Bielany Wrocławskie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Orient Palace|h|3|32|Kłodzka 14|55-040||zo|19z||1
+Bielany|h|3|31|Klecińska 3|55-075||14m|1b7||1
+EndHotel|h|||Sosnowa 34|55-040||zf|19t|o
+Hotel A4|h|||Zimowa 1|55-040||zr|1ak|o
+Q Hotel|h||||||160|1d1|o

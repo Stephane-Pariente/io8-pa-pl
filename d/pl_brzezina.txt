@@ -1,0 +1,6 @@
+@pl_brzezina|51.0|16.6|pl|Brzezina
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pałac Brzezina|h|3|20|Parkowa 2|55-330||1ki|1sq||1
+Zamek Wojnowice|h||||||1iy|1i9|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1xn|1wd|mo
+Chalet (nom non renseigné)|ch||||||1xl|1wf|mo

@@ -1,0 +1,8 @@
+@pl_wolimierz|50.8|15.2|pl|Wolimierz
+Agroturystyka Alchemik|h|||129|59-820||182|vs|o
+Agroturystyka Chata na Borowinowej|mh|||Wolimierz 5|||153|zr|o
+Agroturystyka Przydębie|mh||||||158|y0|o
+Agroturystyka Przylesie|mh|||2|59-814||14i|zb|o
+Agroturystyka przy Stawach|mh|||4|||14x|zp|o
+DoWoli|mh|||51|59-820||15l|wv|o
+Pension Educare|mh|||155|59-814||18y|u5|o

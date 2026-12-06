@@ -1,0 +1,12 @@
+@pl_insko|53.2|15.2|pl|Ińsko
+Folwark Bytowo Stara Mleczarnia|mh||||||141|2nn|o
+Hotel Palac Nad Jedziorem|h||||||20o|11x|o
+Ośrodek Wypoczynkowy Krokus|mh|||Spacerowa|73-140||1xf|2rf|o
+Ośrodek Wypoczynkowy Maxbud|mh||||||1xk|2rf|o
+Ośrodek Wypoczynkowy PROMYK|mh||||||1x7|2rp|o
+Pensjonat Stella|mh||||||wx|1yl|o
+Tergieniówka|mh||||||15e|1su|o
+Camping Ekodar|ch||||||1ap|2is|mo
+Hôtel (nom non renseigné)|h||||||1u9|2o7|mo
+Letnisko Wisola|ch||||||1ln|2nm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ta|2ps|mo

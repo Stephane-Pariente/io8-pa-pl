@@ -1,0 +1,22 @@
+@pl_ostrowwielkopolski|51.4|17.5|pl|Ostrów Wielkopolski
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Borowianka|h|2|37|Limanowskiego 134|63-400||21x|2jf||1
+Hotel Villa Royal|h|3|35|Sienkiewicza 2a|63-400||1x3|2dn||1
+Hotel Komeda|h|3|31|Ks. Kompałły 9|63-400||1w8|2gr||1
+Borowianka|h|3|24|Limanowskiego 134|63-400||21x|2jf||1
+Polonia|h|3|23|rynek 34|63-400||1xb|2fo||1
+Borowianka|h|1|20|Limanowskiego 134|63-400||21x|2jf||1
+Granada|h|1|19|Wrocławska 93|63-400||1tn|2fe||1
+Malwa|h|2|17|Krotoszyńska 179|63-400||1zp|23r||1
+Restauracja - Hotel Pod Dębami|h|3|13|poznańska 86|63-400|||||1
+Hotel & Restauracja Bankietowa|h|2|11|Rejtana 71|63-400||1vk|24u||1
+Hotel "Pod dębami"|h|||Poznańska 86|63-400||22y|2bm|o
+Hotel Platan|h|||Poznańska 74|63-400||21z|2bq|o
+Noclegi|ah||||63-400||1wk|2m5|o
+Noclegi|ah||||63-400||21l|2jx|o
+Omega|h|2||Raszkowska 24|63-400||1xv|2fa||1
+Restauracja i Hotel KARDAMON|h||||||1cq|1jj|o
+Stal|h|||Janusza Kusocińskiego 1|63-400||1xs|2j7|o
+Auberge de jeunesse (nom non renseigné)|ah|||Towarowa 11|63-400||1wl|2d7|mo
+Hôtel (nom non renseigné)|h||||||2aq|2oz|mo
+Maison d'hôtes (nom non renseigné)|mh||||||27x|2nu|mo

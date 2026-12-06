@@ -1,0 +1,4 @@
+@pl_szamotuly|52.5|16.4|pl|Szamotuły
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Maraton|h|1|16|Sportowa 6|64-500||si|1hm||1
+Szamotuly Youth Hostel|h||||||vs|1fx|o

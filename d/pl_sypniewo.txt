@@ -1,0 +1,5 @@
+@pl_sypniewo|52.7|16.9|pl|Sypniewo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Sypniewo|h|3|37|Sypniewo 1|64-830||1sk|1cx||1
+Chalet (nom non renseigné)|ch||||||1dq|1ob|mo
+Chalet (nom non renseigné)|ch||||||1dn|1n7|mo

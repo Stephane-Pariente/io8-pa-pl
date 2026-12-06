@@ -1,0 +1,6 @@
+@pl_mloszowa|50.0|19.3|pl|Młoszowa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Antares|mo||16|Pierwsza 13|32-540||15c|1eg|o
+Lech|mo|1|10|Krakowska 130|32-546||167|1fq||1
+Chalet (nom non renseigné)|ch|||Krakowska 223C|32-546||151|1ll|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15v|1h6|mo

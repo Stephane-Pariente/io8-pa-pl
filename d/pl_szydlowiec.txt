@@ -1,0 +1,10 @@
+@pl_szydlowiec|51.0|20.7|pl|Szydłowiec
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Pod Dębem|h|3|13|Rynek Wielki 5|26-500||1qa|17j||1
+Szkolne Schronisko Młodzieżowe Skałka|ah||11|Tadeusza Kościuszki|26-500||1mj|180|o
+Hotel Primagor|h|3|10|Spódzielcza 2C|26-500|||||1
+Balaton|h||||||20v|1ln|o
+Hotel „Oleńka”|h||||||1ha|18p|o
+Zajazd Świerczek|h||||||1yl|1is|o
+Szkolne Schronisko Młodzieżowe|x||11|Kościuszki 39A|26-500||||m|1
+Motel (nom non renseigné)|mo||||||20v|1lk|mo

@@ -1,0 +1,13 @@
+@pl_laskowa|49.6|19.3|pl|Laskowa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Sara|h|2|22|Laskowa 787|34-602|||||1
+Trawers|h|2|20|Laskowa 697|34-602||1db|8n4||1
+Linda|mh||3|Wiejska 47|32-640||2yc|19o|o
+Agroturystyka Faron|mh||||||1fb|8yv|o
+Agroturystyka Millerówka|mh||||||1ez|931|o
+Domek Nad strumykiem|mh||||||19h|8xm|o
+Hotel-Restauracja SARA|h|||787|34-602||1f7|8mn|o
+Chalet (nom non renseigné)|ch||||||2x2|19i|mo
+Chalet (nom non renseigné)|ch||||||2ya|19o|mo
+Chalet (nom non renseigné)|ch||||||31k|1ix|mo
+Domki Bajka|ch|||Bukowa 2|32-640||2wz|19k|mo

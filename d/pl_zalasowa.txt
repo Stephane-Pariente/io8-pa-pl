@@ -1,0 +1,5 @@
+@pl_zalasowa|49.8|21.0|pl|Zalasowa
+Bajcykówka|mh|||Juliusza Słowackiego 28|33-159||v4|14w|o
+Pensjonat Panorama|h||||||rv|w6|o
+Chalet (nom non renseigné)|ch||||||z4|10q|mo
+Maison d'hôtes (nom non renseigné)|mh|||Piastowska 190|33-159||rv|w6|mo

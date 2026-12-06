@@ -1,0 +1,3 @@
+@pl_ksiazwielki|50.3|20.0|pl|Książ Wielki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zameczek|h|1|10|Warszawska 13|32-210||14a|130||1

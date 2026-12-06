@@ -1,0 +1,92 @@
+@pl_jastrzebiagora|54.7|18.1|pl|Jastrzębia Góra
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Astor Sporthotel|h|3|118|Rozewska 35|84-104|||||1
+Hotel Astor|h|3|109|Rozewska 38|84-104||10u|1og|o
+Szafir|h|3|45|Droga rybacka 54 54|84-104|||||1
+La Siesta|h|2|32|Droga Rybacka 58|84-104||10z|1l8||1
+Faleza|h|3|31|Klifowa 5|84-104||111|1rf||1
+Activia|h|3|23|Kisterów 12|84-104|||||1
+Ara|h|2|23|Rozewska 4a|84-104||110|1kz||1
+Willa Onyks|mh||20||||115|1jn|o
+Porto Bello Apartamenty|mh||16|Jałowcowa 4|84-104||100|1nt|o
+Europa|h|2|13|Topolowa 9|84-104|||||1
+"Topola" Ośrodek Wypoczynkowy Politechniki Śląskiej|mh||||||10a|1nb|o
+Aisza|mh|||Kuracyjna 49|84-104||zh|1qs|o
+Andrzejówka|mh|||Lawendowa 4|84-104||zq|1nm|o
+Apart Hotel Residence|h|||Sanatoryjna 1|84-104||102|1og|o
+Arkadia Lido|mh|||Hieronima Derdowskiego 8|84-104||10p|1n0|o
+Avir|mh|||Kisterów 6|84-104||zw|1rn|o
+BIGfoot|mh|||Jasna 14|84-104||10p|1ll|o
+Basieńka|mh|||Stefana Czarnieckiego 9|84-104||zg|1lh|o
+D.W. Pasja|mh|||Zdrojowa 9B|84-104||100|1i8|o
+Dom Jastrzębia|mh|||Hieronima Derdowskiego 13|84-104||10l|1n7|o
+Dom Wczasowy Marlon|mh|||Stefana Czarnieckiego 3|84-104||zj|1lo|o
+Dom wczasowy VIS|h|||Królewska 13|84-104||10g|1ij|o
+Domki apartamentowe MEWA|mh|||Jałowcowa 5|84-104||104|1nv|o
+Eleonora|mh|||Droga Rybacka 47|84-104||10v|1l2|o
+Faro|mh|||Kuracyjna 35|84-104||zg|1qf|o
+Fregata|mh|||Bałtycka 30|84-104||11b|1h3|o
+Frąckowiak Gerda i Leopolda|mh|||Bukowa 4|84-104||10u|1ii|o
+Hotel Neptun|h|||Pucka 2|84-104||10q|1ja|o
+Jagiellonka|mh|||Jasna 11|84-104||10p|1ls|o
+Janina Dom Wczasowy|mh|||Droga Rybacka 10|84-104||zl|1m4|o
+Jubilat. Ośrodek wypoczynkowy|h||||||10o|1hl|o
+K2|mh|||Stefana Czarnieckiego 6A|84-104||zn|1lk|o
+KLIF Ośrodek Wczasowy|h|||Bukowa 7|84-104||10o|1i0|o
+Kamieniczka ELM|mh|||Droga Rybacka 55|84-104||10y|1l0|o
+Kaprys|mh|||Jasna 12|84-104||10r|1lj|o
+Kaskada Comfort Villa|mh|||Wiejska 9|84-104||zc|1mt|o
+Klaudia|mh|||Wiejska 11|84-104||zd|1mv|o
+Kliwer|mh|||Wilków Morskich 20|84-104||106|1rf|o
+Krystyna|mh|||Topolowa 1|84-104||zf|1mw|o
+Laguna|mh|||Nad Potokiem 4|84-104||10b|1ns|o
+Marko|mh|||Przedwiośnia 12|84-104||zn|1mg|o
+Marmas|mh||||||10r|1jl|o
+Mistral|mh|||Wrzosowa 14|84-104||101|1l1|o
+Nocleg Ryś|mh||||||109|1ny|o
+Noclegi KASZEBE|mh|||Wiejska 23|84-104||zp|1ns|o
+Ostoja|mh|||Topolowa 31|84-104||102|1n9|o
+Ośrodek Helios|h||||||10h|1k4|o
+Ośrodek Promenada|h||||||11d|1ji|o
+Ośrodek Wczasowy Trzy Korony|mh|||Towarzystwa Przyjaciół Dzieci 13|84-104||zq|1l7|o
+Ośrodek Wczasowy Żeglarz|h||||||10i|1it|o
+Ośrodek Wypoczynkowy "Gillette Poland" S.A.|mh|||Żeglarska 4|84-104||10m|1io|o
+Ośrodek Wypoczynkowy DIUNA|mh|||Polna 6|84-104||10a|1i7|o
+Papaj Resort|h||||||115|1j0|o
+Pokoje Daria|mh|||Towarzystwa Przyjaciół Dzieci 10|84-104||zu|1lb|o
+Primavera Conference & Spa (building B)|h|||Rozewska 42|84-104||10n|1ph|o
+Riva|mh||||||zx|1rj|o
+Royal|mh|||Topolowa 18|84-104||zv|1n3|o
+Szaman Morski|mh|||Wilków Morskich 2|84-104||zx|1s3|o
+To-Tu|mh|||Kuracyjna 47|84-104||zg|1qo|o
+U Franciszka|mh|||Lawendowa 8|84-104||zy|1ne|o
+U Kortasów|mo|||Rozewska 13|84-104||10l|1r6|o
+Willa Alga|mh|||Wrzosowa 2|84-104||103|1ll|o
+Willa Anka|mh|||Uzdrowiskowa 7|84-104||zs|1oa|o
+Willa Aqua|mh|||Wilków Morskich 4|84-104||zz|1rz|o
+Willa Avena|mh|||Lawendowa 1|84-104||zm|1nj|o
+Willa Barbara|mh|||Topolowa 22|84-104||zx|1n9|o
+Willa Grande|mh|||Kuracyjna 23|84-104||zf|1ps|o
+Willa Kotwica|mh|||Radosna 20|84-104||105|1j8|o
+Willa Malinka|mh|||Towarzystwa Przyjaciół Dzieci 16|84-104||zt|1l0|o
+Willa Pionier|mh|||Wilków Morskich 8|84-104||101|1rv|o
+Willa Victor|mh|||Bałtycka 33|84-104||11g|1gz|o
+Kojak|x|1|11|Topolowa 9 13|84-104||||m|1
+Chalet (nom non renseigné)|ch||||||10f|1gm|mo
+Domki Betina|ch|||Kuracyjna 9A|84-104||zm|1pe|mo
+Domki Brzozowy Gaj|ch|||Zygmunta III 4|84-104||108|1mq|mo
+Domki Cała Naprzód|ch||||||za|1kr|mo
+Domki Jasna Polana|ch||||||10i|1o1|mo
+Domki Latarnika|ch||||||10e|1sf|mo
+Domki Na Dobrym Kursie|ch|||Zbożowa 16K|84-104||z5|1ks|mo
+Jastrzębia Marina|ch|||Kuracyjna 13A|84-104||zg|1pd|mo
+Lisi Jar|ap||||||zw|1r5|mo
+Maison d'hôtes (nom non renseigné)|mh|||Topolowa 2|84-104||zh|1n1|mo
+Maison d'hôtes (nom non renseigné)|mh|||Droga Rybacka 14|84-104||zp|1m1|mo
+Maison d'hôtes (nom non renseigné)|mh||||||zz|1oe|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wiejska 18|84-104||zn|1nz|mo
+Maison d'hôtes (nom non renseigné)|mh||||||10e|1hq|mo
+Nr 1|ch||||||109|1mp|mo
+Nr 2|ch||||||109|1mo|mo
+Nr 3|ch||||||109|1mn|mo
+Willa Abrazja|ap|||Klifowa 10|84-104||10t|1rj|mo

@@ -1,0 +1,2 @@
+@pl_kotki|50.4|20.7|pl|Kotki
+Jedionowy Dworek|mh||7|128|28-100||x7|11c|o

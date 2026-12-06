@@ -1,0 +1,6 @@
+@pl_jemielno|51.3|16.4|pl|Jemielno
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Schronisko Pod Lipami|mh|||41|56-209||1qh|12y|o
+Pod Lipami Lokalna Baza Turystyczna|x||15|41|56-209||||m|1
+Nocleg w Jurtach|ch||||||1is|ux|mo
+Noleg w Tipi|ch||||||1is|uu|mo

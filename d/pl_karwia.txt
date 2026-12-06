@@ -1,0 +1,80 @@
+@pl_karwia|54.7|18.0|pl|Karwia
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Willa Złota|h|2|14|Wojska Polskiego 19|84-105||107|1mr||1
+Apartamenty u Piekarzowej|mh|||Wojska Polskiego 1D|84-105||107|1q6|o
+Aqua|mh|||Mokra 11|84-105||zo|1le|o
+Bliźniak|mh|||Cicha 9|84-105||zp|1n9|o
+Bryza|mh|||Nadbałtycka 16|84-105||103|1p8|o
+Chatka Morska|mh|||Nadbałtycka 2|84-105||103|1og|o
+Dalia|mh|||Błękitna 8|84-105||zr|1lr|o
+Fortunat|mh|||Wojska Polskiego 18|84-105||10d|1lj|o
+Idalia|mh|||Stokrotki 4|84-105||zn|1om|o
+Interal|mh||||||zw|1p4|o
+Iris|mh|||Drzewiarzy 24a|84-105||zl|1kb|o
+Izba u Jędrusia|mh|||Konwalii 12|84-105||zy|1py|o
+Joanna|mh|||Stokrotki 12|84-105||zl|1pa|o
+Kaletówka|mh|||Miła 1|84-105||106|1nt|o
+Kamena|mh|||Hoża 1|84-105||106|1o5|o
+Kleks|mh|||Nadbałtycka 25|84-105||107|1py|o
+Krysia|mh|||Wojska Polskiego 7|84-105||106|1nb|o
+Laguna|mh|||Reprezentacyjna 11|84-105||zw|1oy|o
+Lambis|mh|||Nadbałtycka 18|84-105||103|1pc|o
+Larapunta|mh|||Zimowa 3|84-105||zn|1lk|o
+Latarnik|mh|||Błękitna 2|84-105||zw|1ls|o
+Lawendowe Domki|mh||||||zv|1kn|o
+Lidjan|mh|||Rybaków 3|84-105||107|1li|o
+Luxor|mh|||Reprezentacyjna 6|84-105||zz|1ou|o
+Magda|mh|||Reprezentacyjna 10|84-105||zu|1os|o
+Matik|mh|||Hoża 2|84-105||106|1nz|o
+Matiz|mh|||Rybaków 20|84-105||105|1lc|o
+Morszczyn|mh|||Mikołaja Kopernika 13|84-105||zy|1mh|o
+Nemo 2|mh|||Konwalii 9|84-105||101|1pq|o
+Nikola|mh|||Wojska Polskiego 43|84-105||10a|1lb|o
+Panasz|mh|||Śmiała 2|84-105||106|1oa|o
+Panda|mh|||Relaksowa 38|84-105||zf|1ka|o
+Paulina|mh|||Nadbałtycka 12|84-105||102|1p0|o
+Pensjonat Batory|h|||Północna 1|84-105||102|1or|o
+Pensjonat Dworek|mh|||Wiosenna 10|84-105||zd|1lz|o
+Pensjonat Klaudia|h|||Wojska Polskiego 83|84-105||10g|1iq|o
+Pensjonat Perła|mh||||||107|1ot|o
+Pensjonat Piast|mh|||Kolorowa 6|84-105||zr|1n0|o
+Piccolo|mh|||Śmiała 1|84-105||107|1of|o
+Pod Gryfami|mh|||Reprezentacyjna 1|84-105||107|1p1|o
+Pod Złotym Żaglem|mh|||Reprezentacyjna 15|84-105||zs|1p3|o
+Pokoje Gościnne "Rudzki"|mh|||Zimowa 9|84-105||ze|1li|o
+Pokoje Gościnne "Rybak"|mh|||Kolorowa 5|84-105||zw|1my|o
+Posejdon|mh||||||z5|1mm|o
+RAFA pokoje goscinne|mh|||Jesienna 9|84-105||zg|1lu|o
+Siello|mh|||Mikołaja Kopernika 29|84-105||zf|1mk|o
+Solaris|mh|||Stokrotki 2|84-105||zo|1og|o
+Stacja Bałtyk|mh|||Reprezentacyjna 6A|84-105||100|1ou|o
+U Beaty|h|||Relaksowa 25|84-105||zd|1kh|o
+Villa Interal Karwia|h||||||zw|1p4|o
+Villa Leosta|mh||||||zm|1n8|o
+Willa "Fenix"|mh|||Nadbałtycka 4|84-105||103|1oj|o
+Willa Agnes|mh|||Stokrotki 17|84-105||zo|1pd|o
+Willa Aleksandra|mh||||||z3|1ml|o
+Willa Bałtyk|mh||||||107|1on|o
+Willa Cedron|mh|||Miła 3|84-105||106|1np|o
+Willa Jagoda|mh|||Mokra 16|84-105||zs|1le|o
+Willa Julia|mh|||Reprezentacyjna 7|84-105||zz|1p4|o
+Willa Kama|mh|||Stokrotki 14|84-105||zl|1pd|o
+Willa Karwia|mh|||Wojska Polskiego 5|84-105||106|1ne|o
+Willa Ksawi|mh|||Mokra 12|84-105||zr|1lj|o
+Willa Nadmorska|mh|||Stokrotki 6|84-105||zn|1oq|o
+Willa Niko|mh|||Ekologiczna 5|84-105||101|1pn|o
+Willa Nova|mh|||Ekologiczna 15|84-105||zl|1po|o
+Willa Port|mh|||Jaskrów 11|84-105||zv|1pu|o
+Willa Sara|mh|||Błękitna 6|84-105||zs|1lr|o
+Willa di Mare|mh|||Konwalii 11|84-105||102|1pu|o
+Zefir|mh|||Nadbałtycka 23|84-105||107|1pu|o
+Zofia|mh||||||zl|1nc|o
+u Agnieszki|mh|||Relaksowa 24|84-105||zm|1kb|o
+Nautilus|x|2|41|Stokrotki 1|84-105||zs|1og|m|1
+Maison d'hôtes (nom non renseigné)|mh|||Drzewiarzy 3|84-105||101|1l0|mo
+Maison d'hôtes (nom non renseigné)|mh|||Letnia 4|84-105||zd|1lu|mo
+Maison d'hôtes (nom non renseigné)|mh|||Relaksowa 17|84-105||zs|1ki|mo
+Maison d'hôtes (nom non renseigné)|mh|||Zimowa 2|84-105||zm|1la|mo
+Maison d'hôtes (nom non renseigné)|mh|||Konwalii 10|84-105||zx|1pu|mo
+Maison d'hôtes (nom non renseigné)|mh|||Reprezentacyjna 8|84-105||zx|1os|mo
+OW Sęk|ch|||Wojska Polskiego 43a|84-105||zz|1l0|mo

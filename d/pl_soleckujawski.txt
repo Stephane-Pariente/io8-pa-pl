@@ -1,0 +1,8 @@
+@pl_soleckujawski|52.8|18.0|pl|Solec Kujawski
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Autos|h|3|34|Powstańców 19|86-050|||||1
+Hotel Leśny|h|2|27|Leśna 64|86-050|||||1
+Dobre z Lasu|h|3|||||20z|1np|o
+Hotel Restauracja Autos|h|3||Unii Europejskiej 2B|86-050||20b|1xu|o
+Leszyce 17 Agroturystyka całoroczna|mh|||Leszyce 17|86-060||1e1|17l|o
+Hôtel (nom non renseigné)|h|||Toruńska|||25u|22v|mo

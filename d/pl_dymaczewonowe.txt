@@ -1,0 +1,5 @@
+@pl_dymaczewonowe|52.0|16.6|pl|Dymaczewo Nowe
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Szablewski|h|3|66|Pod Topolami 1|62-050||1o8|5ch||1
+Inter Szablewski|h|||Pod Topolami 1|62-050||1un|17l|o
+Maison d'hôtes (nom non renseigné)|mh||||||1et|1jq|mo

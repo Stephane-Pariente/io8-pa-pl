@@ -1,0 +1,12 @@
+@pl_mikolow|50.0|18.7|pl|Mikołów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Agro|h|1|17|85|43-190|||||1
+A-p|mo|1|15|Jasna 1.-.5|43-190|||||1
+Sjesta|h|2|13|158a|43-190|||||1
+PiK|h|3|12|Młyńska 5|43-190||1ai|1kl||1
+Dworek Góralski Krywań Mikołów|h|2|11|powstańców Śląskiech 8|43-190|||||1
+Mocca  D'oro|h|2|10|Jana Pawła II 23|43-190||1bm|1l2||1
+Hotel Krywań|h|||Powstańców Śląskich 8|43-190||1av|1lf|o
+Hotel i restauracja "AGRO"|h|||Gliwicka 85|43-190||1hy|19s|o
+Motel A&P Kompleks|mo||||||1dm|1il|o
+Noclegi Mikołów|h||||||1c8|1ja|o

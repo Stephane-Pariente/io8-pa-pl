@@ -1,0 +1,135 @@
+@pl_grzybowo|54.0|15.3|pl|Grzybowo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Villa Atlantis|mh||67||||18j|1ix|o
+Szekla|mh||60||||19b|1j7|o
+Hexagon|h||33|Zielona 8|78-132||18u|1kc|o
+Wind Hotel|h|3|33|Bałtycka 8|78-132||18r|1fj||1
+Róża Welnes & Spa|mh||30|Sztormowa 3|78-132||18k|1hy|o
+Amberia|mh|3|22||||189|1eo|o
+AgaMare|mh||14|Wiejska 1|||18t|1ma|o
+Pension Am Anker|mh||11||||19v|1nb|o
+Villa Atrium|mh||10||||19k|1id|o
+Anna|mh||2|Wąska 14|78-132||17w|1f1|o
+Willa Sztorm|mh||2||||18n|1hy|o
+3apart|mh|||Wiejska 19|78-132||19j|1m6|o
+5 Zmysłów|mh||||||1a6|1l3|o
+Alina|mh||||||19e|1m7|o
+Apartamenty Klara|mh||||||19x|1jm|o
+Apartamenty Nadmorska 26|mh||||||19l|1li|o
+Aqua Villa|mh|||Bałtycka 12|78-132||18z|1fl|o
+Aquarius|mh||||||18k|1j2|o
+Awenturyn|mh||||||18k|1is|o
+Azul|mh||||||19v|1ie|o
+Balteus Boutique Apartments|mh|||Nadmorska 36b|78-132||19s|1ku|o
+Baltimor|mh|||Bałtycka 18|78-132||19e|1ff|o
+Bałtyk|mh|||Nadmorska 63|78-132||198|1i9|o
+Biana|mh|||Zielona 16A|78-132||195|1kg|o
+Bida|mh||||||19l|1mv|o
+Bla Marine Domki nad Morzem|mh|||Jagodowa 22|78-132||17j|1j6|o
+Bliźniak 2|mh|||Kwiatowa 3|78-132||18r|1j6|o
+Bursztynowa Przystań|mh||||||195|1h9|o
+Bursztynowy Zakątek|mh||||||1a2|1lw|o
+Błękit|mh|||Nadmorska 4j|78-132||19r|1nh|o
+D.W.Bursztyn|mh|||Masztowa 4|78-132||19y|1mx|o
+Diament|h||||||182|1e5|o
+Do Wynajecia|mh||||||195|1hu|o
+Dom Gościnny Małgosia|mh||||||19m|1lv|o
+Dom Latarnika|mh|||Nadmorska 65A|78-132||192|1i6|o
+Domki Gala|mh|||Bałtycka 16|78-132||19b|1fe|o
+Domki Letniskowe Zula|mh||||||190|1hk|o
+Dworek Marino|mh||||||18r|1n4|o
+Ewa|mh|||Kapitańska 7|78-132||19j|1iw|o
+Fala|mh|||Sztormowa 7A|78-132||18w|1hs|o
+Jarzębinka|mh||||||19n|1mb|o
+Joker|mh||||||19b|1i8|o
+Klaudia II|mh||||||18t|1it|o
+Kotki 2|mh|||Nadmorska 126|78-132||193|1fr|o
+Laguna Blue|mh||||||190|1iz|o
+Lambert Apartamenty|mh|||Żeglarska 7|78-132||19y|1ib|o
+Magnat Spa|h|||Nadmorska 83|78-132||18w|1fz|o
+Magnolia|mh||||||192|1ma|o
+Marinero|mh||||||19h|1k2|o
+Marylka|mh||||||18z|1ma|o
+Marylka I|mh|||Marynarska 3|||19r|1m5|o
+Moka|mh|||Nadmorska 38a|78-132||19m|1kn|o
+Morski Piasek|mh|||Polna 33|||18f|1ie|o
+Mrokon|mh|||Namiotowa 2|78-132||18d|1hr|o
+Oleńka|mh||||||186|1h9|o
+Omega|mh||||||17r|1es|o
+Ośrodek Wypoczynkowy „Przystań”|mh||||||19t|1jn|o
+Passat|mh||||||165|1ho|o
+Pension Abba|mh||||||195|1k8|o
+Pensjonat Aneta|mh|||Bałtycka 10|78-132||18v|1fj|o
+Pensjonat Bałtycka 14a|mh||||||197|1fe|o
+Pensjonat Gala|mh|||Namiotowa 16|78-132||19j|1hf|o
+Pensjonat Modrzew|mh|||Nadmorska 25a|78-132||19f|1kp|o
+Pensjonat Princesa|mh||||||19y|1kn|o
+Pensjonat Valor|mh||||||1a1|1j2|o
+Piaskowe domki|mh|||Nadmorska 1p|78-132||19b|1n3|o
+Pod Borowikiem|mh||||||18z|1hf|o
+Pokoje|mh||||||19g|1jl|o
+Pokoje Gościnne Grzywińscy|mh|||Nadmorska 2a|78-132||19v|1o3|o
+Pokoje Gościnne Raj|mh||||||17l|1fs|o
+Pokoje do wynajęcia|mh|||Nadmorska 39a|78-132||19a|1jg|o
+Pokoje gościnne|mh||||||196|1j5|o
+Pokoje gościnne Zofia|mh||||||19e|1j0|o
+Posejdon|mh|||Bałtycka 20|78-132||19s|1f6|o
+Posesja Plażowa|mh||||||19u|1jz|o
+Promyk|mh|||Zielona 23|78-132||18z|1k2|o
+Q Słońcu|mh||||||1a2|1m7|o
+Rekin|mh||||||19k|1j6|o
+Rezydencja Kwiatano|mh|||Kwiatowa 4b|78-132||18u|1j5|o
+Saltic Resort & SPA|h|||Nadmorska 36c|78-132||1a1|1ks|o
+Siesta|mh|||Żeglarska 3|78-132||19q|1ig|o
+Stary Piernik|mh|||Kwiatowa 3b|78-132||18r|1jc|o
+Stella|mh|||Plażowa 3|78-132||19g|1jo|o
+Swallow|mh|4||Nadmorska 120|78-132||195|1g4|o
+Szafir|mh|||Nadmorska 35|78-132||19b|1jr|o
+V@nessa-Apartments|h|||Ogrodowa 12|78-132||17u|1e3|o
+Victoria|mh|||Polna 12a|78-132||18m|1j0|o
+Villa Amber|mh|||Kapitańska 17|78-132||19j|1i6|o
+Villa Azzuro|mh|||Nadmorska 23a|78-132||19g|1l3|o
+Villa Blanca|mh|||Myśliwska 2|78-132||17w|1ht|o
+Villa Clliper|mh|||Nadmorska 6c|78-132||19q|1n3|o
+Villa Mare|h||||||18n|1m6|o
+Villa Maritima|mh|||Łąkowa 1|||18h|1gj|o
+Villa Na Fali|mh||||||1a2|1jl|o
+Villa Octopus|mh|||Wiejska 3d|78-132||18x|1lt|o
+Villa Polna|mh||||||18g|1ix|o
+Villa Symfonia|mh||||||192|1il|o
+Viva|mh||||||18u|1gt|o
+Vivaldi|h||||||18v|1gm|o
+Wika|mh||||||190|1ix|o
+Willa Borowik|mh||||||19g|1ks|o
+Willa Dora|mh||||||196|1jl|o
+Willa Julia|mh|||Zielona 12a|78-132||191|1k7|o
+Willa Konwaliowa|mh||||||17r|1if|o
+Willa Kwiatano|mh|||Kwiatowa 3a|78-132||18r|1j9|o
+Willa Opal|mh||||||196|1hk|o
+Willa Pauzylipon|mh|||Namiotowa 15|78-132||194|1he|o
+Wivat Kwiatano|mh|||Kwiatowa 4|78-132||18v|1jc|o
+Wypoczywaj z Pocztą|mh||||||183|1h0|o
+ośrodek rekolekcyjno-wypoczynkowy "Gwiazda Morza"|ah||||||17r|1g3|o
+pokoje gościnne agata|mh||||||197|1jd|o
+pokoje gościnne anastazja|mh||||||19h|1j6|o
+wynajem pokoi|mh||||||192|1ip|o
+Świt|h|||Nadmorska 52|78-132||19i|1jy|o
+Maison d'hôtes (nom non renseigné)|mh||24||||19l|1lj|mo
+Willa Karina|ap||9|Zielona 1|78-132||18g|1k3|mo
+23a|ap||||||10n|1br|mo
+Bursztynek|x|3||Namiotowa 9|78-132||18n|1hc|m|1
+Domki na Marynarskiej|ch|||Marynarska 23|78-132||1a8|1m1|mo
+Eden|ap||||||17v|1eo|mo
+Holiday Park & Resort|ch|||Nadmorska 24a|78-132||19x|1lj|mo
+Lulu Apartments|ap|||Szkolna 35|78-132||16q|1hk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||19c|1ip|mo
+Maison d'hôtes (nom non renseigné)|mh||||||19g|1jx|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bałtycka 12|78-132||18y|1fn|mo
+Maison d'hôtes (nom non renseigné)|mh|||Namiotowa 15|78-132||193|1hd|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wiejska 3|78-132||18y|1m9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||18h|1hk|mo
+Osiedle Bałtyk|ap|||Spacerowa 21/38|78-132||18q|1lg|mo
+Pokoje Gościnne Agata|ap|||Nadmorska 1c|78-132||19n|1nh|mo
+SeaSide Apartments|ap||||||19z|1m3|mo
+Villa Orchidea|ap|||Polna 7|78-132||18f|1jx|mo
+Willa Dewa|ap||||||18i|1jw|mo

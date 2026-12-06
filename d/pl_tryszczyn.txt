@@ -1,0 +1,7 @@
+@pl_tryszczyn|53.1|17.8|pl|Tryszczyn
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Park Hotel|h|3|51|Długa 1|85-011|||||1
+Park Hotel Tryszczyn|h|||Długa 1|86-010||zk|xb|o
+Chalet (nom non renseigné)|ch||||||10h|186|mo
+Hôtel (nom non renseigné)|h||||||1cu|1cu|mo
+Maison d'hôtes (nom non renseigné)|mh||||||10m|18e|mo

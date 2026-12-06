@@ -1,0 +1,4 @@
+@pl_letowo|54.1|16.7|pl|Łętowo
+Agroturystyka „U Rzeźbiarza”|mh|||13|76-124||1e8|v9|o
+Domek w lesie|ch|||95|76-124||1f7|yo|mo
+Domki nad jeziorem|ch||||||1f7|zt|mo

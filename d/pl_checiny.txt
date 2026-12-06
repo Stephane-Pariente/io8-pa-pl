@@ -1,0 +1,11 @@
+@pl_checiny|50.6|20.3|pl|Chęciny
+Agroturystyka "Dom zaiezdny"|ah||2|Plac Stefana Żeromskiego 9|26-060||1k2|193|o
+Agroturystyka Pod Rumakiem|mh|||Jędrzejowska 11|26-060||1jk|18l|o
+Gospodarstwo agroturystyczne "Pod Rumakiem"|mh|||Jędrzejowska 11|26-060||1ji|18j|o
+Gościniec pod Trzema Basztami|mh|||Stanisława Branickiego 32|26-060||1j2|1ck|o
+Karczma|mh||||||1jz|19l|o
+Leonardo da Vinci|h||||||1ev|1a1|o
+Na Krzywej|mh||||||1jf|19p|o
+Na Poddaszu|mh||||||1kf|195|o
+Noclegi "Przy Świerku"|h|||Małogoska 41|26-060||1k0|17h|o
+Hôtel (nom non renseigné)|h|||Małogoska 41|26-060||1k1|17i|mo

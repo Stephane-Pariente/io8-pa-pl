@@ -1,0 +1,7 @@
+@pl_jugowice|50.6|16.2|pl|Jugowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pałac Jugowice|h|4|27|Głowna 4|58-321|||||1
+Robson|mh||5|Górna 58b|58-321||v1|1na|o
+Agroturystyka|mh|||Górna 54|58-321||vl|1mh|o
+Agroturystyka w Starym Młynie|mh|||Główna 35|58-321||zw|1gp|o
+Willa Jugowice|mh|||Główna 22|58-321||10l|1kh|o

@@ -1,0 +1,4 @@
+@pl_kuznica|54.6|18.4|pl|Kuźnica
+Budziszówka|mh|||Generała Józefa Hallera 11|84-140||10x|1fe|o
+Kwatery u Rybaka|mh|||Helska 82|84-140||10s|1ft|o
+Wynajem pokoi "ORKAN"|mh|||Żeglarska 8|84-140||118|1et|o

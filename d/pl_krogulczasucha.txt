@@ -1,0 +1,6 @@
+@pl_krogulczasucha|51.2|20.8|pl|Krogulcza Sucha
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Wasik|h|3|20|65|26-505|||||1
+Dom Rzeźbiarza|h||||||v9|1dr|o
+Dwór "U Antoniego"|h|||49b|26-505||10y|1o4|o
+Chalet (nom non renseigné)|ch||||||s8|t6|mo

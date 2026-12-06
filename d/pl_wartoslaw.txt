@@ -1,0 +1,5 @@
+@pl_wartoslaw|52.6|16.1|pl|Wartosław
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Wartosław|h|3|13|Wartosław|64-510||w7|1gt||1
+Kasztanka|mh||||||18i|1q2|o
+Maison d'hôtes (nom non renseigné)|mh||||||1a1|1j5|mo

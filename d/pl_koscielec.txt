@@ -1,0 +1,4 @@
+@pl_koscielec|53.1|19.3|pl|Kościelec
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Police|h|3|12|police 19|62-604|||||1
+Zajazd Europa|h|1|10|Dąbrowice Stare|62-604||1d1|12g||1

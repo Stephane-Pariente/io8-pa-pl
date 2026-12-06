@@ -1,0 +1,5 @@
+@pl_karpicko|52.0|16.0|pl|Karpicko
+Motel Montana|mo|2||Wczasowa 73|64-200||128|yl|o
+Maison d'hôtes (nom non renseigné)|mh||||||12m|y1|mo
+Maison d'hôtes (nom non renseigné)|mh||||||125|xp|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12d|x6|mo

@@ -1,0 +1,9 @@
+@pl_bochnia|49.8|20.3|pl|Bochnia
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Nad Rabą|h|3|17|Proszowska 121|32-700||1i0|10n||1
+Zalesie|h|3|15|Dąbrowskiego 1a|32-700||18s|yr||1
+Hotel Atlas|h||||||10o|15f|o
+Hotel Sutoris|h|||Solna 2|32-700||1bc|10m|o
+Millenium|h|3||Księcia Józefa Poniatowskiego 24|||1cz|10s|o
+Panorama|h||||||xo|1ab|o
+familia cracovia|mh||||||1ec|17r|o

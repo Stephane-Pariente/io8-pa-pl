@@ -1,0 +1,3 @@
+@pl_mory|52.1|20.7|pl|Mory
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Ibis Styles Warszawa West|h|3|100|Poznańska 33|05-850||w1|18j||1

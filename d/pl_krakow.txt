@@ -1,0 +1,566 @@
+@pl_krakow|49.8|18.1|pl|Kraków
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Novotel Kraków City West|h|4|305|Armii Krajowej 11|30-150||230|dve||1
+AC Hotel by Marriott|h||300|Aleja 3 Maja 51|30-062||20w|dy8|o
+Holiday Inn Kraków City Center|h|5|236|Wielopole 4-8.|31-072|||||1
+Doubletree By Hilton Kraków  Hotel&convention Center|h|4|232|Dąbska 5|31-572||21i|eit||1
+Sheraton Grand Kraków|h|5|232|Powiśle 7|31-101|||||1
+Wyspiański|h|3|231|Westerplatte 15|31-033||20f|e8h||1
+Puro Kraków Kazimierz|h|4|228|Halicka 14A|31-036||1xx|ead||1
+Metropolo|h|4|220|Orzechowa 11|30-422||1n4|e2g|o
+Metropolo Krakow By Golden Tulip|h|4|220|Orzechowa 11|30-422|||||1
+Vienna House Easy Cracow|h|3|220|Przy Rondzie 2|31-547||21n|ecw||1
+Hyatt Place Krakow|h|4|216|Aleja 3 Maja 47A|30-062||211|dyp|o
+Galaxy|h|4|200|Gęsia 22a|31-535||1yg|eca||1
+Mercure Kraków Stare Miasto|h|4|198|Pawia 18B|31-154|||||1
+Novotel Kraków Centrum|h|4|198|Kościuszki 5|30-105||1yt|e38||1
+Radisson Blu|h|5|196|Straszewskiego 17|31-101||1zr|e56||1
+Mercure Krakow Fabryczna City|h|4|195|Fabryczna 13|31-553||20z|egi|o
+Qubus Hotel Kraków|h|4|194|Nadwiślańska 6|30-527|||||1
+Best Western Efekt Express Kraków Hotel|h|4|179|Opolska 14|31-323|||||1
+Express Kraków Hotel|h|4|179|Opolska 14|31-323||28p|dzr|o
+Crown Piast Hotel|h|5|175|Radzikowskiego 109|31-342||27d|dsp||1
+Ibis Kraków Centrum|h|3|175|Syrokomli 2|30-102||1yy|e35||1
+Best Western Premier Kraków Hotel|h|4|169|Opolska 14 A|31-323|||||1
+Ibis Budget Kraków Stare Miasto|h|1|167|Pawia 11|31-154||238|e8t||1
+Hampton By Hilton Kraków|h|4|161|Dąbska 5|31-572||21d|eis||1
+Andel`s Hotel Cracow|h|4|159|Pawia 3|31-154|||||1
+Hilton Garden Inn Kraków|h|4|154|M. Konopnickiej 33|30-302||1vt|e5h||1
+Q Hotel Plus Kraków|h|4|154|Wygrana 6|31-311|||||1
+Park In By Radisson Kraków|h|4|152|Monte Cassino 2|30-337|||||1
+Swing|h|4|148|Dobrego Pasterza 124|31-416||287|eij||1
+Hotel Golden Tulip Krakow Kazimierz|h|4|139|Krakowska 28|31-062||1xd|e84||1
+Hotel Ibis Kraków Stare Miasto|h|3|135|Pawia 15|31-154||238|e8o||1
+B&b Hotel Kraków Centrum|h|2|130|Monte Cassino 1|30-337|||||1
+Hotel Studencki Bydgoska|h|2|130|Bydgoska 19|30-056|||||1
+Inx Design Hotel|h|4|122|Starowiślna 91|31-052||1xr|ea2||1
+Ibis Budget Kraków Bronowice|h|1|120|Armii Krajowej 11A|30-150|||||1
+Hotel Saski Krakow, Curio Collection by Hilton|h|5|117|Sławkowska 3|31-014||215|e6f|o
+Krakus|h|3|112|Nowohucka 35|30-717||1xn|ekz||1
+Alf|h|2|109|Klimeckiego 24|30-705||1wv|efh||1
+Felix|h|2|107|os. Złota Jesień 15 B|30-426||281|evl||1
+Campanile|h|3|106|Św. Tomasza 34|31-023||20r|e80||1
+Conrad|h|4|96|Josepha Conrada 29|31-357||286|dwo||1
+Hotel City Sm Business & Spa|h|3|96|Gajowa 16|30-426||1pc|e2p||1
+Fero Express|h|3|95|Bolesława Śmiałego 60|30-398||1p3|db1||1
+Legend|h|3|95|Św. Gertrudy 12|31-048|||||1
+Best Western Kraków Old Town|h|3|92|Św. Gertrudy 6|31-046|||||1
+Q Hotel Kraków|h|3|89|Radzikowskiego 142|31-342|||||1
+Golden Tulip Krakow City Center|h|4|86|Łobzowska 8|31-140|||||1
+Forest Hotel|h||83|Jodłowa 13|30-251||1xd|dmg|o
+Sympozjum|h|4|81|Kobierzyńska 47|30-363||1sl|e1s||1
+Stary|h|5|78|Szczepańska 5|31-011||214|e66||1
+Wolski|h|3|78|Jodłowa 13|30-251|||||1
+Rok|h|1|68|Nowohucka 33|30-717||1xr|el4||1
+Start|h|2|65|Kapelanka 60|30-347|||||1
+Bachleda Luxury Hotel Kraków Mgallery By Sofitel|h|5|64|Plac Kossaka 6|31-106|||||1
+Best Western Hotel Galicya|h|3|63|Rzemieślnicza 4|30-403|||||1
+Garden Square|h|4|63|Sucha 1D|30-601||1q5|e5j||1
+Ibis Styles Kraków East|h|3|63|Bulwarowa 35A|31-751|||||1
+Royal|h|3|63|Św. Gertrudy 26-29|31-048|||||1
+Grand Ascot|h|4|62|Józefa Szujskiego 4|31-123||21b|e46||1
+Puro|h|4|61|Ogrodowa 10|31-155|||||1
+Hotel Polski Pod Białym Orłem|h|4|60|Pijarska 17|31-015|||||1
+Kossak|h|4|60|Plac Kossaka 1|31-106||1z4|e3w||1
+Sky Hotel Kraków|h|4|60|Lubicz 9|31-034||21h|e94|o
+Unicus Palace|h|5|60|Floriańska 28|31-021|||||1
+Metropolis Design Hotel|h|4|59|Wygoda 8a|31-106||1zi|e3l||1
+Metropolitan Boutique|h|4|59|Berka Joselewicza 19|31-031|||||1
+Justyna|h|4|58|Al. Jana Pawła II 70|31-571||23x|emx||1
+Pod Różą|h|4|57|Floriańska 14|31-021||212|e71||1
+Polonia|h|3|57|Basztowa 25|31-156||21l|e8f||1
+Alexander|h|3|56|Garbarska 18|31-131||21n|e55||1
+Grand|h|5|56|Sławkowska 5 7|31-014|||||1
+Orient|h|4|56|Sołtysowska 25 B|31-589||21x|esu||1
+Indigo Krakow - Old Town|h|4|55|Św. Filipa 18|31-150|||||1
+Atrium|h|3|52|Krzywa 7|31-149||22b|e6z||1
+Interhouse Hotel|h|3|52|Bratysławska 2|31-201||26v|e5k||1
+Kolna|h|3|52|Kolna 2|30-381|||||1
+Grand Felix|h|3|50|os. Złotej Jesieni 12|31-827||28r|ev6||1
+Maximum|h|3|50|Westerplatte 12|31-033|||||1
+Ascot Premium Hotel|h|3|49|Radziwiłłowska 3|31-026||20o|e96||1
+Logos|h|3|49|Szujskiego 5|31-123|||||1
+Matejko|h|3|49|Plac Matejki 8|31-157||227|e7z||1
+Corner|h|3|48|Helclów 19|31-148|||||1
+Pod Wawelem|h|3|48|Plac Na Groblach 22|31-101||1yx|e55||1
+Avena Boutique Hotel|h|4|47|Długa 78/80|31-147|||||1
+Hotel Studencki "żaczek"|h|2|47|Al. 3 Maja 5|30-063||20c|e21||1
+Dom Duszpasterski Sanktuarium Miłosierdzia Bożego|h|2|46|Siostry Faustyny 3|30-420|||||1
+Hotel Studencki "piast"|h|2|45|Piastowska 47|30-067|||||1
+Major Budget|h|3|45|Gdyńska 6|31-323|||||1
+Maksymilian|h|3|45|Karmelicka 36|31-128||21y|e48||1
+Ruczaj|h|3|45|Ruczaj 44|30-409||1qq|e14||1
+Kracow Residence|h|3|43|Starowiślna 62|31-035|||||1
+Europejski|h|3|42|Lubicz 5|31-034|||||1
+Francuski|h|4|42|Pijarska 13|31-015|||||1
+Pollera|h|3|42|Szpitalna 30|31-024||217|e7j||1
+Apis|h|4|41|Aleja 29 Listopada 137|31-406||28u|ecs||1
+Niebieski Art Hotel & Spa|h|3|40|Flisacka 3|30-114||1y2|e0s||1
+Niebieski Art Hotel & Spa|h|5|40|Flisacka 3|30-114||1y2|e0s||1
+Red Carpet Hostel|ah||40|Aleja Juliusza Słowackiego 29|31-159||23q|e4y|o
+Rt Regent|h|3|39|Bożego Ciała 19|31-059|||||1
+Kazimierz|h|3|38|Miodowa 16|31-055||1y6|e84||1
+Perła|h|3|38|Zakopiańska 180B|30-435||1ip|e1t||1
+Wawel|h|3|38|Poselska 22|31-002||1zr|e6x||1
+Domus Mater|h|3|37|Saska 2C|30-715||1vs|ejd||1
+Krowodrza Centrum Konferencyjno - Hotelowe|h|4|37|Wybickiego 3b|31-261|||||1
+Krupnicza 30|h|4|37|Krupnicza 30|31-123||215|e3s|o
+Lavender|h|3|37|Długa 49, 51|31-147|||||1
+Wilga|h|3|36|Przedwiośnie 16|30-502||1v2|e6b||1
+Alef|h|3|35|Św. Agnieszki 5|31-071|||||1
+Artur|h|3|34|Aleksandry 30|30-837||1ls|ess||1
+Unicus|h|4|34|Floriańska 35|31-020||218|e7c||1
+Wawel Queen|h|4|34|Straszewskiego 12|31-101||1zc|e5f||1
+Wielopole|h|3|34|Wielopole 3|31-072||1zx|e83||1
+Alexander Ii|h|3|33|Zamenhofa 14|31-025|||||1
+Junior|h|3|33|Skotnicka 272|30-394||1jg|dks||1
+Plaza Boutique Hotel|h|4|33|Legionów Piłsudskiego 17|30-509||1vo|e98||1
+Columbus|h|3|32|Starowiślna 57|31-038|||||1
+Hotel 32 Kraków Old Town|h|3|32|32|31-105|||||1
+Kontrast|h|4|32|Forteczna 22|30-437||1j9|e10||1
+Ester|h|4|31|Szeroka 20|31-053|||||1
+New Port|h||31|Bulwar Wołyński 4|30-302||1w9|e6c|o
+Queen Boutique|h|4|31|Józefa Dietla 60|31-039||1yo|e80||1
+Classic|h|3|30|Św. Tomasza 32|31-014|||||1
+Farmona Business & Spa|h|3|30|Jugowicka 10 C|30-443||1lx|e4y||1
+Hotel I Restauracja Teresita|h|2|30|Schweitzera 3|30-857|||||1
+Rakowicka Residence|h||30|Rakowicka 6|||21t|eab|o
+Warszawski|h|3|30|Pawia 4. - 6.|31-154||21o|e8g||1
+Akademickie Centrum Hotelowe|h|2|29|Armii Krajowej 9|30-150|||||1
+Batory|h|3|29|Sołtyka 19|31-529||20b|ea1||1
+Copernicus|h|5|29|Kanonicza 16|31-002||1z7|e6g||1
+Krystyna|h|2|29|Lusińska 9a-9b|30-698|||||1
+Leopolis|h|3|29|J. Lea 253 A|30-133||247|dt4||1
+Rezydent|h|3|29|Grodzka 9|31-006||206|e6f||1
+Aparthotel Spatz|h||28|Miodowa 11|||1y0|e82|o
+Astoria Gold Hotel|h|4|28|Józefa 24|31-056|||||1
+Hotel Centrum Business|h|4|28|os. Centrum E 12|31-934|||||1
+Kazimierz Iii|h|3|28|Podbrzezie 5|31-054||1yg|e8i||1
+Prokocim|h|1|28|Szara 20|30-820||1pb|ek3||1
+Rubinstein|h|4|28|Szeroka 12|31-053||1y6|e9h||1
+Secesja|h|3|28|Paulińska 24|31-065||1xh|e75||1
+The Loft Hotel|h|4|28|Dietla 113|31-031||1zp|e95||1
+Eden|h|3|27|Ciemna 15|31-053|||||1
+Hotel Studencki "nawojka"|h|2|27|Reymonta 11|30-059|||||1
+Petrus|h|3|27|Pietrusińskiego 12|30-321||1vw|dz1||1
+Polonez|h|3|27|Reymonta 15|30-059|||||1
+Biała Gwiazda|h||26|Władysława Reymonta 22|30-059||21q|dya|o
+Hotel M29|h|4|26|Miodowa 29|31-055|||||1
+Old Time|h|3|26|ul. Szlak 33|31-157||23d|e6d||1
+Fortuna|h|3|25|Czapskich 5|31-110|||||1
+Santorini|h|3|25|Bulwarowa 35B|31-751||12tf|1b6||1
+Zakliki|h|3|25|Zygmunta Starego 130|30-198||268|dhw||1
+Vistula|h|3|24|Księcia Józefa 24A|30-206||rrn|299||1
+Gródek|h|5|23|Na Gródku 4|31-028||20i|e7r||1
+Hotel Ostoya Palace|h|4|23|Piłsudskiego 24|31-109||205|e3u||1
+Jan|h|3|23|Grodzka 11|31-006|||||1
+Kazimierz Ii|h|3|23|Starowiślna 60|31-035||1ya|e9r||1
+The Bridge Suites|h||23|Przy Moście 7|30-508||1w0|e8s|o
+Amadeus|h|4|22|Mikołajska 20|31-027|||||1
+Balthazar Design Hotel|h|5|22|Grodzka 63|31-001|||||1
+Bona|h|2|22|Tyniecka 167 B|30-376|||||1
+Kaipol|h|3|22|Zarzecze 124 A|30-147|||||1
+David Boutique Hotel|h|3|21|Ciemna 13|31-053||1xz|e96||1
+Dworek Złoty Róg|h|3|21|Legnicka 3|31-216||28f|e9u||1
+Dwór Kościuszko|h|5|21|Papiernicza 3|31-221|||||1
+Amber Design|h|4|20|Garbarska 44418|31-131||20y|e81||1
+Benefis Boutique Hotel|h|3|20|Barska 2|30-307|||||1
+Dom św. Szymona z Lipnicy|h||20|Koletek 13A|31-069||1y3|e6l|o
+Fortuna Bis|h|3|20|Piłsudskiego 25|31-110|||||1
+J&j Sport Center|h|3|20|Winnicka 40|30-394|||||1
+Nowa Panorama|h|3|20|Lipińskiego 3 1|30-349||1rq|e34||1
+Poleski|h|3|20|Sandomierska 6|30-301||1xz|e4r||1
+Santi|h|4|20|Dominikańska 1|31-043||1zy|e6t||1
+Senacki|h|4|20|Grodzka 51|31-001||1zh|e6j||1
+Tyniecki|h|3|20|Tyniecka 160|30-376||1r3|dgi||1
+Amber|h|3|18|Garbarska 10|31-131||224|e6n||1
+Automobil Hotel|h|3|18|Płk. Dąbka 13|30-732||1te|eud||1
+Dom Franciszkański San Antonio|h||18|Krowoderska 7|31-141||225|e6n|o
+Monika|h|2|18|Langiewicza 6|31-425|||||1
+Art Suites Hotel|h|4|17|Mieszczańska 10|30-313|||||1
+Czarno Na Białym|h|3|17|Feliksa Wrobela 13|30-798|||||1
+Junior 2|h|3|17|Zawiła 59B|30-390|||||1
+Wit Stwosz|h|3|17|Mikołajska 28|31-027||20o|e7v||1
+Delta|h|3|16|Mazowiecka 6|30-036|||||1
+Maltański|h|3|16|ul. Straszewskiego 14|31-101||1zj|e5a||1
+Wentzl|h|4|16|Rynek Główny 19|31-008||20g|e69||1
+Yarden Aparthotel|h|3|16|Długa 35 /37|31-147|||||1
+Elektor|h|3|15|Szpitalna 28|31-024||214|e7g||1
+Floryan|h|3|15|Floriańska 38|31-021||21g|e7c||1
+Garbary Boutique Hotel|h|3|15|Karmelicka 12a|31-133|||||1
+Grottger Boutique Hotel|h|4|15|Sienkiewicza 27|30-033||23s|e3n||1
+The Bonerowski Palace Boutique Hotel|h|5|15|Św. Jana 1|31-013|||||1
+Daisy|h|1|14|Morelowa 26A|30-222|||||1
+B.a.s Villa Residence|h|3|13|Żabiniec 16|31-215|||||1
+Florian|h|2|13|Czerwonego Prądnika 19|31-436||25u|ec9||1
+Aparthotel Grodzka 21|h||12||||1zw|e6h|o
+Dada Boutique Home Hotel|h|4|12|Krakowska 30|31-062||1xb|e81||1
+Lorenzo|h|3|12|Strumienna 10|30-609||1pc|e8g||1
+Central Palace By Habitan|h|4|11|Lubicz 4|31-075|||||1
+Mikołaj|h|3|11|Mikołajska 30|31-027|||||1
+Hotel Pugetów|h|2|10|Starowiślna 15a|31-038||1zk|e83||1
+Karmel|h|3|10|Kupa 15|31-057|||||1
+Pod Kamykiem|h|3|10|Balicka 51|30-199||28s|dce||1
+Zajazd Szlachecki|h|2|10|Zakładowa 3A|31-752||29n|ews||1
+FiveHostel|ah||8|Juliana Dunajewskiego 1|31-133||21c|e58|o
+Let's Rock|ah||8|Grodzka 34|31-044||1zt|e6m|o
+Vital Aparthotel|h|3|8|Mariana Langiewicza 12|31-425||25t|e9j|o
+Hostel Komfort Borek|ah||7|Zdunów 16|30-428||1ou|e1r|o
+Location ApartHostel|ah||7|Plac Wszystkich Świętych 8|31-004||202|e68|o
+Lawendowy Hostel|ah||6|Pilotów 91|31-462||266|ehf|o
+RPG Hostel|ah||6|Wielopole 11/2|31-072||1zt|e8c|o
+1891 Garni Hotel|h||||||1yd|e87|o
+3Rooms|h||||||1u2|f1k|o
+4.Couples|mh||||||21f|dp8|o
+4.Friends|mh||||||21e|dpb|o
+999 Aparthostel|ah|||Twardowskiego 41|30-312||1w4|e3b|o
+ARS Hostel|ah|||Koletek 7|31-069||1y3|e6t|o
+Aaron Aparthotel|ap||||||1yj|e9l|o
+Abella Guest Rooms & Apartments|h||||||22z|e6a|o
+Agava Guest Rooms|ah||||||21p|e6d|o
+Akacja Pokoje Gościnne|h|||Księdza Kazimierza Siemaszki 44|31-207||27r|e74|o
+Aleje28|ah||||||1yt|e2p|o
+Alex & Tsa|ah||||||21z|eb2|o
+Amber Boutique Hotels|h|||Garbarska 10|31-131||21q|e5d|o
+Ametyst Hostel|ah||||||21c|e4w|o
+Angel House Bed & Breakfast Old Town|mh|||Świętego Sebastiana 20-3|31-049||1z0|e82|o
+Apart Hostel Nazar|ah|||Bytomska 1|||249|e0x|o
+ApartHotel Maria|mh||||||225|e6r|o
+Apartamenty Czapskich|h|||Czapskich 1-3|31-110||20h|e48|o
+Apartamenty Trip & Room|mh||||||1ia|e0i|o
+Aparthotel Astor|h|||Krowoderska 70|31-158||23l|e4w|o
+Aparthotel Bajeczna|mh|||Bajeczna 2|31-566||1zh|eh6|o
+Aparthotel Basztowa|h||||||21m|e8b|o
+Aparthotel Boutique No 23|mh||||||208|e3w|o
+Aparthotel MAARGICK|h||||||1vc|e7g|o
+Aparthotel Miodosytnia|h||||||1xf|e8x|o
+Aparthotel Miodowa Residence|ap||||||1ya|e8t|o
+Aparthotel Novum|h||||||29q|e6b|o
+Aparthotel Pergamin|h||||||22i|e6n|o
+Aparthotel Stare Miasto|h||||||20a|e5z|o
+Aparthotel Travel|h|3||Jerzego Smoleńskiego 110|32-020||1e2|dzp|o
+Aparthotel w Sercu Krakowa|h||||||21s|e59|o
+Apartments Zamkowa15|h|||Zamkowa 15|30-301||1y2|e4e|o
+Arka Hotels|h|||8|31-827||28m|eus|o
+Armon Residence|h|||Plac Bawół 4|31-057||1xo|e9m|o
+Art Hostel|ah||||||1z9|e98|o
+Art Mont|mh|||Krowoderska 27|31-141||22k|e6e|o
+Art Suites Boutique Hôtel|h|4|||||1wg|e3k|o
+Artesse|h||||||21g|e71|o
+Atlantis Hostel|ah|||Józefa Dietla 58|||1yl|e7y|o
+Ave Łagiewniki|ah||||||1p0|e7c|o
+Avena by Artery Hotel|h|||Długa 80|||23p|e5s|o
+B&B Hotels|h||||||1x3|e4g|o
+Balthazar|h|||Grodzka 63|31-044||1z3|e6k|o
+Belle Epoque Residence|mh||||||22q|e53|o
+Benefis|h|||Barska 2|30-307||1y3|e3w|o
+Best Western Old Town|h||||||1zq|e7e|o
+Best Western PLUS Q Hotel Kraków|h|||Wygrana 6|30-311||1wl|e4t|o
+Betmanowska|h|||Rynek Główny 44|||20w|e6q|o
+Boat Hostel Barka Basia|ah||||||1wt|e9n|o
+Bogoria|h||||||1zl|e6e|o
+Boutique Aparthotel|h||||||203|e6g|o
+Brama|ah||||||21h|e7i|o
+Bubble Hostel|ah|||Basztowa 15/10|31-143||220|e77|o
+Bursa Jagiellońska|ah|||Śliska 14|30-516||1uj|e7d|o
+Central Palace Hotel|h|||Lubicz 4|||21n|e8s|o
+Centrum|h|4||12|31-934||235|eyt|o
+Chilli hostel|ah||||||1uq|e7q|o
+Ciepły Kąt|ah||||||1wv|f43|o
+Cinnamon|ah|||Teofila Lenartowicza 7|31-138||22x|e3y|o
+City Express Hostel|ah|||Świętego Łazarza 13|31-530||203|ea1|o
+Cracow|ah||||||20e|e6b|o
+Cracow Central Aparthotel|h||||||22b|e8a|o
+Crystal Suites|h||||||21u|e3s|o
+Daniel Griffin Aparthotel|ah|||Starowiślna 22|31-032||1zg|e8h|o
+Dietla 32 Residence|mh||||||1xq|e73|o
+Dizzy Daisy Downtown Hostel|ah|||Pędzichów 9|31-152||230|e6t|o
+Dom Casimi|h|2|||||1ya|e9e|o
+Dom Gości|ah||||||1oq|d4n|o
+Dom Studencki Akropol|ah|||Juliana Tokarskiego 1|30-065||22v|dwt|o
+Dom Studencki Alfa|ah|||Władysława Reymonta 17|30-059||21t|e0c|o
+Dom Studencki Bydgoska|ah||||||234|dz0|o
+Dom Studencki Nawojka|ah|||Władysława Reymonta 11|30-059||21m|e14|o
+Dom Studencki Piast|ah|||Piastowska 47|30-067||237|dxh|o
+Dom Turystyczny Indigo|h|1||1-2|||25p|et1|o
+Dom Wycieczkowy PTTK|ah|||Bulwarowa 37|31-978||264|f17|o
+Dom na Brogach|ah|||Brogi 51|31-431||26i|edj|o
+Dom noclegowy|h|||Samuela Bogumiła Lindego 22|30-148||25r|dnz|o
+Downtown Kraków|h|||Doktora Ludwika Zamenhofa 14|31-025||219|e94|o
+Dream Hostel|ah|||Józefa Dietla 57|||1yc|e83|o
+Dworek Krakowski|h|||Łuczanowicka 21|31-766||2ay|fda|o
+EBC Polska Sp. z o.o. - części samochodowe i motocyklowe|mo|||Kosocicka 39|30-694||1kk|epm|o
+Euro Hostel|ah|||Westerplatte 13|||20n|e8e|o
+Euro Room|ah|||Długa 17|31-147||22h|e6q|o
+Eva|h|3||Wioślarska 24a|||1wl|dx3|o
+Exclusive Aparthotel|h|||Lubicz 40|31-512||21s|eaz|o
+Garden Palace|h||||||21a|e42|o
+Globtroter|mh|||Plac Szczepański 7|31-011||21f|e63|o
+Golden Tulip|h|||Łobzowska 8|31-140||220|e5h|o
+Great Polonia Kraków City Center|h||||||23l|e6l|o
+Great Polonia Kraków Old Town|h||||||20o|e7q|o
+Green Hostel|ah||||||1xu|e7n|o
+Greg & Tom|ah|||Pawia 12/7|31-154||21u|e8g|o
+Greg&Tom Beer House Hostel|ah||||||21c|e7d|o
+Greg&Tom Party Hostel|ah||||||205|e8p|o
+H12|h|||Świętego Tomasza 32|31-027||20s|e7w|o
+H15 Palace, a Luxury Collection|h|||Świętego Jana 15|||21g|e71|o
+Happy Tower|h|||Józefa Dietla 97|31-031||1zd|e8u|o
+Holiday Inn|h||||||1zz|e87|o
+Home Aparthotel|mh||||||1z2|e7p|o
+Hostel Apart|ah|||Henryka Siemiradzkiego 15|||22u|e4g|o
+Hostel Biały Dom|ah|||Przewóz 3|30-715||1vw|ejq|o
+Hostel Deco|ah|||Mazowiecka 3a|30-019||23t|e4n|o
+Hostel Estakada|ah||||30-553||1vk|ecz|o
+Hostel Flamingo|ah||||||20v|e5s|o
+Hostel Gardenhouse|ah|||Floriańska|||20v|e71|o
+Hostel Juvenia|ah|||Na Błoniach 7|30-213||1zn|dxo|o
+Hostel Kolejowego Towarzystwa Kultury|mh|||Świętego Filipa 6|31-150||22l|e6w|o
+Hostel Residence Floriańska|ah||||||20z|e6y|o
+Hostel Rest|ah|||Sołtysowska 37A|31-589||210|eu5|o
+Hostel Retro|ah|||Barska 59|||1wm|e54|o
+Hostel Victoria|ah|||Górników 11|30-819||1pu|eml|o
+Hostel Yellow|h||||||21m|e5k|o
+Hostel on The River Marta|ah|||Bulwar Wołyński|||1x2|e5j|o
+Hostel u Kmity|ah|||Floriańska 13|||20w|e77|o
+Hotel "Korona"|h|||Kalwaryjska 9/15|30-504||1vj|e8v|o
+Hotel Apart Styl MG|h||||||27w|dvi|o
+Hotel Daisy Superior|h|||Morelowa 26a|||236|dni|o
+Hotel Ferreus|h|5|||||20m|e8k|o
+Hotel Galicya|h|3|||||1sx|e69|o
+Hotel Globus|h|||Józefa Dietla 91|31-000||1z8|e8r|o
+Hotel Klezmer-Hois|h||||||1yc|e9d|o
+Hotel Kościuszko|h|||Papiernicza 3|31-221||292|e7a|o
+Hotel Major|h|3|||||288|dzg|o
+Hotel Miodowa|h|||Miodowa 51|31-036||1yh|e9m|o
+Hotel Nobilton|h||||||208|e3t|o
+Hotel Polski|h|||Pijarska 17|31-015||21j|e7a|o
+Hotel Puro Kraków|h|4||Ogrodowa 10|31-155||22o|e8g|o
+Hotel Teatr|h|||Świętego Krzyża|||211|e80|o
+Hotel Yarden|h|||Długa 35|31-147||230|e6f|o
+Ibis|h|||Bulwarowa 35A|31-751||26a|f17|o
+Ibis Styles Kraków Centrum|h|||Mogilska 53|31-545||21z|ef2|o
+Indigo|h|||Świętego Filipa 18|31-150||22d|e7n|o
+Indigo Krakow - Wawel Castle by IHG|h|||Stradomska 25|||1y2|e7c|o
+Iris|mh||||||221|ebe|o
+Jordan Guest Rooms|ah|||Długa 9|31-147||22a|e6t|o
+Kadetus Aparthotel|h|||Zwierzyniecka 25|31-105||1zg|e4c|o
+Kazimierz Residence Square|h||||||1xy|e9i|o
+Kosmopolita Pokoje Gościnne|mh||||||22s|e6m|o
+Krajowa Szkoła Skarbowości|h||||||1ss|e4w|o
+Krakow Town House|ah||||||21c|ea2|o
+Krakowiak|ah||||||22y|dvo|o
+La Fontaine|ah||||||212|e6c|o
+Laiko Apartments|h|||Warszawska 3|31-155||22j|e81|o
+Leonardo Boutique Krakow|h||||||1zb|e7a|o
+Leone|h|||Wrzesińska 9|31-031||1za|e96|o
+Liebeskind Boutique Hotel|h|||Józefa Szujskiego 3|||21b|e41|o
+Liv Inn Aparthotel|h||||||24j|e4v|o
+Lorf Hostel&Coffee|ah|||Krowoderska 31|31-141||22n|e6d|o
+Lounge Apartments|mh|||Krowoderska 9|31-141||227|e6l|o
+Lux Aparthotel|h||||||231|e1d|o
+Lwowska 1|h||||||1wc|ebi|o
+MR67 Mayera Rapaporta|h||||||1yj|e8a|o
+Magnesy Hunter|h|||Opatkowicka 1|||1ez|dzp|o
+Manufaktura|mo||||||2c5|ffv|o
+Mały Kraków|h||||||22c|e8a|o
+Meininger|ah||||||1zx|e9t|o
+Mercure|h|||Pawia 18b|||226|e8h|o
+Momotown|ah||||||1yb|e8o|o
+Moon Hostel|ah||||||1y1|ea3|o
+Mosquito Hostel|ah||||||222|e76|o
+Mosquito Old Town Apartments|ah|||Poselska 17|||1zp|e6s|o
+Mundo|ah|||Józefa Sarego 10|31-047||1zg|e7q|o
+Muse Apartments & Spa|h||||||22d|e6o|o
+Muzyczny Kraków|ah|||Karmelicka 5|||21c|e53|o
+Na Wzgórzach|mh|||44|31-721||29d|f4p|o
+New World|ah||||||1ke|emm|o
+Noclegi Czarna Perła|mo|||Belwederczyków 3|31-242||2d5|edo|o
+Noclegi S7|ah||||||1uv|f6x|o
+ON/SET Aparthotel|ap|||Karmelicka 12A|||21e|e4s|o
+Oberża pod Czarnym Koniem|mh||||||1zc|f1t|o
+Old Town|h|||Józefa Dietla 95|31-031||1zb|e8t|o
+Old Town Aparthotel|mh||||||1zh|e7c|o
+Old Town Residence|h||||||20l|e7w|o
+Old Town Vistula|mh||||||1vn|e9o|o
+Olimpia|h|||Zarzecze 124a|30-134||24n|dqx|o
+One World Hostel|ah|||Westerplatte 8|||212|e8k|o
+Optima|h|||Malborska 65|30-646||1q5|efe|o
+PTSM Oleandry|ah|2||Oleandry 4|30-060||20i|e1v|o
+Palladian|h||||||20i|e5t|o
+Park Inn.|h|||Monte Cassino 2|30-337||1wr|e4b|o
+Pergamin Royal Apartments|h||||||205|e6l|o
+Platinum Aparthotel|ap||||||228|eai|o
+Pokoje G. Villa Maria|h||||||25r|dy2|o
+Pokoje Gościnne Antica|mh|||Czarnowiejska 76|30-054||22a|e0e|o
+Pokoje Gościnne Cybulskiego|mh||||||20r|e3h|o
+Pokoje gościnne|mh||||||20h|e45|o
+Pokoje gościnne Klatt|ah|||Spiska 15|||1v2|e6t|o
+Port 28|mh||||||1w3|f8s|o
+Premier Kraków Hotel|h|4||Opolska 14a|31-323||28w|dzz|o
+Premium Hostel|ah|||Pomorska 2|||238|e2y|o
+Q Hotel|h|||Walerego Eliasza Radzikowskiego 142|31-342||27m|du5|o
+Qubus|h|4||Nadwiślańska 6|30-527||1wv|eaq|o
+Rembrandt Hostel|ah||||||21b|e69|o
+Renesans|ah|||Rynek Główny 9|||20f|e6l|o
+Residence9|h|||Szewska 9|31-009||20x|e5t|o
+Riverside Aparthotel|h|||Antoniego Józefa Madalińskiego 7|30-303||1y8|e3u|o
+Rubens|mh||||||1vr|e8u|o
+Résidence Tournet|mh||||||1xw|e7w|o
+SHED Living|ah|||Aleja 3 Maja 51A|30-062||215|dye|o
+Sheraton|h|5||Powiśle 7|31-101||1z4|e4l|o
+Shishkin Art Hostel|ah|||Józefa Dietla 64|||1ys|e85|o
+Siesta|h||||||207|e8y|o
+Sky Hostel|ah|||Szpitalna 38|31-016||21f|e7p|o
+Sleep Krak|mh|||Brogi 14b|31-431||25v|ed5|o
+So Soho|h||||||1xj|e6m|o
+Stanisław Pigoń Visiting Professors' House|h|||Garbarska 7a|||21y|e59|o
+Station Aparthotel|mh||||||22b|e9y|o
+Stradom House|h|||Stradomska 12/14|31-058||1y8|e7d|o
+Stradonia Serviced Apartments|h|||Stradomska 7|31-068||1ye|e70|o
+Submarine Hostel|ah|||Basztowa 15/5|31-143||220|e76|o
+Szewska 22 Boutique|ah|||Szewska 22|||210|e5f|o
+Szkolne Schronisko Młodzieżowe|ah|||Grochowa 21|30-731||1te|en1|o
+Tara|ah|||Krakowska 7|31-062||1xo|e7q|o
+Teresita|h|||Alberta Schweitzera 3|30-695||1lm|er1|o
+The Bonerowski Palace|h|5||Rynek Główny 42|31-017||20y|e6n|o
+The Crown Hotel|h|||Królewska 6|30-045||233|e2m|o
+The Little Havana Party Hostel|ah||||||20t|e5o|o
+Topolove|h||||||222|ebs|o
+Tribe|h|4|||||220|e8a|o
+Trzy Kafki|mh||||||20h|e4w|o
+Turnau City Aparthotel|h|||Szlak 50|31-153||239|e8a|o
+Tutti Frutti|ah|||Floriańska 29|31-019||216|e79|o
+U Pana Cogito|mh||||||1xn|e3e|o
+Vanilla Aparthotel|h||||||1p9|dvq|o
+Venetian House|ah|||Rynek Główny 11|||20d|e6l|o
+Vienna House Andel's Krakow|h|4||Pawia 3|31-154||21s|e8o|o
+Viki Hostel|ah|||Paulińska 28|31-065||1xi|e78|o
+Villa Zakamycze|h|||Zakamycze 38|30-240||20b|den|o
+WM Hotel System|h|||Aleja 29 Listopada 189|31-236||2b9|edl|o
+Welcome 2|ah||||||1zf|e3h|o
+Willa Retro|ah||||||24k|e4e|o
+Words & Swords|ah|||Basztowa 1|||21z|e5s|o
+Wyndham Grand Krakow Old Town|h|5|||||21b|e78|o
+Za Kolumnami|ah||||||231|dvw|o
+Zajazd Grenadier|mo||||||1xa|dwv|o
+Zeitraum|ah|||Koszykarska 33|||1xk|el4|o
+Zulian|ah||||||232|e6c|o
+sereno apartments|h|||Sereno Fenn'a 12/3|||226|e6d|o
+Schronisko Młodzieżowe Ptsm|x||43|Oleandry 4|30-060||||m|1
+Bagel Residence Old Town|ap||35|Józefa Dietla 5|31-070||1xh|e6b|mo
+Krakowianka|x||26|Żywiecka - Boczna 2 2|30-427||1nv|e2t|m|1
+Zakład Aktywności Zawodowej Pensjonat Na Wzgórzach|x|2|16|Os. Na Wzgórzach 44|31-721||||m|1
+Schronisko Młodzieżowe Pttk|x||15|37|31-751||||m|1
+U Pana Cogito Pensjonat I Restauracja|x|3|14|Bałuckiego 6|30-318||||m|1
+Długa 17 Residence|ap||13|Długa 17a|31-147||22h|e6s|mo
+Trans - Expres|x|2|11|Montwiłła – Mireckiego 7 B|30-426||1p2|e3n|m|1
+Stańczyk|x|2|10|Kalwaryjska 16|30-504||1vo|e8p|m|1
+Flower Residence|ap||9|Krowoderska 62|31-158||23h|e53|mo
+Grace Apartments|ap||9|Starowiślna 4|31-038||1zv|e80|mo
+Ice Apartments|ap||9|Michała Bałuckiego 29|30-318||1wt|e2z|mo
+Pola|x|3|9|Pod Strzechą 14|31-352||||m|1
+B&b Nad Rudawą|x|3|8|Korbutowej 36|30-218||227|drl|m|1
+Ekosamotnia Eco Dream Pension|x|4|7|Żywiczna 10|30-251||||m|1
+Przy Błoniach|x|1|7|Emaus 28 B|30-213||1z8|dxs|m|1
+Sarah Apartments Old Town|ap||6|Miodowa 42|31-052||1yj|e9k|mo
+The Old Town View|ap||5|Podwale 3|31-118||20x|e4t|mo
+Agnes Apartments Old Town|ap||4|Studencka 2|31-118||20x|e4r|mo
+Apartamenty w Pałacu Pod Baranami|ap||4|Rynek Główny 27|31-010||20n|e5t|mo
+Art of Serenity|ap||4|Zacisze 12|31-156||222|e82|mo
+Liv Apartments Old Town|ap||4|Świętej Katarzyny 1|31-063||1xh|e7s|mo
+OK HOME Apartments|ap||4|Smoleńsk 35/3|31-112||1zs|e3c|mo
+Łagiewniki Apartments Free Parking|ap||4|Sowia 6|30-608||1pq|e6k|mo
+Barbakan Residence Old Town|ap||3|Zacisze 12|31-156||222|e82|mo
+K12 Apartments|ap||3|Kalwaryjska 12|30-509||1vp|e8x|mo
+Appartement touristique (nom non renseigné)|ap||2|Mazowiecka 26B|30-019||247|e3t|mo
+Apartament przy Arenie|ap||1|Czyżyńska 21b|31-573||233|ejg|mo
+19Rooms|ap||||||1uk|e7n|mo
+4Seasons|ap|3||Stefana Batorego 6A|31-135||229|e56|mo
+7 koron|ap||||||1zl|e6s|mo
+Adam|x|4||Księcia Józefa 24A|30-206||||m|1
+Alder Aparments|ap||||||230|ed9|mo
+Amstra|ap||||||1z8|e4w|mo
+Apartament ART|ap|||Koletek 3|31-069||1y4|e6z|mo
+Apartament GREY|ap|||Miodowa 34|31-052||1ye|e91|mo
+Apartament Glamour|ap|||Starowiślna 43|31-038||1yu|e90|mo
+Apartament Luxury|ap|||Długa 24|31-146||22g|e6m|mo
+Apartament Mazowiecka 11|ap||||||23y|e4f|mo
+Apartament Paradise|ap|||Rajska 3|31-124||21k|e3r|mo
+Apartament Royal|ap|||Rzeszowska 3|31-035||1y7|e9x|mo
+Apartament Shadow|ap|||Zamoyskiego 27|30-519||1v5|e8j|mo
+Apartament Shine|ap|||Starowiślna 36|31-032||1yy|e8z|mo
+Apartamenty Nocny Kraków|ap|||Zagrody 12|||1x3|e2u|mo
+Apartamenty Winnicy Kresy|ap|||Westerplatte 3|31-033||21b|e8k|mo
+Appartement touristique (nom non renseigné)|ap||||||233|e5q|mo
+Appartement touristique (nom non renseigné)|ap|||Białe Wzgórze 11|30-203||1xz|dy9|mo
+Ash Apartment|ap|||Waleriana Łukasińskiego 2a|30-414||1p4|e3h|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Generała Józefa Bema 14|31-517||23g|eda|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Lipska 22|30-721||1up|el7|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Juliana Tokarskiego 1|30-065||22w|dwt|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Jerzego Szablowskiego 1c|30-127||24q|dtw|mo
+BD Kraków|ap|||Kurniki 6|30-001||22b|e8e|mo
+Be Happy Apartments|ap||||||1yr|e8e|mo
+Bracka 6|ap||||||20a|e64|mo
+Bracka Main Square|ap|||Bracka 3|31-005||20d|e61|mo
+Camea|ap||||||1zs|e6f|mo
+Chalet (nom non renseigné)|ch||||||26c|f2u|mo
+City Moon Apartment|ap|||Krowoderska 25|31-141||22j|e6f|mo
+City Sun Apartment|ap|||Krowoderska 53|31-142||233|e5v|mo
+Clepardia|x|3||Mackiewicza 14|31-214||29w|e7l|m|1
+Comfort beauty|ap|||Topolowa 8|31-512||22b|ea7|mo
+Cracow Elite Suites|ap|||Długa 28|31-147||22j|e6m|mo
+Cracow Old Town|ap||||||21a|e6m|mo
+Dom gościnny UJ|ap||||||21f|e7f|mo
+Elegant Apartments|ap||||||1yy|e8l|mo
+Feel The Old Socialist Style Apartment|ap||||31-910||22j|f03|mo
+Fragola Apartments|ap||||||20z|e6m|mo
+Fresh Apartments|ap||||||20z|e93|mo
+Hello|ap||||||1zo|e4n|mo
+Holiday Suites|ap||||||1x9|e6b|mo
+Hôtel (nom non renseigné)|h||||||1zb|e15|mo
+Hôtel (nom non renseigné)|h||||||1os|eej|mo
+Hôtel (nom non renseigné)|h||||||1yv|e36|mo
+Hôtel (nom non renseigné)|h|||Josepha Conrada 35|30-357||282|dwf|mo
+Hôtel (nom non renseigné)|h||||||1yt|e9a|mo
+Hôtel (nom non renseigné)|h||||||1hn|e60|mo
+Just4You|ap|||Stefana Batorego 7|31-135||22a|e4x|mo
+Krakhouse|ap|||Kalwaryjska 42|30-504||1v4|e7y|mo
+Krakow central|ap|||Topolowa 8|31-512||22b|ea8|mo
+Krakowianka|x|1||Żywiecka-Boczna 2|30-427||1nv|e2t|m|1
+Landmark Apartments|ap|||Lubicz 17A|31-503||21i|e9r|mo
+Lofts Cracow Apartments|ap|||Lubelska 16-18|30-003||246|e4u|mo
+Main Square 18|ap||||||20d|e66|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1pv|e0f|mo
+Maison d'hôtes (nom non renseigné)|mh||||||292|euv|mo
+Maison d'hôtes (nom non renseigné)|mh||||||22u|e49|mo
+Milu|ap||||||21w|ea8|mo
+Mint Apartment|ap|||Senacka 44|31-044||1zl|e6o|mo
+Morning elegance|ap|||Topolowa 8|31-512||22b|ea7|mo
+Motel (nom non renseigné)|mo||||||1ph|e6k|mo
+My Krakow|ap|||Topolowa 8|31-512||22b|ea6|mo
+Nook Nook Apartments|ap||||||247|e0b|mo
+Nook Nook Apartments|ap||||||1xf|e7r|mo
+NovumHouse & Tourist Centr|ap||||||20g|e4x|mo
+Novumhouse|ap|||Topolowa 8|31-512||22b|ea7|mo
+OK Apartments|ap||||||205|e6r|mo
+Old Town Residence|ap||||||1zl|e6t|mo
+P&J Tourist Apartments|ap||||||205|e6r|mo
+ParkSide|ap||||||20k|e8o|mo
+Piedmont House|ap|||Śliska 7|||1ul|e7g|mo
+Plantonia|ap||||||1yl|e2l|mo
+Portal House|ap||||||20q|e7p|mo
+Rainbow Apartments|ap||||||1xy|e9b|mo
+Red Brick Apartments|ap|||Dworzec Główny Zachód|||228|e82|mo
+Red Kurka|ap||||||1zs|e7j|mo
+Red Root Apartments Old Town|ap||||||21g|e6e|mo
+RogateRanczho|ap|||Krakowska 26|||2c3|d8f|mo
+Roller Apartments|ap||||||223|e7w|mo
+Scharffenberg Apartments|ap|||Grodzka 3|||208|e6e|mo
+Smok|x|3||Kamedulska 18|30-252||||m|1
+Toop Apartamenty|ap||||||1zl|e6r|mo
+Unikat|ap||||||20b|e5n|mo
+Vistula Boutique Apartments|ap|||Tadeusza Kościuszki 26|30-105||1yj|e2s|mo
+Wawel Apartments|ap||||||1zk|e90|mo
+Well Well|ap||||||1xl|e3v|mo
+bc29 Residence|ap||||||1xc|e89|mo

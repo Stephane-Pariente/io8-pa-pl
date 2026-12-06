@@ -1,0 +1,5 @@
+@pl_trzemeszno|52.4|17.7|pl|Trzemeszno
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Czeremcha|h|2|14|Św.Jana 20|62-240||18d|x0||1
+Centrum Konferencyjno Wypoczynkowe "Magnolia"|h||||||19t|12f|o
+Hotel Pietrak|h|3||Foluska 4|62-240||1a9|z3||1

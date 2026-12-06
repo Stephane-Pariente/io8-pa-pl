@@ -1,0 +1,6 @@
+@pl_chyrowa|49.4|21.5|pl|Chyrowa
+Gościniec Chyrowianka|h|||40|38-450||10v|vv|o
+Pod Chyrową|mh|||35|38-450||ye|w4|o
+U Władzia|mh|||19|38-450||xo|wo|o
+Villa Ligęzówka|mh|||35b|38-450||zj|w4|o
+U Olguni|ap||||||xz|wz|mo

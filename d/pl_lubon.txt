@@ -1,0 +1,13 @@
+@pl_lubon|52.2|16.7|pl|Luboń
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Poznański|h|3|107|krańcowa 4|62-030||15r|1ki||1
+Max|h|3|26|Kościuszki 79|62-030||16c|1ab||1
+Słoneczna Przystań|ah||7|Chudzickiego 14|62-030||12g|1fa|o
+Noclegi "Na Sowiej"|mh|||Sowia 12|62-030||147|145|o
+Noclegi Po Drodze|mh|||11 Listopada 88|62-030||14d|19d|o
+Noclegi dla pracowników "Miód"|mh|||Miodowa 20|62-030||13q|175|o
+Noclegi u Lili|mh|||Armii Poznań 2c|62-030||174|1jm|o
+Pensjonat Villa Montana|ah|||Józefa Poniatowskiego 14|62-030||15r|198|o
+Wiejska 10|mh||||||xq|1dc|o
+Apartament Pod Lipami|ap||||||156|183|mo
+Hôtel (nom non renseigné)|h||||||15s|1kd|mo

@@ -1,0 +1,17 @@
+@pl_rybnik|49.9|18.3|pl|Rybnik
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Politański|h|3|51|5|44-203||1la|25q||1
+Przy  Młynie|h|3|20|Młyńska 17|44-200||1gy|1v0||1
+Biały Dom|h|2|19|Łukowa 10|44-207|||||1
+Arena|h|2|14|Gliwicka 72|44-213|||||1
+Korona|h|3|10|Rybnicka 9a|44-207|||||1
+Restauracja Hotel Korona|h|3|10|Rybnicka 9A|44-207||1zw|1v2|o
+Ambrozja|h|||Wojciecha Korfantego 6|44-200||1hz|1v3|o
+Hotel Olimpia|h|||Hotelowa 12|44-213||1t3|29m|o
+Hotel Restauracja Biały Dom|h|2||Łukowa 10|44-207||21c|1x1|o
+Hotel Rynkowy|h|||Wojciecha Korfantego 2|44-200||1i5|1v2|o
+Kościelna 2 LoFt Apartments|h||||||1ii|1v7|o
+Leśne Zacisze|mh||||||23g|26t|o
+Noclegi Kolejowa|ah|||Kolejowa 36A|44-200||1gf|1yg|o
+Ośrodek Szkoleniowo - Wypoczynkowy STODOŁY|h|||Cisowa 2|44-292||1yb|1ha|o
+Hôtel (nom non renseigné)|h|||Stanisława Małachowskiego 130|44-251||16k|27d|mo

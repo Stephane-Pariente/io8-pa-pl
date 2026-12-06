@@ -1,0 +1,4 @@
+@pl_liszna|49.0|22.2|pl|Liszna
+Domek Brzozowy|ch||||||1hp|th|mo
+Domek Jaśminowy|ch||||||1ho|tj|mo
+Domek Lipowy|ch|||18|38-607||1hm|tg|mo

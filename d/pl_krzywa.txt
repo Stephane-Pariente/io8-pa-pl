@@ -1,0 +1,5 @@
+@pl_krzywa|49.4|21.1|pl|Krzywa
+Agroturystyka Krzywa 19|mh|||19|38-307||uf|1n4|o
+Chyża Hani|mh|||16|38-307||w3|1n7|o
+Gospodarstwo Agroturystyczne "Przystanek Magura"|mh||||||14x|1cb|o
+Gościniec Banica|ah|||2|38-307||zj|1mo|o

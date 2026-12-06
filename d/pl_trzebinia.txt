@@ -1,0 +1,12 @@
+@pl_trzebinia|50.0|19.3|pl|Trzebinia
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pod Zegarem|h||43|Tadeusza Kościuszki 59|||172|16z|o
+Lir|h|3|10|Fabryczna 5|32-540||18y|13l||1
+Karczma "Swojskie Jadło"|mh||8|Długa 125|||162|12u|o
+Hôtel (nom non renseigné)|h||8||||19t|1bd|mo
+Chalet (nom non renseigné)|ch||||||12p|14q|mo
+Karp|ch||||||124|16o|mo
+Lin|ch||||||127|16m|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12a|169|mo
+Płoć|ch||||||123|16l|mo
+Spokojna Apartamenty - Trzebinia|ap|||Spokojna 49|32-540||1aj|1bd|mo

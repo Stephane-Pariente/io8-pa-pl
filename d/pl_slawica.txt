@@ -1,0 +1,6 @@
+@pl_slawica|52.5|17.0|pl|Sławica
+Gościniec Winnica|h|||Dzwonowska 1|62-093||zm|12d|o
+Weranda Home|h|||Płotki 14|62-093||tu|100|o
+Chalet (nom non renseigné)|ch||||||130|16u|mo
+Hôtel (nom non renseigné)|h||||||tr|105|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12c|1wu|mo

@@ -1,0 +1,5 @@
+@pl_nowogard|53.5|14.9|pl|Nowogard
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Willa Zbyszko|h|3|28|Tadeusza Kościuszki 16k|72-400||1e4|1iv||1
+Przystań|h|2|22|Zielona 1|72-200|||||1
+OskarBIS|h|||3 Maja 15|72-200||1a9|1ou|o

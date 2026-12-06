@@ -1,0 +1,16 @@
+@pl_kopanica|53.8|22.9|pl|Kopanica
+Wigierska Osada 2|h||3||||17z|1kp|o
+Agroturystyka u Renaty|h||1||||17l|1kf|o
+Agroturystyka Teresa|h||||||17o|1kf|o
+Danowskie 19M|h||||||18i|1kh|o
+Dom Letniskowy|mh||||||171|1iz|o
+Dom Letniskowy|h||||||18a|1km|o
+Domek Sauna Balia|h||||||186|1kp|o
+Domek letniskowy u Haliny|h||||||17g|1ke|o
+Dworek Zyskowskiego|h||||||17t|1m6|o
+Gospodarstwo agroturystyczne "Czar Natury"|h||||||17w|1nd|o
+Pensjonat Nad-jeziorami|mh||||||187|1kh|o
+Wigierska Osada|h||||||180|1kt|o
+Wigierska Osada 1|h||||||180|1kr|o
+agroturystyka|h||||||16s|1kx|o
+Chalet (nom non renseigné)|ch|||30a|16-304||173|1pt|mo

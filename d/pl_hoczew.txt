@@ -1,0 +1,8 @@
+@pl_hoczew|49.3|22.2|pl|Hoczew
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Salamandra|h|3|35|155|38-604|||||1
+Hotel Restauracja Salamandra|h|3||155|38-604||13f|14k|o
+W Starym Piecu|h|||159|38-600||107|10k|o
+Chalet (nom non renseigné)|ch||||||10g|sd|mo
+Chalet (nom non renseigné)|ch||||||zj|vg|mo
+Chalet (nom non renseigné)|ch||||||15c|150|mo

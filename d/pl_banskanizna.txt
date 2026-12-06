@@ -1,0 +1,9 @@
+@pl_banskanizna|49.2|19.9|pl|Bańska Niżna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Borowy Dwór|h|||Cieplice 1a|34-424||1ja|x7|o
+Cieplicówka|mh|||Cieplice 8|34-424||1ih|x8|o
+Monika|mh|||Cieplice 7|34-424||1ii|xd|o
+Termy Szaflary|h|||Osiedle Nowe 20|||1j1|xh|o
+Pod Tatrami|x|3|21|Na Brzegu 21|34-424||||m|1
+Brzoskwiniowy Dom|ap|||Cieplice 11|34-424||1is|xe|mo
+Przy Termach|ap|||Na Brzegu 60|34-424||1ip|x6|mo

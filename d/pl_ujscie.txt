@@ -1,0 +1,4 @@
+@pl_ujscie|50.4|16.6|pl|Ujście
+EWADA pokoje|mh|||Pilska 32|64-850||kiu|zp|o
+MARIO pokoje|mh|||Spokojna 14|64-850||kiw|zf|o
+Ostoja|mh|||4|23-300||1g7|19ih|o

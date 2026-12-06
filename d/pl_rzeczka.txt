@@ -1,0 +1,11 @@
+@pl_rzeczka|50.5|16.3|pl|Rzeczka
+Agroturystyka u Kołodzieja|mh|||10a|58-320||1ev|12f|o
+Austeria Krokus|mh||||||1bi|16s|o
+Chata pod Lasem|mh|||26|58-320||1b7|174|o
+Gościniec Korona|mh|||36e|58-320||19r|18y|o
+Mała Sowa|mh|||17|58-320||1e2|13c|o
+Na stoku|mh||||||1d4|146|o
+Ośrodek wypoczynkowy Rzeczka|mh|||41|58-320||19n|19h|o
+Sowia Grapa|mh|||38|58-320||196|19k|o
+Sowinek|mh|||9|58-320||1f1|12l|o
+Chalet (nom non renseigné)|ch||||||1cd|12n|mo

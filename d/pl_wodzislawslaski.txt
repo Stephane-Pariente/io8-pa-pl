@@ -1,0 +1,6 @@
+@pl_wodzislawslaski|49.8|18.2|pl|Wodzisław Śląski
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Amadeus|h|4|24|Jastrzębska 9|44-300||1k1|25j||1
+Ostrawa|h|3|12|Ks.Płk.Wilhelma Kubsza 28|44-300|||||1
+Jordaszka (dawniej Dom Gościnny Jordan)|mh|||Czyżowicka 85|44-300||1gk|1su|o
+Stajnia na Stawach|mh||||||1bh|172|o

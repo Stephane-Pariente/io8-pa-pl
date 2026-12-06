@@ -1,0 +1,9 @@
+@pl_zaborze|50.5|19.1|pl|Zaborze
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Jurajski Kryształ|h|4|30|olsztyńska 37|42-310||1dk|1gc||1
+Kamienny Młyn Wodny Łowczego|mh|||Młyn Patków|08-200||dpj|s8f|o
+Sala Bankietowa|mh||||||d81|s00|o
+Auberge de jeunesse (nom non renseigné)|ah||||||d47|sco|mo
+Chalet (nom non renseigné)|ch||||||d5l|qwk|mo
+Chalet (nom non renseigné)|ch||||||d21|qwx|mo
+Chalet (nom non renseigné)|ch||||||d1q|qvr|mo

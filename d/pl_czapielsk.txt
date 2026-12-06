@@ -1,0 +1,7 @@
+@pl_czapielsk|54.1|18.3|pl|Czapielsk
+Sakowcówka|mh||||||1ho|vf|o
+Chalet (nom non renseigné)|ch||||||1cl|w9|mo
+Chalet (nom non renseigné)|ch||||||1co|vk|mo
+Maison d'hôtes (nom non renseigné)|mh|||Fiołkowa 53|83-050||1d4|wf|mo
+Ośrodek Wypoczynkowy "Dorota"|ch||||||1cr|vq|mo
+Ośrodek Wypoczynkowy "Roma"|ch||||||1d6|w2|mo

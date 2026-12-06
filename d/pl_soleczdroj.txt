@@ -1,0 +1,25 @@
+@pl_soleczdroj|50.2|20.7|pl|Solec-Zdrój
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Mineral Hotel Malinowy Raj|h|4|111|Partyzantów 18A|28-131||18u|1fk||1
+Malinowy Zdrój Hotel Medical Spa|h|4|105|Leśna 7|28-131||19w|1fg||1
+Anastazja|ah|||Partyzantów 16|||196|1fx|o
+Cicha Zdrój|h|3|||||1ar|1fi|o
+D.W.Jasna|mh||||||1a9|1fw|o
+DW Świt|mh||||||1ac|1fv|o
+Dwór Dziekanów|h||||||16b|1oc|o
+ORW Krystyna|mh||||||1at|1gm|o
+Pod Podkową|mh|||Tadeusza Kościuszki 20b|28-131||1a4|1gc|o
+SolAnnA|mh|3||Targowa 2|||1aq|1ge|o
+Solavo|h||||||1b1|1fc|o
+Pensjonat Solanna|x|3|12|Targowa 2|28-131||||m|1
+Kolory Świata|x|3|10|Leśna 8|28-131||1ad|1ew|m|1
+Pokoje Gościnne "U Krzyśka"|ap||6|Szkolna 22|28-131||1b1|1hf|mo
+Apartament Pod Magnolią|ap||||||19g|1fi|mo
+Apartamenty Pod Różą|ap||||||19s|1fp|mo
+Holistic|ap||||||1a0|1eo|mo
+Pokoje gościnne Jagoda|ap||||||180|1f8|mo
+Sielanka Solec Agroturystyka|ap||||||1b6|1gq|mo
+Willa Alina|ap|||1 Maja 5|||1al|1g1|mo
+Willa Irena|ap||||||19j|1fj|mo
+Willa Marta|ap||||||19j|1fo|mo
+Willa Prus|ap||||||19v|1fr|mo

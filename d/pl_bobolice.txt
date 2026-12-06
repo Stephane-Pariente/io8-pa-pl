@@ -1,0 +1,5 @@
+@pl_bobolice|50.5|19.3|pl|Bobolice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zamek Bobolice|h|3|39||42-320||vk|1hx||1
+Gospodarstwo Agroturystyczne "Jurajska Chata"|mh|||13a|42-320||v3|1i1|o
+Leśna Skałka|mh||||||uw|1jk|o

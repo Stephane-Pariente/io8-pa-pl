@@ -1,0 +1,2 @@
+@pl_kabiny|53.8|20.9|pl|Kabiny
+Miejsce Mocy|mh||10|64|11-311||1hc|15i|o

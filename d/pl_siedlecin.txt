@@ -1,0 +1,4 @@
+@pl_siedlecin|50.8|15.5|pl|Siedlęcin
+Gościniec Bobrówka|h|||Perła Zachodu 2|58-508||10o|1fc|o
+Perła Zachodu|h|||1|58-522||y3|1ih|o
+Maison d'hôtes (nom non renseigné)|mh|||Górna 46a|58-522||zl|1cx|mo

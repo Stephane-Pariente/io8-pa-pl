@@ -1,0 +1,10 @@
+@pl_stryszawa|49.5|19.4|pl|Stryszawa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Ośrodek Konferencyjno-wypoczynkowy "beskidzki Raj"|h|3|81|Zawoja Przysłop 667|34-205||1jh|18j||1
+Agroturystyka Anna Pieróg|mh||5||||1op|150|o
+Beskidzkiej Raj|h||||||1ji|18t|o
+Groń Ośrodek Szkoleniowo- Rekreacyjny|h|||735b|34-205||1mu|yo|o
+Kłapytówka|mh||||||1nd|1cb|o
+Pod Kogutkiem|mh|||642a|34-205||1f6|17v|o
+Szkolne Schronisko Młodzieżowe Pod Jałowcem|ah|||496|34-205||1gp|uw|o
+Kefasówka|ch||||||1iu|1er|mo

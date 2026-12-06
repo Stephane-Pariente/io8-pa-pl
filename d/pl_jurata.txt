@@ -1,0 +1,21 @@
+@pl_jurata|54.5|18.6|pl|Jurata
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Lido|h|2|105|Wojska Polskiego 20|84-141|||||1
+Bryza Resort & Spa|h|4|84|Międzymorze 2|84-141||1ff|wk||1
+Best Western Hotel Jurata|h|3|75||||1e5|y0|o
+Jurata|h|3|45|Świętopełka 11|84-141||1eq|vz||1
+Morskie Oko|h|2|36|Wojska Polskiego 37|84-141||1ek|wk||1
+Villa Camp|mh||14|Aleja Wojska Polskiego 67|84-141||1dg|yk|o
+Bałtyk|h|||Ratibora 7|84-141||1fd|ur|o
+Dom Pracy Twórczej PAN|h|||Aleja Wojska Polskiego 5|84-141||1fp|uq|o
+Floryda|h||||||1fh|v2|o
+Helunia|h|||Ratibora 16|84-141||1f5|ux|o
+OSW Kaper|h||||||1dt|wg|o
+Ohana Space|h|||Aleja Wojska Polskiego 16|84-141||1fa|v7|o
+Pensjonat Mira|mh|||Aleja Wojska Polskiego 9|84-141||1fn|ut|o
+Pod Niebem|mh|||Księdza Gołębiowskiego 1|84-141||1fw|tx|o
+Villa Birna|mh||||||1eo|w9|o
+Wielkopolanka|h|||Aleja Wojska Polskiego 8|84-141||1fk|ul|o
+Maison d'hôtes (nom non renseigné)|mh|||Mestwina 63|84-140||1db|x3|mo
+Villa Glamour|ap|||Ratibora 33|84-141||1et|vp|mo
+Zatoka|ap|||Ratibora 19|84-141||1f7|v2|mo

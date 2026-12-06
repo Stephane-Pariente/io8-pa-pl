@@ -1,0 +1,5 @@
+@pl_owinska|52.3|16.8|pl|Owińska
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Grey Hostel|mh||23||||1ix|14j|o
+Jaśmin|h|3|13|Dworcowa 19|62-005||1ng|1fn||1
+N&s|h||||||1ks|1d1|o

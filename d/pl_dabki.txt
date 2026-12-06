@@ -1,0 +1,61 @@
+@pl_dabki|54.2|16.2|pl|Dąbki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Interferie Argentyt|h||197||||1dp|v6|o
+Delfin Medical Spa & Wellness|h|4|64|Darłowska 15|76-156||1er|xr||1
+Saracen|h|1|20|Wiklinowa 2|76-156||1fi|y8||1
+6|mh|||Sztormowa 6|76-156||1ds|vo|o
+Ambrozja i Morena|mh|||Bursztynowa 9|76-156||1dz|ws|o
+Anetta|mh|||Darłowska 49l|76-156||1dd|wx|o
+Apartamenty Familijne Kwatery i Pokoje na wynajem|mh|||Polna 18|76-156||1e2|yn|o
+Dom Wczasowy Bajka Małgorzata Kwiecińska|mh|||Polna 23|76-156||1e4|yw|o
+Dom przy plaży|mh||||||1e2|vj|o
+Farma|mh|||Darłowska 19|76-156||1ef|xd|o
+GeoVita|h||||||1fj|xr|o
+Gród Piastów|mh|||Łąkowa 1|76-156||1do|xb|o
+Irena|mh||||||1du|vu|o
+MSU Bydgoszcz|mh||||||1fc|xx|o
+Nostalgia|mh|||Turystyczna 11|||1dp|y3|o
+Ośrodek Rehabilitacyjno Wypoczynkowy "Polonez"|mh||||||1fc|y2|o
+Ośrodek Sanatoryjno-Wypoczynkowy SUSMED|h||||||1et|ww|o
+Ośrodek Wczasowy APENA|h||||||1dl|vq|o
+Ośrodek Wczasowy Maria|h||||||1dn|wa|o
+Ośrodek Wczasowy WODNIK|h|||Dąbkowicka 6|76-156||1de|v4|o
+Ośrodek Wypoczynkowy Carbo|h||||||1d7|ud|o
+Ośrodek Wypoczynkowy DUET|ah||||||1ek|wa|o
+Ośrodek Wypoczynkowy SŁOŃCE|h||||||1de|xk|o
+Pensjonat "Villa Alma"|mh|||Wczasowa 27|||1dv|yj|o
+Pensjonat Astoria|mh|||Turystyczna 9|76-156||1du|y7|o
+Pokoje Gościnne|mh||||||1e9|x6|o
+Pokoje Gościnne u Alicji|mh|||Polna 24b|76-156||1dx|yx|o
+Pokoje gościnne Ewka|mh||||||1e3|vm|o
+Sanatorium Uzdrowiskowe DUKAT Medical SPA|h||||||1e5|wa|o
+Sanatorium Uzdrowiskowe HCP Cegielski|h||||||1ee|vr|o
+U Heni|mh|||Polna 14|76-156||1e5|yd|o
+U Miluni|mh|||Wydmowa 13/2|76-156||1e5|vj|o
+U Uli|mh||||||1e5|wq|o
+U Żony Rybaka|mh||||||1e8|xe|o
+Villa Marina|mh|||Polna 22|76-156||1dx|yr|o
+Villa Solar|mh||||||1e9|xf|o
+Willa Blanka|mh||||||1e2|vb|o
+Willa Dorotka|mh||||||1e2|vd|o
+Apartamenty Srebrna Wydma|ap||16|Turystyczna 4B|76-156||1ej|y6|mo
+Apartamenty Umberto|ap||8||||1d1|yh|mo
+Amber House|ch||||||1eq|wj|mo
+Chalet (nom non renseigné)|ch||||||1dl|xu|mo
+Domki Słoneczny Brzeg|ch||||||1dd|xv|mo
+Domki na Turystycznej|ch||||||1dm|y5|mo
+Hawana|ch||||||1d0|uc|mo
+House Amber/ Domki Irena|ch||||||1eq|wj|mo
+Irena|ch||||||1eq|wh|mo
+Las Palmas|ch|||Darłowska 9|76-156||1f8|yh|mo
+Leniuch Domki|ch||||||1cw|ye|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wydmowa 1|76-156||1eb|wy|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1e0|xc|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1dw|vu|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wczasowa 27|76-156||1dv|yj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1eo|w6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1d5|y4|mo
+Nida|ch||||||1e6|x1|mo
+Pole namiotowe Luka|ch||||||1dm|xi|mo
+Skandynawia|ch||||||1ej|wr|mo
+Turkusowe Domki|ch||||||1d4|uh|mo

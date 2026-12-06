@@ -1,0 +1,54 @@
+@pl_bielskobiala|49.6|18.7|pl|Bielsko-Biała
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Ibis Styles Bielsko - Biała|h|3|133|Żywiecka 93|43-300|||||1
+Qubus Hotel  Bielsko - Biała|h|4|122|Mostowa 2|43-300|||||1
+Park Hotel Diament Bielsko-Biała|h|4|115|Bystrzańska 48|43-309||1h9|2rf|o
+Parkhotel Vienna|h|4|113|Bystrzańska 48|43-309|||||1
+Dębowiec|h|2|84|Armii Krajowej 220|43-316|||||1
+Papuga-park Hotel|h|4|60|Zapora 3|43-382||1iv|278||1
+President|h|4|40|3 maja 12|43-300||frc|swt||1
+Na Błoniach|h|3|24|Pocztowa 39|43-300||1e7|2q5||1
+Dom Turysty|ah||23|Zygmunta Krasińskiego 38|43-300||1rc|2ms|o
+Sahara|h|4|20|Falista 13|43-316||1gg|2jx||1
+Ventus Rosa|h|3|19|piwowarska 6|43-300|||||1
+Beskid|h|1|16|Olszówka 24|43-309|||||1
+2BCOMFY / Nocleg w centrum Bielska-Białej / Komfortowe apartamenty|h|5|14|Norberta Barlickiego 11|43-300||1q3|2o4|o
+Na  Skarpie|mo|1|14|Czerwona 112|43-300|||||1
+Passione|h|2|11|Kryształowa 74B|43-300|||||1
+Wróblówka|h|3|11|Krakowska 608|43-300||1r3|38m||1
+Marczewski|h|2|10|1 Maja 4a|43-300||1pa|2nx||1
+Apartament Rainbow|h|||Generała Kazimierza Pułaskiego 2c|43-300||1ou|2kn|o
+Apartament Silver|h|||Cieszyńska 62|43-300||1oq|2kv|o
+Aparthotel Ventus Rosa|h|||Piwowarska 6|43-300||1pd|2mu|o
+BIKE Stacja Kozioła|mh|||Niecała 44|||1b2|2ug|o
+Dom Nauczyciela|h||||||sh|138|o
+Dom Pod Sosnami|mh||||||18l|2rw|o
+Dom Wczasowy Jawor"|h||||||sx|13r|o
+Dom Zucha ZHP Rybnik|h|||Dębowiec 17|43-300||1fs|27d|o
+Dom wczasowy "Gwarek"|h||||||t4|14e|o
+Firlejowe Sioło|h||||||fea|t4k|o
+Hostel Biała|ah||||||1on|2pe|o
+Hotel Prezydent|h|3||3 Maja 12|43-300||1q6|2nx|o
+Hotel Widok|h|||Widok 12|43-300||1n0|2m1|o
+Ibis Styles Hotel|h|||Żywiecka 93|43-300||1ld|2r3|o
+Olimp|h||||||fra|sq5|o
+Ośrodek Rekolekcyjny Jubileuszowe Centrum Caritas Diecezji Bielsko-Żywieckiej|h||||||1p8|305|o
+Passion|h|||Kryształowa 74|43-300||1vd|2up|o
+Pokoje Gościnne Gasthaus|mh|||Gościnna 23c|43-316||1h9|2jb|o
+Qubus|h|4||Mostowa 2|43-300||1qv|2op|o
+Rekord|h||||||1ha|2q7|o
+Stara Szmergielnia|h|||Bajki 17|43-310||1co|2xj|o
+Szkolne Schronisko Młodzieżowe im. Bolka i Lolka|ah|||Starobielska 10|43-300||1s4|2le|o
+ZNP ZG Dom Wypoczynkowy Nauczyciel|h||||||sg|134|o
+Apartamenty Szyndzielnia|ap||50|Bliska 33|43-316||1fa|2it|mo
+Szyndzielnia|x||13|Szyndzielnia|43-309||||m|1
+INSIDE Apartamenty|ap||4|Norberta Barlickiego 22|43-300||1qf|2oa|mo
+Apartament KUSTRONIA|ap||2|Generała Józefa Kustronia 34a|43-316||1k0|2o3|mo
+Apartamenty Pod 12|ap||||||1ps|2py|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Akacjowa 30|43-300||1no|2fb|mo
+Casa di Fulvio Maria Viola|ap|||Młynówka 6|43-346||1z5|2n4|mo
+Chalet (nom non renseigné)|ch||||||1i1|313|mo
+Hôtel (nom non renseigné)|h||||||1nv|2n6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||u2|15l|mo
+Ondraszek|x|1||Pocztowa 43|43-300||tx|15a|m|1
+Pod  Dębowcem|x|4||Karbowa 15|43-300||||m|1

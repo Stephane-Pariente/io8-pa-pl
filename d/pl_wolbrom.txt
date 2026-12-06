@@ -1,0 +1,4 @@
+@pl_wolbrom|50.2|19.6|pl|Wolbrom
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Klimtówka|h|3|17|Ordona 2|32-340||1er|195||1
+"Castello"-Dom weselny|mo|||Miechowska 111|32-340||1fi|1dl|o

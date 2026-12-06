@@ -1,0 +1,6 @@
+@pl_wienieczdroj|52.5|18.7|pl|Wieniec-Zdrój
+Wrzos|mh||6|Leśna 18|87-880||17y|28e|o
+Hel|h|||Stanisława Smolki 7|87-880||178|27p|o
+Jutrzenka Medical SPA|mh|||Brzozowa 1|87-880||17m|28c|o
+Pałac|mh||||||vm|1g3|o
+Uzdrowisko Wieniec-Zdrój|h|||Brzozowa 1|87-880||17n|28a|o

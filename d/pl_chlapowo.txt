@@ -1,0 +1,44 @@
+@pl_chlapowo|54.7|18.2|pl|Chłapowo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Kliper|h|2|47|Bulwar Żeromskiego 45|84-120||tb|1eh||1
+Ośrodek Wypoczynkowy BalticSport - Kolonie Obozy|mh||45|Stefana Żeromskiego 52|84-120||tt|1e8|o
+Ośrodek Wczasowy Balticsport|mh||15|Stefana Żeromskiego 24|84-120||to|1e7|o
+Villa la Perla|mh||9|Jarowa 5|84-120||tu|1bn|o
+Antalya|mh||||||to|1ct|o
+Dom Gościnny DAGA|mh|||Stefana Żeromskiego 9|84-120||th|1e6|o
+Dom Wczasowy Rudnik|mh|||Władysławowska 60|84-120||t8|19q|o
+Gracja|mh|||Ludzi Morza 26 A|84-120||th|1cz|o
+Klif|mh|||Maszoperii 16|84-120||ta|1cr|o
+Konik Morski|mh|||Gospodarska 10|84-120||t8|1am|o
+MaksMar|mh|||Stefana Żeromskiego 19|84-120||tr|1d2|o
+Martyna|mh|||Zielona 21|84-120||tu|1ck|o
+Marzëbiónka|mh|||Zielona 17|84-120||tr|1ci|o
+Maszoperii 15|mh|||Maszoperii 15|84-120||tf|1cn|o
+O. W. Irena|mh|||Stefana Żeromskiego 15|84-120||tk|1dt|o
+Pokoje i domki|mh|||Jarowa 6|84-120||ty|1bk|o
+Solar|mh|||Zielona 19|84-120||tt|1cj|o
+Szafranówka|mh|||Zielona 23|84-120||tx|1cl|o
+Villa Grawit|h||||||t8|1dl|o
+Villa Oaza|mh|||Stefana Żeromskiego 25|84-120||tx|1ci|o
+Villa Solaris|mh|||Jodłowa 1|84-120||tv|1bg|o
+Willa Atina|mh|||Boczna 2|||sz|1dq|o
+Willa Dalia|h|||Stefana Żeromskiego 21|84-120||ts|1cw|o
+Willa Kos|mh||||||t5|1ci|o
+Willa Morska|mh|||Stefana Żeromskiego 17|84-120||tp|1da|o
+Wittstock|mh|||Domowa 4|84-120||t6|1d0|o
+Ale Fale!|ch|||Rudnikowa 3|84-120||te|19m|mo
+Appartement touristique (nom non renseigné)|ap|||Stefana Żeromskiego 22|84-120||tn|1en|mo
+Chalet (nom non renseigné)|ch||||||tn|1b4|mo
+Chalet (nom non renseigné)|ch||||||tb|1fg|mo
+Domki CHŁAPOWO PARK|ch|||Hutnicza|84-120||s2|1ab|mo
+Domki Delfinki|ch||||||u2|18m|mo
+Maison d'hôtes (nom non renseigné)|mh|||Maszoperii 14|84-120||ta|1co|mo
+Maison d'hôtes (nom non renseigné)|mh|||Jarowa 2A|84-120||u5|1bg|mo
+Maison d'hôtes (nom non renseigné)|mh|||Zagrodowa 14|84-120||sm|1az|mo
+Maison d'hôtes (nom non renseigné)|mh||||||sn|1a5|mo
+Maison d'hôtes (nom non renseigné)|mh|||Chłopska 2|84-120||tp|181|mo
+Przystań No. 18|ap||||||u0|1dl|mo
+Słoneczne Zakole|ch|||Górnicza 25A|84-120||s9|19u|mo
+Wichrowe Domki|ch||||||u5|18j|mo
+Willa Angel|ap|||Jeżynowa 4|84-120||vf|17d|mo
+Willa Holiday|ch|||Wietrzna 8|84-120||tl|1b0|mo

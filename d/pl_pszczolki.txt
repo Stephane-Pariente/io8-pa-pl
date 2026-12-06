@@ -1,0 +1,7 @@
+@pl_pszczolki|54.0|18.5|pl|Pszczółki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Gregor|h|2|39|Tczewska 1a|83-032|||||1
+Bartnik|h|2|38|Tczewska 1|83-032||1bw|1ja||1
+ARS Studio Relax|mh||||||15u|1mi|o
+Gregor s.a.|h||||||1bp|1jk|o
+Lawendowy Dwór|h|||Gdańska 39|83-032||1dv|1es|o

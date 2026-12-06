@@ -1,0 +1,7 @@
+@pl_lubawa|53.2|14.9|pl|Lubawa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotelik OSiR|h||38||||2be|11hk|o
+Hotel i Restauracja Spichlerz|h||29|Krzysztofa Kupnera 14|14-260||2c7|11fx|o
+Hotel Restauracja Spichlerz|h|3|13|Kupnera 14|14-260||12a|128||1
+Wichrowe Wzgórze|h|||Grunwaldzka 20|14-260||2e5|11e1|o
+Hôtel (nom non renseigné)|h||||||10k|12y|mo

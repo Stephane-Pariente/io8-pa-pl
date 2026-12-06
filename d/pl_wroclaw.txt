@@ -1,0 +1,221 @@
+@pl_wroclaw|50.9|16.5|pl|Wrocław
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Novotel Wrocław Centrum|h|4|192|Powstańców Śląskich 7|53-332||1j3|41q||1
+DoubleTree by Hilton|h|5|189|Podwale 84|50-414||1lv|46y|o
+Hotel Double Tree By Hilton|h|5|189|Podwale 84|50-414|||||1
+The Bridge Wroclaw MGallery|h|5|184|Plac Katedralny 8|50-329||1nd|489|o
+The Bridge Wrocław Mgallery Hotel Collection|h|5|184|pl. Katedralny 8|50-329|||||1
+Grand Hotel|h|4|179|Marszałka Józefa Piłsudskiego 100|||1jk|451|o
+Hp Park Plaza|h|4|177|Drobnera 11|50-257||1od|44t||1
+Scandic|h||164||||1jw|42p|o
+Scandic Wrocław|h|4|164|Piłsudskiego 49-57|50-032|||||1
+Radisson Blu|h|5|162|Purkyniego 10|50-156|||||1
+Wieniawa|h|2|162|Gajowicka 130|53-322|||||1
+Campanile Wrocław Centrum|h|3|152|Ślężna 26|53-302||1hw|43n||1
+Mercure Wrocław Centrum|h|4|150|Pl.dominikański 1|50-159||1lz|45x||1
+DB Hotel|h|4|149|Strzegomska 3|53-611||1n4|3w2|o
+Novotel Wrocław City|h|3|145|Wyścigowa 35|53-011|||||1
+Polonia|h|3|144|Piłsudskiego 66|50-020||1jv|43g||1
+B&b Hotel Wrocław Centrum|h|2|140|Piotra Skargi 24|50-082|||||1
+Premiere Classe Wrocław Centrum|h|1|136|Ślężna 28|53-302|||||1
+Ibis Styles|h|3|133|Plac Konstytucji 3 Maja 3|50-083||1jh|45y|o
+Ibis Styles Wrocław Centrum|h|3|133|Plac Konstytucji 3 Maja 3|50-083|||||1
+Park Hotel Diament|h|4|132|Muchoborska 10|54-424||1m9|3n6|o
+Park Hotel Diament Wrocław|h|4|132|Muchoborska 10|54-424|||||1
+Best Western Plus Q Hotel|h|4|127|Zaolziańska 2|53-334|||||1
+Q Hotel Plus|h||127|Zaolziańska 2|53-334||1it|41y|o
+Hampton|h||122|Graniczna 192|54-530||1mz|2xd|o
+Ibis Budget Wrocław Stadion|h|1|122|Lotnicza 151|54-132|||||1
+Monopol|h|5|121|Modrzejewskiej 2|50-071||1la|43e||1
+Hotel Arche|h||117|Graniczna 183|54-530||1ms|2zt|o
+Korona Hotel Wroclaw Market Square|h|3|114|Oławska 2|50-123|||||1
+Ibis Wrocław Centrum|h|3|112|Powstańców Śląskich 7b|53-332||1j5|41l||1
+Śląsk|h|3|112|Oporowska 60|53-434|||||1
+Campanile Stare Miasto|h|3|110|Władysława Jagiełły 7|50-201|||||1
+Haston City Hotel|h|4|110|IRYSOWA 03-sty|51-117|||||1
+Ibis Budget Wrocław Południe|h|1|109|WYŚCIGOWA 35a|53-011||1ap|3wt||1
+Weiser|h|3|107|Kromera 16|51-163||1sb|4c0||1
+Invite|h||103||||1h4|47b|o
+Puro|h|3|102|Włodkowica 6|50-072||1lr|41p||1
+Śląsk|h|3|97|Oporowska 62|53-434|||||1
+Hotel Europejski|h|3|94|Marszałka Józefa Piłsudskiego 88|50-017||1jp|44f|o
+Silfor Premium Europejski|h|3|94|Piłsudskiego 88|50-017|||||1
+Piast|h|2|92|Piłsudskiego 98|50-017||1jl|44t||1
+Ac By Marriott Wrocław|h|4|90|Plac Wolności 10|50-071||1ln|42a||1
+Focus Hotel|h|4|87||||1m3|427|o
+Arche Klasztor|h||86||||1u6|494|o
+Qubus Hotel Wrocław|h|4|83|Św. Marii Magdaleny 2|50-103|||||1
+Hotel Altus Palace|h|5|81||||1ky|44y|o
+Bacero|h|3|80|Ołtaszyńska 107|53-034||18e|3wq||1
+Best Western Prima|h|4|79|Kiełbaśnicza 16-19|50-110|||||1
+Grand City Wrocław|h|4|79|Rzeźnicza 1|50-129|||||1
+Vega|h|3|78|Grabiszyńska 241|53-234||1il|3qt||1
+Art Hotel|h|4|77|Kiełbaśnicza 20|50-110||1my|437||1
+Wrocław Hotel|h||72|Kiełbaśnicza 16-19|50-110||1n3|439|o
+Active|h|3|69|Czajcza 19|51-422||lok|1e8||1
+Herbal Hotel|h||66||||1m1|41j|o
+Best Western Premier City Centre|h|4|64||||1jn|45b|o
+Exclusive Apartments|h||60|Krawiecka 6|50-148||1lw|458|o
+Gem|h|3|57|Mianowskiego 2B|51-605|||||1
+Lothus|h|3|57|Wita Stwosza 22-23|50-148||1m4|45c||1
+Tumski|h|3|57|Wyspa Słodowa 10|50-266||1o1|466||1
+Terminal Hotel|h|3|52|Rakietowa 33|54-615||1j8|3az||1
+Patio|h|3|50|Kiełbaśnicza 24-25|50-110||1mu|435||1
+Zoo|h|3|50|Wróblewskiego 7|51-627||1kq|4hk||1
+The Granary La Suite Hotel Wrocław City Center|h|5|47|Mennicza 24|50-057|||||1
+Hotel Im.jana Pawła Ii|h|4|45|Św.idziego 2|50-328||1nq|47e||1
+Q17 Apartments|h||44||||1mw|44f|o
+Duet|h|3|39|Św. Mikołaja 47|50-127|||||1
+Europeum|h|3|36|Kazimierza Wielkiego 27a|50-077||1lt|42m||1
+Tower Hotel|h|4|35||||1ln|44a|o
+Traffic|h|2|33|Świdnicka 28|52-015||1la|43s||1
+Brochów|h|1|31|Centralna 32|52-114||192|4fb||1
+Sofia|h|3|31|Piłsudskiego 104|50-014||1jk|455||1
+Great Polonia Wrocław City Center|h||29|Świętego Wincentego 43|50-251||1py|453|o
+Dwór Polski|h|4|28|Kiełbaśnicza 2|50-108||1mf|433||1
+Q19 Apartments|h||28||||1mu|44e|o
+Centrum Dikul|h|3|26|Cieszyńskiego 17-19|50-136|||||1
+Jester|h|3|25|Kowalska 63|51-427|||||1
+Orbita|h|3|25|Wejherowska 2|54-239||1sf|3re||1
+Sleep|h|3|25|Kominiarska 33|51-180||234|3vy||1
+Stara Garbarnia|h|3|23|Wielkopolska 72|54-027||1vq|2wh||1
+Platinum Palace|h|5|22|Powstańców Śląskich 204|53-140|||||1
+Glow Hostel|ah||21|Ruska 34|50-079||1mn|41m|o
+Bugatti|h|3|20|Kosmonautów 328|54-041|||||1
+Hostel Kościuszko|ah||19|Tadeusza Kościuszki 12|||1ki|42o|o
+Villa Art Novis|h||17||||1pa|46w|o
+Jasek Premium Hotel Wrocław|h|3|14|Sułowska 39|51-180|||||1
+Max Berg Hostel|ah||14|Marii Curie-Skłodowskiej 1|50-381||1my|4ak|o
+Grape|h|5|13|Parkowa 8|51-616|||||1
+Kwatery Pracownicze Hermanowska|ah||13|Hermanowska 92|54-314||1qh|3fc|o
+Bemma Hostel|ah||12|Kazimierza Wielkiego 15|||1ma|426|o
+SleepWalker Boutique Suites|h|4|12||||1mq|424|o
+Wodnik|h|3|10|Na Grobli 28|50-421|||||1
+Grampa’s|ah||9|Plac Świętego Macieja 2|50-244||1ov|450|o
+Hostel Wigwam|ah||8|Szybka 6-10|50-421||1ke|49t|o
+Moho L Hostel|h||6|Henryka Pobożnego 25/1|50-244||1pc|453|o
+Babel Hostel|ah||5|Hugona Kołłątaja 16|||1jn|44t|o
+Academus|h||3||||1mv|434|o
+5 Stars Luxury Hostel|ah|||Ruska 35|50-079||1mm|41j|o
+Absynt|ah||||||1m5|41x|o
+Absynt Apartamenty Dąbrowskiego|h|||Generała Jana Henryka Dąbrowskiego 40g|50-457||1jl|46d|o
+Absynt Aparthotel|h||||||1ep|3m4|o
+Akira Bed & Breakfast|h|||Plac Strzelecki 28|50-224||1pn|42i|o
+ApartHostel|ah|||Kuźnicza 3|50-138||1mj|44b|o
+ApartHostel|ah|||Rynek 24|50-101||1m2|43t|o
+ApartHostel|ah|||Łaciarska 59a|50-105||1m1|44n|o
+ApartHostel|ah||||||1mp|422|o
+ArtApart|h||||||1ko|4c6|o
+B&B Hotel|h||||||1ld|45m|o
+B&B Hotels|h||||||1mb|439|o
+Bemma Apart|ah||||||1n6|44q|o
+Big City Hostel|ah|||Tęczowa 57|53-601||1l0|3yb|o
+Bike 'Up Aparthotel Wrocław|h||||||1k1|44p|o
+Boogie ApartHouse|ah||||||1n5|43f|o
+Boogie Hostel Deluxe|ah|||Białoskórnicza 6|||1mo|42j|o
+Boomerang House|mh|||Pawłowicka 84|51-250||230|4q9|o
+Boutique Hotel's|h||||||1qf|3q5|o
+CS Natura Tour|h||||||1hm|47h|o
+Campanile|h||||||1o6|423|o
+Centrum Hostel|ah|||Świętego Mikołaja 16/17|50-128||1mt|42m|o
+Chilli Hostel|ah|||Gabrieli Zapolskiej 1|50-032||1k0|42b|o
+Cilantro|h||||||1p6|43b|o
+Cinnamon Hostel|ah|||Kazimierza Wielkiego 67|50-077||1lg|44l|o
+Citi Hotel's|h|||Trzemeska 10|53-679||1mr|3y3|o
+City Apartments & Gym|h||||||1og|42w|o
+City Central|ah|||Igielna 40|50-117||1ms|447|o
+CityPlace|mh||||||189|4da|o
+Colourful Hostel|ah||||||1oh|43f|o
+Corner Hostel|ah|||Świdnicka 13|50-066||1lp|43r|o
+Cyrus|h||||||1mz|42v|o
+Czarna Perła|ah||||||1e2|4gy|o
+Delta Aparthouse|h|3||Sycowska 48|51-319||1wj|4om|o
+Dikul Hotel|h|3||Antoniego Cieszyńskiego 17-19|50-136||1n2|429|o
+Dom Gościnny Wrocław|ah|||Porębska 1|54-048||1vj|34g|o
+Dom Notre Dame|mh||||||1nz|46z|o
+Dworek|h||||||1yl|3z8|o
+Foka|ah|||Tęczowa 36|53-602||1l5|3zc|o
+FurHouse|mh||||||1mv|4fi|o
+Grand City Hotel|h|4||Rzeźnicza 1|50-129||1mf|42p|o
+Green Hostel|mo|||Adama Mickiewicza 4|51-619||1lu|4ei|o
+Hart Hostel and Art|ah||||||1ox|447|o
+Haston|h|4|||||1zg|42j|o
+Haston Old Town|h||||||1n3|44x|o
+Hostel 55|ah|||aleja Tadeusza Boya-Żeleńskiego 55|51-160||1t0|4bb|o
+Hostel Baza 15|ah|||Romana Dmowskiego 15|50-203||1ol|40q|o
+Hostel Deja Vu|ah|||Zaolziańska 4a/4-5|||1iq|420|o
+Hostel Fraszka|ah|||Joachima Lelewela 17|53-505||1ka|40u|o
+Hostel House|ah|||Żwirowa 58|54-029||1tn|2w5|o
+Hostel Incepcja|ah|||Podwale 36B|||1kq|434|o
+Hostel Rumiankowy|ah|||Rumiankowa 26|54-512||1pe|3at|o
+Hostel Wratislavia|ah|||Komuny Paryskiej 19|50-451||1ka|474|o
+Hostel Świebodzki|ah||||||1lu|40e|o
+Hotel Brassel|h|||Komandorska 4|||1jp|43m|o
+Hotel Dom Kosmonauty|h|||Macieja Przybyły 22|54-512||1od|37k|o
+Hotel Jazz|h||||||1n0|42z|o
+Hotel Rezydencja Parkowa|h||||||1fz|3qt|o
+Hotel S8|h|||Bierutowska 2|51-317||1wu|4r3|o
+Ibis Budget|h||||||1u7|3g3|o
+InterHotel|h|||Henryka Michała Kamieńskiego 205|51-126||1y8|473|o
+Jasek|h|3|||||24e|41d|o
+Joyinn|h|||Pawła Włodkowica 16|50-072||1m1|41b|o
+K52|h||||||1u8|4fo|o
+Kamienica pod Aniołami|h||||||1lr|42u|o
+Kombinat|ah||||||1ld|43s|o
+Korona|h|||Oławska 2|50-123||1m3|449|o
+Krasnal|ah||||||1mb|44x|o
+Lawendowy Hostel|mh|||Partynicka 5b|53-031||18x|3se|o
+Locomotive Hostel|ah||||||1lt|401|o
+Milo Aparthotel|h|||Borowska 160|50-552||1e6|44k|o
+Mleczarnia|ah||||||1lu|41w|o
+Modern Hostel|ah||||||1nj|40k|o
+Moho M Hostel|h|||Plac Świętego Macieja 11|50-244||1pb|44y|o
+Moon Hostel|ah|||Krupnicza 6-8|50-075||1lr|42d|o
+Night O'Clock|ah||||||1uy|4ei|o
+Novotel|h|||Wyścigowa 35|53-011||1au|3x2|o
+Owocowy Domek|mh||||||1jn|2p9|o
+Piramida|mh||||||1wc|4rf|o
+Plus|ah||||||1q2|400|o
+Rezydent|h||||||1p6|4ga|o
+Royal Hostel|ah|||Kazimierza Wielkiego 27|||1lu|42i|o
+Schronisko Na Wyspie|ah|||Wyspa Słodowa 10|50-266||1o1|465|o
+Stara Biblioteka|mh||||||1m8|4fl|o
+Straszny Dwór|mh||||||1p4|2o8|o
+Sukiennice Aparthotel|h|||Sukiennice 5-7|50-107||1md|43q|o
+Sunny Hostel|ah|||Ruska 49|50-079||1mg|41w|o
+The Granary|h|||Mennicza 24|50-057||1la|44k|o
+The One Hostel|ah|||Rynek 30|||1m5|446|o
+Trzy Kolory|ah||||||1o3|4bj|o
+Tulip|h|3|||||1mo|41l|o
+U Szermierzy|ah||||||1lb|471|o
+Vanilla Hostel|ah|||Generała Romualda Traugutta 35|50-416||1l8|47q|o
+Vice City Hostel|ah|||Kazimierza Wielkiego 17|50-077||1m8|426|o
+Wena|h|3|||||275|430|o
+WenderEDU Business Center|h|||Świętego Józefa 1/3|50-329||1n4|48b|o
+Wrocławskie Zacisze|h||||||1nc|4ut|o
+Wyndham|h|||Świętego Mikołaja 72|50-126||1mo|42x|o
+Szkolne Schronisko Młodzieżowe|x||18|Kiełczowska 43|51-315||||m|1
+Karczma Rzym|x|3|15|JARNOŁTOWSKA 85b|54-530||1pi|2np|m|1
+Boutique Brajt|x|3|8|Włodkowica 18|50-072||1m3|41b|m|1
+Międzynarodowe Schronisko Młodzieżowe|x||7|1 Maja 10|50-266||||m|1
+Mojito Apartments - Botanica II|ap||4|Henryka Sienkiewicza 28d|50-335||1ok|485|mo
+Salvador Apartment|ap||3|Teatralna 24|50-055||1l0|458|mo
+Samba Apartment|ap||3|Szewska 18|50-139||1mk|44n|mo
+Klimt Apartment|ap||2|Świętego Antoniego 31|50-073||1mb|41h|mo
+Mojito Apartments - Botanica I|ap||2|aleja Jana Matejki 2|50-333||1oc|48h|mo
+Neon Apartment|ap||2|Generała Józefa Bema 9|50-265||1ok|46p|mo
+Appartement touristique (nom non renseigné)|ap||||||1ru|47g|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Toruńska 76|51-414||1sb|4g8|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||18t|3os|mo
+Camping Nr 117 Stadion|x|2||Paderewskiego 35|51-612||||m|1
+City Central Apartments|ap|||Świdnicka 8a|||1lr|441|mo
+Hôtel (nom non renseigné)|h||||||1m4|41t|mo
+Hôtel (nom non renseigné)|h||||||1nm|3sz|mo
+InVia|ap|||Przyjaźni 16|53-030||1ae|3ua|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1w2|4rj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1vr|34i|mo
+Maison d'hôtes (nom non renseigné)|mh|||Pełczyńska 105|51-180||23s|3tl|mo
+Marina|ap||||||1no|43w|mo
+Milestone|ap||||||1oy|487|mo
+Odrzańska Residence|ap||||||1n1|43n|mo
+Wąska 5 Apartamenty|ap|||Wąska 5|50-249||1p0|43u|mo

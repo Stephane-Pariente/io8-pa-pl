@@ -1,0 +1,9 @@
+@pl_ostrzyce|54.1|18.0|pl|Ostrzyce
+Centrum Wypoczynkowo-Szkoleniowe|h|||Nad Radunią 1|81-311||17i|vc|o
+Ostrzyce SPA|ah||||||155|xl|o
+Ostrzycka Gościna 'U Maryli'|mh||||||172|vi|o
+Pensjonat Lakeside|mh||||||18l|rv|o
+Pensjonat u Stolema|h|||Droga Kaszubska 8A|81-311||15i|xg|o
+Żabi Dwór|h|||Jałowcowa 3|81-311||16s|xp|o
+Auberge de jeunesse (nom non renseigné)|ah|||Kościelna 1|81-311||16s|vu|mo
+Hôtel (nom non renseigné)|h|||Droga Kaszubska 25A|81-311||17b|vb|mo

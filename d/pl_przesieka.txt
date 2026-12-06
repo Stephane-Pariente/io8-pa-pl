@@ -1,0 +1,37 @@
+@pl_przesieka|50.6|15.5|pl|Przesieka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zielona Gospoda|h||30|Dolina Czerwienia 11|||1mh|16n|o
+Gościniec Chybotek|mh||20|Karkonoska 44|58-562||1kg|17g|o
+Chata Zapiecek|h|||Karkonoska 48|58-563||1ky|18n|o
+Cichy dworek|mh|||Karkonoska 4|58-563||1my|1bw|o
+Dom Rekolekcyjny Szema|h|||Brzozowe Wzgórze 3|58-563||1lh|1cf|o
+Dom w górach|h|||Droga do Wodospadu 11c|58-562||1lh|1bl|o
+Domek w Karkonoszach|h|||Karkonoska 50|58-562||1kk|17y|o
+Domki Na Skałkach|h|||Na Skałkach 1B|58-563||1kx|1bx|o
+Domki u Tomka i Gosi Noclegi Przesieka|h|||Droga do Wodospadu 14|58-563||1lu|1bu|o
+Harcerska Baza Karkonoska w Przesiece|ah|||Karkonoska 27|58-562||1md|1ad|o
+Hotel Špindlerova bouda - Depandance|h||||||19a|115|o
+Kurosiówka|h|||Brzozowe Wzgórze 8|58-563||1kn|1da|o
+Morsowisko - Dom Morsa Przesieka|h|||Droga do Wodospadu 11|58-562||1lf|1bh|o
+Nad Stawem|mh|||Kręta 5|||1ky|1a6|o
+O W Kaliniec|h|||Droga Liczyrzepy|73-150||1l1|19t|o
+Ośrodek Chybotek|h||||||1kf|17g|o
+Pensjonat Marzenie|mh|3||Karkonoska|58-562||1ku|184|o
+Rezydencja Markus|h||||||1mg|15x|o
+Skały Spały|mh|||Droga Turystyczna 9|||1l1|1ar|o
+Stary Młyn|mh|||Karkonoska 3|58-563||1mq|1cf|o
+Willa Idylla|h||||||1lf|1ad|o
+Śliwkowa Chata / Sliwkowa Chata|h||||||1lb|19v|o
+Olympia|x|3|13|Karkonoska 1|58-563||1mz|1cj|m|1
+Dom nad Doliną|ap|||Droga Zachełmska 8|58-562||1n5|16m|mo
+Lodge 1|ch||||||1mg|1bp|mo
+Lodge 2|ch||||||1mg|1br|mo
+Lodge 3|ch||||||1mg|1bs|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1mg|15x|mo
+Maison d'hôtes (nom non renseigné)|mh|||Łąkowa 4|||1md|17a|mo
+Maison d'hôtes (nom non renseigné)|mh|||Droga Turystyczna 10|58-562||1lf|1ad|mo
+Maison d'hôtes (nom non renseigné)|mh|||Przeskok 3|58-563||1mo|1bl|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1mj|1a3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1mc|1az|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1mi|16k|mo
+Mounttain Holiday Lodges|ch|||Droga do Wodospadu 4a|58-562||1mf|1bq|mo

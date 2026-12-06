@@ -1,0 +1,20 @@
+@pl_chancza|50.5|20.9|pl|Chańcza
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Chańcza|h|3|25|64a|26-035||14d|1c5||1
+Tawerna "marine State"|h|2|16|Chańcza 140|26-035|||||1
+Kołogłaz|mh||3|37|26-035||14h|1f7|o
+Agroturystyka nad Zalewem Chańcza|mh||2|112|26-035||14g|186|o
+Agroturystyka|mh|||106|26-035||14h|198|o
+Carineczka Domek|mh||||||13d|19i|o
+Celinka Marine State|h|||135|26-035||13o|17p|o
+Domek w brzozach|mh||||||13a|198|o
+Noclegi Domek Letniskowy Kocurek|mh||||||13q|193|o
+Pod Jastrzębiem|mh||||||136|190|o
+Ranczo Chańcza|mh||||||13g|19i|o
+TAWERNA Chańcza|h|||140|26-035||11t|191|o
+Zespół Domków Letniskowych Chańcza|h|||123|26-035||14h|17i|o
+Maison d'hôtes (nom non renseigné)|mh||2|83|26-035||14e|1an|mo
+Chalet (nom non renseigné)|ch||||||14h|18n|mo
+Chalet (nom non renseigné)|ch||||||14a|17f|mo
+Maison d'hôtes (nom non renseigné)|mh||||||13d|19i|mo
+Wierzbowy Gaik - domek do wynajęcia|ch||||||14h|18o|mo

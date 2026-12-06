@@ -1,0 +1,5 @@
+@pl_harklowa|49.3|20.0|pl|Harklowa
+Villa "Akiko"|mh|||Osiedle Ariake 1|||1gy|183|o
+Chalet (nom non renseigné)|ch||||||1df|19v|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1e1|18d|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1jj|11h|mo

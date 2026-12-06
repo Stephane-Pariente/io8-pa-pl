@@ -1,0 +1,8 @@
+@pl_zagorzeslaskie|50.6|16.3|pl|Zagórze Śląskie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Maria Antonina|h|3|45|Spacerowa 6|58-321||16b|x4||1
+Borys|h|||Główna 26|58-321||163|t8|o
+Chata za Górami|mh|||Michała Drzymały 11|58-321||183|sc|o
+Fregata|mh|||Wodna 6|58-321||165|11b|o
+Gawra|mh|||Główna 21|58-321||16a|sy|o
+Apartamenty pod zamkiem grodno|ap|||Główna 14a|58-321||16g|ta|mo

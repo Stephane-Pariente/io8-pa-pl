@@ -1,0 +1,11 @@
+@pl_choszczno|52.9|15.3|pl|Choszczno
+Agroturystyka Sierakowo|mh||||||35n|11n|o
+Amiko|mh||||||25v|vg|o
+Dom Weselny Mieszko|mh||||||1ds|1gc|o
+Hostel|h||||||23j|wz|o
+Mieszko|h||||||1du|1gd|o
+Ośrodek Sportowo-Wypoczynkowy|h|||Sportowa 1|73-200||1y3|119|o
+Razem|h||||||20u|yf|o
+Auberge de jeunesse (nom non renseigné)|ah||||||2sd|1uz|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2t1|1y4|mo
+Modry las|ch||||||1tx|1eb|mo

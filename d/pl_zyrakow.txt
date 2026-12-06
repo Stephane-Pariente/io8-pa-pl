@@ -1,0 +1,5 @@
+@pl_zyrakow|49.9|21.2|pl|Żyraków
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Millenium|h|3|20|169d|39-204||1en|1f2||1
+Chalet (nom non renseigné)|ch|||Bobrowa Wola 69P|||1tf|1z4|mo
+Żyraków 172D|ch|||Żyraków 172d|||1dx|1fx|mo

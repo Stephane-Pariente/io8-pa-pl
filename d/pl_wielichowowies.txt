@@ -1,0 +1,4 @@
+@pl_wielichowowies|52.0|16.2|pl|Wielichowo-Wieś
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+MDS Wielikowo|mo||15|Dębska 6|64-050||xu|136|o
+Mds|mo|2||Dębska 6|64-050|||||1

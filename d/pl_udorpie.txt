@@ -1,0 +1,8 @@
+@pl_udorpie|53.9|17.3|pl|Udorpie
+Stacja Snu|ah||10|Chełmińska 3|77-100||1yi|1hp|o
+Gospodarstwo Agroturystyczne u Teresy|mh||||||1ig|23w|o
+Chalet (nom non renseigné)|ch||||||1s4|2da|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1f4|1zg|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1bn|1tg|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1fp|1zg|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1s0|2d9|mo

@@ -1,0 +1,6 @@
+@pl_lebork|54.4|17.6|pl|Lębork
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Vega|h|2|27|10 Marca 9|84-300||11q|155||1
+Karczma|h|||Aleja Wolności 9|84-300||14d|15m|o
+Willa Babilon|h|||Pionierów 12|84-300||14d|yq|o
+Zajazd Tina|mo|||Janusza Kusocińskiego 54|84-300||y7|14o|o

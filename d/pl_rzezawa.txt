@@ -1,0 +1,5 @@
+@pl_rzezawa|49.8|20.4|pl|Rzezawa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Kasztel|h|3|22|Brzeska 51|32-765||1cv|x6||1
+U Jacka|h|2|15|Jodłówka|32-765||1c7|13k||1
+Miś|h|2|11|Łazy 7|32-765|||||1

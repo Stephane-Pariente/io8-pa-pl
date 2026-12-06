@@ -1,0 +1,27 @@
+@pl_sosnowka|50.6|15.6|pl|Sosnówka
+Dom Wczasowy Lubuszanin|mh|||Świętej Anny 2|||1ix|104|o
+Halny|mh|||Karkonoska 17|58-564||1ps|xr|o
+Hotel Krasnoludki|h||||||1ls|w9|o
+Hotel Seidorf|h|5||Liczyrzepy 80|58-564||1l1|sz|o
+Kazalnica Family & Conference|h|||Liczyrzepy 80b|||1l9|sj|o
+Lake Hill Resort & Spa|h|||Tyrolska 2G|58-564||1sa|wy|o
+Przy Dobrym Źródle|ah||||||1ju|103|o
+Stara Kuźnia|mh|||Sadowa 6|58-564||1p1|y5|o
+Appartement touristique (nom non renseigné)|ap|||Tyrolska 2I|||1sa|xq|mo
+Appartement touristique (nom non renseigné)|ap||||||1ss|x4|mo
+Dom Pod Jaworami|ch||||||1js|102|mo
+Lake Hill Apartments - budynek C|ap||||||1s1|xx|mo
+Lake Hill Apartments - budynek D|ap||||||1sa|xq|mo
+Maison d'hôtes (nom non renseigné)|mh|||Liczyrzepy 57|||1mq|xl|mo
+Maison d'hôtes (nom non renseigné)|mh|||Liczyrzepy 60|||1lp|wd|mo
+Maison d'hôtes (nom non renseigné)|mh|||Liczyrzepy 52a|||1mc|wp|mo
+Maison d'hôtes (nom non renseigné)|mh|||Liczyrzepy 6|||1ph|xn|mo
+Maison d'hôtes (nom non renseigné)|mh|||Strażacka 4|||1q2|x9|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bukowa 1|||1lb|wm|mo
+Maison d'hôtes (nom non renseigné)|mh|||Muflonowa 2|||1ke|t6|mo
+Maison d'hôtes (nom non renseigné)|mh|||Sosnowa 2|58-564||1l1|sm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1sk|xg|mo
+Maison d'hôtes (nom non renseigné)|mh|||Lawendowa 5A|58-500||1rc|zx|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1kv|ta|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1no|t1|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1pw|xx|mo

@@ -1,0 +1,12 @@
+@pl_wolakalinowska|50.1|19.6|pl|Wola Kalinowska
+Agroturystyka w Kołaczówce|mh||1|Kaliski 16|||114|1lk|o
+Agroturystyka u Agaty|mh|||Jurajska 65|32-045||105|1ma|o
+Gospodarstwo Agroturystyczne Sielanka|mh||||||110|1lu|o
+Noclegi u Agnieszki|mh|||Jurajska 64|32-045||zt|1m3|o
+Skalny Dwór|h|||Słupianka 2|32-045||z1|1i8|o
+gospodarstwo agroturystyczne Na Skałce|mh|||Ojcowska 29|32-045||yk|1lh|o
+Agroturystyka Kalisianka|ch|||Kaliski 60|32-045||117|1je|mo
+Domek w Różach|ch||||||116|1lq|mo
+Domki Letniskowe Bajka|ch|||Kaliski 10|||111|1lq|mo
+Gospodarstwo Agroturystyczne u Miodków|ch|||Kaliski 10|||113|1lt|mo
+Sosnowe Wzgórze|ch|||Kaliski 30|32-045||11b|1kx|mo

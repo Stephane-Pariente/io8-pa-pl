@@ -1,0 +1,5 @@
+@pl_klikuszowa|49.4|19.8|pl|Klikuszowa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Noclegi|mh|||215|||wt|1fy|o
+Noclegi u Marysi|mh||||||wu|1ff|o
+Schronisko Górskie Pttk Na Starych Wierchach Im.czesława Trybowskiego|x||6|Klikuszowa|34-404||||m|1

@@ -1,0 +1,6 @@
+@pl_ryman|53.7|15.3|pl|Rymań
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pałac W Rymaniu|h|3|29|koszalińska 2|78-125||1v9|1pz||1
+Agroturystyka Cztery Pory Roku|mh||||||2a6|1xk|o
+Chalet (nom non renseigné)|ch||||||1z6|16x|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1e8|2xy|mo

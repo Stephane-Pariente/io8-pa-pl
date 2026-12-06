@@ -1,0 +1,4 @@
+@pl_pomorze|51.0|21.8|pl|Pomorze
+Gospodarstwo Agroturystyczne u Michasi|mh|||37|24-300||1f6|17h|o
+Hotel Zacisze|h||||||12l|1db|o
+Karczma Opolska|h||||||14t|1be|o

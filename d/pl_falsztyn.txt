@@ -1,0 +1,7 @@
+@pl_falsztyn|49.3|20.1|pl|Falsztyn
+Willa Boroniówka|mh|||Dworska 16|34-435||102|1cz|o
+Wolniej Apartamenty|mh|||Dworska 14|34-435||100|1cw|o
+Chalet (nom non renseigné)|ch||||||zq|1dp|mo
+Domki Falsztyn|ch||||34-435||z5|1az|mo
+Domki Zielone Skałki|ch||||||107|1cs|mo
+Maison d'hôtes (nom non renseigné)|mh||||||zx|1bd|mo

@@ -1,0 +1,4 @@
+@pl_krempna|49.4|21.3|pl|Krempna
+Magurska Ostoja|mh||||||tp|1ge|o
+Magurska Ostoja - ośrodek wypoczynkowy|ch||||||to|1gh|mo
+Maison d'hôtes (nom non renseigné)|mh|||175|38-232||ur|1g5|mo

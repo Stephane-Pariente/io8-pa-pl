@@ -1,0 +1,7 @@
+@pl_plonsk|52.5|20.2|pl|Płońsk
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+BoniFaCio|h|4|55||||1nq|1m0|o
+Poświętne|h|2|43|Sienkiewicza 11|09-100||10x|1ev||1
+Martex|h|3|21|Grunwaldzka 53|09-100||zs|1c5||1
+Marco|h|2|11|Szkolna 115|09-100|||||1
+Dworek|h||||||1ki|11n|o

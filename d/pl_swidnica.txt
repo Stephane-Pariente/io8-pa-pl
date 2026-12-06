@@ -1,0 +1,29 @@
+@pl_swidnica|50.7|15.2|pl|Świdnica
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Esperanto|h|3|31|Stęczyńskiego 18|58-100|||||1
+Red Baron Hotel&restauracja|h|4|30|Lwa Tołstoja 2|58-100|||||1
+Piast - Roman|h|3|28|Kotlarska 11|58-100|||||1
+Pod Wierzbą|h|3|26|Częstochowska 1|58-100||17a|a2m||1
+Fado|h|3|25|KONOPNICKIEJ 08-cze|58-100||147|9xg||1
+Park|h|3|23|Pionierów 20|58-100|||||1
+Stary Młyn|h|3|23|Łączna 4|58-100||163|a10||1
+Sportowy|h|2|13|śLĄSKA 31|58-100|||||1
+Agroturystyka Leśna Ostoja|mh|||Bunkrowa 14|66-008||8z9|1cz|o
+Barokowy Zakątek|h||||||14j|9yk|o
+Dom Rekolekcyjny|ah|||Zamkowa 4|58-100||13y|9wl|o
+Essenza Party Center|h|||Sportowa 5|66-008||97w|1eo|o
+Great Polonia|h|3||Kotlarska 11|58-100||13l|9ww|o
+Hotel Pod Lwem|h|||Równa 3|58-100||13c|9zn|o
+Kraszowicka Zagroda|mh||||||z0|9xy|o
+Noclegi Galesz|ah||||||126|a0r|o
+Noclegi Kamienica|h||||||14k|9xs|o
+Red Baron|h|4||Lwa Tołstoja 2|58-100||14y|9ux|o
+Szkolne Schronisko Młodzieżowe|ah|||Kanonierska 3|58-100||158|9ww|o
+Sztuka Smaku|h|||Aleja Niepodległości 14|58-100||12x|9xc|o
+Słowianka|ah||||||zn|9vc|o
+Tadziu i Tereska|mh||||||13k|a2f|o
+Ślężanka|ah||||||101|9w4|o
+Szkolne Schronisko Młodziezowe w Świdnicy|x||25|Kanonierska 3|58-100||||m|1
+Dom Wycieczkowy|x||18|Śląska 35|58-100||auv|10lr|m|1
+Appartement touristique (nom non renseigné)|ap|||Długa 3|66-008||95y|1h7|mo
+Kemping|x|3||Śląska 35|58-100||||m|1

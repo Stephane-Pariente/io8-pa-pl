@@ -1,0 +1,4 @@
+@pl_golina|51.2|16.5|pl|Golina
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Oaza|h|2|14|Jarocińska 12|63-200||5k1|7lx||1
+Ośrodek Wypoczynkowy „Golina"|mh|||23|56-100||1dr|xb|o

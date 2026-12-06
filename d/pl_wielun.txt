@@ -1,0 +1,11 @@
+@pl_wielun|51.0|18.4|pl|Wieluń
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pokoje King|h||27||||1hj|2fk|o
+Maraton|h|2|12|Częstochowska 35|98-300|||||1
+Pod Ratuszem|h|3|12|Królewska 09-lip|98-300||1p7|1bs||1
+Helios|h|||Mikołaja Kopernika 29|98-300||1pb|19b|o
+Noclegi Luna|mo||||||1qx|1gg|o
+Zajazd Boryna|mo||||||1ww|17f|o
+Chalet (nom non renseigné)|ch||||||1fd|1j8|mo
+Chalet (nom non renseigné)|ch||||||1wk|1i7|mo
+Hôtel (nom non renseigné)|h||||||1rn|1lt|mo

@@ -1,0 +1,10 @@
+@pl_susiec|50.3|23.1|pl|Susiec
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Aga|mh|||Tomaszowska 138|22-672||vp|st|o
+Ośrodek Wczasowy Roztoczanka|h||||||uv|wp|o
+Sosnowe zacisze|h|3|||||v4|w7|o
+Stokrotka - Agroturystyka Susiec|mh||||||vh|ws|o
+Szumy Park|h||||||up|yf|o
+Pensjonat Sosnowe Zacisze|x|3|31|Turystyczna 27|22-672||||m|1
+Chalet (nom non renseigné)|ch||||||vi|xy|mo
+Maison d'hôtes (nom non renseigné)|mh||||||uz|xz|mo

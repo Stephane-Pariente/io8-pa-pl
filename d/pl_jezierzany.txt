@@ -1,0 +1,30 @@
+@pl_jezierzany|54.4|16.4|pl|Jezierzany
+Cztery Wiatry - Domki Letniskowe|mh|||Kąpielowa 4|76-107||11e|1ea|o
+Jeziorownia|mh||||||11a|1ff|o
+Pensjonat pod orłem|mh||||||116|1e0|o
+Chalet (nom non renseigné)|ch||||||118|1bz|mo
+Chalet (nom non renseigné)|ch||||||yy|1kb|mo
+Chalet (nom non renseigné)|ch||||||107|1ej|mo
+Chalet (nom non renseigné)|ch||||||zp|1fn|mo
+Chalet (nom non renseigné)|ch||||||105|1hd|mo
+Chalet (nom non renseigné)|ch||||||11l|1cy|mo
+Chalet (nom non renseigné)|ch||||||115|1ft|mo
+Chalet (nom non renseigné)|ch||||||100|1jc|mo
+Chalet (nom non renseigné)|ch||||||10g|1bz|mo
+Chalet (nom non renseigné)|ch||||||10f|1g6|mo
+Chalet (nom non renseigné)|ch||||||105|1fm|mo
+Chalet (nom non renseigné)|ch||||||107|1dk|mo
+Chalet (nom non renseigné)|ch||||||100|1gq|mo
+Chalet (nom non renseigné)|ch||||||zj|1dc|mo
+Chalet (nom non renseigné)|ch||||||110|1gi|mo
+Chalet (nom non renseigné)|ch||||||yw|1d7|mo
+Chalet (nom non renseigné)|ch||||||yz|1ed|mo
+Chalet (nom non renseigné)|ch||||||yt|1ez|mo
+Chalet (nom non renseigné)|ch||||||yj|1e7|mo
+Chalet (nom non renseigné)|ch||||||uq|1e9|mo
+Chalet (nom non renseigné)|ch||||||vf|1ef|mo
+Chalet (nom non renseigné)|ch||||||zr|288|mo
+Domki nad morzem i jeziorem|ch|||Zbożowa 25-27|76-107||10e|1fx|mo
+Maison d'hôtes (nom non renseigné)|mh||||||11c|1ca|mo
+Maison d'hôtes (nom non renseigné)|mh||||||119|1fm|mo
+Morski Azyl Łącko|ch||||||wz|1lr|mo

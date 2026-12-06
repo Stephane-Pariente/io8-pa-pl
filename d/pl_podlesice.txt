@@ -1,0 +1,7 @@
+@pl_podlesice|50.4|19.4|pl|Podlesice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zajazd Jurajski|h||50||||1af|10x|o
+Ostaniec|h|3|49|82|42-425||1ap|118||1
+Rancho-Jura|h||25|Remby 18|42-425||1a6|10q|o
+Grażyna Bilnik Agroturystyka|mh|||Amonit 57|42-425||18u|10z|o
+Trafo Base Camp|ah||||||1a9|11m|o

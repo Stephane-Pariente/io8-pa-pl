@@ -1,0 +1,9 @@
+@pl_slesin|52.2|18.2|pl|Ślesin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Energetyk|h|1|47|Leśna 4|62-561|||||1
+Mikorzyn|h|1|19|Mikorzyn 1c|62-561||11y|tc||1
+Hawiry Nad Dylą|mh||||||1j5|127|o
+Marina|h|||Napoleona 15b|62-561||1c0|vz|o
+Verano|h|||Leśna 5|62-561||1em|yq|o
+Domki u Anny|ch|||Powstańców Wielkopolskich 24|62-561||1ar|sf|mo
+Hôtel (nom non renseigné)|h||||||1em|yr|mo

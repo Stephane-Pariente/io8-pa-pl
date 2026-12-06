@@ -1,0 +1,10 @@
+@pl_skrzyszow|49.8|18.3|pl|Skrzyszów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Taurus|h|3|23|Ładna 5|33-156|||||1
+Pejzaż|h||22|411h|33-156||1hi|l4x|o
+Hotel i Restauracja "Rajski Ogród"|h|3|15|64a|39-103||28s|p67||1
+Hostel Dzika Kaczka|ah||||||15c|1gs|o
+Noclegi Amis|ah||||||16c|1hg|o
+Noclegi Wiktoria|mh|||Powstańców Śląskich 22|44-348||156|1ht|o
+Noclegi na Wspólnej|mh|||Wspólna 40|44-348||165|1gf|o
+Dom na korzeniu|ch||||||1b5|lif|mo

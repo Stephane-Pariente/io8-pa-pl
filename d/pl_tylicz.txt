@@ -1,0 +1,10 @@
+@pl_tylicz|49.2|20.9|pl|Tylicz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+IDA Noclegi|mh||5||||1hy|w8|o
+Tylicki - Zdrój|mh||5|Wolności 13A|33-383||1gr|ve|o
+Proste Chwile|mh||||||1jb|t6|o
+Villa Źródło & Spa|mh|||Konfederatów Barskich 10B|33-383||1hr|10x|o
+Willa Zofia|mh||||||1jd|sc|o
+Pensjonat Pod Samowarem|x|2|18|Pułaskiego 49|33-383||||m|1
+Tylickie Wzgórze|x|3|15|ul. Konfederatów Barskich 29a|33-383||||m|1
+Przy cegielni|ch|||Wolności 40|33-383||1hl|vl|mo

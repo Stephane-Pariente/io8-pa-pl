@@ -1,0 +1,4 @@
+@pl_pacoltowo|53.4|20.0|pl|Pacółtowo
+Pałac w Pacółtowie|h|||2|14-107||106|12r|o
+Maison d'hôtes (nom non renseigné)|mh||||||t4|1pa|mo
+Maison d'hôtes (nom non renseigné)|mh||||||tt|1mt|mo

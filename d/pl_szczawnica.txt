@@ -1,0 +1,78 @@
+@pl_szczawnica|49.3|20.3|pl|Szczawnica
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pieniny Grand|h|4|119|Połoniny 12|34-460||zc|1gu|o
+Hotel Szczawnica Park Resort & Spa|h|5|110|Główna 25A|34-460||z2|1d5||1
+Nawigator|h|3|51|Zdrojowa 28|34-460||zn|1fq||1
+Solar Spa|h|4|40|Zdrojowa 4|34-460|||||1
+Spa Budowlani|h|3|32|Zdrojowa 27|34-460|||||1
+Batory|h|3|25|Park Górny 13|34-460|||||1
+Smile|h|3|22|Główna 234|34-460||z4|15q||1
+"Nad Zdrojami" *Domki*Pokoje*Apartamenty|mh||21|Kowalczyk 5e|34-460||10f|1gf|o
+Modrzewie Park Hotel|h|5|17|Park Górny 2|34-460||zw|1gn||1
+Apartamenty Panorama Szczawnica|h|||Park Dolny 3|34-460||zd|1eq|o
+Dom Pod Lisem|mh|||Józefa Szalaya 62|34-460||y5|1ga|o
+Dom Wypoczynkowy "Lala"|h|||Jana Wiktora 18|34-460||z1|1fu|o
+Dom Wypoczynkowy "Sokolica"|h||||||yq|1fp|o
+Dworek Jan-Kat|mh||||||x8|1m1|o
+Górnik|h||||||z3|1ez|o
+Hotel Maria|h|||Park Dolny 10|34-460||zm|1db|o
+Korusówka|mh|||Józefa Szalaya 53A|34-460||ya|1g5|o
+Nad Wodospadem|mh||||||10g|1jo|o
+Noclegi "Łęg"|mh|||Groń 2|34-460||yw|1ag|o
+Palenica|mh||||||ym|1es|o
+Pensjonat "Jakubówka"|mh|||Jana Wiktora 17|34-460||z0|1fo|o
+Pensjonat "Palma I i II"|h||||||yq|1fy|o
+Pensjonat "Pokusa"|mh|||Zdrojowa 16|34-460||z1|1fi|o
+Pensjonat "Skalny"|h|||Świętego Krzyża 22b|34-460||yd|1h4|o
+Pensjonat "Szalay I"|mh||||||yz|1fs|o
+Pensjonat "Willa pod Klonem"|h||||||yo|1g2|o
+Pensjonat "Zofiówka"|h|||Jana Wiktora 9|34-460||yt|1fk|o
+Pensjonat Aleksandrówka|mh|||Park Dolny 14|34-460||zl|1dt|o
+Pod Kolejką|mh||||||ys|1e9|o
+Pod Słońcem|mh|||Szalaya 17|34-460||ym|1f1|o
+Pokoje Gościnne Włóczykij|mh||||||yc|1h0|o
+Pokoje pod wierzbą|mh||||||y6|1gl|o
+Polaris|h|||Plac Dietla 13|34-460||zy|1fw|o
+Sanatorium "Dzwonkówka"|h|||Połoniny 14a|34-460||zf|1hb|o
+Sanatorium "Inhalatorium"|h|||Park Górny 1|34-460||zj|1g7|o
+Sanatorium "Nauczyciel"|h||||||zc|1hn|o
+Szarotka Pienińska|mh|||Flisacka 25A|34-460||yn|19h|o
+Tęczowe Wzgórze|mh|||Główna 284|34-460||zn|14v|o
+U Lucy|mh|||Józefa Szalaya 56a|34-460||y2|1g8|o
+U Teresy|mh||||||xj|1h9|o
+Willa "Andrzejówka"|mh||||||yb|18v|o
+Willa "Marta"|mh|||Główna 30|34-460||z6|1dv|o
+Willa Hamernik|mh||||||109|1ge|o
+Willa Helena|mh|||Jana Wiktora 5|34-460||yk|1fo|o
+Willa Horwatówka|mh|||Jana Wiktora 2|||yi|1fj|o
+Willa Julia|h|||Zdrojowa 4|34-460||yx|1ev|o
+Willa Justyna|mh|||Języki 4B|34-460||10j|1fp|o
+Willa Majerczakówka|h|||Połoniny 9|||yz|1gt|o
+Willa Maria & Helena|mh||||||x8|1hb|o
+Willa Parkowa|mh|||Park Dolny 13|34-460||z3|1ei|o
+Willa Pieniny|mh|||Pienińska 6D|34-460||y9|18n|o
+Willa Pod Bryjarką|mh|||Aleja Parkowa 16|34-460||zy|1cc|o
+Willa Sylwia|h||||||yw|1er|o
+Willa Szczepaniakówka|mh|||Ogrodowa 5|34-460||zl|1c5|o
+Willa Tęcza|mh|||Park Dolny 7|34-460||ze|1ef|o
+Willa Wincentówka|mh||||||10b|1ga|o
+Wynajem Pokoi Zachwieja Czeslawa|mh|||Kowalczyk 5a|34-460||10d|1gd|o
+Zaskalnik|mh||||||10b|1jn|o
+u Koguta|mh||||||x8|1jq|o
+u Pazdurka|mh|||Samorody 37|34-460||xg|1j2|o
+u Tereski|mh|||Aleja Parkowa 10|34-460||zo|1cd|o
+Schronisko Pttk Trzy Korony|x||16|Sobczańska 91|34-460||||m|1
+Skalny|x|3|15|Św. Krzyża 22 B|34-460||||m|1
+Schronisko Pttk Orlica|x||10|Pienińska 12|34-460||||m|1
+Apartamenty Połoniny|ap|||Połoniny 5C|34-460||yt|1gt|mo
+Belweder|ap|||Połoniny 4|34-460||yu|1h7|mo
+Domki Góralskie nad Grajcarkiem|ap||||||z2|1ca|mo
+Domki Tu i Teraz|ch||||||ws|1ma|mo
+Góralskie Domki|ch||||||zt|1j7|mo
+Górskie Zacisze A|ap||||||vv|1fs|mo
+Hôtel (nom non renseigné)|h||||||z6|1du|mo
+Hôtel (nom non renseigné)|h||||||ym|1hm|mo
+Maison d'hôtes (nom non renseigné)|mh|||Świętego Krzyża 57d|34-460||101|1jb|mo
+Maison d'hôtes (nom non renseigné)|mh|||Główna 268|34-460||zf|14h|mo
+Vena|ap||||||yq|1h7|mo
+Willa Nad Parkiem|ap|||Aleja Parkowa 19|34-460||101|1cb|mo

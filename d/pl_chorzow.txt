@@ -1,0 +1,14 @@
+@pl_chorzow|50.1|18.8|pl|Chorzów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Focus Katowice Chorzów|h|3|137|Armii Krajowej 15|41-506|||||1
+Hotel Diament Arsenal Palace|h|4|115|Ignacego Paderewskiego 35|41-500|||||1
+Hotel Diament Arsenal Palace Katowice Chorzów|h|4|115|Ignacego Paderewskiego 35|41-500||1h4|19j|o
+Hotel Diament Bella  Notte|h|3|45|Ignacego Paderewskiego 35|41-500||1hc|19h||1
+Gorczowski|h|4|23|Stefana Batorego 35|41-506||1ba|12h||1
+Skaut|h|2|21|Al.Harcerska 3|41-500||1h5|1cm||1
+Focus|h|3||Armii Krajowej 15|41-506||1ek|12s|o
+Gościniec Chorzowski|h||||||1ik|15s|o
+Pensjonat Pod Wieżą|mh||||||1j2|1a2|o
+Zajazd Batory|mo|||Aleja Bojowników o Wolność i Demokrację 46|41-506||1ed|14a|o
+Apartamenty 38|ap||||||1fz|yp|mo
+Appartement touristique (nom non renseigné)|ap|||Józefa Wybickiego 3|||1hn|19i|mo

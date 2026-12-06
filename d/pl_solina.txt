@@ -1,0 +1,58 @@
+@pl_solina|49.2|22.3|pl|Solina
+Dom wypoczynkowy Tarnica|h|2|28|48|38-610||1jo|15e|o
+Sztygarka Hetmańska|mh||11||||1hc|184|o
+Willa Admirał|mh||10||||1h9|189|o
+White Sails|mh||7||||1h2|18e|o
+AMW Rewita Solina|h|||Solina 195|38-610||1an|1af|o
+Amaretto Apartamenty|mh|||37a|38-610||1k3|14r|o
+Amelia|h|||51|38-610||1jc|15g|o
+Anielski Zakątek|mh|||128|38-610||1j7|1a6|o
+Blok C|h||||||1ju|15j|o
+Dom na słonecznym wzgórzu|mh|||122|38-610||1ja|19v|o
+Dom noclegowy Fregata|mh|||29|38-610||1kc|150|o
+Dom wypoczynkowy Halicz|h|||42|38-610||1jr|158|o
+Dom wypoczynkowy San|h|||49|38-610||1jl|15h|o
+Dom wypoczynkowy Solinka|h|||50|38-610||1jh|15i|o
+Domki Magnolia|mh||||||1ko|14a|o
+Domki i pokoje "Nad Zaporą"|mh||||||1is|1ax|o
+Domki u Aliny|h||||||17z|162|o
+Gospodarstwo agroturystyczne Zembroń|mh|||124|38-610||1je|1a5|o
+Jaworowy Dom Solina|mh|||154|38-610||1hi|18s|o
+Miodowy Domek|mh||||||1mg|1gu|o
+Noclegi|mh|||77|38-610||1kj|18r|o
+Noclegi Fil|mh|||133|38-610||1iz|1aj|o
+Noclegi nad soliną|mh|||143|38-610||1ip|1ba|o
+Pensjonat Joanna|mh||||||1k2|14y|o
+Pensjonat Sara|mh|||35|38-610||1k6|151|o
+Pensjonat Solina|mh|||38|38-610||1jv|14z|o
+Pod Dębem|mh|||97|38-610||1kx|18x|o
+Pod Tujami|mh|||107|38-610||1k0|1b2|o
+Pod Świerkami|mh|||105|38-610||1k2|1b7|o
+Solina 106|mh|||106|38-610||1jy|1b6|o
+Solina Domki|mh||||||1kv|14i|o
+U Agnieszki i Marcina|mh|||112|38-610||1jh|1ag|o
+U Grażynki|mh|||131|38-610||1j5|1ac|o
+U Henryka|mh|||136|38-610||1iw|1al|o
+U Marioli i Jacka|mh|||126|38-610||1je|1ae|o
+U Marzanny|mh||||||1kc|159|o
+U Renaty|mh||||||1ks|14s|o
+U Wandy|mh||||||1kd|155|o
+U Wicherka|mh|||110|38-610||1jj|1aj|o
+U Zosi|mh||||||1kf|15m|o
+Willa Solina|mh|||87|38-610||1kj|196|o
+Wzgórze Poręby|mh|||105a|38-610||1kv|1at|o
+Za potokiem|mh|||104a|38-610||1ks|1b2|o
+Zielone Wzgórza|mh|||33|38-610||1jy|155|o
+Chalet (nom non renseigné)|ch||||||176|168|mo
+Chalet (nom non renseigné)|ch||||||16y|1az|mo
+Chalet (nom non renseigné)|ch||||||1kx|18q|mo
+Chalet (nom non renseigné)|ch||||||15o|19k|mo
+Chalet (nom non renseigné)|ch||||||164|1a8|mo
+Chalet (nom non renseigné)|ch||||||1m5|1h3|mo
+Chalet (nom non renseigné)|ch||||||1n4|1hl|mo
+Domki w zatoce|ch||||||18p|15q|mo
+Maison d'hôtes (nom non renseigné)|mh|||72|38-610||1kb|18i|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1l4|12q|mo
+Maison d'hôtes (nom non renseigné)|mh|||142|38-610||1iw|1ay|mo
+Ośrodek Viwaldi|ch|||71|38-610||1ki|18e|mo
+Sloneczna Dolina|ch|||90|38-610||1km|194|mo

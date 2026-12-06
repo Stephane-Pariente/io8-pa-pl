@@ -1,0 +1,8 @@
+@pl_zbaszyn|52.1|15.7|pl|Zbąszyń
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Navigator|h|3|51|Łąkowa 7|64-360||166|1j7|o
+Nawigator Hotel I Konferencje|h|3|50|Łąkowa|64-360|||||1
+Senator|h|4|21|senatorska 1|64-360||15r|1qk||1
+Podzamcze|h|1|10|Garczyńskich 5|64-360||14q|1ny||1
+Gość w dom|h||||||149|11h|o
+Przy Baszcie|x|1||garczyńskiego 5|64-360||||m|1

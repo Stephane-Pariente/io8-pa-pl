@@ -1,0 +1,4 @@
+@pl_oleszyce|50.0|22.9|pl|Oleszyce
+Hotel, restauracja "W Starym Kinie"|h|||3 Maja 33|37-630||19z|114|o
+Pod Księcia Górką|h|||Zamkowa 61E|37-630||1a1|12y|o
+SSM w Oleszycach|ah|||Zielona 1|37-630||19n|142|o

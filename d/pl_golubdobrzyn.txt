@@ -1,0 +1,7 @@
+@pl_golubdobrzyn|53.0|18.9|pl|Golub-Dobrzyń
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Vabank|h|3|16|Rynek 9|87-400||vn|16p||1
+Hotel Dwór Fijewo|h|3|10|Pttk 21|87-400||wi|14h||1
+Willa IRYS|h|||Pttk 12|87-400||w8|160|o
+Zamek Golubski|ah||||||w3|15k|o
+Maison d'hôtes (nom non renseigné)|mh||||||rv|1by|mo

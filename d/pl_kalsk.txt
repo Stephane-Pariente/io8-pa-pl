@@ -1,0 +1,9 @@
+@pl_kalsk|51.9|15.3|pl|Kalsk
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Odr|h|1|59|Kalsk 91|66-100|||||1
+Texicana|h|3|54|Kalsk 1E|66-100||1pk|28z||1
+Hotel ODR Kalsk|h|1||91|66-100||1rv|28i|o
+Motel Alicja|mo||||||1gh|2p3|o
+U Toma|mo||||||21o|256|o
+Chalet (nom non renseigné)|ch||||||1d1|1gk|mo
+Chalet (nom non renseigné)|ch||||||1d6|1hd|mo

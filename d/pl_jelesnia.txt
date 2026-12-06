@@ -1,0 +1,4 @@
+@pl_jelesnia|0|0|pl|Jeleśnia
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Vesta|h|3|25|Rynek 15|34-340|||||1
+Tara|x|2|9|Jana Kazimierza 224|34-340||||m|1

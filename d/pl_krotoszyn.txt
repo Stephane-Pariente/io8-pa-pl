@@ -1,0 +1,4 @@
+@pl_krotoszyn|0|0|pl|Krotoszyn
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Zajazd Pod Szyszkami|h|3|12|Zdunowska 160|63-700|||||1
+Art.|x|3|8|56 Pułku Piechoty Wielkopolskiej 14|63-700||||m|1

@@ -1,0 +1,3 @@
+@pl_rusiec|0|0|pl|Rusiec
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel George|h|2|22|al. Katowicka 123|05-830|||||1

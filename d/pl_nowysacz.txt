@@ -1,0 +1,25 @@
+@pl_nowysacz|49.4|20.5|pl|Nowy Sącz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Beskid|h|4|72|Limanowskiego 1|33-300||1mb|1jz||1
+Ibis Styles Nowy Sącz|h|3|57|1 Brygady 2a|33-300||1m6|1q6||1
+Panorama|h|3|30|Romanowskiego 4a|33-300||1qp|1gf||1
+Dunajec|h|3|20|Romanowskiego 6|33-300|||||1
+Zajazd Polbud|mh||13|Nawojowska 163a|33-300||1ht|1pn|o
+Nad Kamienicą|h|2|11|Nadbrzeżna 59|33-300||1pf|1mx||1
+Dom Weselny Stary Młyn|mo||9|Leona Wyczółkowskiego 6|33-300||1fw|1t7|o
+Platinum|mo||9|Zdrojowa 71|33-300||1tm|1k9|o
+Pokoje Gościnne Ewelina|mh||9|Nawojowska 163|33-300||1hy|1pm|o
+Zajazd Ostoya|mh||6|Jeremiego Wiśniowieckiego 129|33-300||1k9|1qx|o
+Dom Turysty PTTK|h|||Nadbrzeżna 40|||1p3|1o0|o
+Harmonica Studio|h|||Henryka Sienkiewicza 10|33-300||1n7|1i2|o
+NOVA.Galicja Hotel|h|||Lwowska 226|33-300||1ph|1ub|o
+Noclegi Cynamon|h|||Kamienna 4|33-300||1go|1rh|o
+Noclegi Keisa|mh|||Władysława Barbackiego 89|||1mr|1gn|o
+Pensjonat Maja|mh|||Nadbrzeżna 40B|33-300||1p3|1o2|o
+Pensjonat Sportowiec|h|||Kamila Baczyńskiego 15|33-300||1bx|1uo|o
+Rypsówka|h|||Graniczna 95|33-300||1gy|1n1|o
+Zawisza Czarny|h|4||Zawiszy Czarnego 16|33-300||1jj|1is|o
+Dom|ch|||Nawojowska 53|33-300||1li|1ml|mo
+Górskie Tarasy|ap|||Podmłynie 23A|33-300||1k9|1fg|mo
+Maison d'hôtes (nom non renseigné)|mh||||||188|1w4|mo
+Motel (nom non renseigné)|mo||||||19n|1ty|mo

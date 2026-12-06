@@ -1,0 +1,55 @@
+@pl_jeleniagora|50.7|15.5|pl|Jelenia Góra
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Mercure Jelenia Góra|h|3|188|Sudecka 63|58-500|||||1
+Jan|h|3|110|Wojcieszyce 231|58-560|||||1
+Cieplice|h|3|98|Cervi 11|58-560||19e|1dk||1
+Europa|h|3|57|1 Maja 16-18|58-500|||||1
+Fenix-strauss|h|3|36|1 Maja 88|58-500|||||1
+Caspar|h|3|30|Plac Piastowski 28|58-560||19z|1ei||1
+Bella|h|3|23|Zamoyskiego 3|58-560||19a|1db||1
+Baron Karczma Grodzka|h|3|16|Grodzka 4 i 5|58-500|||||1
+Hotel Baron|h|3|16|Grodzka 4/5|58-500||1kj|1sn|o
+Pałac Staniszów|h|2|15|Staniszów 100|58-500||142|1v4||1
+Sport|h|2|10|Złotnicza 12|58-500|||||1
+Agat|h|||Cervi 14|58-560||18q|1dj|o
+Baszta Grodzka|ah||||||1kk|1sg|o
+Dom Turysty Polonia|mo|||Jagiellońska 4|58-560||1ae|1dw|o
+Great Polonia Jelenia Góra City Center|h||||||1ki|1uc|o
+Hotel "Mercure"|h|||Sudecka 63|58-500||1i0|1wn|o
+Hotel Fenix|h|||1 Maja 88|58-500||1k9|1xy|o
+Hotel Karkonosze|h|||Złotnicza 12|58-500||1kv|1xz|o
+Jagniątkowa Koliba|mh|||Agnieszkowska 1|58-570||xr|wg|o
+Koralowa Ścieżka. Gościniec|ah|||Myśliwska 13|||vj|ts|o
+Nocleg Jelenia Góra|mh|||Karola Szymanowskiego 5|58-506||1mz|1wn|o
+Pałac Paulinum|h||||||1ha|20g|o
+Piastowski 26|h|3||Plac Piastowski 26|58-560||19y|1em|o
+Pod Dębem|mh||||||zd|y7|o
+Pokoje Gościnne "Grześ"|mh||||||ys|x9|o
+Pokoje Gościnne Impresja Kadzidło|mh|||ul. Kościuszki 35b|||jkn|1a0x|o
+Pokoje Orle Gniazdo|h||||||12c|10z|o
+Pokoje Przy Parku|mh||||||193|1di|o
+Rezydencja Nad Wodospadem|h|4||Myśliwska 1A|58-570||wa|un|o
+Stara Willa|mh|||Michałowicka 14|58-570||xv|vl|o
+Szkolne Schronisko Młodzieżowe Druh|ah|||Wiejska 41b|58-506||1m5|1z9|o
+Szkolne Schronisko Młodzieżowe WOJTEK|ah|||Skowronków 15A|58-500||1gd|1wb|o
+Villa Polonia|h|3||Cervi 2|58-560||19r|1ds|o
+Villa Sattva|mh|||Michałowicka 13|58-570||xo|vu|o
+Willa Agnieszki|mh||||||zh|y7|o
+Willa Jagniątków|mh|||Michałowicka 3|58-570||xu|w4|o
+Yarek Hostels|ah||||||1e6|1vk|o
+Złoty Buk|mh|||Michałowicka 8|58-570||y0|vs|o
+Borowik|x|2|30|Wczasowa 6|58-570||isl|1aax|m|1
+Rezydencja Spa&wellness Nad Wodospadem|x|4|9|Myśliwska 1A|58-570||||m|1
+Na Zamku Chojnik|x||6|Sobieszów|58-500||||m|1
+Apartament Baron|ap||||||1jj|1uf|mo
+Apartamenty Magnolia|ap|||Zygmunta Krasińskiego 11|||196|1bh|mo
+Apartamenty u Mirosława|ap|||Michałowicka 31|58-570||w6|tv|mo
+Apartment EDK|ap|||1 Maja 62|58-500||1ki|1w3|mo
+Appartement touristique (nom non renseigné)|ap|||Zarzeczna 3|58-570||yb|wr|mo
+Auto-camping Park|x|2||Sudecka 42|58-500||1ie|1ve|m|1
+Holiday Park & Resort|ch|||Dolnośląska 6|58-560||1bc|1ar|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1a3|1c4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ia|1yw|mo
+Stary Młyn|ap||||||1ag|1ez|mo
+Wiilla Jagoda Jagniątków|ch|||Narciarska 7|58-570||vt|sm|mo
+Zacisze Pod Śmielcem|ch|||Wczasowa 5a|58-570||wc|vc|mo

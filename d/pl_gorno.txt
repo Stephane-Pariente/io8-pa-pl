@@ -1,0 +1,6 @@
+@pl_gorno|50.7|20.6|pl|Górno
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Motel Górno|mo|1|13|Górno 136|26-008|||||1
+Motel Rolmet Górno|mo||13|163|26-008||18x|1hj|o
+Biały Kruk|mh||||||18m|1hc|o
+Motel (nom non renseigné)|mo||||||15p|1vg|mo

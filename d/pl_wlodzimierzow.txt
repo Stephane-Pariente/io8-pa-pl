@@ -1,0 +1,7 @@
+@pl_wlodzimierzow|51.2|19.7|pl|Włodzimierzów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zielony Gościniec|h|3|43|Zdrowie 43|97-330||191|x0||1
+Ośrodek Wczasowo-Kolonijny VILLA ROSA|mo||||||1aw|wa|o
+Ośrodek Wczasowo-Wypoczynkowy HELP-MED|ah|||Łęczyńska 45|97-330||1av|yb|o
+Maison d'hôtes (nom non renseigné)|mh||||||1aj|15i|mo
+Ośrodek Wczasowy Dresso|ch||||||1aj|15j|mo

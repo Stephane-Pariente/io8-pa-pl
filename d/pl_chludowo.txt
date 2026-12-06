@@ -1,0 +1,4 @@
+@pl_chludowo|52.4|16.7|pl|Chludowo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Mleczarnia Hotel Restauracja|h|2|10|Dworcowa 6|62-001||186|137|o
+Ogród Smaków|h|2|10|Dworcowa 6|62-001|||||1

@@ -1,0 +1,6 @@
+@pl_aleksandrowkujawski|52.7|18.5|pl|Aleksandrów Kujawski
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel "willa Radwan"|h|2|11|Wojska Polskiego 7|87-700||1dc|1ik||1
+Biały Dworek|ah||5|Świstucha 10a|87-700||1cs|1kj|o
+Hôtel (nom non renseigné)|h||||||1ia|1r9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1f9|1e6|mo

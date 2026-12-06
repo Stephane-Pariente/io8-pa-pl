@@ -1,0 +1,34 @@
+@pl_rusinowo|53.0|16.1|pl|Rusinowo
+W Lesie|mh|||36|||1d0|11l|o
+Chalet (nom non renseigné)|ch|||Dębowa|||bp6|35m|mo
+Chalet (nom non renseigné)|ch||||||bnl|377|mo
+Chalet (nom non renseigné)|ch||||||bob|3b4|mo
+Chalet (nom non renseigné)|ch||||||box|3a8|mo
+Chalet (nom non renseigné)|ch||||||bnq|33l|mo
+Chalet (nom non renseigné)|ch||||||bmp|33e|mo
+Chalet (nom non renseigné)|ch||||||bon|33f|mo
+Chalet (nom non renseigné)|ch||||||bnw|32j|mo
+Chalet (nom non renseigné)|ch||||||bol|324|mo
+Chalet (nom non renseigné)|ch||||||bod|31d|mo
+Chalet (nom non renseigné)|ch||||||bo6|35l|mo
+Chalet (nom non renseigné)|ch||||||bp6|36q|mo
+Chalet (nom non renseigné)|ch||||||bor|350|mo
+Chalet (nom non renseigné)|ch||||||bo7|34q|mo
+Chalet (nom non renseigné)|ch||||||bp8|39u|mo
+Chalet (nom non renseigné)|ch||||||bpp|354|mo
+Chalet (nom non renseigné)|ch||||||bq6|37d|mo
+Chalet (nom non renseigné)|ch||||||bpa|38p|mo
+Chalet (nom non renseigné)|ch||||||bp1|37p|mo
+Chalet (nom non renseigné)|ch||||||bqu|36u|mo
+Chalet (nom non renseigné)|ch||||||bpk|37j|mo
+Chalet (nom non renseigné)|ch||||||boe|375|mo
+Chalet (nom non renseigné)|ch||||||bpp|36l|mo
+Chalet (nom non renseigné)|ch||||||bop|36k|mo
+Chalet (nom non renseigné)|ch||||||bq0|387|mo
+Chalet (nom non renseigné)|ch||||||bov|30r|mo
+Domki "U Karasia"|ch|||Rolników 12|||bni|37d|mo
+Maison d'hôtes (nom non renseigné)|mh||||||bos|31h|mo
+Marylkowo|ch|||Szantowa 8|76-107||bp6|38q|mo
+Morenowa Dolina|ch|||Złotej Rybki 16|76-107||boc|35h|mo
+U Małgosi "Zacisze"|ch||||||bnj|36y|mo
+Zacisze Bałtyku|ch||||||bp0|354|mo

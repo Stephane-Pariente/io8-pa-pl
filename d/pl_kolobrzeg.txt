@@ -1,0 +1,193 @@
+@pl_kolobrzeg|54.0|15.4|pl|Kołobrzeg
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Chalkozyn|h||301|Zdrojowa 1|78-100||1f1|19u|o
+Ikar Plaza|h||259||||1g0|1kh|o
+Marine|h|5|231|Sułkowskiego 9|78-100||1gk|1ko||1
+Seaside Park|h|4|210|Wschodnia 20|78-100||1gl|1l4||1
+Aquarius  Spa|h|5|205|Kasprowicza 24|78-100|||||1
+Arka Medical Spa|h|4|190|ul.Antoniego  Sułkowskiego 11|78-100||1gj|1lw||1
+New Skanpol|h|3|170|Dworcowa 10|78-100||1dw|1b1||1
+Olymp 3|h||164||||1ex|1f1|o
+Sand|h|4|148|Zdrojowa 3|78-100|||||1
+Olymp 2|h||144|Tadeusza Kościuszki 2|78-100||1ew|1dm|o
+Solny Resort & Spa|h|3|142|Fredry 5|78-100|||||1
+Mona Lisa Wellness & SPA|h|3|99|Lwowska|78-106||1hg|20n|o
+Nad Parsętą|h||96|Szpitalna 7|78-100||1c0|1c6|o
+Shuum Boutique Wellness Hotel|h|4|96|Kościuszki 17|78-100|||||1
+Nat Kołobrzeg|h|3|82|Kościuszki 3|78-100|||||1
+Leda Spa|h|4|76|Kasprowicza 23|78-100|||||1
+Factory Resort|h||74||||1er|1ev|o
+JANTAR Hotel SPA|h|3|71|Prof. T. Rafińskiego 10-14.|78-100|||||1
+Baltic Plaza|h|4|67|Plażowa 1|78-100||1b6|zp||1
+Diune|h|5|64|Sułkowskiego 4c|78-100|||||1
+Maxymilian|h|3|33|Borzymowskiego 3-4.|78-100||1f3|1b3||1
+Hanseatic|h|3|32|Morska 4|78-100||1fl|16s||1
+Hotel Centrum|h|3|24||||1dj|1d2|o
+Olymp SPA & Wellness|h||20|Tadeusza Kościuszki 5|78-100||1f3|1dp|o
+Diva Spa|h|4|19|Kościuszki 16|78-100||1f8|1fk||1
+Apartamenty Verano Plus|mh||18||||1c4|1cr|o
+Dom Gościnny Asia|mh||10||||17o|1m3|o
+Pek|mo|2|10|Toruńska 7|78-100|||||1
+Pokoje Goscinne Kolobrzeg Rybacka|mh||10|Rybacka 6a|78-100||1ch|16r|o
+Villa Kurort|mh||8|Bałtycka 26|78-100||1dd|15x|o
+Villa Meteo|mh||6|Jana Kasprowicza 7|78-100||1er|1e6|o
+Abra|mh|||Brylantowa 10|78-100||19e|11q|o
+Amber SPA|h|3|||||1fg|1gw|o
+Ambrozja Dom Gościnny|mh|||Rubinowa 1|78-100||19c|121|o
+Anker|mh||||||1fk|172|o
+Anker|mh|||Lwowska 3|78-100||1hk|20s|o
+Apartament Fregata|mh||||||1dl|1b0|o
+Apartamenty Amber-Marlena|mh|||Warszawska 18|78-100||18n|13t|o
+Apartamenty Aquarius|h||||||1et|1hb|o
+Apartamenty Przy Morzu|mh||||||1e2|1hy|o
+Ararat|mo||||||1cb|1d8|o
+Baltic Forest|mh|||Krzysztofa Arciszewskiego 24|78-100||1cz|119|o
+Baltic Sun|mh|||Klonowa 1|78-100||1cy|13x|o
+BalticON|mh|||Muszelkowa 1E/u2|78-100||1bw|11u|o
+BalticOn|mh||||||1f7|17p|o
+Bałtyk|h||||||1fn|19a|o
+Ben|mh|||Podporucznika Edmunda Łopuskiego 43|78-100||1c1|19r|o
+Blue & Green|h|4|||||1b0|ze|o
+Bogusław|mh||||||1c3|15u|o
+Bukowina|mh||||||1hc|21q|o
+Bursa Międzyszkolna Nr.2|ah|||Artura Grottgera 11|78-100||1ev|1d8|o
+Cyprys|mh||||||1c2|12i|o
+DW Fantazja|mh||||||1c4|15q|o
+DW.Anna|mh||||||1cp|134|o
+Dom Gościnny Danusia|mh|||Stańczyka 2|78-100||17q|1lt|o
+Dom Gościnny Relax|mh|||Kasztanowa 3|78-100||1dc|153|o
+Dom Gościnny Wojtek|mh||||||1cl|140|o
+Dom Omega|mh|||Bałtycka 18|78-100||1d2|16l|o
+Dom Wczasowy MAGELLAN|mh|||Mikołaja Kopernika 6|78-100||1f6|1dk|o
+Domek Wczasowy Jadwiga|mh|||Wierzbowa 1|78-100||1ct|147|o
+Domino|mh||||||1c6|15u|o
+Dozamel|h||||||1fd|1gl|o
+Dworek Familijny|h||||||18v|11m|o
+Dworek Morski|mh||||||1bu|15t|o
+Gościniec Santa Maria|mh||||||18m|112|o
+Green Port|h||||||1hj|22a|o
+Gryf|h||||||1fa|1aq|o
+Gryf II|h|||Marii Konopnickiej 5|78-100||1f8|1bc|o
+Holtur|h||||||1gl|1wv|o
+Hotel Giga|h||||||1ep|1g5|o
+Hotelik Milenium|h||||||1cj|1a0|o
+Ikar|h||||||1f8|1c8|o
+Internat|h||||||1c5|1a1|o
+Internat Garnizonowy|h||||||1b2|195|o
+Kama|mh||||||1cm|141|o
+Kielczanka - Albax|h||||||1fb|19q|o
+KoGa|mh||||||1bs|15q|o
+Korab Dom Gościnny|mh|||Brylantowa 12|78-100||19f|11o|o
+Koral Live|h||||||1f6|1ew|o
+Lech|h|||Josepha Conrada Korzeniowskiego 1|78-100||1f8|1ch|o
+MSWiA|h|||Portowa 22|78-100||1eu|17y|o
+Magnolia|h|||Bałtycka 39|78-100||1d2|175|o
+Mega|h||||||1fn|1gx|o
+Mesko|h||||||1f0|1e9|o
+Mewa 1|h|||Marii Rodziewiczówny 22|78-100||1f9|1bj|o
+Mewa I|h||||||1f5|1bu|o
+Mewa II|h||||||1f6|1c1|o
+Mewa III|h||||||1ey|1c3|o
+Mewa IV|h||||||1f6|1bi|o
+Mewa V|h||||||1ez|1bl|o
+Miło u nas jest wczasować leniuchować i grilować|mh||||||1de|14c|o
+Muszelka|h|||Juliusza Słowackiego 8|78-100||1fa|192|o
+NAT Górnik|h|3|||||1f2|1df|o
+Natalia|mh|||Mariacka 2|78-100||1d0|1bz|o
+Neptun|mh||||||1ba|zz|o
+Niwa|h||||||1es|1cr|o
+O.W.Ajna Park|ah|||Hugo Kołłątaja 8|78-100||1em|1gc|o
+Oliwia|mh||||||1c1|15p|o
+Olymp IV|h|||Jana Kasprowicza 23|78-100||1f6|1ga|o
+Ośrodek sanatoryjno-wypoczynkowy UAM|ah||||||1f1|1d7|o
+Papaya Resort - Domki Wczasowe|mh|||Koralowa 5|78-100||193|10m|o
+Patrycja|mh||||||1ct|13m|o
+Pałac Budzistowo|h||||||17x|1de|o
+Pensjonat Idylla|mh||||||191|11z|o
+Pensjonat Radzik|mh|||Brylantowa 8|78-100||19d|11r|o
+Pensjonat Willa Słoneczna|h|||Jedności Narodowej 59c|78-100||1ck|154|o
+Pensjonat na Kolumba|mh||||||18k|16y|o
+Perełka|h||||||1ec|190|o
+Perła Bałtyku|h|||Generała Władysława Sikorskiego 3|78-100||1fh|1dq|o
+Phoenix|h||||||1fb|19f|o
+Pieprzyk|mo|2|||78-100||196|154|o
+Pod Grotem|mh|||Bukowa 2|78-100||1de|142|o
+Pod Orzechem|mh|||Wylotowa 15a|78-100||1ct|14f|o
+Podczele II|h||||||1gd|1wa|o
+Pokoje Ewa|mh|||Mikołaja Kopernika 5|78-100||1f5|1dl|o
+Pokoje Gościnne|mh|||Jedności Narodowej 13|78-100||1c6|17h|o
+Pokoje Palicki|mh||||||1ev|1ce|o
+Pokoje gościnne Max|mh|||Koszalińska 53b|||1ct|1i9|o
+Pokoje gościnne Monika|mh||||||1de|14z|o
+Pokoje gościnne „Bukowa 6”|mh|||Bukowa 6|78-100||1de|147|o
+Pokoje pracownicze|mh||||||1aw|1bf|o
+Pokoje u Krzyśka|mh|||Mamerta Stankiewicza 3|78-100||18f|16q|o
+Politechnika Poznańska Dom Pracy Twórczej i Wypoczynku|h||||||1f6|184|o
+Polonia Etna|h|3|||||1ek|18l|o
+Posejdon|h||||||1f2|17r|o
+Relax|h|2|||||1f3|1en|o
+Rezydencja Kapitańska|h||||||1fh|16r|o
+Rok|mh||||78-100||1d3|13y|o
+Royal Tulip Sand|h|5|||||1ez|1ao|o
+Róża Wiartów|mh||||78-100||1cm|135|o
+San|h||||||1ez|1fb|o
+Sanatorium Uzdrowiskowe "ORW Kołobrzeg - Podczele"|h||||||1gl|1wn|o
+Sanatorium Wistom|h|||Generała Władysława Sikorskiego 10|78-100||1fn|1g0|o
+Sanit|h||||||1b7|16q|o
+Santa Maria|mh||||||1c8|15v|o
+Santa Maria|mh||||||1bd|zs|o
+SeaPark|h|3||Cypriana Kamila Norwida 1|78-100||1f1|1cr|o
+Shuum|h|4||Tadeusza Kościuszki 17|78-100||1fo|1gk|o
+Silver Baltic|mh|||Spokojna 12|78-100||1bv|15m|o
+Sobieski Apartamenty|mh||||||1en|1eu|o
+Spokojna Willa|mh||||||1ca|15x|o
+Urok Morza|ah||||||1gg|1kd|o
+Verano A|h||||||1fg|1fm|o
+Verano C|h||||||1fe|1es|o
+Verano D|h||||||1f9|1eu|o
+Verano F|h||||||1fd|1f6|o
+Villa Arkadiusz|mh||||||1cj|13u|o
+Villa Capri|mh||||||1cl|13y|o
+Villa Classic|mh|||Jaśminowa 9|78-100||1d2|14n|o
+Villa Hansa|h|||Jedności Narodowej 57|78-100||1cu|14l|o
+Villa Kapitańska|mh||||||1eb|18r|o
+Villa Magda|mh|||Wierzbowa 3|78-100||1cv|145|o
+Villa Meduza|h|||Marcina Borzymowskiego 1|78-100||1ey|1b1|o
+Villa Tarsis|h||||78-100||1gi|1vm|o
+Villa Victoria|mh|||Klonowa 1a|78-100||1d1|143|o
+Villa pod Kotwicą|mh|||Jedności Narodowej 51c|78-100||1d6|13x|o
+Wagma|ah||||||1ge|1jm|o
+Wagma|ah||||||1fx|1ji|o
+Wieloryb|mh||||||1dt|15p|o
+Wiga|h|||Aleksandra Fredry 13|||1eo|1hc|o
+Willa Ada|mh||||||19d|11g|o
+Willa Al Faro|mh||||||1ec|18p|o
+Willa Christo|mh||||||19h|12c|o
+Willa Fortuna|h|||Profesora Teodora Rafińskiego 3|78-100||1f0|1ci|o
+Willa Piaskowa|mh||||||1fo|18v|o
+Willa Rubin|mh|||Rubinowa 9|78-100||19e|11x|o
+Willa Solna|mh||||||1ch|14z|o
+Willa pod Różą|mh||||||1cm|13r|o
+Willa u Kowala|mh||||||1c9|126|o
+Wynajem kwater|mh|||Bukowa 8|78-100||1de|14a|o
+Za Murem|h||||||1d6|15p|o
+Zajazd Kasztelański|h||||||186|1da|o
+ecoPrzystań|mh||||||1ce|13p|o
+muszelka|mh|||Bukowa 14|78-100||1de|14j|o
+plazablisko.pl|mh|||Mikołaja Kopernika 7/1|78-100||1f7|1dk|o
+Albatros Apartamenty|ap||45|Morska 7a/IV|78-100||1fl|178|mo
+Maison d'hôtes (nom non renseigné)|mh||30|Wylotowa 30|78-100||1ce|13d|mo
+Appartement touristique (nom non renseigné)|ap||1|Wylotowa 11|78-100||1cy|14x|mo
+Apartament Bałtycka - Kasprowicz|ap|||Bałtycka 17|78-100||1cy|16l|mo
+Apartamenty Dorka|ap|||Pińska 1|78-100||1hi|24t|mo
+Baltic Nr 78|x|4||IV Dywizji W.P. 1|78-100||||m|1
+Cityart|ap|||Cicha 6B/1|||1fi|171|mo
+Domki w Kołobrzegu|ap|||Wodna 3|78-100||1c6|1eg|mo
+IND.U Apartamenty|ap||||78-100||1c0|15u|mo
+Luxury Marina Apartment|ap|||Mikołaja Reja 1a / ap16|78-100||1ee|18d|mo
+Oaza|ch|||Hugo Kołłątaja 9|78-100||1er|1ge|mo
+Olympic Park|ap|||Wschodnia|78-100||1gb|1l2|mo
+Osiedle Feniks|ap|||Poleska 4d/4|78-100||1hp|225|mo
+Perłowa Przystań Rent|ap|||Hugo Kołłątaja 7a|78-100||1ek|1gh|mo
+Sun & Snow Resort Kołobrzeg|ap||||||1bh|zs|mo
+Whiteblue|ap||||78-100||1f1|1bb|mo

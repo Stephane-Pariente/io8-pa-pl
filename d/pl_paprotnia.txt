@@ -1,0 +1,7 @@
+@pl_paprotnia|52.1|20.3|pl|Paprotnia
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Kuźnia Napoleońska|h|3|52|Sochaczewska 5|96-515||uu|101||1
+Dom rekolekcyjny im. Św. Maksymilniana Marii Kolbego|mh||||||sy|xt|o
+Dom rekolekcyjny im. Św. Teresy do Dzieciątka Jezus|mh||||||t4|xv|o
+Pensjonat Zacisze|mh||||||uu|11r|o
+Zajazd Jubiltaka|h||||||tb|yg|o

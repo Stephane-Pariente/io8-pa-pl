@@ -1,0 +1,4 @@
+@pl_popowoletnisko|52.4|21.0|pl|Popowo-Letnisko
+Dom nad Wierzbami|mh||||||11o|1v1|o
+Domki Ośrodka Szkolenia Służby Więziennej|mh||||||zv|1co|o
+Ośrodek Charytatywno-Szkoleniowy Caritas Diecezji Płockiej|mh|||Aleja Centralna 6|07-203||14b|14t|o

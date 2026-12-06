@@ -1,0 +1,7 @@
+@pl_niedrzwicaduza|50.9|22.2|pl|Niedrzwica Duża
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Impressa|h|3|21|Bełżycka 14|24-220|||||1
+Gościniec Horyzont|h|2|19|Trojaczkowice 43|24-220||257|1pp||1
+Złoty Klucz|h|2|10|Trojaczkowice 33|24-220|||||1
+Hôtel (nom non renseigné)|h||||||1fv|1az|mo
+Hôtel (nom non renseigné)|h||||||1k8|1us|mo

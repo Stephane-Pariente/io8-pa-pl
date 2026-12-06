@@ -1,0 +1,12 @@
+@pl_kozienice|51.4|21.4|pl|Kozienice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Energetyk|h|2|52|Warszawska 20|26-900|||||1
+Agroturystyka Pod Różą|mh||||||1c4|1b3|o
+Kryształowy Pałacyk|h||||||1i8|133|o
+Ośrodek Wypoczynkowy KCRiS|h|||Bohaterów Studzianek 30|26-900||1iq|132|o
+Pensjonat KCRiS|x|2|40|Bohaterów Studzianek 30|26-900||||m|1
+Camping KCRiS|x|2||Bohaterów Studzianek 30|26-900||||m|1
+Chalet (nom non renseigné)|ch||||||1iu|124|mo
+Chalet (nom non renseigné)|ch||||||1iq|13b|mo
+Chalet (nom non renseigné)|ch||||||1ix|12t|mo
+Hôtel (nom non renseigné)|h||||||1ie|12v|mo

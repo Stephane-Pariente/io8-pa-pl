@@ -1,0 +1,58 @@
+@pl_debki|54.7|17.9|pl|Dębki
+Pokoje Gościnne Mirek|mh||15|Letniskowa 10|84-110||za|1fr|o
+Villa Nova Dębki|mh||7|Pogodna 6|84-110||yo|1fb|o
+Antonina|mh|||Sosnowa 3|84-110||zc|1h5|o
+Baracuda|mh|||Spacerowa 40|84-110||103|1ed|o
+Brzozowy dworek|mh|||Łąkowa 7|84-110||z6|1cv|o
+Detlafówka|mh|||Zakonna 1|84-110||100|1br|o
+Dom Gościnny „Klemens”|mh|||Liliowa 13|84-110||z5|1f2|o
+Dom Wczasowy PRZYSTAŃ|mh|||Cicha 39|84-110||zb|1b9|o
+Enigma|mh||||||zu|1hr|o
+Fantazja Dębki|mh|||Konwaliowa 1|84-110||z0|1dz|o
+Helios|mh|||Rybacka 4|84-110||zq|1ge|o
+Karla|mh|||Sosnowa 5|84-110||za|1h6|o
+Magnat|mh|||Kaczeńcowa 1|84-110||z1|1es|o
+Majka|mh||||||yq|1ad|o
+Mirella & Ludwik|mh|||Spacerowa 21|84-110||zw|1ge|o
+Mohito|h|||Sportowa 13|84-110||yh|1h2|o
+Pensjonat Korab|mh|||Kaczeńcowa 2|84-110||yt|1f7|o
+Pensjonat „Weneda”|mh|||Liliowa 8|84-110||za|1fd|o
+Piaskowa Polana|mh||||||z5|1gq|o
+Pokoje Gościnne Klara|mh|||Wrzosowa 24|84-110||z2|1dl|o
+Pokoje u Bobasów|mh|||Liliowa 23|84-110||za|1el|o
+Pokoje u Kasi|mh|||Dębowa 5|84-110||zl|1hp|o
+Prywatne Domki|mh||||||zd|1ca|o
+Róża Bałtyku|mh|||Liliowa 7|84-110||z5|1fe|o
+Róża Wiatrów|mh|||Różana 1|84-110||z1|1ej|o
+U przyjaciół|mh|||Wrzosowa 48|84-110||z4|1c1|o
+Villa Amber|mh|||Letniskowa 5|84-110||yx|1ff|o
+Villa Dębki|mh||||||z0|1ea|o
+Villa Lazur|mh||||||yo|1fj|o
+Villa SulMare|mh|||Promienna 3|84-110||yj|1fh|o
+Willa Danusia|mh|||Cicha 38|84-110||z9|1bd|o
+Willa Mare|mh|||Rybacka 11|84-110||zm|1gw|o
+Willa Muszelka|mh||||||z6|1ad|o
+Willa „Aga”|mh|||Liliowa 10|84-110||za|1f6|o
+Zagajnik|mh|||Cicha 38|84-110||ze|1bd|o
+Zagroda Dębki|mh|||Leśna 45|84-110||zh|1bs|o
+Zawisza|mh|||Sosnowa 2|84-110||zd|1gy|o
+Zmartwychwstańcy Ośrodek Rekolekcyjno-Wczasowy|mh|||Spacerowa 81|84-110||108|1ax|o
+Chalet (nom non renseigné)|ch||||||z1|1ac|mo
+Chalet (nom non renseigné)|ch|||Sasankowa 2|84-110||z9|1e9|mo
+Chalet (nom non renseigné)|ch||||||z0|1bd|mo
+Czerwone Domki|ch|||Dębowa 7|84-110||zh|1ho|mo
+Domki Dębowy Zakątek|ch|||Dębowa 9|84-110||ze|1ho|mo
+Domki u Fasoli - Bohaczykowo|ch||||||yx|1b3|mo
+Domki u Fasoli - Wiking|ch||||||z0|1bd|mo
+Maison d'hôtes (nom non renseigné)|mh|||Letniskowa 1|84-110||ys|1fe|mo
+Maison d'hôtes (nom non renseigné)|mh|||Zakonna 3|84-110||zx|1bi|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wrzosowa 14|84-110||yx|1ej|mo
+Maison d'hôtes (nom non renseigné)|mh||||||z5|1a9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||ze|1fx|mo
+Maison d'hôtes (nom non renseigné)|mh|||Daliowa 2|84-110||ze|1f1|mo
+Maison d'hôtes (nom non renseigné)|mh|||Spacerowa 14|84-110||100|1gp|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wrzosowa 44|84-110||z5|1cc|mo
+Mandarynkowy|ch|||Letniskowa|84-110||za|1fn|mo
+Morski Raj|ch|||Sportowa|||yr|1h7|mo
+U Grażyny|ch||||||z0|1a9|mo
+Willa Patrycja|ch|||Letniskowa 8|84-110||z9|1fm|mo

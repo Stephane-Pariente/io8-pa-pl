@@ -1,0 +1,5 @@
+@pl_wiazownicakolonia|50.4|21.2|pl|Wiązownica-Kolonia
+Dwór na Wichrowym Wzgórzu|mh||11||||1yw|297|o
+Gościniec na Wroniej Górze|mh||4|31|28-200||1fr|1h4|o
+Maison d'hôtes (nom non renseigné)|mh|||31|28-200||1fp|1h1|mo
+Motel (nom non renseigné)|mo||||||1x6|1zs|mo

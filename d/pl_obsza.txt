@@ -1,0 +1,7 @@
+@pl_obsza|50.2|22.8|pl|Obsza
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pensjonat Roztocze|mh||||||vf|17u|o
+Zagroda Roztocze|h|||138|23-413||vj|17m|o
+Roztocze|x|3|15|Obsza 138A|23-413||||m|1
+Hôtel (nom non renseigné)|h||||||vg|17n|mo
+Hôtel (nom non renseigné)|h|||44|23-413||vz|17g|mo

@@ -1,0 +1,10 @@
+@pl_raszyn|52.0|20.7|pl|Raszyn
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Ewita|h|2|56|Sienkiewicza 7|05-090|||||1
+Astral|h||||||16e|1p3|o
+Hotel Amber|h|||Mieczysława Słowikowskiego 49|05-090||19h|1p3|o
+Hotelik Gold|h||||||182|1m5|o
+Hotelik Korona|h|||Pruszkowska 51|05-090||18q|1nh|o
+Hotelik u Pałczyńskich|h|||Bolesława Prusa 1A|05-090||19j|1p3|o
+Parrot|h||||||18c|1qm|o
+Venecia Palace|h|4|||||16g|1gt|o

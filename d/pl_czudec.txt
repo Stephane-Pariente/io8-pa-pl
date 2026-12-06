@@ -1,0 +1,6 @@
+@pl_czudec|49.8|21.7|pl|Czudec
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Winnica Maria Anna|h||||||z7|1fw|o
+Zajazd Magyar|h||||||wk|1cn|o
+Szkolne Schronisko Młodzieżowe W Czudcu|x||58|Rzeszowska 82|38-120||12u|14n|m|1
+Domki całoroczne Długoszówka Zaborów|ch||||||x7|11b|mo

@@ -1,0 +1,5 @@
+@pl_modliborzyce|50.6|22.1|pl|Modliborzyce
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dwór Sanna|h|4|12|Wierzchowiska Drugie 163|23-310||1ht|2d2||1
+Agroturystyka|mh||||||uy|sf|o
+Biała Róża|h|||Jagiellońska 1|23-310||16j|1rk|o

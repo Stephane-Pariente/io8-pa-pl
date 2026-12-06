@@ -1,0 +1,75 @@
+@pl_sianozety|54.0|15.6|pl|Sianożęty
+Xanadu Resort|h||24||||1ll|y1|o
+Morfeusz|mh||15|Kwiatowa 6|78-111||1l7|zw|o
+Aldona|mh|||Kwiatowa 17|78-111||1kx|zp|o
+Amelia|ah||||||1kv|vr|o
+Bedus|mh|||Kwiatowa 4|78-111||1l7|100|o
+Bratek|mh||||||1ks|z7|o
+Bursztyn|mh||||||1lz|xt|o
+Bursztynowe Wzgórze|h|||Wschodnia 4|78-111||1m2|10w|o
+Butrans|ah||||||1mb|zg|o
+Collins Beach|mh|||Sztormowa 1|78-111||1lz|xh|o
+Czerwone Buki|mh|||Bursztynowa 3|78-111||1mh|10w|o
+Daga|ah||||||1mc|10x|o
+Dimena|ah|||Promenada 3|78-111||1mo|10v|o
+Domek Pilotów|mh||||||1jr|s8|o
+Dominik|mh||||||1kp|xt|o
+Eco Vita|h|3|||78-111||1lp|zn|o
+Family|mh||||||1kx|wj|o
+Gajowa przystań|mh|||Północna 2g|78-111||1lo|10s|o
+Gea Eco Apartments|mh||||||1lz|10k|o
+Gospodarstwo Gościnne|mh||||||1lu|10i|o
+Gucio|mh||||||1l0|za|o
+Hubertus|ah||||||1kg|x1|o
+Imperiall Resort & MediSpa|h|||Północna 6|78-111||1m8|10e|o
+Julka & Kinga|ah||||||1ma|zn|o
+Latarnik|mh||||||1kr|za|o
+Latarniowiec|mo||||||1lq|zc|o
+Letnia Sielanka|ah||||||1kp|wz|o
+Lotnicza 40|ah||||||1ld|wh|o
+Ma - Ja|mh||||||1l1|zc|o
+Malwa|mh|||Ku Morzu 3|78-111||1mo|11i|o
+Mały Domek|mh||||||1ky|zk|o
+Neptun|h|||Promenada 1|78-111||1mo|10z|o
+Niebieskie Żagle|mh|||Północna 2d|78-111||1lt|115|o
+O.W.Dominikana|mh||||||1mg|105|o
+O.W.Jantar|mo||||||1lx|106|o
+OW Boski Raj|ah||||||1l9|wf|o
+OW Tukan|mh|||Wschodnia 3|78-111||1m5|115|o
+Plaża|ah||||||1lv|yy|o
+Pod Sosnami|mh|||Chabrowa 5a|78-111||1l4|yr|o
+Północna Mila|mh|||Północna 2|78-111||1ln|10f|o
+Sałatówka|mh|||Wschodnia 5|78-111||1m5|119|o
+Solator|mo||||||1lw|zd|o
+Tasmania|mh||||||1kr|xz|o
+Torfu Sianożęty|mh|||Wrzosowa 10|78-111||1kh|y0|o
+U Danusi|mh||||||1ld|xv|o
+U Danusi|mh|||Kołobrzeska 7|78-111||1je|10e|o
+U Jeżego|mh|||Wrzosowa 6|78-111||1kl|y1|o
+U Marty|mh|||Kwiatowa 79|78-111||1kl|xt|o
+U Pawła|mh||||||1l4|xw|o
+Walcownik|mh||||||1lc|xc|o
+Willa Chaber|mh|||Chabrowa 5|78-111||1l3|ys|o
+Willa Wega|mh||||||1kj|y7|o
+Willa Zacisze|mh||||||1kp|y0|o
+Wrzos|ah||||||1lk|x6|o
+Zedan|ah||||||1m0|zn|o
+Zielony Daszek|mh|||Wrzosowa 8|78-111||1kj|y2|o
+Zuza|ah||||||1l8|vy|o
+Żeglaż|mh||||||1l1|100|o
+Domki Letniskowe Gustavo|ch||3|Lotnicza 19C|78-111||1lg|xq|mo
+Bosman|ap||||||1lx|z4|mo
+Chalet (nom non renseigné)|ch||||||1kf|x0|mo
+Chalet (nom non renseigné)|ch||||||1kq|11k|mo
+Chalet (nom non renseigné)|ch||||||1ls|xf|mo
+Collins holiday|ap||||||1md|zv|mo
+Domki Sando|ap|||Konwaliowa 2|78-111||1kw|ws|mo
+Fiołkowa 6|ap||||||1l1|xy|mo
+Flauta|ap|||Chabrowa 5c|||1l8|z2|mo
+Kacperek|ap|||Plażowa 2|||1ly|yf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1l4|xu|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ln|xd|mo
+Marine Park|ch|||Lotnicza 19D|78-111||1lh|xu|mo
+Pod Różą Wiatrów|ch||||||1lh|xk|mo
+Recepcja|ap||||||1lv|z5|mo
+Riwiera Pn|ch||||||1ma|zy|mo

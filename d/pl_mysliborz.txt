@@ -1,0 +1,15 @@
+@pl_mysliborz|52.7|14.7|pl|Myślibórz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Auto Port Renice|h||40||||1w3|1y2|o
+Agroturystyka Olszowizna|mh||||||29q|1tz|o
+Agroturystyka Sielski Zakątek|mh||||||258|2dk|o
+Apartamenty Listomie|mh||||||1v5|11z|o
+Ośrodek Harcerski Hufca ZHP Myśliborz|ah|||Szarych Szeregów 6|74-300||1rh|17o|o
+Pension Green Hill|mh||||||28e|1wq|o
+Pensjonat Nad Jeziorem|h|||Marcinkowskiego 12|74-300||1qe|189|o
+Pensjonat Zacisze|mh||||||2cu|1yp|o
+Piast|h|||Łużycka 1|74-300||1qi|1c6|o
+Villa Adria|mh||||||1qo|1cd|o
+Nad Jeziorem|x|3|9|Marcinkowskiego 12|74-300||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1fo|2dy|mo
+Motel (nom non renseigné)|mo||||||16v|zz|mo

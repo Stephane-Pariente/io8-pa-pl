@@ -1,0 +1,28 @@
+@pl_oswiecim|49.9|19.0|pl|Oświęcim
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hampton By Hilton Oświęcim|h|3|120|Dąbrowskiego 2|32-600||12q|1oz||1
+Imperiale|h|4|92|Stanisławy Leszczyńskiej 16|32-600||zq|1j2||1
+Galicja|h|3|48|Dąbrowskiego 119|32-600|||||1
+Olecki|h|3|27|Stanisławy Leszczyńskiej 16|32-600||zn|1jc||1
+Dąbrowski|h|3|23|Dąbrowskiego 139|32-600||12p|1y6||1
+Olimpijski|h|3|20|Chemików 2a|32-600||127|1y6||1
+Lunar|mo|2|14|Poręba Wielka ul. Wadowicka 68|32-600|||||1
+7th Room Guest House|mh||||||117|1l2|o
+Apartment Franka|mh|||Wysoka 14|32-600||12t|1pv|o
+Astra Apartments|mh|||Dworcowa 4|32-600||12w|1jz|o
+B&M Guesthouse|mh|||Aleksandra Orłowskiego 29|32-600||10z|1l6|o
+Castle Apartments - Queen|mh|||7/4|32-600||12m|1p3|o
+Centrum Dialogu i Modlitwy|h|||Maksymiliana Marii Kolbego 1|32-602||y5|1j5|o
+Kamieniec|h|||Zajazdowa 2|||xl|1mj|o
+Lu Residence - Unique Apartments|mo|||Obozowa 37|32-600||11m|1kz|o
+Międzynarodowy Dom Spotkań Młodzieży w Oświęcimiu|ah|||Legionów 11|32-600||12q|1nh|o
+Polin House|ah|||Rynek Główny 16|||12h|1pb|o
+River Side Residence|h|||Bulwary 1|||12o|1ou|o
+Villa Green|mh|||Fryderyka Chopina 26|32-600||13g|1ry|o
+White Garden|mh|||Wysoka 8|||12w|1pr|o
+Willa Magnolia|mh|||Księdza Andrzeja Knycza 3|32-600||12b|1p4|o
+Willa Pierrot|mh|||Władysława Jagiełły 2|32-600||12a|1p9|o
+Apartament Bernadett|ap|||Karola Olszewskiego 3/4A|32-600||10s|1tc|mo
+Apartamenty Georg|ap||||||12l|1l0|mo
+Appartement touristique (nom non renseigné)|ap||||||11c|1kz|mo
+Hôtel (nom non renseigné)|h||||||11i|1l0|mo

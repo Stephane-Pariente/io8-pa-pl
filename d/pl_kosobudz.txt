@@ -1,0 +1,5 @@
+@pl_kosobudz|52.1|15.0|pl|Kosobudz
+Baba Jaga|h||3|Osiedle Wiśniowe|66-220||119|1t1|o
+Kosobudz24A Hotel|h||||||11f|1wa|o
+Ośrodek rekreacyjno wypoczynkowy w Kosobudzu|ap||||||10q|1x5|mo
+Urzeka|ch||||||116|yz|mo

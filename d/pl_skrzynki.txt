@@ -1,0 +1,4 @@
+@pl_skrzynki|52.1|16.9|pl|Skrzynki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Rodan|h|3|26|Poznańska 5d|62-035||191|1by||1
+Gacówka|mh||6|Poznańska 5|62-035||18e|1bd|o

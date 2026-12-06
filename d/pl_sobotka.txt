@@ -1,0 +1,11 @@
+@pl_sobotka|50.7|16.6|pl|Sobótka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Gościniec Pod Furą|h|2|22||||1l0|25y|o
+Klara|mo|1|15|Sobótka 3A|63-400|||||1
+Pod Jeleniem|h|2|13|Rynek 8|55-050|||||1
+Kwatery prywatne w Sobótce, Dorota Piszczałka|mh||||||1i6|15s|o
+Zajazd Wielkopolski Klara|mo|||3a|63-450||86o|9lg|o
+Ślęża Pension|h|||Świętego Jakuba 4|55-050||1iw|146|o
+Hôtel (nom non renseigné)|h||||||1j2|12b|mo
+Hôtel (nom non renseigné)|h||||||86m|9le|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1j7|14d|mo

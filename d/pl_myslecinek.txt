@@ -1,0 +1,4 @@
+@pl_myslecinek|0|0|pl|Myślęcinek
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+"pałac"|h|2|15|Konna 10|85-036|||||1
+Hotel Hestauracja "tyrol"|h|3|15|Kąkolowa 2|85-846|||||1

@@ -1,0 +1,6 @@
+@pl_sieniawa|50.0|15.2|pl|Sieniawa
+Folwark Zielona Dolina|mh|||17|66-220||i8n|1de|o
+Pałacyk Letni|h||||||1bc|1l6o|o
+Sieniawa Pałac Hotel|h|||M. Kościuszki 32|37-530||1bi|1l5s|o
+Agroturystyka|ap||||||1am|1l0h|mo
+Hôtel (nom non renseigné)|h||||||1bm|1l5z|mo

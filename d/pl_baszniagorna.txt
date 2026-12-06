@@ -1,0 +1,4 @@
+@pl_baszniagorna|50.0|23.1|pl|Basznia Górna
+Kresowa osada|h|||Kolejowa 16|37-621||1cb|155|o
+Szkolne Schronisko Młodzieżowe w Baszni Dolnej|ah||||||1c3|100|o
+Szkolne Schronisko Młodzieżowe w Krowicy Samej|ah||||||s4|10w|o

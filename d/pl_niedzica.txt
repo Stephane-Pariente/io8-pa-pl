@@ -1,0 +1,14 @@
+@pl_niedzica|49.3|20.1|pl|Niedzica
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pieniny|h|2|45|Kanada 38|34-441||vd|1m5||1
+Gościniec pod Majerzem|h||26|3 Maja 12A|34-441||vc|1kh|o
+Zamek Dunajec|h||24||||y2|1p1|o
+Pensjonat Czardasz|mh||11|Zamkowa 3|34-441||xp|1of|o
+Gościniec H.A.T.A.|mh||||||ux|1l5|o
+Spiski|x|2|17|Św. Anny 236 A|34-441||||m|1
+Czardasz|x|2|11|os. Zamek 71|34-441||||m|1
+Chalet (nom non renseigné)|ch||||||xg|1ol|mo
+Maison d'hôtes (nom non renseigné)|mh|||Osiedle Polana Sosny 3|34-441||ta|1sw|mo
+Osada w Niedzicy|ch||||||tu|1i5|mo
+Polana Sosny|x|2||os. Na Polanie Sosny|34-441||t2|1t4|m|1
+Rezydencja Spisz|ch||||||uf|1or|mo

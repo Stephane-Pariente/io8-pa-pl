@@ -1,0 +1,6 @@
+@pl_wejherowo|54.5|18.1|pl|Wejherowo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel OLIMP Business & SPA|h|3|34|Usługowa 9|84-200||uc|w4|o
+Marmułowski|h|3|17|12 -go Marca 207|84-200||s8|13d||1
+Olimp|h|3|14|I brygady pancernej WP 82|84-200|||||1
+Perłowy Dworek|h|||Tadeusza Kościuszki 24|84-200||sc|11m|o

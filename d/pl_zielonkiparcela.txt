@@ -1,0 +1,4 @@
+@pl_zielonkiparcela|52.1|20.6|pl|Zielonki-Parcela
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Zielonki|h|2|37|Warszawska 372|05-082||16b|1p3||1
+Dom Weselny|mh||||||17q|16m|o

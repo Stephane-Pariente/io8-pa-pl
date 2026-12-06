@@ -1,0 +1,6 @@
+@pl_strzegom|50.8|16.2|pl|Strzegom
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Villa La Pierre|h|3|23|Armii Krajowej 1|58-150||191|16v||1
+Granit|h|||Rynek 39|58-150||18i|14j|o
+Hotel Syrena|h|||Kasztelańska 18|58-150||18j|169|o
+Stragona|x||17|Al. Wojska Polskiego 47|58-150||1ap|15r|m|1

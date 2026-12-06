@@ -1,0 +1,24 @@
+@pl_jaslo|49.6|21.3|pl|Jasło
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Imperial|h|2|22|Św. Jana z Dukli 26|38-200||8gp|3db||1
+Małopolska|h|3|13|Wojska Polskiego 13A|38-200|||||1
+Energopal|mo|2|11|Metzgera|38-200|||||1
+Noclegi u Ani|mh||3||||8gm|39q|o
+Dobry Czas|mh||||||8gv|3eg|o
+Grota|mh|||Generała Stefana Grota-Roweckiego 20|||136|194|o
+Hotel Perła|h|||Floriańska 42|38-200||13h|1d5|o
+Imperial Hotel i restauracja|h|||Świętego Jana z Dukli 26|38-200||yd|1bk|o
+Kwatera Prywatna|mh||||||8gh|3cc|o
+Kwatera prywatna "BAZAREX"|mh||||||8gm|3bx|o
+Kwatery i noclegi pracownicze|mh||||||12c|1fw|o
+Salon Win Wine Bar & Apartments|h|||Stanisława Wyspiańskiego 16|38-200||13a|1co|o
+Sepia|h|||Stanisława Staszica 20|38-200||139|1bf|o
+Yuko Residence|h||||||15j|1cc|o
+Zajazd Pod Skałą|ah|||68|38-211||1fd|xa|o
+125|ch|||Kaczorowy 125|38-200||1ad|17c|mo
+87b|ch|||Kaczorowy 87 B|38-200||192|17o|mo
+Chalet (nom non renseigné)|ch|||Piasta Kołodzieja 7|38-200||1dr|xu|mo
+Chalet (nom non renseigné)|ch|||Adama Mickiewicza 117|38-200||18p|120|mo
+Chalet (nom non renseigné)|ch|||Kaczorowy 121e|38-200||1a6|17n|mo
+Chalet (nom non renseigné)|ch|||28|||1jw|1ao|mo
+Hôtel (nom non renseigné)|h||||||187|1nm|mo

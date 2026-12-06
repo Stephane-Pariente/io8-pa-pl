@@ -1,0 +1,4 @@
+@pl_kolo|52.0|18.5|pl|Koło
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Mazurek|h|3|40|3 maja 30|62-600||1is|13i||1
+Sara|h|2|16|Zielona 5|62-600||1j7|11v||1

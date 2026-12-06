@@ -1,0 +1,5 @@
+@pl_rzepin|52.2|14.4|pl|Rzepin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Kaliski|h|2|32|Wojska Polskiego 1|69-110||15y|18h||1
+Park Hotel|h|1|29|Dworcowa 15|69-110|||||1
+Kwatera Myśliwska Nadleśnictwa Rzepin|mh||8|Leśna 2|69-110||y8|3gs|o

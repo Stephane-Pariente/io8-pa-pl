@@ -1,0 +1,13 @@
+@pl_brzesko|49.8|20.4|pl|Brzesko
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+August|h|3|32|Mickiewicza 66|32-800||18h|1io||1
+Pałac Goetz / Pałac Goetzów|h|1|27|Barona Gotza 6|32-800|||||1
+Planeta|h|3|24|Pomianowska 2b|32-800||19b|1j6||1
+Atis|h|3|12|Mickiewicza 29|32-800|||||1
+Jaga|h|3|12|Kościuszki|32-800||1bp|1fr||1
+Dom Nauczyciela|mo||||||1b7|1lg|o
+Karczma Rzym|mh|||Dworcowa 8|32-800||1fp|1mh|o
+Mark1|h|3||Adama Mickiewicza 29|||19z|1jw|o
+Szkolne Schronisko Młodzieżowe|ah||||||19o|1n9|o
+Maison d'hôtes (nom non renseigné)|mh||||||12s|1he|mo
+Motel (nom non renseigné)|mo||||||1a8|1u2|mo

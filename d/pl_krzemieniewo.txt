@@ -1,0 +1,6 @@
+@pl_krzemieniewo|51.6|16.7|pl|Krzemieniewo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dobrodziej|h|3|30|Leszczyńska 110|64-120|||||1
+Hotel - Restauracja Dobrodziej|h|3||Leszczyńska 110|64-120||24j|14l|o
+Hôtel (nom non renseigné)|h||||||24y|14w|mo
+Hôtel (nom non renseigné)|h||||||1ey|1j1|mo

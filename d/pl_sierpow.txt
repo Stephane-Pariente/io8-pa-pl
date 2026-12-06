@@ -1,0 +1,8 @@
+@pl_sierpow|51.8|19.0|pl|Sierpów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel - 105|h|2|19|Sierpów 105|95-035|||||1
+Chrobry|h||||||24z|1h8|o
+Hôtel (nom non renseigné)|h||||||23c|2c4|mo
+Hôtel (nom non renseigné)|h|2||33|95-035||1ng|1uk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1df|24c|mo
+Maison d'hôtes (nom non renseigné)|mh||||||141|1ch|mo

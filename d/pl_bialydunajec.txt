@@ -1,0 +1,17 @@
+@pl_bialydunajec|49.2|19.8|pl|Biały Dunajec
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Bezglutenowy Pensjonat Moje Tatry|mh|||Krajowe 20|34-425||1h1|1nf|o
+Biały Dunajec Resort & Spa|h|||Za Torem 14A|34-425||1ay|1ju|o
+Biały Dworek|mh|||Jana Pawła II 286A|34-425||1bs|1ls|o
+Dunajec|mh||||||1dv|1np|o
+Hotel U Topora|h|||Jana Pawła II 1A|34-425||1i1|1oy|o
+Ośrodek wypoczynkowy Joniak|h|||Jana Pawła II 322|34-425||1at|1ks|o
+Pod Hubami|mh|||Miłośników Podhala 104A|34-425||172|1kp|o
+U Siedlorza|mh|||Jana Pawła II 177|34-425||1e2|1n9|o
+Willa Chwost|mh|||Generała Andrzeja Galicy 57A|34-425||17v|1ja|o
+Willa Widokowa|h|||Krajowe 1E|34-425||1hy|1nl|o
+Wynajem Pokoi - Zbigniew Lassak|mh|||Tadeusza Kościuszki 16A|34-425||19k|1l2|o
+Moje Tatry|x|3|15|Krajowe 20|34-425||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1eg|1mt|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15m|1kw|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1du|1nj|mo

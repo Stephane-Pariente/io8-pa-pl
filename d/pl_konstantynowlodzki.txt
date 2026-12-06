@@ -1,0 +1,11 @@
+@pl_konstantynowlodzki|51.6|19.1|pl|Konstantynów Łódzki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Bell`s Hotel|h|3|48|Łódzka 27/29|95-050|||||1
+Silver|mo|2|23|Łódzka 126|95-050|||||1
+Leszczyński|h|3|21|Ignacew 9|95-050||19s|1as||1
+Konstancja|h|3|19|Niesięcin 28|95-050|||||1
+Apartamenty Pod Jedynką|h||11|Łódzka 1|95-050||14w|1qz|o
+Zajazd Kansas|mo||11||||137|1sx|o
+Nad Łódką|mh|||Łaska 7|95-050||14m|1qc|o
+Ośrodek nad Stawem|h|||Łaska 64|95-050||128|1pb|o
+Maison d'hôtes (nom non renseigné)|mh||||||16b|z0|mo

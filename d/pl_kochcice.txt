@@ -1,0 +1,4 @@
+@pl_kochcice|50.5|18.5|pl|Kochcice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Strzelnica|h|3|31|9|42-713|||||1
+Strzelnica Family Resort & SPA|h|||Lubliniecka 9|42-713||1hw|1g4|o

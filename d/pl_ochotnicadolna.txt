@@ -1,0 +1,5 @@
+@pl_ochotnicadolna|49.4|20.2|pl|Ochotnica Dolna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pensjonat Jurkowski|mh|3|||||za|158|o
+Jurkowski|x|3|26|Osiedle Równie 1|34-452||||m|1
+Pod Lubaniem|ap|||28a|||vu|123|mo

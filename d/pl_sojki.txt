@@ -1,0 +1,4 @@
+@pl_sojki|52.1|19.1|pl|Sójki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dwór Sójki|h|3|20|Sójki 1|99-307||1dv|29v||1
+Chalet (nom non renseigné)|ch||||||1ho|1hx|mo

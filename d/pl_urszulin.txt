@@ -1,0 +1,9 @@
+@pl_urszulin|51.2|23.0|pl|Urszulin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zajazd Drob|h|3|41|Lubelska 4a|22-234|||||1
+Gospodarstwo Agroturystyzne Marynka|mh||||||vv|v7|o
+Hotel Drob|h|||Lubelska 4A|22-234||1gf|1hk|o
+Szkolne Schronisko Młodzieżowe w Urszulinie|ah|||Szkolna 23|22-234||1hu|1gw|o
+Zacisze Jeziora|mh||||||1pg|1ox|o
+Agroturystyka Pod Lipami|ap||||||1pf|1lc|mo
+Chalet (nom non renseigné)|ch||||||1po|1r1|mo

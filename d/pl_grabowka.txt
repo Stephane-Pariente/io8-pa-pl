@@ -1,0 +1,3 @@
+@pl_grabowka|53.0|23.1|pl|Grabówka
+Siedlisko Szeriwan|mh|||Lawendowa 45|15-523||114|1de|o
+Route 65|ap|||Jeżynowa 2|16-030||yx|1ar|mo

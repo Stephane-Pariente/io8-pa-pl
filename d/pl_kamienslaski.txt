@@ -1,0 +1,7 @@
+@pl_kamienslaski|50.4|17.9|pl|Kamień Śląski
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Aviator|h|1|20|Lotnicza 07-maj|47-325|||||1
+Hotel & Restauracja Aviator|h||20|Lotnicza 5|47-325||10o|1i1|o
+Otm|ah||||||17v|1zf|o
+Sebastianeum Silesiacum|h||||||11q|1dh|o
+Hôtel (nom non renseigné)|h||||||10o|1i0|mo

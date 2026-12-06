@@ -1,0 +1,13 @@
+@pl_zab|49.2|19.8|pl|Ząb
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Redyk|h|3|16|Ząb 48E|34-521|||||1
+Pokoje Gościnne u Jaśka|h||5|Kamila Stocha 6|34-521||12a|15c|o
+D.W. Zbójnik|h||||||148|153|o
+DW Jarosze|mh|||Jarosze 12|34-521||14i|135|o
+Gospodarstwo Ekologiczne Bolesław i Janina Bobak|mh||||||12g|16v|o
+Hotel Redyk Ski&Relax|h|3||Potoczki 20|34-521||12e|164|o
+Jaroszówka|h||||||145|zt|o
+OW Czesława|mh||||||11r|154|o
+Pokoje u Gromadów|mh|||Szlak Papieski 151|34-521||11v|152|o
+Staszelowka 1|h||||||12b|15k|o
+Na Szczycie|ap|||Szlak Papieski 44|34-521||ze|16j|mo

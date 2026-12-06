@@ -1,0 +1,4 @@
+@pl_mierki|53.4|20.2|pl|Mierki
+Kolonia Mazurska Mierki|mh|||61b|11-015||1ij|17i|o
+Prywatna Wieś Dąbrowszczyzna|mh||||||1hj|14e|o
+Hôtel (nom non renseigné)|h||||||1ey|180|mo

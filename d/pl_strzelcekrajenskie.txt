@@ -1,0 +1,6 @@
+@pl_strzelcekrajenskie|52.7|15.3|pl|Strzelce Krajeńskie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Długie|h|3|31|Długie, Dobiegniewska 30|66-500|||||1
+Staropolski|h|2|25|Bolesława Chrobrego 19|66-500||1dg|1s1||1
+Łucznik|h|1|12|Sportowa 1|66-500|||||1
+Maison d'hôtes (nom non renseigné)|mh||||||115|yk|mo

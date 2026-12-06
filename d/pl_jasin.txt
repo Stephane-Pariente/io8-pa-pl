@@ -1,0 +1,5 @@
+@pl_jasin|52.3|17.0|pl|Jasin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Amarylis|h|4|39|Poznańska 39|62-020|||||1
+Hotel Amaryllis|h|4||Poznańska 39|62-020||t5|w7|o
+Hotel Node|h|||Wrzesińska 175|62-020||tm|tc|o

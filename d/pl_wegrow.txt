@@ -1,0 +1,5 @@
+@pl_wegrow|52.3|21.9|pl|Węgrów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Everest|h|3|18|Żeromskiego 21|07-100|||||1
+Krasnodębski|h|3|18|Gdańska 80|07-100|||||1
+Hotel u Ojdanów|h|3|10|Kościuszki 104|07-100||sp|17f||1

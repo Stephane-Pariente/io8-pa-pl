@@ -1,0 +1,10 @@
+@pl_zdunskawola|51.4|18.8|pl|Zduńska Wola
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hades|h|3|19|Łaska 24b|98-220||1jc|129||1
+Hotel Pod Słońcem|h|3|15|Łaska 215|98-220||1hg|1d6||1
+Tanie Noclegi Pracownicze|ah||10|Karsznicka 112|98-220||1ds|1l8|o
+Opis|h||||||1j9|17k|o
+Pokoje „Pod kominem”|h||||||1p3|1jx|o
+Schronisko młodzieżowe „CZEKAY”|ah|||Dolna 41|98-220||1hm|123|o
+U Niny|mh|||Zielona 47|98-220||1jt|15i|o
+Czekay|x||32|Dolna 41|98-220||||m|1

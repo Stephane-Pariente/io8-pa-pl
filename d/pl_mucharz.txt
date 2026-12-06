@@ -1,0 +1,4 @@
+@pl_mucharz|49.7|19.4|pl|Mucharz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Windmill Resort|h|||20|34-106||tb|12t|o
+Fluder|x|1|10|Jaszczurowa 66|34-106||||m|1

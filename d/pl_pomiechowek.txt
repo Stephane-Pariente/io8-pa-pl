@@ -1,0 +1,10 @@
+@pl_pomiechowek|49.3|20.5|pl|Pomiechówek
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Lisia Polana|h|3|20|Pomocna 9|05-180||156|d6u||1
+Gościniec Nad Wkrą|mh||||||owh|1di|o
+Zajazd Magnolia s.c.|h|||Modlińska 1|05-180||ohl|1ug|o
+Chalet (nom non renseigné)|ch||||||16a|d6u|mo
+Chalet (nom non renseigné)|ch||||||15t|d6c|mo
+Chalet (nom non renseigné)|ch||||||10t|dcz|mo
+Maison d'hôtes (nom non renseigné)|mh||||||oqn|1b8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||onu|1kv|mo

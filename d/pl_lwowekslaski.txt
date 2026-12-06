@@ -1,0 +1,12 @@
+@pl_lwowekslaski|51.0|15.4|pl|Lwówek Śląski
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Madelaine|h|3|16|Brodatego 2|59-600||to|1f1||1
+Dom Rekolekcyjny Caritas|ah||||||uz|1eo|o
+Piast|h|||Jakuba Jaśkiewicza 1|59-600||ud|1h0|o
+Ranczo na Górce|mh||||||v3|1lh|o
+Stajnia Iskierka|mh|||Zagajnik 1|59-600||vk|1n7|o
+Appartement touristique (nom non renseigné)|ap||||||tq|1f0|mo
+Całoroczny Domek Ekologiczny|ap|||Henryka Brodatego 2|59-600||ts|1f1|mo
+Chillout Apart|ap|||Polna 2A|59-600||sv|1i2|mo
+Czarna Wieża|ap||||||ug|1fj|mo
+Dom w Murach|ap||||||uc|1ga|mo

@@ -1,0 +1,8 @@
+@pl_polkowice|51.3|15.9|pl|Polkowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Aqua|h|3|68|Młyńska 6|59-100|||||1
+Aquahotel|h|||Młyńska 6|59-101||1ks|19q|o
+Dwór Ziemowit|h||||||1kg|13c|o
+Kinga-Serwis|ah||||||1jt|ze|o
+Zajazd Adria|h|||Kopalniana 2|59-101||1j7|1ac|o
+Zajazd u Zenka|h||||||1jp|18s|o

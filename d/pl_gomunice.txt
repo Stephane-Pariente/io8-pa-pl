@@ -1,0 +1,5 @@
+@pl_gomunice|51.0|19.3|pl|Gomunice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Milenium|h|3|11|Wojska Polskiego 7|97-545|||||1
+Milenium - Hotel Restauracja|h|||Wojska Polskiego 7|97-545||1au|1g3|o
+Napoleońska Zagroda|mo||||||20o|1o4|o

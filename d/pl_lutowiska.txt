@@ -1,0 +1,9 @@
+@pl_lutowiska|49.1|22.5|pl|Lutowiska
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Stanica Kresowa Chreptiów|h|3|32|102|38-713||19f|1ey||1
+Centrum Bieszczad|h||||||162|1ie|o
+Chata Bojkowska|h|||27|38-713||14o|1gm|o
+Chata Magoda|h|||27a|38-713||14r|1gc|o
+Gospodarstwo agroturystyczne Andrzej Gudz|mh||||||15w|1ik|o
+Szkolne Schronisko Młodzieżowe w Lutowiskach|ah|||45|38-713||15q|1ij|o
+U Eskulapa|mh|||58|38-713||18i|1i6|o

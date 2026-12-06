@@ -1,0 +1,5 @@
+@pl_machowa|49.9|21.0|pl|Machowa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Sezam|h|3|35|178|39-220||v6|1l9||1
+Karczma Dolina Pstrąga|h|3|14|7a|39-220|||||1
+Dolina Pstrąga|h|||7a|39-220||vl|1hf|o

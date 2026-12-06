@@ -1,0 +1,7 @@
+@pl_zagan|51.5|15.1|pl|Żagań
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Willa Park|h|3|33|Piłsudskiego 25|68-100||wd|1rj||1
+Villa Nova|h|3|21|Nowogródzka 74|68-100|||||1
+Bartosz|mh|||Żarska 46|68-100||z8|1i8|o
+Fuks|h||||||10h|1qg|o
+Palewski|mh||||||xn|1rp|o

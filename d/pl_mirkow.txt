@@ -1,0 +1,10 @@
+@pl_mirkow|51.0|17.0|pl|Mirków
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Rezydencja Rosato|h|3|13|Wrocławska 64|55-095||194|16s||1
+U Janów|h|1|10|Wrocławska 33|55-095|||||1
+Gościniec|mh|||Akacjowa 4|55-095||1b2|19q|o
+Hostel Magnolia|ah||||||1gw|1as|o
+Kwatery pracownicze|mh||||||19g|17j|o
+Tanie Spanie|mo||||||13q|1aj|o
+Zajazd u Ireny|mh|||Bukowa 2|55-095||1az|19s|o
+przy Młynówce|h||||||x3|1g0|o

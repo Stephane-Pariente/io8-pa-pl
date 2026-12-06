@@ -1,0 +1,15 @@
+@pl_torzym|51.1|14.8|pl|Torzym
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+U Olka|mo|1|26|Boczów, Gen. Sikorskiego 25|66-235||9ff|13r||1
+Petro|mo|3|20|Kolonia Poręby 6|66-235||9e5|1u1||1
+Miltex|mo|||Dworcowa 1A|66-235||9da|202|o
+Mira|mo|||Jeziorna 19A|66-235||9cz|20b|o
+Paradise|mo|||Świebodzińska 21|66-235||9d2|29l|o
+Port Torzym|h||||||9et|27x|o
+Prima|mo|||Wojska Polskiego 57|||9d7|20s|o
+Zajazd "U Sosny"|mo||||||9b2|26l|o
+Zajazd Chrobry|mo||||||9cv|26m|o
+Pod Basztą|x|1|9|Warszawska 19|66-235||14t|1nxe|m|1
+Hôtel (nom non renseigné)|h||||||9db|22x|mo
+Hôtel (nom non renseigné)|h||||||9gk|1nw|mo
+Motel (nom non renseigné)|mo||||||9d1|29m|mo

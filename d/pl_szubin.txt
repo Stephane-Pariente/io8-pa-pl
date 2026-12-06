@@ -1,0 +1,4 @@
+@pl_szubin|52.9|17.6|pl|Szubin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Midi|ah||||||v4|13k|o
+Pensjonat Stary Browar|x|4|11|Browarna 10|89-200||ux|12x|m|1

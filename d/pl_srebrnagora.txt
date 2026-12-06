@@ -1,0 +1,17 @@
+@pl_srebrnagora|50.4|16.5|pl|Srebrna Góra
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Srebrna Góra|h|3|26|Krótka 1|57-215||1cy|176||1
+Koniuszy|h|2|21|Kolejowa 13|57-215||1cs|19v||1
+Dom Pod Twierdzą|mh||12|Górne Miasto 1c|57-215||1ce|15m|o
+Villa Hubertus|mh||12|Kręta 2|57-215||1cb|14i|o
+Pokoje "Wacuś"|ah||7|Letnia 3|57-215||1cv|18o|o
+Agroturystyka Pod Świerkiem|mh|||Górne Miasto 11|57-215||1bi|138|o
+Centrum Turystyki Niekonwencjonalnej|mh||||||1cc|15i|o
+Dom Wypoczynkowy "Pod Fortami"|ah||||||1ca|18y|o
+Dom wypoczynkowy "WIESŁAW"|h|||Ogrodowa 2|57-215||1d5|181|o
+Folwark Leszczynówka|mh||||||19y|1oc|o
+Kwatery Prywatne "Na Skarpie"|ah|||Ogrodowa 1|57-215||1d0|17s|o
+Las Skarpa apartamenty|mh|||Górne Miasto 9|57-215||1bi|13a|o
+Pensjonat Sokółka|mh|||Letnia 26|57-215||1cr|17i|o
+Twierdza Srebrna Góra|ah|||Kręta 4|57-215||1ce|13j|o
+Villa Górski Spokój|mh||||||1cc|15y|o

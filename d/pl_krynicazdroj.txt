@@ -1,0 +1,116 @@
+@pl_krynicazdroj|49.2|20.8|pl|Krynica-Zdrój
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Czarny Potok Resort & Spa|h|4|236|Czarny Potok 65|33-380||1lo|10q||1
+Krynica|h|4|144|Park Sportowy 3|33-380||1qj|16h||1
+Mercure Krynica Zdrój Resort & Spa|h|4|100|Leśna 1|33-380|||||1
+Prezydent|h|4|66|Nowotarskiego 3|33-380||1p3|18f||1
+Hotel SPA Dr Irena Eris Krynica Zdrój|h|4|59|Czarny Potok 30|33-380|||||1
+Nat Krynica Zdrój|h|3|50|Piłsudskiego 24|33-380||1qk|17h||1
+Pegaz|h|4|49|Czarny Potok 28|33-380|||||1
+Jaworzyna Krynicka|h|3|31|Czarny Potok 75|33-380||1p3|yw||1
+Gościniec|h||29|Czarny Potok 26A|33-380||1m6|10t|o
+Henryk|h|3|28|Kościuszki 4|33-380||1ol|16v||1
+OWS Farys|h||22|Kościelna 11|33-380||1pz|197|o
+Saol|h|3|22|Zdrojowa 16|33-380|||||1
+Pensjonat LIRA|h|3|18|Piękna 8|33-380||1q0|17e|o
+Orlik|h|3|17|Kościuszki 7|33-380||1n8|16z||1
+Victoria Cechini|h|2|11|Pułaskiego 29|33-380|||||1
+Grant|h|3|10|Kościuszki 36A|33-380||1o2|16w||1
+Stefania|h|3|10|Piłsudskiego 13|33-380|||||1
+Wysoka|h|3|10|Polna 2|33-380||1my|16w||1
+2|h||||||1lt|10p|o
+20. Wojskowy Szpital Uzdrowiskowo - Rehabilitacyjny|h||||||1pw|19q|o
+4 Pory Roku & SPA|h|||Zieleniewskiego 48|33-380||1qd|1ew|o
+5|h||||||1m7|10l|o
+6|h||||||1m8|10i|o
+8|h||||||1mc|10f|o
+9|h||||||1mg|10d|o
+Alpina|ah|||Zamkowa|||1pv|15q|o
+Arnika|ah|||Zamkowa|||1pf|163|o
+Belmonte|h|5||Piękna 23|||1po|16u|o
+Bombonierka pokoje gośc.|h|||Aleja Tysiąclecia|||1rd|17e|o
+Centrum Leczenia i Rehabitacji "Beskid"|mo||||||1pp|17g|o
+Centrum Wypoczynku i Rehabilitacji Silesia Krynica|h|||Kazimierza Pułaskiego 71/1|33-380||1p0|1bv|o
+Dniestrzanka|ah||||||1pv|18f|o
+Dom Wczasowy "Górnik"|mh|||Wysoka 24|33-380||1qh|19c|o
+Dom rowerowy|mh||||||1rf|16q|o
+Dom wypoczynkowy Urocza|h||||||1pm|17q|o
+Dr Irena Eris SPA|h|||Czarny Potok 30|33-380||1pi|zd|o
+Dziedzic OW|h|||Księdza Jerzego Popiełuszki|||1rk|16x|o
+Ed|ah|||Zamkowa|||1om|168|o
+Feniks|h|||Zdrojowa 18|33-380||1ox|176|o
+Gazdówka „BREJÓWKA”|mh||||||1sn|15y|o
+Grześ - pokoje|mh|||Tadeusza Kościuszki 42|33-380||1nw|16q|o
+Jagodla Pensjonat|h|||Jastrzębia 14|33-380||1s3|17x|o
+Krajowa Szkoła Skarbowości|h|||Czarny Potok 39|33-380||1jh|14d|o
+Leśnik Drzewiarz|h||||||1qi|18e|o
+Maraton|h|||Zielona|||1qc|16x|o
+Małopolanka & SPA|h|||Bulwary Dietla 13|33-380||1ox|17i|o
+Meran|mh||||||1pz|190|o
+Mewa Pensjonat|ah|||Bulwary Dietla 5|33-380||1p9|17s|o
+Mirex|h|||Marszałka Józefa Piłsudskiego|||1qz|173|o
+Nowy Dom Zdrojowy|h|||Aleja inżyniera Leona Nowotarskiego 7|33-380||1op|17w|o
+Osada nad Słotwinką|mh||||||1sr|14s|o
+Pensjonat Irys|h|||Piękna 3|33-380||1pb|17h|o
+Pensjonat Paradise|mh||||||1p6|1b1|o
+Pensjonat Soplicowo|mh|||Kazimierza Pułaskiego 17|33-380||1pm|195|o
+Piastun SPA & Wellness|h|||Wiejska 46|33-380||1hb|17t|o
+Pod Krukiem|ah||||||1qg|17m|o
+Relax|ah|||Szkolna|||1od|16h|o
+Renesans|h|||Zdrojowa|||1pl|182|o
+Sanatorium "Patria"|h|||Kazimierza Pułaskiego 35|33-380||1pi|1a5|o
+Sanatorium Uzdrowiskowe "Watra"|h||||||1pr|17j|o
+Sielanka Pensjonat|h|||Słotwińska 24|||1t5|14c|o
+Smoleń gosp. agr.|h|||Slotwinska|||1sx|14s|o
+Stary Dom Zdrojowy|h|||Aleja inżyniera Leona Nowotarskiego 2|||1oi|17h|o
+U Andrzeja Pensjonat|ah|||Tadeusza Kościuszki 11/2b|33-380||1n5|16y|o
+U leśników|h||||||1iu|164|o
+Villa Boży Dar|h|||Zdrojowa 14|33-380||1p4|17b|o
+Vip|h||||||1mb|10d|o
+Willa Angela|mh||||||1nu|16t|o
+Willa Antonieff|mh|||Józefa Ignacego Kraszewskiego 10|33-380||1nh|178|o
+Willa Ewa|mh|||Tadeusza Kościuszki 36B|33-380||1o1|16q|o
+Willa Franciszek|mh|||Słoneczna 17|33-380||1mu|17w|o
+Willa Mirarosa|mh|||Jastrzębia 4|33-380||1rx|17q|o
+Willa Olimp|mh||||||1x8|168|o
+Willa Pogoń|mh|||Kościelna 1|33-380||1pu|18k|o
+Willa Smrek|ah|||Zamkowa|||1oq|169|o
+Willa Tatrzańska|h|||Bulwary Dietla 11|33-380||1p0|17n|o
+Willa Żólta Róża|h|||Jaworowa|||1sy|16c|o
+Zajazd Krynicki|h||||||1ju|173|o
+Świteź|mh|||Bulwary Dietla 17|33-380||1ou|17f|o
+Witoldówka|x|3|40|Bulwary Dietla 10|33-380||||m|1
+Soplicowo|x|1|36|Pułaskiego 17|33-380||||m|1
+Zdrowie|x|2|29|Piłsudskiego 16|33-380||||m|1
+Mewa|x|1|24|Bulwary Dietla 5|33-380||||m|1
+Kaprys|x|2|22|Pułaskiego 12|33-380||||m|1
+Leśna Polana|x|3|18|Świdzińskiego 37|33-380||||m|1
+Lira|x|3|18|Piękna 8|33-380||||m|1
+Gaborek|x|4|13|Szkolna 7|33-380||||m|1
+Schronisko Górskie Pttk Na Jaworzynie Krynickiej|x||13|Jaworzyna Krynicka|33-380||||m|1
+Szach|x|3|10|Zieleniewskiego 1|33-380||||m|1
+Kościuszko|x|3|7|Kościuszki 36|33-380||1o1|16w|m|1
+Orle|x|2|7|Piorunka 54|33-380||||m|1
+Skarbówka Dolna|x|2|7|Jana Kiepury 6|33-380||||m|1
+Apartamenty Krynica-Zdrój|ap||2|Profesora Henryka Świdzińskiego 1|33-380||1pq|19d|mo
+Apartamenty OPAL|ap||2|Profesora Henryka Świdzińskiego 1|33-380||1pn|19d|mo
+Hôtel (nom non renseigné)|h||||||1m1|10k|mo
+Maison d'hôtes (nom non renseigné)|mh|||Piękna 17|33-380||1pn|17h|mo
+Maison d'hôtes (nom non renseigné)|mh|||Marszałka Józefa Piłsudskiego 83|33-380||1rx|16g|mo
+Maison d'hôtes (nom non renseigné)|mh|||Jana Kiepury 14|33-380||1pm|1a9|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kazimierza Pułaskiego 8|33-380||1pe|19k|mo
+Maison d'hôtes (nom non renseigné)|mh|||Marszałka Józefa Piłsudskiego 34|33-380||1qr|17i|mo
+Maison d'hôtes (nom non renseigné)|mh|||Jarosława Dąbrowskiego 21|33-380||1qt|16s|mo
+Maison d'hôtes (nom non renseigné)|mh|||Piękna 1|33-380||1p9|17g|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kazimierza Pułaskiego 21|33-380||1ps|194|mo
+Maison d'hôtes (nom non renseigné)|mh|||Cicha 10|33-380||1q2|18d|mo
+Maison d'hôtes (nom non renseigné)|mh|||Profesora Henryka Świdzińskiego 21|33-380||1q5|19j|mo
+Maison d'hôtes (nom non renseigné)|mh|||Profesora Henryka Świdzińskiego 37|33-380||1ql|19r|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1qc|16s|mo
+Maison d'hôtes (nom non renseigné)|mh|||Tadeusza Kościuszki 6|33-380||1oj|16v|mo
+Maison d'hôtes (nom non renseigné)|mh|||Jastrzębia 7C|33-380||1s0|17m|mo
+Maison d'hôtes (nom non renseigné)|mh|||Aleja Tysiąclecia 20a|33-380||1rk|17j|mo
+Maison d'hôtes (nom non renseigné)|mh|||Marszałka Józefa Piłsudskiego 19A|33-380||1pz|17r|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1o1|16o|mo
+Sun & Sport|ap||||||1ow|166|mo
+Willa Lena|ap|||Kazimierza Pułaskiego 23|33-380||1pu|193|mo

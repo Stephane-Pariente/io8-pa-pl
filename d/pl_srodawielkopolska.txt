@@ -1,0 +1,5 @@
+@pl_srodawielkopolska|52.1|17.1|pl|Środa Wielkopolska
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Almarco|h|3|43|Niedziałkowskiego 17|63-000||y0|1e8||1
+Dworek|h|2|28|Brodowo, Poznańska 14|63-000|||||1
+Wielkopolanka|h|2|19|Pętkowo 3|63-000|||||1

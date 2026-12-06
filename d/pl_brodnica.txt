@@ -1,0 +1,10 @@
+@pl_brodnica|52.0|16.7|pl|Brodnica
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Stork|h|3|30|Przykop 53|87-300||9oe|kvp||1
+U Bosmana|h|3|28|Sądowa 7|87-300||9q0|kqa||1
+"magnat"|h|2|19|Sądowa 40|87-300||9py|kih||1
+Centrum Hotelik|h|||Kamionka 24|87-300||9q0|ku2|o
+Drewniana Zagroda Dom Wakacyjny|mh|||25|63-112||13m|248|o
+Na Plebanii|mh|||11|63-112||13u|24h|o
+Pałac Mańkowskich|h|||Parkowa 6|63-112||13e|1i9|o
+Tivoli|h||||||9pr|kg9|o

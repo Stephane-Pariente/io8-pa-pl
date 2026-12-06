@@ -1,0 +1,4 @@
+@pl_podlas|51.6|20.1|pl|Podlas
+Hetmański|h|||46|96-200||117|10l|o
+MOTEL Mazowiecki|mo||||||160|13i|o
+Ośrodek Wypoczynkowo-Rekreacyjny "Tatar"|h||||||16f|za|o

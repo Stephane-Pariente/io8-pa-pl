@@ -1,0 +1,3 @@
+@pl_pustkow|50.5|18.0|pl|Pustków
+Hôtel (nom non renseigné)|h|||Ozimska 14b|46-040||1gm|1cf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1bu|1da|mo

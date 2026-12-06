@@ -1,0 +1,4 @@
+@pl_brzozow|0|0|pl|Brzozów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Alta I|h|2|14|3-go Maja 70|36-200|||||1
+Alta Ii|h|2|14|3-go Maja 43|36-200|||||1

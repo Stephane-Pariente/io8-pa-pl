@@ -1,0 +1,61 @@
+@pl_pogorzelica|53.9|14.9|pl|Pogorzelica
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Bocianie Gniazdo|h|2|92|L.Teligi 3|72-350||1jr|1o1||1
+Pensjonat BRYZA|mh||15|Leonida Teligi 10|72-351||1jl|1nv|o
+Agroturystyka Spokojna|mh|||Spokojna 6|72-342||1hk|1s4|o
+Al-bo|mh|||Wojska Polskiego 13a|72-351||1ke|1qi|o
+Albatros|mh|||Sztormowa 5|72-351||1kh|1o7|o
+Albatros|mh||||||1jj|1lb|o
+Atol|mh||||||1ih|1pk|o
+Baltic Inn|h|||Leonida Teligi 1|72-351||1k3|1o0|o
+Diuna|h|||Leonida Teligi 5|72-351||1j6|1oa|o
+Dolpakart|mh|||Wojska Polskiego 19|72-351||1ka|1rv|o
+Dziejba Leśna|ah|||Słoneczna 2|72-351||1ju|1pb|o
+Dżafar|mh|||Sztormowa 3B|72-350||1kj|1o9|o
+Familijni|mh||||||1jm|1lu|o
+IKEA Industry OSW|mh|||Wojska Polskiego 2|72-351||1jk|1jx|o
+Laguna|mh|||Plażowa 7|72-350||1ki|1no|o
+Lawenda|mh|||Wojska Polskiego 24|72-350||1kc|1o3|o
+Lazytown|mh|||Plażowa 5E|72-350||1kf|1o3|o
+Leśny Dwór|mh|||Leonida Teligi 2|72-351||1jx|1ns|o
+Magnat|mh||||||1kc|1o8|o
+Mewa|mh|||Spokojna 5|72-342||1hg|1s3|o
+OSW Bażyna|mh||||||1k0|1q8|o
+OSW Kormoran|mo|||Wojska Polskiego 8|72-351||1js|1l9|o
+OW Kalina|h|||Słoneczna 5|72-351||1ih|1q0|o
+Oleńka|mh|||Sztormowa 13|72-350||1kg|1o6|o
+Ośrodek Wypoczynkowy Komandor|mh|||Kapitańska 2|72-351||1ix|1oq|o
+Pensjonat Godycki 2|mh||||||1kd|1or|o
+Pensjonat Prowansja|mh|||Plażowa 5D|||1kg|1o2|o
+Polli|mh|||Wojska Polskiego 28|72-350||1kc|1oa|o
+Ponik|mh|||Sztormowa 1|72-350||1km|1ob|o
+Róża Wiatrów|mh|||Wojska Polskiego 22a|72-351||1ke|1o3|o
+Sandra|h|||Wojska Polskiego 1|72-350||1in|1jg|o
+Szanta|mh|||Plażowa 5A|72-350||1kf|1nt|o
+Sztormowa 15|mh|||Sztormowa 15|72-350||1ke|1o6|o
+The WhiteHouse|mh|||Plażowa 1|72-350||1kc|1nq|o
+U Macieja|mh|||Plażowa 3|72-350||1ke|1nq|o
+U Pierwienieckich|mh||||||1hg|1r8|o
+U Tediego|mh|||Wojska Polskiego 22|72-350||1kc|1o2|o
+U Wąsika|mh|||Sokoła 1|||1hm|1q0|o
+Villa Morskie Oko|mh||||||1kc|1oi|o
+Villa Toskana|mh|||Leśna 3|72-350||1i0|1qt|o
+Willa Przy Plaży|mh|||Plażowa 9|72-351||1kk|1np|o
+Willa i Domek PAWEŁ|mh|||Leonida Teligi 6|72-351||1jq|1nw|o
+u Alicji|mh|||Sztormowa 3|72-350||1kj|1oc|o
+Aurum|ch||||||1il|1pd|mo
+Camping PIK|ch|||Wojska Polskiego 4|72-351||1jp|1kq|mo
+Chalet (nom non renseigné)|ch|||Leonida Teligi 5|72-351||1ja|1op|mo
+Chalet (nom non renseigné)|ch||||||1kk|1s1|mo
+Del Sol|ch|||Wojska Polskiego 19c|||1ka|1rl|mo
+Domki|ch|||Leśników 3H|72-351||1ie|1q6|mo
+Domki Letniskowe Korona|ch|||Kapitańska 1|72-351||1in|1p0|mo
+Enea|ch|||Wojska Polskiego 21|72-351||1ku|1q3|mo
+Holiday Lodge Camping|ch|||Spokojna 11|72-350||1ha|1qj|mo
+Hubertus|ch||||||1kt|1oz|mo
+Kaja|ch||||||1iq|1qu|mo
+Krystyna|ch||||||1kq|1qq|mo
+Maison d'hôtes (nom non renseigné)|mh|||Plażowa 5B|72-350||1kf|1nw|mo
+Maja|ch||||||1im|1on|mo
+Ośrodek Wypoczynkowy Uniwesytetu Szczecińskiego|ch||||||1kn|1r9|mo
+Wakacyjne Domki|ch|||Morska 2|72-351||1ks|1r3|mo

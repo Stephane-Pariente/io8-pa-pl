@@ -1,0 +1,25 @@
+@pl_tarnobrzeg|50.4|21.5|pl|Tarnobrzeg
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Evva|h||31|Kardynała Stefana Wyszyńskiego 4|39-400||1cj|1cy|o
+Evva Business&wellness|h|4|29|Kardynała Stefana Wyszyńskiego 4|39-400|||||1
+Kameleon|h|3|20|Warszawska 2A|39-400||1g9|1hg||1
+Arka|h|2|10|Warszawska 174|39-400|||||1
+ApartMadryt|mh|||Plac Bartosza Głowackiego 20|39-400||1c8|1c1|o
+Apartamenty Incognicto Tarnobrzeg|mh||||||18z|18f|o
+Baza Nurkowa Machów|mh||||||13l|z2|o
+Noclegi Anser|mo|||Zakładowa 27|39-400||yt|yx|o
+Noclegi Jeziorak|mh|||Jana Kochanowskiego 8|39-400||1b6|1aj|o
+Pokoje Gościnne Akwarela|mh||||||16l|18j|o
+Stary Browar|h|||Stanisława Jachowicza 12|39-400||1c2|1a8|o
+Szkolne Schronisko Młodzieżowe w Czudcu filia w Tarnobrzegu|ah|||Henryka Sienkiewicza|39-400||1ad|1oq|o
+Zajazd Amigo|mo|||Aleja Warszawska 121|39-400||1jj|1kv|o
+Aura Resort|ch|||Żeglarska 29|39-400||16t|152|mo
+Białe domki - domki letniskowe|ch|||Żeglarska 77|39-400||16o|180|mo
+Chalet (nom non renseigné)|ch||||||129|yj|mo
+Chill Chaty|ch|||Miętowa|39-400||144|1bb|mo
+Houseboat - dom na wodzie|ch||||||12l|ys|mo
+Kajmówka|ch||||||173|15c|mo
+Motel (nom non renseigné)|mo||||||1fj|1h5|mo
+Osada "Mech i Fale"|ch||||||14z|19x|mo
+Widokówka|ch|||Siarkowa 2|39-400||16x|18y|mo
+Zatoka Perska - domki nad jeziorem|ch|||Żeglarska 81|39-400||17l|18b|mo

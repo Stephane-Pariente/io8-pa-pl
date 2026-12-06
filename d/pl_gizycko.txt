@@ -1,0 +1,20 @@
+@pl_gizycko|53.9|21.6|pl|Giżycko
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel St. Bruno|h|4|69|Św. Brunona 1|11-500||11o|18h||1
+Wodnik|h|3|67|3 Maja 2|11-500||127|1ak||1
+Hotel Mazury|h|3|47|Aleja Wojska Polskiego 56|11-500||140|140||1
+Hotel Helena|h|3|40|Al. Wojska Polskiego 58|11-500||145|13t||1
+Hotel Masovia|h|3|29|Dąbrowskiego 8|11-500||115|1cg||1
+Hotel Cesarski|h|3|26|Plac Grunwaldzki 8|11-500||11p|1b4||1
+Hotel Giżycko|h|3|21|Plac Grunwaldzki 11|11-500||11o|1ap||1
+Zamek|h|2|17|Moniuszki 1|11-500|||||1
+Apartamenty Guz|h|||Olsztyńska 3A|11-500||11s|1a8|o
+Apartamenty Porto|h|||Nadbrzeżna 5A|||11e|197|o
+Europa|h|||Aleja Wojska Polskiego 37|11-500||13w|13s|o
+Gospodarstwo agroturystyczne Krzewinka|mh||||||12l|1s1|o
+Hotel "Czesław"|h|||Świętego Brunona 6|11-500||10s|17w|o
+Relaks|h|||Białostocka 5A|11-500||11j|1fk|o
+Boyen Apartment|ap|||Stanisław Moniuszki 8 / 18|||11w|16m|mo
+Camping Zamek C-1|x|2||Moniuszki 1|11-500||||m|1
+Hôtel (nom non renseigné)|h||||||11x|1kr|mo
+Maryla|ap||||||116|1cu|mo

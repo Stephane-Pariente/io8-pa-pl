@@ -1,0 +1,3 @@
+@pl_nowydwormazowieckie|52.3|20.6|pl|Nowy Dwór Mazowieckie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel*** Mazovia|h|3|65|Paderewskiego 1C|05-100||z1|x0||1

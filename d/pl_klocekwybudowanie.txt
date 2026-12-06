@@ -1,0 +1,5 @@
+@pl_klocekwybudowanie|53.5|17.8|pl|Klocek-Wybudowanie
+Kavka|h||||||2ac|1cv|o
+Chalet (nom non renseigné)|ch|||32|89-504||1i0|10z|mo
+Hôtel (nom non renseigné)|h||||||1q9|uw|mo
+Motel (nom non renseigné)|mo||||||1l3|12z|mo

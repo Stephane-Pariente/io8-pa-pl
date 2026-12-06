@@ -1,0 +1,12 @@
+@pl_rokietnica|49.7|16.5|pl|Rokietnica
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Jaśminowy Dwór|h|3|18|683|37-562||1jh|1bc1||1
+Cooperation|h|1|10|Podgórna 1|62-090|||||1
+Agroturystyka|mh||||||lri|1wy|o
+Cobby Noclegi|mh||||||lq9|1ik|o
+Gospodarstwo Gościnne Joanna|mh||||||lqw|1tz|o
+Hotel Orle Gniazdo|ah|||Golęcińska 31|62-090||ln8|1zu|o
+Kwadrat Hostel|ah||||||lwa|1zp|o
+Pokoje do wynajęcia|mh||||||lpi|228|o
+Tanie SPAnie|h||||||lqb|1ub|o
+Motel (nom non renseigné)|mo||||||lor|1wf|mo

@@ -1,0 +1,4 @@
+@pl_mokre|50.5|23.0|pl|Mokre
+Eden Inn|mo||16||||1mz|1be|o
+Agroturystyka "Roztoczański Dworek"|mh||4|160|22-400||1hw|1l5|o
+Agroturystyka|mh|||274|22-400||1gf|1j4|o

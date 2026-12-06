@@ -1,0 +1,4 @@
+@pl_klucze|50.2|19.4|pl|Klucze
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dworek Nad Rozlewiskiem|h|3|18|Klucze - Osada 38 A|32-310||17g|191||1
+Lawendowy Dworek|h|||Bolesławska 53A|32-310||103|17h|o

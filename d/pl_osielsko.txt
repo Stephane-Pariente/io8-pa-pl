@@ -1,0 +1,7 @@
+@pl_osielsko|53.0|17.9|pl|Osielsko
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Pan Tadeusz|h|3|36|Szosa Gdańska 43|86-031||1fn|1az||1
+Kromeczka|mh||||||1p1|225|o
+Pod Dębem|mh||||||1pm|1u6|o
+Chalet (nom non renseigné)|ch||||||1ul|1r8|mo
+Motel (nom non renseigné)|mo||||||1jp|1fj|mo

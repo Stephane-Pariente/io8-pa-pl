@@ -1,0 +1,22 @@
+@pl_legnica|51.0|16.0|pl|Legnica
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+QUBUS Hotel|h|4|219|Skarbowa 2|59-220||1mp|19u||1
+Milenium|h|3|84|Chojnowska 150|59-220||1ls|11s||1
+Gwarna|h|4|60|Złotoryjska 30|59-220||1l5|189||1
+Arkadia|h|3|48|Gliwicka 6|59-220||1od|1bz||1
+Kamieniczka|h|3|30|Młynarska 13-16|59-220||1ln|19s||1
+Sękowski|h|3|27|Gliwicka 15|59-220|||||1
+Kamieniczka|h|2|22|Młynarska 15-16|59-220||1ln|19s||1
+Skybusinesshotel|h|3|22|Złotoryjska 30|59-220|||||1
+Nowodworski|h|3|21|Nowodworska 30|59-220||1dn|17d||1
+Hotel Przy Baszcie|h|3|15|Murarska 4|59-220|||||1
+Kolorowa|ah||15|Dziennikarska 7/1C|59-220||1ld|17d|o
+Hotel Legnicki|h|3|11|Nowodworska 24|59-220|||||1
+Pałacyk|h|3|11|Kościuszki 37|59-220||1ji|16t||1
+Arkadia|mh||||||1vl|233|o
+Hotel Restauracja Książęcy|h|||Dworcowa 9|59-220||1mz|1ap|o
+Hotelik Napoleoński|h|||Andrzeja Struga 1a|59-220||1qr|195|o
+Rezydencja|h||||||1jj|16a|o
+Villa|h||||||1lx|12q|o
+Szkolne Schronisko Młodzieżowe|x||14|Jordana 17|59-220||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||wd|1bv|mo

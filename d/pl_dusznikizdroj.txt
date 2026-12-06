@@ -1,0 +1,77 @@
+@pl_dusznikizdroj|50.2|16.2|pl|Duszniki-Zdrój
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel & Browar Jamrozowa Polana|h|3|60|Olimpijska 1|57-340||1g6|1az|o
+Jamrozowa Polana Hotel&browar|h|3|50|Olimpijska 1|57-340|||||1
+De Esperanto Medical&spa|h|3|38|Zdrojowa 5|57-340|||||1
+Zieleniec|h|3|34|Zieleniec 134|57-340||13s|1ej||1
+Muza|h||30|Wojska Polskiego 31|57-340||1gy|1et|o
+Sonata|h|3|23|Świerczewskiego 2|57-340|||||1
+Fryderyk|h|3|20|Wojska Polskiego 10|57-340||1gq|1en||1
+Wellness And Spa Werona|h|3|19|ZIELONA 12a|57-340|||||1
+Złote Modrzewie|mh||11|Miejska Górka 11|57-340||1k2|1ez|o
+Akademicki Ośrodek Wypoczynkowy UUTP w Dusznikach Zdroju|mh||10|Podgórze 17|57-340||1d4|1cq|o
+Absolwent|ah|||Zieleniec 2|57-340||11z|1ga|o
+Adam-Ski. PENSJONAT SZKÓŁKA NARCIARSKA|mh|||Zieleniec 66|57-340||11s|1g5|o
+Agal Sport|h|||Zieleniec 50|57-340||11i|1h3|o
+Bida z Nędzą 1|h|||Zieleniec 54|57-340||11k|1h2|o
+Bida z Nędzą 2|h|||Zieleniec 62|57-340||11s|1gu|o
+Chata Zieleniecka|ah|||Zieleniec 6a|57-340||12e|1gf|o
+Dom Gościnny Franciszkanów|mh||||||1hz|1ft|o
+Dom Wczasów Dziecięcych|h|||Wojska Polskiego 37|57-340||1gl|1f6|o
+Dom na Wzgórzu|mo|||Okólna 6|57-340||1jr|1i6|o
+Dom św. Anny|mh|||Zieleniec 76|57-340||12u|1fe|o
+Gościniec Saba|mh|||Zieleniec 3|57-340||128|1g9|o
+Gryglówka|mh|||Zieleniec 67|57-340||11m|1gf|o
+Hanka Relax&Spa|mh|||Zieleniec 17|57-340||12q|1f0|o
+Hostel Sport|ah|||Podgórska 3|57-340||1i1|1g8|o
+Hotelik Sudety|h|||Zdrojowa 8|57-340||1jt|1gd|o
+Impresja|mh|||Zielona 19|57-340||1hw|1ev|o
+Jagienka|mh|||Zieleniec 49|57-340||10k|1gl|o
+Jakubcówka|mh|||Zieleniec 61|57-340||11n|1ga|o
+Leśne apartamenty|mh||||||zg|1jj|o
+Leśniczówka Zieleniec|ah|||Zieleniec 117|57-340||14b|1je|o
+Matteo|mh|||Stawowa 5|57-340||1l2|1g0|o
+Mazurek|mh|||Zielona 2|57-340||1ib|1f8|o
+Mieszko I. Pensjonat|mh|||Zieleniec 4|57-340||13q|1f6|o
+Mieszko II Pensjonat|mh|||Zieleniec 134|57-340||12u|1ez|o
+Modrzewiówka|mh|||Józefa Wybickiego 27|57-340||1jo|1fm|o
+Na Koziej Hali|mh||||||1gg|186|o
+Nartorama|mh|||Zieleniec 136|57-340||105|1go|o
+ORW "Belweder"|mh|||Zielona 4|57-340||1i9|1f3|o
+OWW "Grunwald"|mh|||Zdrojowa 9|57-340||1ie|1fd|o
+OWW "Polonez"|mh|||Zdrojowa 38|57-340||1ik|1fa|o
+Ośrodek Szkoleniowy GOPR|mh|||Zieleniec 60|57-340||11q|1gi|o
+Ośrodek Wypoczynkowy Strzecha|h|||Górska 12|57-340||1i9|1gs|o
+Pegaz|h|||Zieleniec 52|57-340||11j|1h2|o
+Pod Orlicą|mh|||Zieleniec 89|57-340||13a|1eg|o
+Pod Zielonym Kogutem|ah||||||1iq|1fx|o
+Przystanek Alaska|mh||||||150|1eg|o
+Ranczo "Panderoza"|mh||||||1bg|1ee|o
+Regle|ah|||Zieleniec 71|57-340||11w|1g0|o
+Snow House|mh|||Zieleniec 8a|57-340||12d|1gj|o
+Straszny Dwór|mh|||Zieleniec 87|57-340||137|1el|o
+Szarotka Vital&Resort|mh|||Zieleniec 72|57-340||12p|1ev|o
+Słoneczne Podgórze /|mh||||||1dp|1d2|o
+Słoneczne Podgórze I|mh|||Podgórze 55|57-340||1dp|1d2|o
+Słoneczne Podgórze II|mh|||Podgórze 56|57-340||1dl|1dn|o
+Villa Cam In Ski|mh|||Zieleniec 6|57-340||12b|1gf|o
+Villa Fortuna|mh|||Graniczna 6|57-340||1gm|1eb|o
+Villa Olivia|mh|||Zieleniec 81|57-340||12q|1er|o
+WERONA Spa|h||||||1ht|1ej|o
+Widok|ah|||Zieleniec 7|57-340||12g|1g9|o
+Willa Jarzębina|h|||Wojska Polskiego 47|57-340||1fv|1fg|o
+Willa Scandia|mh||||||1in|1fv|o
+Willa Wolność|mh|||Graniczna 4|57-340||1h0|1ed|o
+Willa na Wzgórzu Wandy|mh||||||1kb|1im|o
+Zbójnicka Chata|ah|||Zieleniec 113|57-340||141|1hk|o
+de Esperanto|h|||Zdrojowa 5|||1iw|1fu|o
+Pod Muflonem|x||24|Górska 14|57-340||||m|1
+Apartamenty Werona|ap|||Wojska Polskiego 13|57-340||1ic|1g5|mo
+Bajka|ap|||Zieleniec 82a|57-340||12s|1ep|mo
+Hôtel (nom non renseigné)|h|||Zieleniec 46|57-340||10v|1gr|mo
+Maison d'hôtes (nom non renseigné)|mh|||Zieleniec 69|57-340||11t|1ge|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12f|1gj|mo
+Minimal|ap|||Juliusza Słowackiego 31a|57-340||1ls|1fa|mo
+Modrzewiowa Chata|ch||||||1f3|1cf|mo
+Nartorama Domki|ch|||Zieleniec 135|57-340||108|1gv|mo
+Nata|ap|||Zieleniec 83|57-340||12v|1eo|mo

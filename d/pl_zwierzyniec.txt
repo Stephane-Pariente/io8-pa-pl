@@ -1,0 +1,49 @@
+@pl_zwierzyniec|50.5|15.8|pl|Zwierzyniec
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Roztocze|h|2|23|Partyzantów 11|22-470||vt|1jcf||1
+Zielone Wzgórze|mh||3|Rudka 15a|22-470||vj|1jft|o
+"AGA" T. Kańczuła|mh|||Lipowa 18|22-470||vi|1j9s|o
+"Pod Lipami" K. Rączkiewicz|mh|||Lipowa 6|22-470||v8|1ja9|o
+A. i J. Rybak|mh|||Rudka 3b|22-470||w1|1jeq|o
+Agrokeya Chorzępowo|mh||||||gi3|1iw|o
+Agroturystyka Gawra|mh||||||gj1|1hc|o
+Agroturystyka Wezaj|mh||||||gie|1be|o
+Agroturystyka u Drwala|mh|||2 Lutego 32|22-470||wo|1jdr|o
+Anna|ah|||Dębowa 1|22-470||vz|1jai|o
+Czar Roztocza|h|||Rudka 5d|||w3|1jew|o
+Dobosz|mh|||Partyzantów 72|22-470||ve|1jeb|o
+Domek nad Wartą|mh||||||gio|18z|o
+G. Skiba|mh|||Stanisława Staszica 10|22-470||w7|1j9x|o
+Janina Surmacz|mh|||Partyzantów 64B|||vk|1je0|o
+Karczma Młyn|mh||||||un|1jaz|o
+Kwatera Sołtys|mh|||Partyzantów 66|22-470||vk|1je3|o
+Kwatera pod 30|mh|||2 Lutego 30|||wk|1jdp|o
+Letnisko|mh|||1 Maja 22|22-470||v5|1jde|o
+Maison d'hotes|mh|||Rudka 62|22-470||ul|1jii|o
+Nad Brzegiem|mh|||Aleksandry Wachniewskiej 21B|22-470||un|1jdj|o
+Noclegi u Dudka|mh|||1 Maja 3|22-470||um|1jdq|o
+Olchowy Młyn|mh||||||gof|14a|o
+Ostoja|mh|||2 Lutego 24A|22-470||we|1jdw|o
+Pan Tadeusz|mh|||Biłgorajska 2|||uq|1jae|o
+Pensjonat Telimena|mh|||Zamojska 8A|||vl|1jaw|o
+Pod Różą|mh|||Rudka 59A|22-470||uo|1jjm|o
+Przedpole|mh|||2 Lutego 16A|22-470||w2|1jdl|o
+Relaks|mh|||2 Lutego 12a|22-470||w8|1jdn|o
+Stajnia Zwierzyniec|mh||||||glc|y2|o
+Stara Apteka|mh|||Partyzantów 13|22-470||vv|1jci|o
+Szkolne Schronisko Młodzieżowe w Zwierzyńcu|ah|||Armii Krajowej 36|22-470||w3|1jbb|o
+U Anny|mh||||||w4|1j9r|o
+U Natalii|mh|||Zamojska 19|||vi|1jam|o
+U Vanessy|mh||||||wr|1jdt|o
+Ustronie|mh|||Rudka 73|22-470||ut|1jkb|o
+Villa Park|mh|||Parkowa 4|||v5|1jb0|o
+W Pamiętniku agroturystyka|mh||||||glq|142|o
+Zacisze|h|||Rudka 5B|22-470||w8|1jew|o
+Zajazd Leśny|h|||Monopolowa 40|22-470||xl|1jde|o
+Zdrowiej z Koniem Agroturystyka|mh||||||gm6|143|o
+Żurawiec Kompleks agroturystyczny (9a, 9b)|mh||||||gm4|114|o
+Chalet (nom non renseigné)|ch|||Rudka 46|22-470||uy|1jhh|mo
+Chalet (nom non renseigné)|ch||||||u9|1jjq|mo
+Leśne Duchy|ch|||Kolejowa 46|||u1|1jh8|mo
+Leśny Dom pod Pawiem|ap|||15|64-400||gm5|vc|mo
+Słoneczne Wzgórze|ch|||Rudka 61a|22-470||uo|1jju|mo

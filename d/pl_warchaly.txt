@@ -1,0 +1,7 @@
+@pl_warchaly|53.4|20.7|pl|Warchały
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Natura Mazur Resort & Conference|h|4|93|Brajnicka 1|12-122|||||1
+Natura Mazur Hotel & SPA Warchały|h|||Brajnicka 1|||12g|sp|o
+Ośrodek wypoczynkowy "Wodnik i Szuwarek"|h|||Brajnicka 8|12-122||12v|t0|o
+Ośrodek wypoczynkowy Rusałka|mh|||Brajnicka 10|12-122||138|su|o
+Maison d'hôtes (nom non renseigné)|mh||||||s1|1eo|mo

@@ -1,0 +1,9 @@
+@pl_warka|51.6|21.0|pl|Warka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Sielanka nad Pilicą|h|4|56|Łąkowa 1|05-660||1b8|1bn||1
+Hotel Klondaik Corner|h|3|13|Armii Krajowej 02-sie|05-660||1gl|1g3||1
+Willa Czarnieckiego|h|3|11|Niemojewska 2|05-660||1eq|1fz||1
+Agroturystyka "Pod Kajakiem"|mh|1|||||19r|14y|o
+POKOJE NOCLEGOWE Centrum Sportu i Rekreacji|ah|||Warszawska 45|05-660||1fs|1ei|o
+Chalet (nom non renseigné)|ch||||||1dp|1fw|mo
+Chalet (nom non renseigné)|ch||||||1b2|1bt|mo

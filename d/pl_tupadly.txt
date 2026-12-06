@@ -1,0 +1,20 @@
+@pl_tupadly|54.7|18.2|pl|Tupadły
+Del Mare - Pokoje gościnne|mh|||Chabrowa 8|84-104||z9|u4|o
+Konik Morski|mh|||Wiejska 12|84-104||zd|vb|o
+Marianna|mh|||Widokowa 6|||zc|vq|o
+Odyn|mh|||Widokowa 2|||zh|vn|o
+Pensjonat - Willa Global|mh|||Makowa 12|84-104||za|to|o
+Piastowy Dwór|mh|||Podgórna 3|84-104||ze|vl|o
+Pod Lasem|mh|||Pucka 59|84-104||x8|w2|o
+Salamandra|mh|||Nasza 2|||yk|us|o
+Sedna|mh|||Kuracyjna 20|84-104||z6|xh|o
+U Haliny|mh|||Pucka 52|84-104||xl|vo|o
+Willa Klif|mh|||Widokowa 3|||zg|vu|o
+Borys|ch|||Kuracyjna 36|84-104||zc|yi|mo
+Bungalo Ach to Tu|ch|||Kuracyjna 46|84-104||zd|yy|mo
+Chalet (nom non renseigné)|ch||||||xa|w1|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wiatrakowa 7A|84-104||z7|zo|mo
+Maison d'hôtes (nom non renseigné)|mh|||Chabrowa 7|84-104||z9|ty|mo
+Maison d'hôtes (nom non renseigné)|mh|||Pucka 59|84-104||xa|vv|mo
+Maison d'hôtes (nom non renseigné)|mh|||Różana 10|84-104||zg|sj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||yf|vj|mo

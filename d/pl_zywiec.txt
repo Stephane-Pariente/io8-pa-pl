@@ -1,0 +1,28 @@
+@pl_zywiec|49.5|19.0|pl|Żywiec
+Ośrodek Wypoczynkowy Mirabelka|mh||12|Świętego Wita 60|34-300||1nh|1lr|o
+Ośrodek Wypoczynkowy Mega|mh||6||||1ni|1ll|o
+Apartament Zakątek|mh||||||1hw|1l2|o
+Apartmenty Maria|ah||||||1fd|1gh|o
+Banderoza|mh||||||1iq|1k9|o
+ComfortExpress|ah|||Wesoła 124|||1j4|1e4|o
+Corner Hostel|ah||||||1gh|1jq|o
+Dębina|h|2||Mikołaja Kopernika 2|34-300||1cb|1pu|o
+Hostel|ah||||||1fu|1fv|o
+Park Hotel Żywiec|h|||Wincentego Witosa 3|34-300||1ey|1jx|o
+Pensjonat Izabela|mh|||Jodłowa 139|34-300||1j8|1ls|o
+Pokoje Gościnne Jadwiga|mh||||||1kl|1kb|o
+Róża|ah||||||1g2|1ge|o
+Stary Dwór|h|||Księdza Stanisława Słonki 22B|34-300||1de|1hc|o
+To i Owo|mh||||||1c1|1sf|o
+Zajazd Beskidy|h||||||1bf|1ta|o
+Zajazd Maxim|mo|||Aleja Marszałka Józefa Piłsudskiego 20|34-300||1gz|1kz|o
+Chalet (nom non renseigné)|ch||||||1nw|1lk|mo
+Chalet (nom non renseigné)|ch||||||1ne|1lv|mo
+Chalet (nom non renseigné)|ch||||||1p5|1mq|mo
+Dom Pod Grojcem|ap|||Grojec 19A|34-300||1cv|1md|mo
+Hôtel (nom non renseigné)|h|||Sadowa 28|34-300||1eb|1i2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1h5|1e6|mo
+Maison d'hôtes (nom non renseigné)|mh|||Królowej Jadwigi 167|34-300||1p4|1me|mo
+Motyl|ap||||||1fe|1hq|mo
+Ogródek u Witka|ch|||Wincentego Witosa|34-300||1eg|1jz|mo
+Willa Kopernik|ap|||Mikołaja Kopernika 49|34-300||1co|1pk|mo

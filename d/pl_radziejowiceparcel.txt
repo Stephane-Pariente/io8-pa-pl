@@ -1,0 +1,4 @@
+@pl_radziejowiceparcel|51.8|20.4|pl|Radziejowice Parcel
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Artis Loft Hotel|h|3|87|Boczna 18|96-325||1h3|145||1
+Hotel Panorama|h|3|||||1cd|12q|o

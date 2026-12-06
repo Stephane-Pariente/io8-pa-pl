@@ -1,0 +1,10 @@
+@pl_sieradz|51.4|18.5|pl|Sieradz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Wróblewscy|h|3|20|Sarańska 8|98-200||b29|j25||1
+Klimczak|h|3|14|Wojska Polskiego 99|98-200||1ly|1ls||1
+Noclegi w Rynku|ah|||Rynek 6|98-200||1hw|1u9|o
+Obiekt noclegowy TRAX|ah|||Sportowa 1|98-200||1im|1wv|o
+Wróblewscy Hotel Restauracja|h|||Sarańska 8|98-200||1i1|1qs|o
+Apartamenty na Warszawskiej|ap||||||1iq|1ud|mo
+Chalet (nom non renseigné)|ch||||||1a0|1dv|mo
+Chalet (nom non renseigné)|ch||||||1s9|24c|mo

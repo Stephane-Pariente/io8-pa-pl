@@ -1,0 +1,8 @@
+@pl_bachotek|53.2|19.3|pl|Bachotek
+Stanica wodna PTTK Bachotek|h|||13|87-312||vf|16b|o
+Chalet (nom non renseigné)|ch||||||ur|18d|mo
+Chalet (nom non renseigné)|ch||||||v5|16z|mo
+Chalet (nom non renseigné)|ch||||||v1|17q|mo
+Chalet (nom non renseigné)|ch||||||ve|162|mo
+Maison d'hôtes (nom non renseigné)|mh||||||vb|17x|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12p|12s|mo

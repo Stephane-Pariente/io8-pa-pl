@@ -1,0 +1,8 @@
+@pl_siemiatycze|52.2|22.7|pl|Siemiatycze
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Kresowiak|h|3|21|Grodzieńska 7|17-300|||||1
+Pensjonat Cezar|mh|||Adama Mickiewicza 10|17-300||1sx|1bl|o
+Pod Skrzydłami Podlasia|mh|||Jana Kilińskiego 29|17-300||1rf|17r|o
+Zajazd Arkadia|h|||Górna 68|17-300||1ss|1hd|o
+Zajazd u Kmicica|mh|||11 Listopada 192|17-300||1i7|1b6|o
+Cezar|x|3|13|Mickiewicza 10|17-300||||m|1

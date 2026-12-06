@@ -1,0 +1,10 @@
+@pl_chodziez|52.8|16.7|pl|Chodzież
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Gościna|h|1|17|Podanin 77|64-800|||||1
+Hotel Gościniec Wyrwidąb|h|1|12|Oleśnica 1|64-800|||||1
+Pensjonat U Kota Wasyla|mh||||||1fk|1pw|o
+Straszny Dwór|h|||Ujska 45|64-800||1gd|1hm|o
+Łazienki Chodzieskie|h|2||Łazienki Chodzieskie 1|64-800||1j6|1v5|o
+U Kota Wasyla|x|4|10|Buszczaka 10|64-800||||m|1
+Hôtel (nom non renseigné)|h|||Ujska 45|64-800||1gd|1hu|mo
+Motel (nom non renseigné)|mo|||Strzelecka 17|64-800||1ff|1m4|mo

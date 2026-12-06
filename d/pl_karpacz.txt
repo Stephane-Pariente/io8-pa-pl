@@ -1,0 +1,206 @@
+@pl_karpacz|50.2|15.6|pl|Karpacz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Gołębiewski|h|4|886|Karkonoska 14|58-540||4ge|109||1
+Sandra Spa|h||260|Obrońców Pokoju 3|58-540||4f9|195|o
+Mercure Karpacz Skalny|h|3|150|Obrońców 5|58-540|||||1
+Green Mountain Hotel & Apartments|h|5|137|Sarnia 21|58-540||4cu|1a7||1
+Pałac Margot Nature&SPA|h|3|85|Wielkopolska 4|58-540||4iu|193|o
+Artus Resort|h|3|76|Wilcza 9|58-540|||||1
+Konradówka|h|3|49|Nad Łomnicą 20c|58-540||4gb|173||1
+Karolinka|h|2|47|Linowa 3b|58-550|||||1
+Carmen|h|3|43|Armii Krajowej 3|58-540||4fw|13z||1
+Relaks|h|3|42|Obrońców Pokoju 4|58-540||4ec|1a6||1
+Dziki Potok|h|3|40|Myśliwska 22|58-540||4hl|13n||1
+Alpejski|h|4|39|Ogrodnicza 8|58-540||4fk|19h||1
+Greno|h|3|39|Olimpijska 2|58-540|||||1
+Nowa-ski|h|3|34|Mostowa 9|58-540||4hp|1a0||1
+Belweder|h|2|27|Szkolna 2A|58-540|||||1
+Malachit Medical Spa|h|3|26|Staszica 12|58-540|||||1
+Ariston|h|3|22|Piastowska 2A|58-540||4f3|15j|o
+Kolorowa|h|2|22|Konstytucji 3 Maja 58|58-540|||||1
+Rezydencja Biały Jar|h||22|Konstytucji 3 Maja 79|58-540||4fb|12n|o
+Willa Koala|mh||22|Skalna 84|58-540||4g2|1el|o
+Pensjonat Agat|mh|2|20||||4fj|1ei|o
+Vivaldi|h|3|18|Olimpijska 9|58-540||4f2|12l||1
+Villa Winterpol|mh||15||||4f3|12d|o
+Willa Dąbrówka|mh||15|Juliusza Słowackiego 2|58-540||4fg|14a|o
+Pensjonat U Janusza|mh||14||||4fk|1ar|o
+Rezydencja|h|3|14|Parkowa 6|58-540|||||1
+Lawendowy Dworek|mh|2|13|Karkonoska 15|58-540||4f7|zt|o
+Karkonosze|h|3|12|Wolna 4|58-540||4en|160||1
+Promyk Wellness & Spa|h|3|10|Obrońców Pokoju 9|58-540|||||1
+Willa Anna|mh||10|Strażacka 4|58-540||4eo|10g|o
+Villa Vega|mh||8|Jana Matejki 62|58-540||4e4|1bl|o
+Willa Sonata|mh||8|Kościelna 11|58-540||4g2|17w|o
+Willa Poziomka|mh||6|Fryderyka Chopina 7|58-540||4ex|1cv|o
+Pensjonat Sarnówka|mh||5|Nadrzeczna 36|58-540||4i9|187|o
+Willa Arte|mh||5||||4f3|1bq|o
+Zielnik Pokoje Goscinne|mh||5|Nad Łomnicą 28A|58-540||4g0|16p|o
+Admirał|mh|||Granitowa 4|58-540||4ga|1dq|o
+Apartament Liczyrzepa|mh|||Gimnazjalna 9|58-540||4er|14i|o
+Apartament Magdalena|mh|||Piastowska 10|58-540||4es|157|o
+Apartamenty BERG Karpacz|mh|||Poprzeczna 2|58-540||4gz|18y|o
+Apartamenty MISTRAL|mh|||Olimpijska 5A|58-540||4eq|12w|o
+Apartamenty Pruskie|mh||||||4h8|1dg|o
+Apollo|h|||Gimnazjalna 6|58-540||4ew|13s|o
+Azalia|h|||Kościelna 6|58-540||4g6|17z|o
+Azalia Karpacz|mh|||Kościelna 6A|58-540||4g6|180|o
+DW Legniczanka|mh|||Spokojna 1B|58-540||4hz|xp|o
+DW Mieszko|mh||||||4fk|15s|o
+DW Patryn|mh|||Kamienna 5B|58-540||4ew|zu|o
+DW Urocza|mh|||Spokojna 1A|58-540||4hz|xv|o
+Dachterówka|mh||||||4eo|13r|o
+Dobre Źródło|mh|||Łączna 4|58-540||4fz|170|o
+Dom Natury Karpacz|mh||||||4h6|17q|o
+Dom Wczasowy IWONA|mh|||Piastowska 1A|58-540||4f3|15r|o
+Dom Wczasowy Morion|mh|||Nad Łomnicą 7|58-540||4gl|17s|o
+Dom Wczasów Dziecięcych "Architekton"|ah|||Karkonoska 44|58-540||4ha|yn|o
+Dom Wypoczynkowy Bukówka|mh|||Wilcza 5|58-540||4dk|195|o
+Gazda|mh||||||4gu|1ae|o
+Hotel 2 Potoki|h|||Polna 5|58-540||4g1|19s|o
+Hotel Corum|h||||||4fc|1dn|o
+Hotel FWP Leśny Zamek|h|||Zamkowa 1|58-540||4fj|yy|o
+Hotel Promyk|mh|||Obrońców Pokoju 9|58-540||4ej|1a8|o
+Hotel Sadyba SPA|h|||Karkonoska 18|58-540||4f7|109|o
+Krokus|ah||||||4ea|166|o
+Królowa Karkonoszy|h|||Konstytucji 3 Maja 59|58-540||4fd|15y|o
+Magdalena|mh|||Piastowska 10A|58-540||4et|159|o
+Mercure Karpacz Resort|h||||||4f0|19j|o
+Mikado|mh||||||4eu|13k|o
+Monali|mh|||Jana Matejki 29|58-540||4ea|1bn|o
+Mövenpick Resort & Spa Karpacz|h|5||Obrońców Pokoju 6|58-540||4el|19f|o
+Nad Zaporą|mh|||Konstytucji 3 Maja 80|58-540||4g4|13x|o
+Nourt|mh|||Konstytucji 3 Maja 54B|||4fv|16t|o
+Nowa Królowa Karkonoszy|h|||Konstytucji 3 Maja 22|58-540||4gm|18s|o
+Ośrodek Konferencyjno-Wypoczynkowy Krucze Skały|mh|||Wilcza 1|58-540||4eb|1ag|o
+Ośrodek Wypoczynkowy "Bielik"|mh|||Sarnia 5|58-540||4d8|1a1|o
+Ośrodek Wypoczynkowy Kamieńczyk|mh|||Karkonoska 36|58-540||4gv|yu|o
+Panorama Gór|h||||||4f4|11a|o
+Pensjonat "PrzyStanek Bavaria"|mh|||Wilcza 2|58-540||4ds|19d|o
+Pensjonat "TOREJA"|mh||||||4cw|19p|o
+Pensjonat Arnika|mh|||Kamienna 5A|58-540||4et|zw|o
+Pensjonat Brzozowy Gaj|mh||||||4hn|18c|o
+Pensjonat Kasia|mh|||Świerkowa 2|58-540||4f4|13c|o
+Pensjonat L&B|mh|||Karkonoska 54c|58-540||4ii|xy|o
+Pensjonat PEGAZ|mh|2||Karkonoska 17|58-540||4fb|zp|o
+Pensjonat Safir|mh|||Turystyczna 1A|58-540||4ez|12c|o
+Pensjonat Śnieżka|h|||Ogrodnicza 4|58-540||4fv|198|o
+Pensjonat*** Karkonoski SPA|h|||Karkonoska 20A|58-540||4fk|zg|o
+Perła Karkonoszy|h|||Konstytucji 3 Maja 59A|58-540||4fg|163|o
+Piecuch|mh|||Strażacka 3|58-540||4ex|10u|o
+Pod Jeleńcem|mh|||Karkonoska 45|||4hv|y8|o
+Pod Klombem|mh|||Bolesława Prusa 11A|58-540||4ga|1co|o
+Pokoje Bardzo Gościnne|mh|||Dolna 4a|58-540||4fo|18z|o
+Pokoje Teresa|mh|||Dolna 1b|58-540||4fi|18o|o
+Pokoje gościnne - Łomniczanka|h|||Turystyczna 2|58-540||4f9|12d|o
+Przy Lesie|mh|||Spokojna 1|58-540||4hw|xh|o
+Rezydencja AS|h|||Przewodników Górskich 1|58-540||4hn|xu|o
+Schronisko Liczyrzepa|ah|||Skalna 45|58-540||4g4|1ec|o
+Sofra Instytut Zdrowia|h||||||4fd|19n|o
+Stacja 605|h||||||4fa|1c4|o
+Słoneczko. Wynajem pokoi|mh||||||4hy|y6|o
+Tarasy Wang|h|||Na Śnieżkę 3|58-540||4ga|yp|o
+Tremonti|h||||||4fo|14c|o
+U Musa|mh||||||4fm|17h|o
+Usługi Hotelarskie Karpaczówka|h|||Myśliwska 8A|58-540||4hq|15s|o
+Villa Kartpacz|mh|||Marii Skłodowskiej-Curie 9A|||4fp|1au|o
+Walizka wspomnień|h||||||4fo|190|o
+Wilcza for/rest|mh|||Wilcza 1A|58-540||4dt|19r|o
+Willa Aga|mh||||||4hk|17u|o
+Willa Ari|mh||||58-540||4gz|19h|o
+Willa Astor|mh|||Karkonoska 28|58-540||4g6|z7|o
+Willa Casino|mh|||Piastowska 6|58-540||4ex|156|o
+Willa Celina|mh||||||4g5|17v|o
+Willa Diament|mh|||Nad Łomnicą 6A|58-540||4gy|18g|o
+Willa Diana|mh|||Piastowska 3A|58-540||4f1|15o|o
+Willa Elżbieta|mh|||Artura Grottgera 11|58-540||4fg|1bp|o
+Willa Graża|mh||||||4gy|18p|o
+Willa Grota|mh|||Piastowska 1|58-540||4f1|15u|o
+Willa Góralka|mh|||Tadeusza Kościuszki 28|58-540||4ez|1e8|o
+Willa Izabella|mh|||Nad Łomnicą 6B|58-540||4gz|18d|o
+Willa Jantar|mh|||Kościelna 7|58-540||4g7|17s|o
+Willa Jola|mh|||Stefana Żeromskiego 6|58-540||4f5|14v|o
+Willa K2|mh|||Skalna 4|58-540||4ek|1al|o
+Willa Karkoz|mh||||||4fp|15x|o
+Willa Modrzew|mh||||||4el|z0|o
+Willa Nefryt|mh|||Górna 4|58-540||4i7|170|o
+Willa OLA|mh|||Dolna 2d|58-540||4ff|18s|o
+Willa Olimpijczyk|mh||||||4gw|18c|o
+Willa Orion|mh|||Tadeusza Kościuszki 6|58-540||4fl|1d7|o
+Willa Paweł|mh|||Skalna 27|58-540||4fh|1d7|o
+Willa Polonez|mh||||||4g4|17s|o
+Willa Skała|mh||||||4f8|1cp|o
+Willa Sudety|mh|||Karkonoska 12C|||4fg|10u|o
+Willa Słonecznik|mh|||Saneczkowa 5|58-540||4fp|zo|o
+Willa Tęcza|mh|||Nad Łomnicą 5a|58-540||4go|182|o
+Willa Ukleja|mh||||||4ei|1ak|o
+Willa Zacisze|mh|||Nad Łomnicą 8A|58-540||4gu|186|o
+Willa Świerkowa|mh|||Armii Krajowej 7B|58-540||4f8|13z|o
+Zamek Księża Góra|h|||Księża Góra 2|58-540||4hl|1b8|o
+Żółty Domek|mh|||Władysława Sikorskiego 179A|58-540||4hm|1dg|o
+Triventi Mountain Residence|ap||39|Karkonoska 13|58-540||4f3|10m|mo
+Pensjonat Max|x|3|25|KOWARSKA 5a|58-540||4i3|19y|m|1
+Pegaz|x|2|22|Karkonoska 17|58-550||||m|1
+Śnieżka|x|4|19|Ogrodnicza 4|58-540||11q|62y|m|1
+Samotnia|x||17|Na Śnieżkę 16|58-540||||m|1
+Perła Sudetów|x|3|12|Żeromskiego 09-lip|58-540||4eu|14p|m|1
+Paradise|x|2|11|5|58-550||4f6|10w|m|1
+Daglezja|x|1|10|Świerkowa 9|58-540||||m|1
+Apartamenty Biały Jar Ski & Bike|ap||2|Olimpijska 5/1|58-540||4eo|12t|mo
+Apartament U Zosi|ap|||Nad Łomnicą 22|||4g5|170|mo
+Apartamenty Bernardo|ap|||Konstytucji 3 Maja 10A|58-540||4h3|195|mo
+Apartamenty Bernardo Lux|ap|||Konstytucji 3 Maja 16c|58-540||4h2|190|mo
+Apartamenty Sarnia 7|ap|||Sarnia 7|58-540||4cv|19w|mo
+Apartamenty Wonder Home|ap||||58-540||4gx|198|mo
+Appartement touristique (nom non renseigné)|ap|||Marii Konopnickiej 11|58-540||4gu|1bc|mo
+Chalet (nom non renseigné)|ch||||||4hr|xm|mo
+Gościniec u Tośków|ap||||||4ho|12p|mo
+Hôtel (nom non renseigné)|h||||||4fe|11q|mo
+Hôtel (nom non renseigné)|h|||Poznańska 5|58-540||4gv|16s|mo
+Hôtel (nom non renseigné)|h|||Sucha 1|58-540||4fg|zx|mo
+Hôtel (nom non renseigné)|h||||||4f0|111|mo
+Maison d'hôtes (nom non renseigné)|mh||||||4eb|1bh|mo
+Maison d'hôtes (nom non renseigné)|mh|||Stanisława Wyspiańskiego 13|58-540||4el|1az|mo
+Maison d'hôtes (nom non renseigné)|mh|||Nad Łomnicą 1c|58-540||4gy|18q|mo
+Maison d'hôtes (nom non renseigné)|mh|||Marii Konopnickiej 1|58-540||4gu|1ac|mo
+Maison d'hôtes (nom non renseigné)|mh|||Nad Łomnicą 15|58-540||4g7|17g|mo
+Maison d'hôtes (nom non renseigné)|mh|||Skalna 46|58-540||4f7|1ct|mo
+Maison d'hôtes (nom non renseigné)|mh|||Granitowa 3A|58-540||4gq|1dw|mo
+Maison d'hôtes (nom non renseigné)|mh|||Stanisława Moniuszki 26|58-540||4f9|1e3|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bolesława Prusa 4a|58-540||4gj|1cs|mo
+Maison d'hôtes (nom non renseigné)|mh|||Fryderyka Chopina 16|58-540||4ev|1c4|mo
+Maison d'hôtes (nom non renseigné)|mh|||Emilii Plater 8|58-540||4fv|1df|mo
+Maison d'hôtes (nom non renseigné)|mh|||Artura Grottgera 10|58-540||4fb|1bq|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wilcza 5a|58-540||4dj|19b|mo
+Maison d'hôtes (nom non renseigné)|mh||||||4fd|17a|mo
+Maison d'hôtes (nom non renseigné)|mh|||Poznańska 2|58-540||4go|175|mo
+Maison d'hôtes (nom non renseigné)|mh|||Nad Łomnicą 21A|58-540||4fz|16w|mo
+Maison d'hôtes (nom non renseigné)|mh|||Piastowska 5C|58-540||4es|15e|mo
+Maison d'hôtes (nom non renseigné)|mh||||||4f4|15t|mo
+Maison d'hôtes (nom non renseigné)|mh|||Juliusza Słowackiego 7|58-540||4f4|143|mo
+Maison d'hôtes (nom non renseigné)|mh|||Juliusza Słowackiego 1|58-540||4ff|14i|mo
+Maison d'hôtes (nom non renseigné)|mh|||Świerkowa 6|58-540||4f1|13h|mo
+Maison d'hôtes (nom non renseigné)|mh|||Karkonoska 43|58-540||4hs|yb|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kościelna 8|58-540||4g3|181|mo
+Maison d'hôtes (nom non renseigné)|mh|||Gimnazjalna 13|58-540||4ep|14r|mo
+Maison d'hôtes (nom non renseigné)|mh|||Nad Łomnicą 8B|58-540||4gs|182|mo
+Maison d'hôtes (nom non renseigné)|mh||||||4h7|17q|mo
+Maison d'hôtes (nom non renseigné)|mh|||Pusta 2|58-540||4f8|11e|mo
+Maison d'hôtes (nom non renseigné)|mh|||Karkonoska 30|58-540||4g9|z7|mo
+Maison d'hôtes (nom non renseigné)|mh|||Zamkowa 2|58-540||4fm|yu|mo
+Maison d'hôtes (nom non renseigné)|mh|||Sarnia 23|58-540||4cl|1a4|mo
+Maison d'hôtes (nom non renseigné)|mh|||Karkonoska 38|58-540||4h8|z3|mo
+Maison d'hôtes (nom non renseigné)|mh|||Sarnia 7A|58-540||4cy|19x|mo
+Maison d'hôtes (nom non renseigné)|mh|||Karkonoska 8A|58-540||4fv|11h|mo
+Maison d'hôtes (nom non renseigné)|mh|||Olimpijska 6|58-540||4eq|12h|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kamienna 3|58-540||4ex|zz|mo
+Maison d'hôtes (nom non renseigné)|mh|||Linowa 2|58-540||4fi|124|mo
+Maison d'hôtes (nom non renseigné)|mh|||Karkonoska 19|58-540||4fe|zi|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kąpielowa 1|58-540||4g5|110|mo
+Maison d'hôtes (nom non renseigné)|mh||||||4e5|1ca|mo
+Maison d'hôtes (nom non renseigné)|mh||||||4fi|18m|mo
+Pod Wyciągiem|ap||||||4g3|13m|mo
+Sosnowy Szept|ch||||||4ic|12l|mo
+Widokowo|ch||||||4h1|1bs|mo
+Wonder Home Orlik|ap||||||4er|10k|mo
+Zielony Domek|ch|||Konstytucji 3 Maja 72B|58-540||4fl|14y|mo

@@ -1,0 +1,14 @@
+@pl_sanok|49.4|22.0|pl|Sanok
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Sanvit|h|3|29|Łazienna 1|38-500||18v|1l6||1
+Pod Trzema Różami|h|2|27|Jagiellońska 13|38-500||186|1kt||1
+Bona|h|3|23|Białogórska 47|38-500||1bx|1kn||1
+Jagielloński|h|2|12|Jagiellońska 49|38-500||17a|1l1||1
+Dom Turysty|h|||Adama Mickiewicza 29|38-500||19y|1kp|o
+Dom sportowca Błonie|h|||Królowej Bony|38-500||18m|1ng|o
+Hotel Wiki Sanok|h||||||130|1ne|o
+Na górze|mh||||||1dc|1lp|o
+Royal Palace|h|||Stanisława Witkiewicza 10|||184|1q0|o
+Villa Dom Julii|h||||||187|1is|o
+Votivi|mh||||||176|1n1|o
+Maison d'hôtes (nom non renseigné)|mh||||||1dc|1lp|mo

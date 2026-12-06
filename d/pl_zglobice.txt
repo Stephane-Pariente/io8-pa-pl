@@ -1,0 +1,6 @@
+@pl_zglobice|49.8|20.7|pl|Zgłobice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dunajec|h|3|32|Krakowska 85|33-113||1bv|1g1||1
+Dwór Prezydencki Boutique Hotel & SPA|h|5|12|Dworska 1|33-113||1cj|1k9|o
+Dwór Prezydencki|h|5|11|Dworska 1|33-113|||||1
+Hôtel (nom non renseigné)|h||36||||1bv|1g0|mo

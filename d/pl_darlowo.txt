@@ -1,0 +1,46 @@
+@pl_darlowo|54.2|16.2|pl|Darłowo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Lidia Spa|h|4|84|Dorszowa 3|76-153||1u0|1d7||1
+Jan|h|3|76|Słowiańska 24|76-150|||||1
+Lidia|h|2|34|Dorszowa 3|76-153||1u0|1d7||1
+Apollo|h|4|16|Kąpielowa 11|76-153||1ut|1ef||1
+Irena|h|1|12|Wojska Polskiego 64|76-150|||||1
+Alan aparthotel|h|||Słowiańska 11|76-150||1vt|1h5|o
+Bartek|mh|||Piastowska 1|76-150||1v2|1h6|o
+Centrum Zdrowia i Wypoczynku "Jantar Darłówko"|h||||||1s1|1bg|o
+Dafne|mh|||Marynarska 63|76-153||1rs|1ct|o
+Dianola|h||||||1tj|1ct|o
+Dom na Fali u Joli|mh|||Admiralska 25|76-150||1ru|1cc|o
+Holiday|h|||Zwycięstwa 4|||1t8|1d0|o
+Kalmar|mh||||||1up|1h7|o
+Meduza - Domki Letniskowe|mh|||Polna 41|76-150||1sf|1ou|o
+Monika|mh|||Ojca Damiana Tynieckiego 43|76-150||1rl|1p0|o
+Natural Baltic Darłówko|h|||Słowiańska 19|76-150||1w1|1hk|o
+Nautic Park|h|||Słowiańska 21|76-150||1w6|1hp|o
+Olivia|h||||||1tm|1dc|o
+Ośrodek Wczasowy Kama|h||||||1ui|1g1|o
+Ośrodek Wypoczynkowy Kielnia|h||||||1s9|1bn|o
+Ośrodek Wypoczynkowy Słowianka|mh||||||1vg|1hx|o
+Pastelowe Domki Darłówko|mh||||||1ue|1la|o
+Pensjonacik Ewa|mh|||Adama Mickiewicza 40|||1mw|1i7|o
+Pensjonat "W Jabłoniowym Sadzie"|mh||||||19e|1s5|o
+Plaza|h||||||1uz|1fk|o
+Polne Domki|mh|||Polna 10|76-150||1sd|1ps|o
+Porto Mare|mh||||||1vp|1h5|o
+Solaris|h|||Słowiańska 17|76-150||1vu|1h9|o
+U Sevilli|mh|||Polna 45-47|76-150||1s9|1ov|o
+Villa Makro|h||||||1ur|1fn|o
+Villa Portowa|mh|||Kotwiczna 2a|76-153||1uc|1e3|o
+W Zaciszu|mh|||Morska 3|76-150||2cr|237|o
+Willa Amber|mh|||Piastowska 6|76-150||1uf|1i2|o
+Willa HELIOS|mh|||Wczasowa 10|76-153||1up|1gr|o
+Apartament Marina|ap||2|Jagiellońska 8|76-150||1ty|1hd|mo
+Apartament Bulwar Zachodzącego Słońca|ap||||||1uo|1d7|mo
+Apartamenty Parkowa 17|ch|||Aleja Parkowa 17|76-150||1sw|1cm|mo
+Baltic Resort|ap|||Jagiellońska 3|76-150||1ui|1gn|mo
+Chalet (nom non renseigné)|ch||||||1uu|1gz|mo
+Chalet (nom non renseigné)|ch||||||1yx|1l9|mo
+Kemping Nr 243|x|2||Conrada 20|76-150||||m|1
+Maison d'hôtes (nom non renseigné)|mh|||Błękitna 17|||1rt|1ih|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1si|1by|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1rw|1b6|mo

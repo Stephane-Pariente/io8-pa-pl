@@ -1,0 +1,6 @@
+@pl_korytnica|50.4|20.9|pl|Korytnica
+Cztery Wiatry Spa & Sport Resort|h|||88|28-225||1sg|16n|o
+Noclegi Urszula Olczak|h||||||1rt|15s|o
+Pensjonat przy Karpiu|mh||||||1h8|sh|o
+Domki Cyprys|ch||||||1ol|1a6|mo
+Hôtel (nom non renseigné)|h||||||1sg|16p|mo

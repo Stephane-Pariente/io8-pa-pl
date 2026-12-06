@@ -1,0 +1,8 @@
+@pl_grodziskwielkopolski|52.1|16.2|pl|Grodzisk Wielkopolski
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+XXI Wieku|mo|3|73|Poznańska 38b|62-065|||||1
+Hotel Groclin|h|4|31|Sportowa 3|62-065|||||1
+Reśliński|h|3|14|Nowa 27|62-065||wd|17o||1
+Hotel Groklin|h||||||100|1dp|o
+Hotel Leobus - Motel XXI wieku|h|||Poznańska 38b|62-065||xr|1c8|o
+Noclegi|ah|||Powstańców Chocieszyńskich 54A|62-065||109|1do|o

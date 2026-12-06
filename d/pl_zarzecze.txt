@@ -1,0 +1,16 @@
+@pl_zarzecze|49.6|19.0|pl|Zarzecze
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hibiskus|h|3|17|19|36-040||2q7|mhc||1
+Chata Magnata|mh||||||834|w2n|o
+Cubus-Beskidy|h||||||xk|1cm|o
+Gospodarstwo agroturystyczne "Przystań"|mh|||67|22-400||82s|w2c|o
+Maraton|h||||||2kh|mg1|o
+Rancho Bierna|mh||||||zp|1ad|o
+Auberge de jeunesse (nom non renseigné)|ah||||||y9|15r|mo
+Chalet (nom non renseigné)|ch||||||xr|1eh|mo
+Chalet (nom non renseigné)|ch||||||2gv|mwe|mo
+Dom Wypoczynkowy Agat|ch||||||vm|1e1|mo
+Hôtel (nom non renseigné)|h||||||xe|1c3|mo
+Hôtel (nom non renseigné)|h|||Jana Pawła II 46|34-326||xj|1b6|mo
+Igor|ch||||||w7|1df|mo
+Laguna Beskidów|ap|||Żeglarska 1A|34-326||y0|1e6|mo

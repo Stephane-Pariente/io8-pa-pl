@@ -1,0 +1,5 @@
+@pl_borsuki|52.1|23.0|pl|Borsuki
+Agroturistika|mh|||30|08-221||1d5|sl|o
+Zaścianek|h||||08-221||1fz|uw|o
+Maison d'hôtes (nom non renseigné)|mh|||1b|08-221||1fz|uw|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1eg|ti|mo

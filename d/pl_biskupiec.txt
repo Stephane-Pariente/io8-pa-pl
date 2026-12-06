@@ -1,0 +1,5 @@
+@pl_biskupiec|53.7|20.8|pl|Biskupiec
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel, Restauracja "trzy Podkowy"|h|3|24|Wybudowanie 24|13-340|||||1
+Hotelik Atelier|h|||Adama Mickiewicza 31|11-300||18r|18c|o
+Noclegi Biskupiec|ah|||Bolesława Chrobrego 26|11-300||19x|1aw|o

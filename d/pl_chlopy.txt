@@ -1,0 +1,8 @@
+@pl_chlopy|54.1|15.8|pl|Chłopy
+Atlantic|mh|||Bosmańska 14|76-034||15j|1fs|o
+Bosman|mh|||Jantarowa 3|76-034||15s|1g0|o
+Domki Roksana|mh||||||159|1gu|o
+Ledan|h|||Kapitańska 63|76-034||16d|1g5|o
+OW Albatros|mh|||Bosmańska 23|76-034||15h|1fx|o
+U Mamby|mh||||||15k|1g4|o
+Maison d'hôtes (nom non renseigné)|mh|||Kapitańska 37|76-034||166|1ep|mo

@@ -1,0 +1,6 @@
+@pl_hucisko|50.4|19.3|pl|Hucisko
+Budynek B|h|||Orle Gniazdo 20|42-421||1g6|1pq|o
+Małe Dolomity|h|||Skalny Widok 4d|42-421||1f4|1ju|o
+Ostoja Jurajska|h|||Orle Gniazdo 4A|42-421||1fx|1l7|o
+Ośrodek Wypoczynkowy "Orle Gniazdo"|h|||Orle Gniazdo 20|42-421||1g2|1pk|o
+Hôtel (nom non renseigné)|h||||||1f8|1jj|mo

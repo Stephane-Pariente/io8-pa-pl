@@ -1,0 +1,4 @@
+@pl_dabrowatarnowska|50.0|20.8|pl|Dąbrowa Tarnowska
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Cristal Park|h|4|15|Sportowa 2A|33-200||1bb|1fe||1
+Motel|mo|||Tadeusza Nowaka 2a|33-200||1dz|1cc|o

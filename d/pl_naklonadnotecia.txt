@@ -1,0 +1,9 @@
+@pl_naklonadnotecia|53.0|17.4|pl|Nakło nad Notecią
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Art Cafe|h|3|21|Konstytucji 3 Maja 1|89-100|||||1
+Gorzelnia Hotel I Restauracja|h|3|14|Nowa 39|89-100|||||1
+Hotel ArtCafe|h|||Konstytucji 3 Maja 1|89-100||159|1nh|o
+Pałac Suchary|h||||||1fv|1ww|o
+Hôtel (nom non renseigné)|h||||||144|1me|mo
+Hôtel (nom non renseigné)|h|||Konstytucji 3 Maja 1|89-100||157|1nh|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1v2|1ih|mo

@@ -1,0 +1,5 @@
+@pl_gorowoilaweckie|54.1|20.3|pl|Górowo Iławeckie
+Agroactive|ah||2||||yr|18v|o
+Agroturystyka Bobrownia|mh|||33|11-220||162|19x|o
+Hotel|h||||||1e3|1ha|o
+Internat Ukraiński|h||||||1e0|1hc|o

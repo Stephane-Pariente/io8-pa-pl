@@ -1,0 +1,18 @@
+@pl_jaworzno|50.0|19.1|pl|Jaworzno
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pańska  Góra|h|3|45|1|43-600||1ig|1eq||1
+Brojan|h|3|34|Paderewskiego 43|43-600||1ln|1ab||1
+A4  Kepnica|h|2|15|Laskowiec 45|43-607|||||1
+A4 Zastawie|h|2|15|Korczyńskiego 110|43-607|||||1
+Dalia|h||||||1qm|11r|o
+Hostel pracowniczy, PUH "Dom-El III" sp. z o.o.|ah|||Energetyków 9A|43-603||1nx|ys|o
+Hotel A4 (MOP Kępnica)|h|2||Laskowiec 45|43-607||14w|1ir|o
+Hotel A4 (MOP Zastawie)|h|2||Na Stoku 110|43-607||15k|1jp|o
+Wodnik|h|||Bukowska 10|43-602||1vs|1qd|o
+„Aqua” Hotel|h|||Kapitana Karola Pniaka 2|43-602||1t8|1m4|o
+Chalet (nom non renseigné)|ch|||Stroma 5a|43-600||1dh|1f4|mo
+Chalet (nom non renseigné)|ch||||||1uf|1st|mo
+Chalet (nom non renseigné)|ch||||||1uz|1qq|mo
+Chalet (nom non renseigné)|ch||||||1uh|1tu|mo
+Hôtel (nom non renseigné)|h|||Młyny Serafińskie 16|43-600||1os|206|mo
+Hôtel (nom non renseigné)|h|||Grunwaldzka 285|43-603||1ql|11r|mo

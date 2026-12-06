@@ -1,0 +1,19 @@
+@pl_radkow|50.3|16.2|pl|Radków
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Chata Otulina|mh||6|Widokowa 5|57-420||1ik|1ds|o
+Centrum Łąkowa 1|mh|||Łąkowa 1|57-420||1i9|1fn|o
+Dom Gościnny Radków|ah|||Rynek 19|||1ks|1ju|o
+Dom Tyrolski|mh||||||1ki|1pj|o
+Gospodarstwo agroturystyczne Babińska Lucyna|mh|||Grunwaldzka 50a|57-420||1m8|1ek|o
+Nocleg w Górach Stołowych|mh|||Kolonia Leśna 6|57-420||1jr|1ad|o
+Siedem Łanów|ah||||||1jd|1k6|o
+Złoty Kłos|ah||||||1jf|1jw|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1j0|1i1|mo
+Bosa Rosa|ch|||Kolonia Leśna 46|57-420||1kd|1br|mo
+Chalet (nom non renseigné)|ch|||8|57-420||1k6|1ci|mo
+Chalet (nom non renseigné)|ch|||25|57-420||1kv|1am|mo
+Domki pod Derkaczem|ch|||Widokowa|57-420||1hv|1cw|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1md|1em|mo
+Radkowska Chata|ap|||26c|57-420||1if|1ii|mo
+Ranczo Agroturystyka|ch|||Polna 1a|57-420||1jz|1kt|mo
+Stołowogórski Kemping Nr 26|x|1||Piastowska 49|57-420||||m|1

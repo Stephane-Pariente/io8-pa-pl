@@ -1,0 +1,42 @@
+@pl_mikolajki|53.6|14.1|pl|Mikołajki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Gołębiewski|h|4|665|Mrągowska 34|11-730||1ku|1ljo||1
+Hotel Mikołajki|h|5|101|Al. Spacerowa 11|11-730||1ix|1lmp||1
+Hotel Santa Monica|h|3|46|Papieża Jana Pawła II 3|11-730||1kg|1lod||1
+Pension "TAŁTY"|mh|3|24|Tałty 19|11-730||1uw|1lld|o
+Hotelik Mikołajki|h||21|3 Maja 13a|11-730||1k5|1lnd|o
+Hotel "amax"|h|3|18|Al. Spacerowa 7|11-730||1ig|1llz||1
+Hotel Na Skarpie|h|2|12|Michała Kajki 96A|11-730|||||1
+Pokoje Gościnne Irena|mh||4|Osiedle Na Górce 23|11-730||1j0|1lky|o
+Ach! Mazury Stanica Mikołajki|mh|||Leśna 1|11-730||1iu|1llc|o
+Akacja|mh|||Osiedle Na Górce 4|11-730||1iq|1lkp|o
+Albatros|mh|||Osiedle Na Górce 5|11-730||1in|1lkp|o
+Cyklada|mh|||Osiedle Na Górce 17|11-730||1iy|1lkm|o
+Dom Gościnny Zacisze|mh|||Okrężna 14|11-730||1jo|1lm0|o
+Dom gościnny parafii ewagelicko-augsburskiej|h|||Plac Kościelny 5a|11-730||1kp|1ln0|o
+Domki Pokoje Żabi Staw|h||||||1jb|1lr6|o
+Gościniec AS|mh|||Osiedle Na Górce 7|11-730||1in|1lkl|o
+Hotel Prohibicja Pub Peters|h||||||1k5|1lo1|o
+Kalinowe Wzgórze|mh|||Tałcka 11|11-730||1n9|1lnh|o
+Kos|mh|||Osiedle Na Górce 8|11-730||1iv|1lkr|o
+Kurort Kameralny|h|3|||||1iq|1lpg|o
+Libra|mh|||Osiedle Na Górce 27|11-730||1iz|1ll2|o
+Lorens Family|mh||||||1ke|1lpt|o
+Magda|mh|||Osiedle Na Górce 2|11-730||1iq|1lks|o
+Marina Miko|mh|||Aleja Spacerowa 6|11-730||1j2|1lln|o
+Mazur|h|3||Plac Wolności 6|11-730||1jl|1lny|o
+Ośrodek Wypoczynkowy Leśna Polana|mo|||Leśna 9|11-730||1i0|1lmt|o
+Pokoje Gościnne Iwa|mh|||Warszawska 15|11-730||1hl|1lkd|o
+Pokoje Sowa|mh|||Tadeusza Kościuszki 2a|11-730||1kt|1loe|o
+Relax|mh|||Osiedle Na Górce 3|11-730||1im|1lku|o
+Stacja Lato|mo|||Osiedle Na Górce 1|11-730||1ih|1lkr|o
+Villa Lux|h|||Okrężna 3|11-730||1js|1lmk|o
+Pensjonat "mikołajki"|x|3|15|Kajki 18|11-730||||m|1
+Pensjonat "wodnik"|x|2|12|Kajki 130|11-730||2gk|14l|m|1
+Camping Wagabunda|x|3||Leśna 2|11-730||||m|1
+Domek Nr 2|ch||||||1j9|1lrd|mo
+Domek Nr 3|ch||||||1ja|1lrg|mo
+Domek Nr1|ch||||||1ja|1lra|mo
+Maison d'hôtes (nom non renseigné)|mh|||Leśna 9|11-730||1hz|1lmn|mo
+Pokoje u Basi|ap|||Warszawska 14|11-730||1jm|1ll0|mo
+Vista Mikołajki|ap||||||1fc|1lvt|mo

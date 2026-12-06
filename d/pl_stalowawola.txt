@@ -1,0 +1,12 @@
+@pl_stalowawola|50.4|21.9|pl|Stalowa Wola
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Stal|h|3|75|Komisji Edukacji Narodowej 4|37-450||1dc|190||1
+Hutnik|h|3|30|Ks.Prymasa Wyszyńskiego 12|37-450||1a6|1bi||1
+Dwór Olimp|h|3||Janusza Kusocińskiego 1G|37-450||1fq|13x|o
+Pensjonat Flamingo|mh||||||1gt|14v|o
+Prestige Hotel|h||||||1ci|1ab|o
+Appartement touristique (nom non renseigné)|ap||||||1fu|13u|mo
+Chalet (nom non renseigné)|ch|||Podleśna 6|||vi|1p7|mo
+Chalet (nom non renseigné)|ch||||||1aq|1hx|mo
+Hôtel (nom non renseigné)|h||||||1db|192|mo
+Motel (nom non renseigné)|mo||||||1b8|15h|mo

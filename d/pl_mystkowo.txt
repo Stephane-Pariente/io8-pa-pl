@@ -1,0 +1,3 @@
+@pl_mystkowo|0|0|pl|Mystkowo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Mystkowo Grzymki Centrum Konferencyjno-Szkoleniowe|h|3|18|22|09-130|||||1

@@ -1,0 +1,20 @@
+@pl_berezka|49.2|14.7|pl|Berezka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Karino Spa|h|3|49|30b|38-610||1hc|1nbv||1
+U Jędrusia|mh||4||||1hq|1naj|o
+Bieszczadzki Brat|mh|||Bieszczadzka 19|38-610||1h3|1nbw|o
+Gospodarstwo agroturystyczne Pod Świerkami|mh|||Górna 26|38-610||1fr|1n8p|o
+Leśniczówka|x|1|15|67|38-610||ri7|17t|m|1
+Chalet (nom non renseigné)|ch||||||1jw|1n7u|mo
+Chalet (nom non renseigné)|ch||||||1k1|1n74|mo
+Chalet (nom non renseigné)|ch||||||1aj|1n6w|mo
+Chalet (nom non renseigné)|ch||||||1aq|1n7x|mo
+Chalet (nom non renseigné)|ch||||||1bd|1n85|mo
+Chalet (nom non renseigné)|ch||||||1fj|1n8w|mo
+Chalet (nom non renseigné)|ch||||||1bt|1n8v|mo
+Chalet (nom non renseigné)|ch||||||1gl|1nal|mo
+Chalet (nom non renseigné)|ch||||||1b5|1n7b|mo
+Chalet (nom non renseigné)|ch||||||1aj|1n68|mo
+Chalet (nom non renseigné)|ch||||||1f8|1n73|mo
+Chalet (nom non renseigné)|ch||||||1fv|1n8d|mo
+Chalet (nom non renseigné)|ch||||||1fk|1n9p|mo

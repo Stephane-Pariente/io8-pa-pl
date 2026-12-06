@@ -1,0 +1,16 @@
+@pl_minikowo|53.3|17.7|pl|Minikowo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Gęsia Dolina|h|2|11|Minikowo 1c|89-122|||||1
+Folwark Minikowo|mh|||62|89-510||1e8|1um|o
+Leśne Ustronie|mh||||||1bh|1hp|o
+Piła Młyn|mh||||||1mn|1ei|o
+Chalet (nom non renseigné)|ch||||||yv|1sd|mo
+Chalet (nom non renseigné)|ch||||||vw|1is|mo
+Chalet (nom non renseigné)|ch||||||w8|1ia|mo
+Chalet (nom non renseigné)|ch||||||v2|1tn|mo
+Chalet (nom non renseigné)|ch||||||w2|1s1|mo
+Chalet (nom non renseigné)|ch||||||wr|1im|mo
+Maison d'hôtes (nom non renseigné)|mh||||||w8|1i4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||vj|1ua|mo
+Maison d'hôtes (nom non renseigné)|mh||||||v1|1tu|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1e8|1un|mo

@@ -1,0 +1,25 @@
+@pl_sielpiawielka|50.9|20.2|pl|Sielpia Wielka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Eljot|h|3|20|Staszica 13|26-200|||||1
+Ośrodek Wypoczynkowy Regent|h||10|Dorzeczna 10|26-200||1nx|19u|o
+Apartamenty Relaksowa|mh||||||1oz|18v|o
+Atmosfera|h||||||1nx|18g|o
+Energetyk|h|||Stanisława Staszica 10|26-200||1p1|17l|o
+Jantar|h||||||1ob|17v|o
+Kuźnica|h||||||1oo|16v|o
+Młyn Kawęczyn|mh||||||1g5|1h5|o
+Ośrodek Wypoczynkowy "Łucznik"|h|||Spacerowa 11|26-200||1ot|179|o
+Ośrodek Wypoczynkowy Aleksander|h||||||1p5|17r|o
+Ośrodek Wypoczynkowy Bajka|h|||Wjazdowa 25|26-200||1ov|194|o
+Ośrodek Wypoczynkowy Bartek|h|||Stanisława Staszica 11|26-200||1p2|170|o
+Ośrodek Wypoczynkowy Belferek|h||||||1o4|18b|o
+Ośrodek Wypoczynkowy Eljot|h||||||1p7|17b|o
+Ośrodek Wypoczynkowy Morena|h||||||1pf|17p|o
+Ośrodek Wypoczynkowy Osada|h||||||1p9|17u|o
+Ośrodek Wypoczynkowy Raj|mo||||||1o5|19a|o
+Ośrodek Wypoczynkowy Sosenka|h||||||1p2|18a|o
+Ośrodek Wypoczynkowy Sowa|h||||||1ox|18z|o
+Ośrodek Wypoczynkowy Żuczek|h||||||1ox|183|o
+Sielpia Apartaments|h||||||1ow|16z|o
+Domki na leśnej polanie|ch||||||1o5|19k|mo
+Próchnik|ch|||Spółdzielcza 6|26-200||1od|19v|mo

@@ -1,0 +1,8 @@
+@pl_swolszewicemale|51.3|19.8|pl|Swolszewice Małe
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Kruk|h|3|26|Borki 80|97-213|||||1
+Iłki Ośrodek Wczasowy|mo|||Wodna 2|97-213||1c8|1ai|o
+Libra|mh||||||15n|1d2|o
+Nagórzyce|mh|||Leśna 1|97-213||1bs|1fn|o
+Domek w lesie|ap||||||ze|1bn|mo
+Motel (nom non renseigné)|mo||||||1cc|1ak|mo

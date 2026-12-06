@@ -1,0 +1,11 @@
+@pl_lezyce|50.3|16.2|pl|Łężyce
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+GRANADA Domki wypoczynkowe|h|||48|57-340||10x|17x|o
+GRANADA Pensjonat & SPA|h|||48|57-340||11e|17r|o
+Jeleni Jar Apartamenty|mh||||||11u|191|o
+Lissa|mh|||71a|57-340||136|15o|o
+Pod Narożnikiem|mh||||||172|14r|o
+Róża Sudetów|mh|||66|57-330||12s|16l|o
+U Anny|mh||||||134|15c|o
+Wilczarz|mh||||||11x|18z|o
+Granada|x|3|32|Łężyce 48|57-340||ab7|cgi|m|1

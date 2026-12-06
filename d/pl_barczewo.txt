@@ -1,0 +1,3 @@
+@pl_barczewo|0|0|pl|Barczewo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Star-dadaj|h|3|78|Dadaj|11-010|||||1

@@ -1,0 +1,4 @@
+@pl_kobylnica|52.3|16.9|pl|Kobylnica
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Ossowski|h|3|45|Dąbrówki 1|62-006||14t|1cv||1
+Dwór Wierzenica|h||5||||18x|1bn|o

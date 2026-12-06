@@ -1,0 +1,5 @@
+@pl_katy|49.6|17.7|pl|Kąty
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Auto Hof 229|h|2|10|Kąty 116|62-400||kih|108||1
+Dworek Koncki|h|||30a|32-862||1eu|mas|o
+Katy 17|mh|||17|32-862||1ac|m9p|o

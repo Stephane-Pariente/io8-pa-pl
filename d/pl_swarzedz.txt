@@ -1,0 +1,12 @@
+@pl_swarzedz|51.9|16.9|pl|Swarzędz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hampton by Hilton Poznań Swarzędz|h|3|103|Antoniego Tabaki 1|62-020||3w2|19a|o
+Hotel 3|h|2|43|Św. Marcin 1|62-020|||||1
+Adler|h|2|30|Cieszkowskiego 108|62-020||40t|1f2||1
+Eurohotel|h|3|30|Cieszkowskiego 33|62-020||zb|wji||1
+7 Hostel|ah|||Zygmunta Grudzińskiego 50|62-020||3ye|1gb|o
+Astoria Romantica|h|||Augusta Cieszkowskiego 106|62-020||40q|1f5|o
+Euro Hotel|h|3||Augusta Cieszkowskiego 33|62-020||3ze|1fe|o
+Pałacyk pod lipami|h|||Poznańska 35|62-020||3w1|18c|o
+Nocleg Swarzędz|ap||2|Pawia 14|62-020||3tw|18r|mo
+Pokoje Pracownicze Swarzędz|ap||2|Pawia 10|62-020||3ty|18p|mo

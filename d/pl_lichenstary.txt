@@ -1,0 +1,13 @@
+@pl_lichenstary|52.2|18.2|pl|Licheń Stary
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dom Pielgrzyma "Arka"|h||188|Klasztorna 4|62-563||y1|16m|o
+Atut|h|4|124|Toruńska 27|62-583||zz|19v||1
+Dom Pielgrzyma "Betlejem"|h||116||||xg|174|o
+Stara Gorzelnia|h|1|27|Klasztorna 1|62-563||wg|16h||1
+Eugenia|mh|||Konińska 45|62-563||vr|16u|o
+Julia|mh|||Konińska 1B|62-563||u1|17o|o
+Lew|mh|||Gosławicka 17|62-563||uy|15h|o
+Nad jeziorem|mh||||||vo|16d|o
+Pensjonat "Licheń"|mh|||Toruńska 4B|62-563||xx|190|o
+Turysta|mh||||||w0|16o|o
+Licheń|x|3||Toruńska 4 B|62-563||||m|1

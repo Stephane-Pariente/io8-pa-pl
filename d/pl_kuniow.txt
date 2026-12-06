@@ -1,0 +1,4 @@
+@pl_kuniow|50.8|18.1|pl|Kuniów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Sommer Residence Hotel & Spa|h|4|23|Kuniów 101a|46-200||14a|yj||1
+Hotel Spałka|h||||||1cq|ub|o

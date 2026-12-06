@@ -1,0 +1,4 @@
+@pl_grabanow|51.9|23.0|pl|Grabanów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Polonia|h|3|40|49d|21-500||18r|18s||1
+Stajnia murowana|h||||||1dn|zh|o

@@ -1,0 +1,9 @@
+@pl_skepe|52.6|19.0|pl|Skępe
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zajazd  Mihałufka|h|1|14|Polna 42|87-630|||||1
+Agroturystyka "u Rybaka"|mh||||||18q|25t|o
+Dom Pielgrzyma|mh|||Klasztorna 5|87-630||21y|2ke|o
+Mihalufka|h||||||24s|2is|o
+Zajazd Korona|h||||||1wh|1e0|o
+Maison d'hôtes (nom non renseigné)|mh||||||20h|2la|mo
+Maison d'hôtes (nom non renseigné)|mh||||||21m|2lt|mo

@@ -1,0 +1,97 @@
+@pl_rowy|54.5|16.9|pl|Rowy
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Apartamenty Vasco da Gama|mh||36||||1ab|15b|o
+Nautilus|mh||24|Bałtycka 35|76-212||180|16a|o
+Tawerna Tahiti|mh||12|Parkowa 2|76-212||1al|17d|o
+Apartamenty Jeanette|mh||11|Wydmowa 8|76-212||1au|174|o
+Villa Zoja|mh||11|Leszczynowa 4|76-212||17e|16g|o
+Dom na Wydmie|mh||10|Wydmowa 14|76-212||1as|16p|o
+Złoty Brzeg|mh||8|Parkowa 14|76-212||1an|17q|o
+Marggraf|mh||7|Parkowa 6|76-212||1am|17j|o
+Willa Pod Dębami|mh||7|Wydmowa 1|76-212||1aq|173|o
+Agatka|mh|||Bałtycka 16/15|76-212||16v|15m|o
+Apartamenty Bursztynowa|mh|||Bursztynowa 1|76-212||19u|16p|o
+Apartamenty Marynarska 8|mh||||||18r|12z|o
+Arkadia|mh|||Wydmowa 10|76-212||1au|16x|o
+Aura|mh|||Bosmańska 10|76-212||19l|178|o
+Columbus|h|||Wczasowa 18|76-212||18k|136|o
+Czarna Perła|mh|||Kapitańska 14|76-212||194|17f|o
+Domek letniskowy "U Basi"|mh|||Klonowa 4|76-212||16l|15i|o
+Dryf|mh|||Rybacka 5|76-212||19z|176|o
+Fala|mh|||Bosmańska 2|76-212||19j|17h|o
+Flaming|mh|||Bałtycka 23|76-212||18o|16d|o
+Flipper|mh|||Bosmańska 5|76-212||19b|174|o
+Heweliusz Rowy|mh|||Bałtycka 10|76-212||17p|15u|o
+Ibiza|mh|||Pensjonatowa 14|76-212||1ar|16j|o
+Jaśmin|mh|||Kapitańska 9|76-212||19k|17l|o
+Kormoran|h|||Kościelna 16|||1a1|184|o
+Krystyna|mh|||Kapitańska 2|76-212||19q|17x|o
+Kwatery prywatne Barbara Matusik|h|||Cisowa 3|76-212||16c|157|o
+Majka|mh|||Kościelna 11|76-212||19w|176|o
+Maria|mh||||||19q|17o|o
+Marteczka|mh|||Polna 4|76-212||19n|16l|o
+Mierzeja|mh|||Kapitańska 8|76-212||19g|17j|o
+Narwal|mh|||Kościelna 13|76-212||19w|17b|o
+Nautica|mh|||Pensjonatowa 10|76-212||1an|16p|o
+Ośrodek wczasowy ALOHA|mh|||Głogowa 13|76-212||181|153|o
+Pensjonat Koja|mh|||Polna 1|76-212||197|174|o
+Pirat|mh|||Nadmorska 5a|76-212||1a1|176|o
+Pomerania|mh|||Bałtycka 4E|76-212||199|163|o
+Posejdon|mh|||Polna 10|76-212||19g|16n|o
+Przy Aptece|mh||||||1ai|178|o
+Rosa Style|mh|||Kapitańska 18|76-212||18x|17h|o
+Rowyhills|mh|||Polna 26|76-212||191|175|o
+Róża Wiatrów|mh|||Nadmorska 7|76-212||1a2|170|o
+Siedem Wydm|mh|||Polna 3D|76-270||19i|16z|o
+Statki Na Niebie|mh||||||192|17c|o
+Sternik|mh||||||19w|172|o
+Sunrise Apartaments|mh|||Bosmańska 7|76-212||19b|170|o
+Słoneczny Domek|mh|||Malinowa 1|||17v|16z|o
+U Marynarza|mh|||Słoneczna 8|76-212||19v|15h|o
+U Zosi|mh|||Nadmorska 3|76-212||19z|17a|o
+Villa "Mila"|mh|||Jaśminowa 10|76-212||18r|16s|o
+Villa "Varsowia"|mh|||Jaśminowa 8|76-212||18p|16r|o
+Villa Baltica|mh|||Wydmowa 3|76-212||1aq|16x|o
+Villa Baltica Elua|mh|||Pensjonatowa 2|76-212||1an|170|o
+Villa Bueno|mh|||Bosmańska 18|76-212||19f|171|o
+Villa Gravaldi|mh|||Kapitańska 12|76-212||198|17g|o
+Villa Laguna|mh|||Jagodowa 11|76-212||182|16n|o
+Villa Rowena|mh|||Żeglarzy 14|76-212||18l|163|o
+Wiking|mh|||Nadmorska 13A|76-212||19z|16l|o
+Willa Aleksander|mh|||Bosmańska 4|76-212||19m|17h|o
+Willa Amber|mh|||Polna 8|76-212||19i|16m|o
+Willa Zodiak|mh|||Pensjonatowa 8|76-212||1an|16t|o
+Wrzos|mh|||Wczasowa 1C|76-212||19i|15r|o
+Żeglarz|mh|||Bosmańska 6|76-212||19p|17i|o
+Latino|x|1|18|Chmielowa 4|76-212||||m|1
+Apartamenty Magellan|ap||6|Plażowa 5L|76-212||1ad|159|mo
+Befared|ch|||Wczasowa 6|76-212||191|145|mo
+Bryza|ap|||Bałtycka 8|76-212||17w|15h|mo
+Chalet (nom non renseigné)|ch|||Orzechowa 9|76-212||18e|161|mo
+Chalet (nom non renseigné)|ch||||||18o|12j|mo
+DW Orlik|ap|||Nadmorska 34A|76-212||1a4|16h|mo
+Dom Letniskowy "Nela"|ch|||Bukowa 15|76-212||16n|16j|mo
+Dom Wakacyjny na Bukowej|ch|||Bukowa 3|76-212||16o|165|mo
+Dom letniskowy "Janeczka"|ch|||Bukowa 13|76-212||16n|16g|mo
+Dom letniskowy "Oaza"|ch|||Bukowa 4|76-212||16l|165|mo
+Domek Letniskowy "Cecylia"|ch|||Kasztanowa 27|76-212||16k|15y|mo
+Domek Letniskowy "Pod bursztynem" Amber|ch|||Bukowa 10|76-212||16l|16c|mo
+Jurkowo|ch|||Kościelna 14E|76-212||1a8|17t|mo
+KEMPING Nr 156|x|3||Bałtycka 6|76-212||||m|1
+Kamień Bałtyku|ch|||Chmielowa 1|76-212||18v|16p|mo
+Letnia Przystań Rowy|ap|||Wczasowa 1B|76-212||19i|15s|mo
+Maison d'hôtes (nom non renseigné)|mh||||||19t|17c|mo
+Maison d'hôtes (nom non renseigné)|mh||||||197|15m|mo
+Maison d'hôtes (nom non renseigné)|mh|||Nadmorska 30|76-212||1a6|16r|mo
+Maison d'hôtes (nom non renseigné)|mh||||||19h|17r|mo
+Maison d'hôtes (nom non renseigné)|mh|||Leśna 5|76-212||19t|15x|mo
+Maison d'hôtes (nom non renseigné)|mh|||Plażowa 5R|76-212||1a8|156|mo
+Maison d'hôtes (nom non renseigné)|mh|||Malinowa 17|76-212||18d|170|mo
+Maison d'hôtes (nom non renseigné)|mh|||Marynarska 4|76-212||18r|139|mo
+Maison d'hôtes (nom non renseigné)|mh|||Piaskowa 14A|76-212||18f|12u|mo
+Oaza|ch|||Kościelna 14|76-212||1a6|17n|mo
+Orchidea|ap|||Kościelna 12|76-212||1a1|17r|mo
+Ośrodek wypoczynkowy Bungalowy|ch|||Bałtycka 12|76-212||17h|15l|mo
+Scala|ap|||Nadmorska 6|76-212||1a5|17b|mo
+Słoneczko|ch|||Nadmorska 76|76-212||19h|13p|mo
+Villa Horizon|ap|||Jaworowa 18|76-212||16v|16p|mo

@@ -1,0 +1,15 @@
+@pl_obrocz|50.4|22.9|pl|Obrocz
+Na Górze|mh||5|116|22-470||1k0|zy|o
+U Marysi|mh||4|128a|22-470||1jj|10y|o
+Biziorówka|mh|||135|22-470||1jb|10u|o
+Chata na Rozdrożu|mh|||133a|22-470||1ja|10y|o
+Chata nad Wieprzem|mh|||126|22-470||1k1|10o|o
+Gospodarstwo agroturystyczne "Ranczo Roztocze"|mh||||||1p6|16f|o
+J. Gil|mh|||93a|22-470||1kc|yd|o
+Obroczanka|mh|||75|22-470||1jg|y3|o
+U Oli|mh|||79a|22-470||1k4|xd|o
+Chalet (nom non renseigné)|ch||||||1jm|wj|mo
+Chalet (nom non renseigné)|ch||||||1k6|zc|mo
+Czarne Domki|ch||||||1jv|wq|mo
+Domek pod Lasem|ap|||127|||1jv|10p|mo
+Maison d'hôtes (nom non renseigné)|mh|||137|22-470||1hb|y0|mo

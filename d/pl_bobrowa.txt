@@ -1,0 +1,4 @@
+@pl_bobrowa|53.0|23.2|pl|Bobrowa
+Bobrowy Resort|mh||27|25|16-060||tp|18k|o
+Agroturystyka U Stefanów|mh||||||14f|237|o
+Maison d'hôtes (nom non renseigné)|mh||||||sp|152|mo

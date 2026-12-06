@@ -1,0 +1,5 @@
+@pl_grzedy|50.6|16.0|pl|Grzędy
+Agroturystyka Ptasi Śpiew|mh||5|85|58-379||13c|15b|o
+Agroturystyka Pod Jaworem|mh|||27|58-379||146|12p|o
+Domek Ptasi Śpiew|mh||||58-379||136|15e|o
+Pensjonat Misiówka|mh||||||1eh|vg|o

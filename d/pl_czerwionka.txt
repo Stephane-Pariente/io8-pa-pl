@@ -1,0 +1,2 @@
+@pl_czerwionka|50.0|18.5|pl|Czerwionka
+Hotel Biały Dom|h|3||Parkowa|44-230||14y|1e5|o

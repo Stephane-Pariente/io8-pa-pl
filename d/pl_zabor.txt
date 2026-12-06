@@ -1,0 +1,5 @@
+@pl_zabor|51.8|15.5|pl|Zabór
+Oficyna Winiarza - apartament przy zamku|h||3|Zamkowa 1A/2|66-003||15l|1o9|o
+Gospodarstwo agroturystyczne Jolanty Jarmoch|ah||||||v3|1jt|o
+Winnica Ingrid|mh||||||16i|1h7|o
+Appartement touristique (nom non renseigné)|ap||||||174|1nj|mo

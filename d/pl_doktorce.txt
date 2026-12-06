@@ -1,0 +1,4 @@
+@pl_doktorce|52.8|22.9|pl|Doktorce
+Maison d'hôtes (nom non renseigné)|mh||||||um|1d2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||ul|1c6|mo
+Noclegi U Heleny|ch|||33|18-105||vp|1fq|mo

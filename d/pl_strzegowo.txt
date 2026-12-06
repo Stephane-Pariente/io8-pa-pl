@@ -1,0 +1,3 @@
+@pl_strzegowo|0|0|pl|Strzegowo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Sunset|h|2|14|Wyzwolenia 1A|06-445|||||1

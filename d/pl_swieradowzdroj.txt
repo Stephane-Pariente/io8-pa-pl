@@ -1,0 +1,65 @@
+@pl_swieradowzdroj|50.7|14.9|pl|Świeradów-Zdrój
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Elements Hotel & SPA|h|5|291|Zakopiańska 20A|59-850||1me|39w|o
+Cottonina Villa & Mineral Spa Resort|h|3|96|Sanatoryjna 7|59-850||1qr|355||1
+Buczyński Medical & Spa|h|4|94|Prusa 2|59-850|||||1
+Park Hotel Kur&Spa|h|4|83|Elizy Orzeszkowej 4|59-850||1lc|3bx|o
+Park Hotel Spa|h|4|82|Orzeszkowej 2|59-850|||||1
+Malachit|h|2|80|Kościuszki 1|59-850||1jr|3gi||1
+Krasicki Resort & Spa|h|3|77|Sienkiewicza 1b|59-850||1n2|3e1||1
+Malinowy Dwór Hotel Medical Spa|h|4|68|Długa 10|59-850|||||1
+Magnolia I|h||63|Zdrojowa 9|59-850||1m1|3c2|o
+Pod Jeleniem|h|1|49|Nadbrzeżna 5|59-850|||||1
+Narcyz|h|1|46|Sienkiewicza 14|59-850||1mb|3be||1
+Kryształ|h|2|40|Zdrojowa 22|59-850||1mb|3c3||1
+Biały Kamień|h|3|39|Leśna 8|59-850||1k4|3er||1
+Świeradów|h|3|32|Piłsudskiego 29|58-850|||||1
+Sudetia|h|3|30|Zielona 6|59-850||1ks|3cv||1
+Hotel Stary Zdrój|h|3|28|Ratowników Górskich 1|59-850||1la|3fk|o
+Era|h|3|26|Zakopiańska 20|59-850|||||1
+Medi-spa Biały Kamień Ski&wellness Resort|h|4|26|LEŚNA 8a|59-850|||||1
+Kwisa|h|2|18|Zdrojowa 8|59-850||1lz|3cb||1
+Aparthotel Flinski Sport+Spa|h|4||Zakopiańska 26|59-850||1mu|398|o
+Berliner|h||||||1lj|3du|o
+Biorezydencja|mh|||Główna 12|59-850||1rr|34l|o
+Czerniawski Sen|mh||||||1r0|35d|o
+DW Piwowar|mh|||Bronka Czecha 3a|59-850||1lk|3as|o
+Dom Zdrojowy Czerniawa-Zdrój (w likwidacji)|mh||||||1o5|33g|o
+Dom w górach|mh|||Jana Kilińskiego 4|59-850||1jh|3ei|o
+Dębowy Dwór|mh|||Wczasowa 4|59-850||1ma|3b9|o
+Event Zdrój Hotel|h|||Sanatoryjna 8|59-850||1qo|353|o
+Forest Park|h||||||1m9|396|o
+Gościniec "Pod Bukiem"|mh||||||1ru|344|o
+Harbulówka|mh|||Willowa 5|59-850||1md|3aq|o
+Izerska Chata|h|||Zakopiańska 18|59-850||1mk|39l|o
+Klinika Młodości Medical SPA|h|||Spadzista 1/3|59-850||1oo|32w|o
+Le Mont Medical & SPA|h|||Spadzista 2|59-850||1oy|32m|o
+Magnolia III|h|||Wczasowa 1|59-850||1m6|3bc|o
+Malinowy Dwór|h||||||1pl|2x6|o
+Merkury|mh|||Piastowska 6|59-850||1lx|3cy|o
+Pensjonat Eldorado|mh||||||1ll|3c1|o
+Perła Świeradowa|h|3||Elizy Orzeszkowej 8|59-850||1l7|3bw|o
+River Rest|mh||||||1jl|3hf|o
+Sanatorium St. Lukas|h|||Henryka Sienkiewicza 21|59-850||1lv|3bd|o
+Villa Barbara|mh|||Henryka Sienkiewicza 4b|59-850||1mt|3d1|o
+Willa Arka|mh|||Willowa 6|59-850||1mg|3as|o
+Willa Izerka|mh||||||1m9|3ag|o
+Willa Magdalenka|mh|||Wczasowa 12|59-850||1mb|3aq|o
+Willa Pałacyk|mh|||Piastowska 9|59-850||1m0|3cx|o
+Willa Pod Gondolą|mh|||Źródlana 3b|59-850||1m6|39o|o
+Willa Sylwia|mh|||Willowa 12|59-850||1mh|3al|o
+Elements Apartaments|ap||57|Słoneczna 7B|59-850||1ma|39t|mo
+Fortuna|x|2|30|Kościelna 4|59-850||||m|1
+Wieżyczki|ap||15|Jana Sobieskiego 1|59-850||1jh|3g3|mo
+Mimoza|x|2|14|Leśna 1|59-850||1kr|3eb|m|1
+Na Stogu Izerskim|x||10|Świeradów Zdrój|59-850||||m|1
+Arka|x|2|9|Willowa 6|59-850||||m|1
+Eldorado|x|2|9|Piastowska 1|59-850||q2p|uc|m|1
+Apartamenty Na Stoku|ap||5|Leśna 14|59-850||1je|3fu|mo
+Niezapominajka Apartament Świeradów Zdrój|ap||2|Janusza Korczaka 4a|59-850||1m0|3e4|mo
+Apartamenty Piano|ap||||||1nj|39m|mo
+Apartamenty W Starym Kinie|ap|||Zdrojowa 16|59-850||1m5|3c8|mo
+Dom pod Mandragorą|ap||||||1rd|33t|mo
+Maison d'hôtes (nom non renseigné)|mh|||Marszałka Józefa Piłsudskiego 8|59-850||1lk|3dr|mo
+Maison d'hôtes (nom non renseigné)|mh|||Zakopiańska 17|59-850||1nn|399|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1m3|38z|mo

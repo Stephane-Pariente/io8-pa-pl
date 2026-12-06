@@ -1,0 +1,4 @@
+@pl_tresna|49.6|19.0|pl|Tresna
+Centrum Wypoczynku "Odys"|mo|||Nad Jeziorem 99|34-311||zl|1h8|o
+Ośrodek Wypoczynkowy "Żeglarz"|mh|||Nad Jeziorem 91|34-311||100|1il|o
+Hôtel (nom non renseigné)|h||||||14a|1mb|mo

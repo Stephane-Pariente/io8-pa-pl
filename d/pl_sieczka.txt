@@ -1,0 +1,6 @@
+@pl_sieczka|51.1|19.8|pl|Sieczka
+Bocianie Gniazdo|mh|||9|26-337||1cg|15w|o
+Centrum Promocji Zdrowia|h||||||1o0|xz|o
+Gospodarstwo Stary Młyn|mo||||||1mu|1cy|o
+Zabrodzin - Słoneczna Osada|mh|||1|26-337||1b3|170|o
+Maison d'hôtes (nom non renseigné)|mh|||1|26-337||1b2|17a|mo

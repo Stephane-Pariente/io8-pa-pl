@@ -1,0 +1,10 @@
+@pl_trzcinsko|50.7|15.7|pl|Trzcińsko
+Dom w Dolinie|mh||||||1fe|17t|o
+Gospodarstwo Agroturystyczne|mh||||||1e4|1ao|o
+Gościniec Joanna|mh|||36|58-520||1cy|1g2|o
+Pałacyk Trzcińsko|mh||||||1bz|1l9|o
+Pensjonat Sokolik|mh|||79|58-520||1dm|1ce|o
+Appartement touristique (nom non renseigné)|ap|||26a|58-520||1bw|1fx|mo
+Chalet (nom non renseigné)|ch||||||1bj|1e0|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1bk|1dy|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1av|1nl|mo

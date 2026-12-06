@@ -1,0 +1,9 @@
+@pl_ujsoly|49.3|19.0|pl|Ujsoły
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Chata Zapolanka|mh||||||1n1|1bx|o
+Chałupa Chemików|ah|||Danielki 122|34-371||1b8|tx|o
+Gawra|mh|||Złatna Huta 302|34-371||1mk|1on|o
+Schronisko Pttk Rysianka|x||16|Złatna|34-371||||m|1
+Schronisko PTTK HALA LIPOWSKA|x||8|Złatna 450|34-371||||m|1
+Chalet (nom non renseigné)|ch||||||1ii|1e6|mo
+Chata na Zagroniu|ch|||58|34-371||1ju|16t|mo

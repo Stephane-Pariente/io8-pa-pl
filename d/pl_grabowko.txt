@@ -1,0 +1,8 @@
+@pl_grabowko|54.0|18.0|pl|Grabówko
+Zajazd nad Stawem w Grabówku|h||12|Zacisze|83-403||14h|1d4|o
+Agroturystyka Grodzisko|mh|||41|83-403||14r|1de|o
+Beczkolandia. Akademia Przygoda|ah||||||12j|18n|o
+Gospodarstwo Agroturystyczne "Pogodówka”|mh|||Wiejska 59|83-403||150|16c|o
+Zajazd "Nad Stawem"|mh||||||14n|1d2|o
+Chalet (nom non renseigné)|ch|||Na Wzgórzu 3|83-403||14u|19z|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1e0|19u|mo

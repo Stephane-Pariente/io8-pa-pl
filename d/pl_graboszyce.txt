@@ -1,0 +1,10 @@
+@pl_graboszyce|49.8|19.3|pl|Graboszyce
+KARPIK Ośrodek Rekreacyjno-Wypoczynkowy w Graboszycach|mh||20|Szlachecka 9|32-640||163|16c|o
+1b|mh||||||11n|wf|o
+2b|mh||||||11n|we|o
+3b|mh||||||11n|wc|o
+Gospodarstwo Agroturystyczne „Stajnia Grudki”|mh||||||133|1e9|o
+Chalet (nom non renseigné)|ch|||Kalinowa 17|32-640||16e|158|mo
+Chalet (nom non renseigné)|ch||||||14v|14a|mo
+Domki Komfort|ch|||Kalinowa 15|32-640||16d|157|mo
+Maison d'hôtes (nom non renseigné)|mh||||||11n|wb|mo

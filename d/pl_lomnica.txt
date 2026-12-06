@@ -1,0 +1,11 @@
+@pl_lomnica|49.3|15.6|pl|Łomnica
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pałac Łomnica|h|2|12|Karpnicka 3|58-508||c5s|1m8||1
+Blu Raj - domy wakacyjne|mh||3|Sudecka 3A|58-340||ann|5s2|o
+Agroturystyka Gościniec Ethoria|mh|||Łączna 2|58-340||an6|5q8|o
+Agroturystyka Wrzos Stanisława Polańska|mh|||11|33-351||168|13sv|o
+Pod Ostoją|mh|||Sudecka 1|58-340||an9|5tl|o
+Browarówka|ch|||Czarny Strumień 7|58-531||c2j|1gh|mo
+Maison d'hôtes (nom non renseigné)|mh||||||an8|5q8|mo
+Osada Śnieżka|ch||||58-508||c1b|1eb|mo
+Widok na Śnieżkę|ch||||||c20|1hz|mo

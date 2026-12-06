@@ -1,0 +1,41 @@
+@pl_zawoja|49.5|15.3|pl|Zawoja
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Jawor|h|3|34|Zawoja 1847|34-223|||||1
+Karolek|h|2|10|Zawoja 2334|34-222||zyu|1i1||1
+Apartamenty przy Aptece|mh||||||187|wuj|o
+Beskid|h||||||100|wkr|o
+Chata pod Kwiatkiem|mh|||231|34-223||x9|wk7|o
+Chałupa Stefana Garncarczyka|mh||||||tp|wis|o
+Dom pod skarpą|mh|||1791|34-222||xi|wjx|o
+Fundacja Dom Pracy Twórczej Zawoja|h||||||11l|wna|o
+Gazdówka na Mosornym Groniu|mh||||||vs|wu5|o
+Hanka|mh|||2590|34-222||xp|wjs|o
+Harnaś|mh|||1566|34-222||yq|wju|o
+Hotel " Lajkonik"|h|||1550|34-222||xw|wpm|o
+Jelonek|mh|||1486|34-222||w9|wk3|o
+Noclegi „Styrnol”|mh|||1332|34-222||yt|wn0|o
+Odpoczynek w Zawoi|mh||||||139|woh|o
+Ośrodek Rehabilitacyjno Wypoczynkowy Krakus|mh|||1819|34-222||113|wmm|o
+Ośrodek Wczasowo - Wypoczynkowy SILVER|h|||1185|34-222||16n|wsu|o
+Ośrodek Wczasowy Jędruś|h|||1618|34-223||yh|wjo|o
+Ośrodek Wypoczynkowo Szkoleniowy Cepelii Halny|h|||1595|34-222||yc|wjq|o
+Ośrodek Wypoczynkowy Diablak|h||||||11g|wlu|o
+Ośrodek Wypoczynkowy ZAWOJANKA|h|||981|34-222||11r|wma|o
+Ośrodek wczasowy "Krakowianka"|h||||||10b|wls|o
+Pensjonat Jawor|h|3||1847|34-223||10g|wkr|o
+Pod Babią Górą|mh|||1447|34-222||yq|wjy|o
+Pod Kozłem|mh||||||14s|wqh|o
+Smrek|mh||||||18j|wu7|o
+Szkolne Schronisko Młodzieżowe w Zawoi Wełczy|ah|||991|34-222||167|wi5|o
+Tabakowa Chata|mh|||2097|34-222||162|whu|o
+Willa „Kachna”|mh|||1381|34-222||yz|wms|o
+Zawoja|h||||||vg|wtf|o
+Schronisko Górskie Pttk Markowe Szczawiny|x||13|Zawoja|34-222||||m|1
+Chalet (nom non renseigné)|ch||||||11b|wmy|mo
+Dom na Mosornym Groniu|ch|||Zawoja 1932|34-222||vl|wud|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17s|wvi|mo
+Maison d'hôtes (nom non renseigné)|mh||||||13c|wpo|mo
+Maison d'hôtes (nom non renseigné)|mh||||||10b|wlu|mo
+Maison d'hôtes (nom non renseigné)|mh||||||10f|wl6|mo
+Willa Modrysówka|ap|||2173|34-222||yc|wo8|mo
+Zawoja|ch||||||19p|wxp|mo

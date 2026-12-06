@@ -1,0 +1,19 @@
+@pl_polczynzdroj|53.6|15.8|pl|Połczyn-Zdrój
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Agroturystyka Jelonki 2|mh||||||z2|2dr|o
+Bukowy Jar|mh||||||111|2qm|o
+Domowe Zacisze|mh||||||201|1if|o
+Hacjenda Redło|h||||||1dh|1b8|o
+Hopferówka|mh||||||182|299|o
+Lecą Żurawie|mh||||||tp|2kd|o
+Leśny Pensjonat Kołacz|mh||||||1ht|2vb|o
+Natura Park|mh||||||16f|25r|o
+Ośrodek Edukacji Ekologicznej w Lipiu|mh||||||1sc|12y|o
+Pokoje Gościnne|mh|||Armii Krajowej 25|||19w|288|o
+Polanin|h|||Wojska Polskiego 50|78-320||1ap|2am|o
+Schronisko Młodzieżowe Tadeuszówka|ah||||||14e|24z|o
+Siedlisko Oycowizna|mh||||||1e9|24j|o
+Villa ANSER|h||||||18t|28k|o
+Schronisko  TADEUSZÓWKA|x||17|Sobieskiego 13|78-320||||m|1
+Chalet (nom non renseigné)|ch||||||1db|1be|mo
+Maison d'hôtes (nom non renseigné)|mh||||||19y|28a|mo

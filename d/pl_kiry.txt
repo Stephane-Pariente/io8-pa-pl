@@ -1,0 +1,6 @@
+@pl_kiry|49.1|19.7|pl|Kiry
+Hajduk|mh|||4|34-511||1d2|1ah|o
+Ośrodek SGGW Marymont|mh|||1|34-511||1d3|1a3|o
+Pokoje Gościnne Szarotka|mh|||3|34-511||1d9|19y|o
+Szarotka|mh||||||1d9|19y|o
+U Karpieli|mh||||||1dg|19w|o

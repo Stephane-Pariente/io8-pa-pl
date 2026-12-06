@@ -1,0 +1,4 @@
+@pl_czarna|49.2|22.5|pl|Czarna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Perła Bieszczadów- Conference Center & Spa|h|3|41||38-710|||||1
+Motocyklowa Strefa Bieszczady "Czarna 68b"|h|||68b|38-710||tg|1bz|o

@@ -1,0 +1,5 @@
+@pl_krobica|50.8|15.2|pl|Krobica
+Chalet (nom non renseigné)|ch||||||105|1b6|mo
+Chaty na Wypasie|ch||||||117|19w|mo
+Pokoje przy strumyku|ch||||||111|19g|mo
+Sękowy Domek|ch|||88|59-630||115|19n|mo

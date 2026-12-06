@@ -1,0 +1,26 @@
+@pl_boleslawiec|50.6|15.4|pl|Bolesławiec
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Centrum|h|3|28|Asnyka 1|59-700|||||1
+Garden|h|3|25|Piastów 14|59-700||52x|1f7||1
+Protea|h|3|21|Brzozowa 1E|59-700||57c|1a2||1
+Chrobrego 9|h|3|15|Chrobrego 9|59-700||54o|1c2||1
+Ambasada Bolesławiec|h|2|12|Komuny Paryskiej 34|59-700||534|19p||1
+Pensjonat Antonina|mh||6|Widok 6|59-700||54w|14e|o
+Caritas|ah||||||14q|7rq|o
+Elite|mo|||Generała Augusta Emila Fieldorfa "Nila" 26|59-700||54f|12l|o
+Gościniec Młynarz|h||||||4m3|li0|o
+Hotel Centrum Bolesławiec|h|||Adama Asnyka 1|59-700||544|1az|o
+Hotel ELF|h|||Skalna 9|50-700||52w|yk|o
+Noclegi 16|ah||||||510|1d4|o
+Pensjonat "U Janiny"|ah|||Hugo Kołłątaja 20a|59-700||512|1da|o
+Piramida|h|||Masarska 15|||54e|159|o
+Pokoje Gościnne Kasztanowa 10|mh||||||51c|1cv|o
+Sokolnik|h||||||5fy|mj2|o
+Stary Młyn|h|||Młyńska 11|98-430||4mh|lhv|o
+Villa Minerva|ah||||||546|17l|o
+Zielony Dom Hotel|mh|||Dolne Młyny 34|59-700||55m|17d|o
+ibis Styles Boleslawiec|h|||Plac Księdza Jerzego Popiełuszki 2|59-700||53o|1br|o
+U Janiny|x|1|7|Kołłątaja 20a|59-700||13e|7sd|m|1
+Apartamenty przy Ratuszu|ap||2|Rynek 38|59-700||543|1a2|mo
+Bobrowa Przystań|ap|||Bolesławice 252B|59-700||5a1|16d|mo
+Chalet (nom non renseigné)|ch||||||4m7|lht|mo

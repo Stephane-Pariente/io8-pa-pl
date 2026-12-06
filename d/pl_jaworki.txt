@@ -1,0 +1,18 @@
+@pl_jaworki|49.3|20.4|pl|Jaworki
+Jasielnik|mh||16||||sz|1bo|o
+Pod Wiązem|mh||4||||tm|1a6|o
+Stadnina koni „Rajd”|mh||4||||u2|17y|o
+U Kukuca|mh||4||||tu|19z|o
+Apartamenty Kornaje|mh||||||tq|1a4|o
+Koliba pod Szczawińcem|mh|||Biała Woda 19|34-460||u9|17t|o
+Pokoje Gościnne Zaskalskie|mh||||||t8|17o|o
+Pokoje U Waligóry|mh||||||ua|16m|o
+Pokoje u Bandyka - Noclegi|h|||Czarna Woda 50|34-460||ut|17s|o
+U Stóp Kilimandżaro|h|||Zaskalskie 11|34-460||ta|17u|o
+Wiatrak Gościnny|mh||||||u5|17n|o
+Willa Zawadówka|h||||||tr|1as|o
+Willa Mariza|ch||4||||tm|1a0|mo
+Dziejba Leśna|ap|||Biała Woda 83|34-460||ts|1ay|mo
+Maison d'hôtes (nom non renseigné)|mh||||||un|18t|mo
+Maison d'hôtes (nom non renseigné)|mh||||||ta|17e|mo
+Osada Biała Woda|ap||||||u2|19u|mo

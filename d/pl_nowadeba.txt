@@ -1,0 +1,5 @@
+@pl_nowadeba|50.3|21.6|pl|Nowa Dęba
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Szypowski Strefa|h|2|20|Jana Szypowskiego 5|39-460||ul|10r||1
+Szypowski|h|2|16|7|39-460||vp|170||1
+Dębianka|h|3|14|ks. H. Łagockiego 64|39-460|||||1

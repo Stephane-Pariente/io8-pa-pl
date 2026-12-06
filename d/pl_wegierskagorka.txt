@@ -1,0 +1,26 @@
+@pl_wegierskagorka|49.4|19.0|pl|Węgierska Górka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Beskidian|h|3|26|3 maja 12|34-350||1ll|vp||1
+Agroturystyka "Pod Kamieniem"|h|||Kamienna 94|34-350||1lr|ul|o
+Agroturystyka Kamieniec|mh|||Obrońców Węgierskiej Górki 28A|||1ik|xp|o
+Azalia|h|||Parkowa 3|34-350||1nm|yn|o
+Cichy Zakątek|mh|||Kamienna 84|34-350||1lw|v0|o
+Dom Wczasowy "Góral"|h|||Kamienna 51|34-350||1lm|uk|o
+Dom Wczasowy "Irys"|h|||3 Maja 16|34-350||1li|vh|o
+Domki Węgierska Górka|mh|||Kamienna 56|34-350||1lr|vb|o
+Gospodarstwo Agroturystyczne Dziedzic|mh|||Kapitana Tadeusza Semika|||1ja|wf|o
+Hytta|mh|||Kamienna 2|34-350||1lv|w7|o
+Jaz|h|||3 Maja 21|||1l7|ue|o
+Minerwa|mh|||Kamienna 92|||1lr|uo|o
+Minerwa ll|h|||3 Maja 38|34-350||1lh|uf|o
+Noclegi Węgierska Górka Leśniczówka 18|mh||||||1m9|x4|o
+Ośodek Wypoczynkowy "Modrzew"|h|||Kamienna 53|34-350||1ln|ui|o
+Pensjonat "Fresco"|mh|||Kamienna 12|34-350||1lu|w0|o
+Pokoje Gościnne "Krystian"|mh|||3 Maja 5|34-350||1ld|vw|o
+Pokoje gościnne Manhattan|mh|||Zielona 149|34-350||1nc|xe|o
+U Broni i Waldka|h|||Kamienna 44|34-350||1ls|vh|o
+Melaxa|x|2|13|Zielona 6|34-350||1jw|v3|m|1
+Beskidy Basement Studio|ap||2|Wyzwolenia 2|34-350||1m8|yw|mo
+Hôtel (nom non renseigné)|h||||||1ln|ug|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1lk|uk|mo
+Tadziówka|ch|||Nad Sołą 1a|34-350||1ls|xp|mo

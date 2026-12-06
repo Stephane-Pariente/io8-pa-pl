@@ -1,0 +1,14 @@
+@pl_czorsztyn|49.3|20.2|pl|Czorsztyn
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Kinga|h|4|50|Leśna 6|34-440||12c|z7|o
+Kinga Hotel Wellness|h|4|50|Zamkowa 6|34-436|||||1
+Umina|h|3|24|Zamkowa 5|34-440||11z|yu||1
+Gościniec Pod Smrekami|mh||||||12a|10t|o
+Nadzamcze|mh||||||122|zi|o
+Pensjonat Widok|mh||||||11s|zp|o
+Willa Jasna|mh||||||11x|zr|o
+Willa Karolina|mh||||34-436||12s|109|o
+Widok|x|1|7|Drohojowskich 18|34-440||||m|1
+Górski Eden|ap|||Jana Pawła II 14|34-440||11h|zp|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12v|zz|mo
+Noclegi w górach|ap||||||11p|zv|mo

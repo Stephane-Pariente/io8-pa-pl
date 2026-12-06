@@ -1,0 +1,3 @@
+@pl_banino|54.2|18.2|pl|Banino
+Dworek Banino|h||34|Sosnowa 17|80-297||1if|1lx|o
+Villa BB|mh|1|||||1hl|1ds|o

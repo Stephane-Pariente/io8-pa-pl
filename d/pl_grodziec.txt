@@ -1,0 +1,5 @@
+@pl_grodziec|50.5|18.1|pl|Grodziec
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Bajka|h|3|38|Klasztorna 5|46-040||1i0|1fo||1
+Markus|mh||||||17l|28y|o
+Hôtel (nom non renseigné)|h||||||21f|225|mo

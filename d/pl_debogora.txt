@@ -1,0 +1,4 @@
+@pl_debogora|52.3|16.0|pl|Dębogóra
+Dwór Dębogóra|ah|||18|64-730||57z|103|o
+Gospodarstwo Agroturystyczne Dwór i Stajnia Dębogóra|mh||||||57z|104|o
+Osada Leśna Trzy Dęby|mh|||Dębowa 26|62-006||1jh|8cc|o

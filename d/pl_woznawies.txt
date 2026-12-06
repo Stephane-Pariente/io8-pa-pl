@@ -1,0 +1,5 @@
+@pl_woznawies|53.5|22.6|pl|Woźnawieś
+Zagroda Kuwasy|h||25|30a|||1a8|1cd|o
+Agroturystyka|mh|||51|||1bh|184|o
+Agroturystyka EKOLANDIA|mh|||135|||1ga|104|o
+Agroturystyka NAD SZUWARAMI|mh|||138|||1fi|ys|o

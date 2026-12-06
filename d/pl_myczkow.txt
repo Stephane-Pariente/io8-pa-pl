@@ -1,0 +1,12 @@
+@pl_myczkow|49.2|22.3|pl|Myczków
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+EwKa|h|2|25|102|38-610||1d8|ws||1
+Centrum Edukacji Ekologiczno-Turystycznej w Myczkowie|ah||||||1ee|ui|o
+Chalet (nom non renseigné)|ch||||||1fd|ws|mo
+Chalet (nom non renseigné)|ch||||||1ct|wh|mo
+Chalet (nom non renseigné)|ch||||||1d1|u8|mo
+Chalet (nom non renseigné)|ch||||||1ft|w9|mo
+Chalet (nom non renseigné)|ch||||||1dr|v4|mo
+Chalet (nom non renseigné)|ch||||||1e4|sq|mo
+Chalet (nom non renseigné)|ch||||||1ef|x4|mo
+Chalet (nom non renseigné)|ch||||||1co|xd|mo

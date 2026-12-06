@@ -1,0 +1,6 @@
+@pl_kleszewo|52.6|20.9|pl|Kleszewo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel-Restauracja MILORD (nowa część)|h|3|30|43|06-100|||||1
+MILORD HOTEL-RESTAURACJA-SALA BANKIETOWA (stara część)|h|3|18|43|06-100|||||1
+Hotel Wiatrak|h||||||1fl|1tj|o
+Milord|h|||43|06-100||12u|1hy|o

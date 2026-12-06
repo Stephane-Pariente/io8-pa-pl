@@ -1,0 +1,5 @@
+@pl_racot|51.9|16.5|pl|Racot
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pałac Racot|h|3|21|dworcowa 5|64-000|||||1
+Willa Berlińska|h||7||||11z|17s|o
+Ośrodek Szkoleniowo-Rekreacyjny Pałac Racot|h|||Kościańska 7|64-000||18d|1ls|o

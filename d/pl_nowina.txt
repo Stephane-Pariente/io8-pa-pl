@@ -1,0 +1,5 @@
+@pl_nowina|50.5|16.9|pl|Nowina
+Hotel Maria|h||||||24h|1b7|o
+Nietoperek|mh||||||1nm|1b6|o
+Trawiński Jerzy. Agroturystyka|mh|||5|57-210||1ac|1hj|o
+Wiatrak|h|||29|82-310||ryb|jto|o

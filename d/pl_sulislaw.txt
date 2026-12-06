@@ -1,0 +1,6 @@
+@pl_sulislaw|51.5|17.3|pl|Sulisław
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Sulisław|h|3|90|Sulisław 6|49-200|||||1
+Pałac Sulisław Hotel & Spa|h|5|14|Sulisław 24|49-200|||||1
+Ginkgo agroturystyka|mh|||7|63-440||1cv|2zq|o
+Hôtel (nom non renseigné)|h||||||1b8|zg|mo

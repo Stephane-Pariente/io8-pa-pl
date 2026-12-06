@@ -1,0 +1,12 @@
+@pl_chelmno|53.2|18.2|pl|Chełmno
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+""karczma Chełmińska""|h|3|26|22 Stycznia 1b|86-200||14w|1pg||1
+""centralny""|h|2|15|Dworcowa 23|86-200|||||1
+Hotelik Chełmno|h|||Podmurna 3|||15z|1r8|o
+Apartamenty Chełmińskie|ap||||||15m|1ql|mo
+Maison d'hôtes (nom non renseigné)|mh||||||177|294|mo
+Maison d'hôtes (nom non renseigné)|mh||||||13j|2rc|mo
+Maison d'hôtes (nom non renseigné)|mh||||||134|1g7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||y9|1td|mo
+Maison d'hôtes (nom non renseigné)|mh||||||to|1e4|mo
+Motel (nom non renseigné)|mo||||||xv|2cg|mo

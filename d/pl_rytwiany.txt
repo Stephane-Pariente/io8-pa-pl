@@ -1,0 +1,5 @@
+@pl_rytwiany|50.4|21.0|pl|Rytwiany
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Rytwiany|h|3|19|Radziwiłła 19|28-236||y5|1gt||1
+Rytwiany Centrum Biznesu, Zdrowia I Urody|h|3|12|Radziwiłła 19A|28-236|||||1
+Centrum Terapeutyczne "Pustelnia Złotego Lasu"|h|||Klasztorna 25|28-236||xg|1v9|o

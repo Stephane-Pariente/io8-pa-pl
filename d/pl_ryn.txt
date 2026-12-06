@@ -1,0 +1,7 @@
+@pl_ryn|53.8|21.4|pl|Ryn
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel "zamek Ryn"|h|4|143|Pl. Wolności 2|11-520||12j|14k||1
+Gościniec Baszta|mh||||||12k|144|o
+Maison d'hôtes (nom non renseigné)|mh||||||125|149|mo
+Maison d'hôtes (nom non renseigné)|mh||||||10u|11k|mo
+Villa Ryn|ap|||Ratuszowa 26B|||11m|14v|mo

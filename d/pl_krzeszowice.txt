@@ -1,0 +1,10 @@
+@pl_krzeszowice|50.0|19.5|pl|Krzeszowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Villa Pacoldi|h|3|16|Paczółtowice 328|32-063||1dl|170||1
+Agroturystyka "U Marysi"|mh||5|Wierzbowa 4|32-065||11i|x0|o
+Agroturystyka na Skarpie|mh|||Na Skarpie 1|32-065||12r|13i|o
+Misjonarski Ośrodek Formacyjny VINCENTINUM|mh|||Nowa Wieś 8|32-065||11p|xk|o
+Pałac Zdrojowy|h|||Tadeusza Kościuszki 1A|32-065||117|102|o
+Szkolne Schronisko Młodzieżowe|mh|||Krakowska 15|32-065||116|12g|o
+Willa Krakowia|h|||Władysława Reymonta 82|32-065||120|17s|o
+Hôtel (nom non renseigné)|h||||||1ax|116|mo

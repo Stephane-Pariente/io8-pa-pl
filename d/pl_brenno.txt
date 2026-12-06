@@ -1,0 +1,12 @@
+@pl_brenno|51.8|16.1|pl|Brenno
+3wiosła|mh||8|Plażowa 31|64-150||12y|wf|o
+Campus Karolina|mh|||Plażowa 27|64-150||12h|w8|o
+Chalet (nom non renseigné)|ch|||Polna 40|64-234||14r|z7|mo
+Chalet (nom non renseigné)|ch||||||12g|vq|mo
+Chalet (nom non renseigné)|ch||||||12e|wc|mo
+Chalet (nom non renseigné)|ch||||||131|wh|mo
+Chalet (nom non renseigné)|ch||||||12v|vr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12y|wm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||11j|uq|mo
+Maison d'hôtes (nom non renseigné)|mh||||||11r|vc|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12f|w4|mo

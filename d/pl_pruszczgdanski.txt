@@ -1,0 +1,7 @@
+@pl_pruszczgdanski|54.1|18.5|pl|Pruszcz Gdański
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Górski|h|3|36|Grunwaldzka 64|83-000|||||1
+Chopin ***|h|3||Fryderyka Chopina 28|83-000||18t|134|o
+Hostel Opti|ah|3||Wojska Polskiego 32|83-000||17v|10v|o
+Hotel Garnizonowy|h|||Powstańców Warszawy 26|83-000||17p|15q|o
+Zajazd Jawor|h|||Grunwaldzka 83B|83-000||161|116|o

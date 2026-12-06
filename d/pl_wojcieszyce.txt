@@ -1,0 +1,5 @@
+@pl_wojcieszyce|50.7|15.5|pl|Wojcieszyce
+Nowa Willa Jelonka|mh||5|246|58-560||1cx|y8|o
+Domki Florentyna|mh|||Leszczynowa 12|58-560||1d9|10o|o
+Hotel Kyriad Karkonosze ***|h|3||Jeleniogórska 36|58-560||1e4|10q|o
+Kwatera Karkonoska|mh|||Nasturcjowa 3|58-560||1et|12d|o

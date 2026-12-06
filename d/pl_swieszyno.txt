@@ -1,0 +1,6 @@
+@pl_swieszyno|53.8|16.0|pl|Świeszyno
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Bursztynowy Pałac|h|4|61|Strzekęcino 12|76-024||2bh|18e||1
+Domek Fiord Świeszyno|ch|||65|77-200||1dp|8co|mo
+OW Radew|ch||||||21c|2cf|mo
+Ow Ranczo|ch||||||23l|2cu|mo

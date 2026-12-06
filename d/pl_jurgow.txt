@@ -1,0 +1,10 @@
+@pl_jurgow|49.2|20.0|pl|Jurgów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pokoje u Danki|mh||||||142|1j9|o
+Tatrzański Biegun|mh|||134a|34-532||122|13w|o
+U Jana|mh|||242a|34-532||13m|129|o
+u Sarapatki|mh|||239|34-532||13k|11w|o
+Schronisko Pttk W Dolinie Roztoki|x||18|Dolina Roztoki - Brzegi|34-532||||m|1
+Spiski Dworek|x|3|10|Jurgów 305|34-532||||m|1
+Domek pod Tatrami|ap||4|Jurgów 194A|34-532||12y|13c|mo
+Maison d'hôtes (nom non renseigné)|mh|||121|||11r|140|mo

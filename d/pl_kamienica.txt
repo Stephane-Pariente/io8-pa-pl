@@ -1,0 +1,6 @@
+@pl_kamienica|49.4|16.7|pl|Kamienica
+Willa Tulipan|mh|||282|34-608||1bt|s57|o
+Chalet (nom non renseigné)|ch||||||14t|sea|mo
+Chalet (nom non renseigné)|ch||||||14d|sf3|mo
+Osada Klenina|ap|||1041|34-608||18p|rza|mo
+Osada Za górami za lasami|ch|||9a|57-550||6hs|1fp|mo

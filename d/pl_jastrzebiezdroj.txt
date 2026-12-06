@@ -1,0 +1,10 @@
+@pl_jastrzebiezdroj|49.8|18.4|pl|Jastrzębie-Zdrój
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pałac Borynia|h|3|19|Zamkowa 5|44-268||1km|1w1||1
+Dąbrówka|h|3|10|1 - Maja 49|44-330|||||1
+Czarny Rycerz|h||||||174|1bn|o
+Dom Retro|h||||||14c|1a2|o
+Kallon Hotel|h|3||Wodzisławska 11|44-330||173|1bn|o
+Omega|h||||||15x|1mz|o
+Willa "Dąbrówka"|h||||||14x|1ay|o
+Willa "Dąbrówka" II|h||||||14z|1av|o

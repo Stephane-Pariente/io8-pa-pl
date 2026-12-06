@@ -1,0 +1,6 @@
+@pl_bystrzycaklodzka|50.1|16.5|pl|Bystrzyca Kłodzka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Abis|h|2|38|Strażacka 28|57-500|||||1
+Castle|h|3|10|Okrzei 32|57-500||1jg|16x||1
+Apart|h||||||1jc|153|o
+Na Iglicznej|x||5|Góra Igliczna 2|57-500||||m|1

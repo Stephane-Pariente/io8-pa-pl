@@ -1,0 +1,6 @@
+@pl_kletno|50.1|16.7|pl|Kletno
+Agroturystyka "Nad Stawami"|mh||||57-550||19b|1bj|o
+Dom Pod Siódemką|mh|||7c|57-550||18x|1aw|o
+Janowa Chata|mh|||17|57-550||130|15y|o
+Pod Jaskinią|mh|||11|57-550||18n|19a|o
+Maison d'hôtes (nom non renseigné)|mh||||||195|1cv|mo

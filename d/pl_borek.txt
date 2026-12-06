@@ -1,0 +1,5 @@
+@pl_borek|49.9|17.6|pl|Borek
+Leśna Oaza|mh|||144|83-341||xt8|1ej|o
+Maison d'hôtes (nom non renseigné)|mh|||335|||wx|mfs|mo
+Maison d'hôtes (nom non renseigné)|mh||||||xt8|1en|mo
+Maison d'hôtes (nom non renseigné)|mh||||||xts|1to|mo

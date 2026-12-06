@@ -1,0 +1,12 @@
+@pl_namyslow|50.9|17.6|pl|Namysłów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Stylowa|h|3|22|Braterska 3a|46-100|||||1
+Dworek Różany|h|3|17|Oławska 36 1A|46-100|||||1
+Hotel Pod Lasem|h|2|14|Skłodowskiej M.C 18|46-100||19t|tb||1
+Hotel Zorza|h|2|14|Wały Jana III 2|46-100|||||1
+Polonia|h|2|11|Obrońców Pokoju 28|46-100||1cw|xf||1
+Agroturystyka Nad Zalewem|mh||||||1kw|169|o
+Gospodarstwo Agroturystyczne|mh||||||1d4|1eu|o
+Hotel na basenie|h||||||1e5|xx|o
+Hotel na stadionie|h|||Kazimierza Pułaskiego 5|46-100||1ff|yv|o
+Pokoje noclegowe przy Środowiskowym Hufcu Pracy|mh||||||1ff|xy|o

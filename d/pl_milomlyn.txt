@@ -1,0 +1,15 @@
+@pl_milomlyn|53.6|19.7|pl|Miłomłyn
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Miłomłyn|h|3|55|Ostródzka 2B|14-140||197|15i||1
+Agroturystyka Źrebaczówka|mh||||||10d|yk|o
+Osada Danków|h||||||147|tj|o
+Tanie Noclegi|mh||||||13p|t6|o
+Całoroczny domek wczasowy|ch|||Kościelna 2B|14-140||19e|109|mo
+Chalet (nom non renseigné)|ch||||||182|y2|mo
+DZIKI LAS domki na drzewach|ch|||14-140 Liksajny, Polen|||1mx|ry|mo
+Hôtel (nom non renseigné)|h|||Ostródzka 2A|14-140||19b|15j|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1o7|123|mo
+Maison d'hôtes (nom non renseigné)|mh||||||14b|ts|mo
+Maison d'hôtes (nom non renseigné)|mh||||||13x|tg|mo
+Maison d'hôtes (nom non renseigné)|mh||||||10g|yh|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1jk|1e9|mo

@@ -1,0 +1,4 @@
+@pl_suchylas|52.3|16.7|pl|Suchy Las
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Ibis Poznań Północ|h|3|77|Konwaliowa 3|62-002||1dt|1b5|o
+Gościniec Sucholeski|h|3|21|sucholewska 6|62-002||1bq|1cu||1

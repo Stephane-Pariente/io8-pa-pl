@@ -1,0 +1,11 @@
+@pl_puck|54.6|18.3|pl|Puck
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Willa Puck|mh||12|1 Maja 12|84-100||xi|vk|o
+Haller|h|3|10|Nowy Świat 34|84-100||w0|zq||1
+Aparthotel Kamienica|h|||Morska 9|84-100||xp|ur|o
+Bosmański|mh|||Nowy Świat 29|84-100||w5|zs|o
+Delfin Ośrodek Szkoleniowo-Sportowy|h||||||xh|wx|o
+Przystań|mh|||Jachtowa 16|84-100||vi|x0|o
+Maison d'hôtes (nom non renseigné)|mh|||Książęca 15|84-100||xq|tb|mo
+Maison d'hôtes (nom non renseigné)|mh||||||wi|tk|mo
+Maison d'hôtes (nom non renseigné)|mh|||Czeladnicza 1|84-100||vh|tu|mo

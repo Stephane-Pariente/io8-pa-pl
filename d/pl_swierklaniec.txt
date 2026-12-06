@@ -1,0 +1,5 @@
+@pl_swierklaniec|50.3|18.8|pl|Świerklaniec
+OW Żagiel|h||1|Rekreacyjna 368|42-622||199|ym|o
+Pałac Kawalera|h|3||Parkowa 30|||10h|16g|o
+Pokoje Gościnne|mh||||||11u|ti|o
+Chalet (nom non renseigné)|ch||||||1bk|wi|mo

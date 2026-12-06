@@ -1,0 +1,7 @@
+@pl_zielonka|52.2|17.0|pl|Zielonka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Trylogia|h|3|44|Poniatowskiego 46A|05-220||vb|wbq||1
+U Pietrzaków|h|3|23|Lipowa 20|05-220||v3|w1f||1
+Evotel|ah||||||uy|w6t|o
+Ośrodek Naukowo – Dydaktyczny Uniwersytetu Przyrodniczego w Poznaniu|mh|||4|62-095||2qk|v4|o
+Hôtel (nom non renseigné)|h|||Księcia Józefa Poniatowskiego 46A|05-220||vb|wbr|mo

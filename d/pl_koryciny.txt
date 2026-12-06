@@ -1,0 +1,12 @@
+@pl_koryciny|52.4|22.6|pl|Koryciny
+Budynek Edukacji|h||||||1v0|18o|o
+Chalet (nom non renseigné)|ch||||||1g0|20m|mo
+Chata Białoruska|ch||||||1uw|18b|mo
+Chata Chochoła|ch||||||1ut|18l|mo
+Chata chaziaja|ch||||||1v3|186|mo
+Chata gospodarza|ch||||||1uz|18e|mo
+Domek Pod Strzechą|ch|||69|17-315||1us|18e|mo
+Domek nad Rozlewiskiem|ch||||||1w4|19g|mo
+Domek w pniu|ch||||||1vy|19p|mo
+Mechata Chata|ch||||||1w1|19k|mo
+Ziemianka|ch||||||1vw|1a0|mo

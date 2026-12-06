@@ -1,0 +1,8 @@
+@pl_radawa|50.0|22.5|pl|Radawa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Bacówka Radawa Spa|h|4|13|Cicha 30A|37-523||11l|21m||1
+Agroturystyka|mh||||||11c|1yu|o
+Ośrodek Wypoczynkowy Arkadia|h|||Zdrojowa 2|37-523||12l|205|o
+Ośrodek Wypoczynkowy U Piotrka|h|||Zdrojowa 179|37-523||12j|1zk|o
+Chalet (nom non renseigné)|ch||||||14d|1eq|mo
+Noclegi|ap|||Cicha 46|37-523||118|20n|mo

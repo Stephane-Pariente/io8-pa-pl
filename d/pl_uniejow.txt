@@ -1,0 +1,28 @@
+@pl_uniejow|51.8|18.6|pl|Uniejów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Apart Hotel Termu Uniejów|h|4|172|Towarzystwa Przyjaciół Uniejowa 1|99-200|||||1
+Lawendowe Termy|h|4|55|Arcybiskupa Jakuba Świnki 10|99-210||192|1gp|o
+Medical Spa Hotel Lawendowe Termy|h|4|55|Abp. Jakuba świnki 10|99-210|||||1
+Hotel Uniejów ecoActive&Spa|h|4|37||||1bp|1hw|o
+Uniejów Eco Active & Spa|h|4|36|Bogumiła 32|99-210|||||1
+Browar Wiatr|h|3|12|Dąbsk 49|99-210||1du|1ij||1
+Kasztel Uniejów|h|4|11|Zamkowa 6|99-210|||||1
+Uniejów Port|mh||3|Portowa 1A|99-210||1do|1f9|o
+Amaryllis|mh||||||1e3|1hl|o
+Aparthotel Termy Uniejów|h||||||1av|1fs|o
+Babie Lato|mh|||Błogosławionego Bogumiła 18|99-210||1bz|1ht|o
+Dom Pracy Twórczej|h|||Zamkowa 2A|99-210||1bz|1gq|o
+Gościniec Uniejów|mh|||Sienkiewicza 137|99-210||15p|1lp|o
+Jarga|mh||||||1e9|25c|o
+Kasztel|h||||99-210||1ay|1gv|o
+La Familia TYBURA|h|||Dąbska 26|99-210||1dr|1it|o
+Pałac Uniejów|h|||Błogosławionego Bogumiła 50|99-210||1be|1i8|o
+Pokoje Goscinne u Izy|mh|||Błogosławionego Bogumiła 9|99-210||1c5|1hs|o
+Relaks|mh||||||1cp|1ib|o
+Targowa 37|mh||||||1en|1gh|o
+Uzdrowisko Uniejów Park|h|||Zamkowa 7|99-210||1c9|1er|o
+Zagroda Młynarska|mh|||Arcybiskupa Jakuba Świnki 1|99-210||19d|1hd|o
+Zamek Arcybiskupów Gnieźnieńskich - hotel i centrum konferencyjne|h|||Zamkowa 2|99-210||1c1|1gf|o
+Maison d'hôtes (nom non renseigné)|mh||||||1bs|1hy|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1b1|1k6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||z7|17u|mo

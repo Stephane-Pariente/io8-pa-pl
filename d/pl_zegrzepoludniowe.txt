@@ -1,0 +1,5 @@
+@pl_zegrzepoludniowe|52.3|20.9|pl|Zegrze Południowe
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel 500|h|3|128|Warszawska 31A|05-130|||||1
+Mario|h|2|19|Warszawska 32|05-130||162|u1||1
+Villa Malibu|h|||Warszawska 43|05-130||152|tb|o

@@ -1,0 +1,7 @@
+@pl_brzezie|53.6|16.8|pl|Brzezie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Azalia|h|3|55|Szarów 343|32-014|||||1
+Borowikowy Zacisz|mh||||||1c1|1iw|o
+Leśniczówka w Zagrodzie Ostoja|mh||||||1l0|1o9|o
+Zajazd "Ostoja"|mo||||||1kt|1nq|o
+Maison d'hôtes (nom non renseigné)|mh|||Polna 10|77-306||1ul|wg|mo

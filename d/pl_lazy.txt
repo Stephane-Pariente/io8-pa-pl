@@ -1,0 +1,41 @@
+@pl_lazy|50.0|16.0|pl|Łazy
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dworek Jamneński|mh||55|Mieleńska 1|76-002||x8a|1if|o
+Książę Poniatowski|h|2|19|Wąska 12B|05-552|||||1
+Agroturystyka Pod Lasem|mh||5|144|07-130||ju4|17au|o
+Arielle|mh|||Mieleńska 12|76-002||x7s|1gv|o
+Bałtyk Ośrodek Wczasowy|ah||||||xa6|1la|o
+Bryza Ośrodek Wypoczynkowy|ah||||||x98|1k0|o
+Centrum Wypoczynkowo - Konferencyjne Solaris****|mh||||||x9z|1ls|o
+Diana Ośrodek Wczasowy|ah|||Słoneczna 2|76-002||x8q|1k1|o
+Fala 1 Centrum Rekracyjno-Wypoczynkowe|ah||||||x8e|1j9|o
+Fresko Ośrodek Wczasowy|ah||||||x9c|1l6|o
+Holiday Golden Resort|ah|||Leśna 16|76-002||x9z|1l1|o
+Hotel Poniatowski|h|||Wąska 12b|05-552||g4i|11lo|o
+Irena Ośrodek Wypoczynkowy|ah|||Mieleńska 24|76-002||x4f|19i|o
+Lila|mh||||||x8m|1iv|o
+Neptun Ośrodek Wczasowy|ah||||||x9s|1kr|o
+Orka Dom Wczasowy|mh|||Mieleńska 4|76-002||x81|1hf|o
+Ośrodek Wypoczynkowy "Jantar"|mh|||Leśna 13|76-002||x93|1j1|o
+Posejdon|h|||Leśna 12|76-002||x9l|1ka|o
+Posejdon Ośrodek Rekracyjno-Wypoczynkowy|ah||||||x9k|1kg|o
+Rusałka Ośrodek Wypoczynkowy|ah|||Leśna 22|76-002||xab|1lh|o
+Schronisko Młodzieżowe Małgosia|ah|||41|32-048||1go|swb|o
+Słoneczna Przystań|mh|||Mieleńska 7|76-002||x7b|1gg|o
+Universal Ośrodek Wczasów Rodzinnych|h|||Leśna 1|76-002||x8o|1ii|o
+Solaris|x|4|24|Słoneczna 16|76-002||||m|1
+Auberge de jeunesse (nom non renseigné)|ah|||Leśna 20|76-002||xaa|1l4|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Słoneczna 16|76-002||xa4|1lt|mo
+Chalet (nom non renseigné)|ch||||||x9w|1l9|mo
+Chalet (nom non renseigné)|ch||||||xa9|1l1|mo
+Chalet (nom non renseigné)|ch||||||x1c|21p|mo
+Chata na łąkach|ap|||187c|32-048||1gn|sv3|mo
+Maison d'hôtes (nom non renseigné)|mh|||Leśna 13|76-002||x92|1j8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||xa4|1l7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||x8p|1j1|mo
+Maison d'hôtes (nom non renseigné)|mh||||||x94|1ko|mo
+Maison d'hôtes (nom non renseigné)|mh||||||x9l|1kk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||jwi|178o|mo
+Maison d'hôtes (nom non renseigné)|mh||||||jw9|1781|mo
+Maison d'hôtes (nom non renseigné)|mh||||||x4m|19f|mo
+Niebieski Kamyk|ch||||||x9o|1l6|mo

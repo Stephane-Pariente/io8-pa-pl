@@ -1,0 +1,17 @@
+@pl_ulanow|50.3|22.0|pl|Ulanów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Galicja|h|1|17|Podlądzie|37-410||1ir|287||1
+Pod Wąsatym Sumem|mh||3|Sandomierska 29|37-410||1h8|202|o
+Agroturystyka Jedlina|mh|||Żabie 9|||1nn|267|o
+Flisacka Ostoja|mh||||||1hn|230|o
+Hotel "Tanew"|h|||Podlądzie 1|||1il|27a|o
+Pokoje gościnne|mh|||Zwolaki 9a|||1ie|2fh|o
+Pokoje gościnne|mh|||Sandomierska 31|37-410||1ha|202|o
+Chalet (nom non renseigné)|ch|||Mikołaja Kopernika 36d|37-400||1sq|1hp|mo
+Chalet (nom non renseigné)|ch|||Szoje 6|37-400||1q7|1vl|mo
+Chalet (nom non renseigné)|ch||||||1qs|1p4|mo
+Chalet (nom non renseigné)|ch|||31|||1rq|1o3|mo
+Chalet (nom non renseigné)|ch|||Hawryły 15B k|||1ld|1ru|mo
+Chalet (nom non renseigné)|ch||||||1i9|272|mo
+Osada Flisacka|ch||||||1i8|26y|mo
+Osada Retmańska|ch||||||1i5|271|mo

@@ -1,0 +1,21 @@
+@pl_sztutowo|54.2|19.0|pl|Sztutowo
+Dom Wypoczynkowy "Baron"|mh|||Sportowa 4|82-110||10f|1b1|o
+Ewunia|mh|||Szkolna 38f|82-110||103|1bl|o
+Gościniec Zacisze|h|||Słoneczna 1|82-110||zr|1ah|o
+Lazurowy Dwór|mo|||Gdańska 43b|82-110||z3|1bt|o
+Ośrodek wypoczynkowy|mo||||||13n|1b8|o
+Bananowy|ch||||||119|1d0|mo
+Borówkowy|ch||||||11b|1cq|mo
+Chalet (nom non renseigné)|ch||||||11a|1cs|mo
+Chalet (nom non renseigné)|ch||||||zz|1ej|mo
+Czereśniowy|ch||||||115|1d0|mo
+Jabłuszko|ch||||||119|1ct|mo
+Maison d'hôtes (nom non renseigné)|mh|||Zalewowa 14a|82-110||10x|1gk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||10k|1bz|mo
+Maison d'hôtes (nom non renseigné)|mh||||||13o|1bs|mo
+Maison d'hôtes (nom non renseigné)|mh||||||10k|1b1|mo
+Malinowy|ch||||||11a|1cq|mo
+Pomarańczowy|ch||||||11b|1cs|mo
+Poziomkowy|ch||||||116|1d0|mo
+Truskawkowy|ch||||||115|1d0|mo
+Wiśniowy|ch||||||116|1d0|mo

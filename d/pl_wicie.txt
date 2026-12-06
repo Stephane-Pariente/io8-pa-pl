@@ -1,0 +1,41 @@
+@pl_wicie|54.4|16.3|pl|Wicie
+Diuna|mh|||Wczasowa 1|76-150||te|1b5|o
+Lazur|mh|||Wczasowa 2|76-150||tb|1ay|o
+Lisek domki drewniane|mh|||Wczasowa 31|76-150||ry|195|o
+Mewa|mh|||Wczasowa 18|76-150||sd|19g|o
+Neptun|mh|||Wczasowa 3|76-150||t6|1ao|o
+Ośrodek Szkolno Wypoczynkowy Wicie|mh|||Wczasowa 11|76-150||sk|19x|o
+Ośrodek Wczasowy Czarski|mh|||Wczasowa 23|76-150||s5|19d|o
+Ośrodek Wypoczynkowy "BAŁTYK"|mh|||Wczasowa 24|76-150||s5|195|o
+PATIO - pokoje gościnne|mh|||Morska 16|76-150||tq|1ac|o
+Pokoje gościnne Petrykowska J.|mh|||Wczasowa 21a|76-150||s7|19k|o
+o.w. Coral|mh|||Wczasowa 19|76-150||sa|19l|o
+Świt|mh||||||tl|1b8|o
+Świt 2|mh|||Wczasowa 6|||su|1a2|o
+Świt 3|mh|||Wczasowa 6d|||sm|19n|o
+31|ch||||||u4|1az|mo
+33|ch||||||u3|1b0|mo
+35|ch||||||u3|1b1|mo
+Capri apartamenty|ap|||Wczasowa 4a|76-150||te|1ar|mo
+Capri domki|ch|||Ku Morzu 3|76-150||tj|1am|mo
+Chalet (nom non renseigné)|ch||||||tv|1cp|mo
+Chalet (nom non renseigné)|ch||||||uy|1h5|mo
+Chalet (nom non renseigné)|ch||||||v0|1er|mo
+Chalet (nom non renseigné)|ch||||||u4|1bc|mo
+Chalet (nom non renseigné)|ch||||||um|1dq|mo
+Chalet (nom non renseigné)|ch||||||v9|1gr|mo
+Chalet (nom non renseigné)|ch||||||ua|1f2|mo
+Chalet (nom non renseigné)|ch||||||u8|1c0|mo
+Chalet (nom non renseigné)|ch||||||tl|1do|mo
+Chalet (nom non renseigné)|ch||||||un|1cs|mo
+Chalet (nom non renseigné)|ch||||||t9|1b3|mo
+Delfin|ch|||Wczasowa 10|76-150||so|19x|mo
+Dom Bałtycki|ap||||||td|1ao|mo
+Dom Gościnny JAKS|ap|||Wczasowa 12|76-150||sn|19t|mo
+Domek 35m2 Albatros|ch||||||u5|1cp|mo
+Domki Letniskowe Krakowiak|ch||||||uu|1f9|mo
+Lido|ch|||Wczasowa 3ab|76-150||tc|1aj|mo
+Marina Domki Letniskowe|ch|||Bosmańska 2|76-150||tv|1cb|mo
+U Bożenki|ap|||Wczasowa 21|76-150||s8|19l|mo
+VIKI - domki letniskowe przy plaży|ch|||Nadmorska 8/9|76-150||u4|1cx|mo
+WakacjeWicie.pl|ch|||Wczasowa 22|76-150||s9|19c|mo

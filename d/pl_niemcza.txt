@@ -1,0 +1,9 @@
+@pl_niemcza|50.5|16.7|pl|Niemcza
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Niemcza Spa|h|3|53|Strzelińska 8|58-230|||||1
+Austeria Niemczańska|h|3|13|OSIEDLE PODMIEJSKIE 1b|58-230||1ph|yf||1
+Cztery Pory Roku|h||||||1fz|x8|o
+Hotel Niemcza Winnica & SPA|h|3|||||1no|12p|o
+Hotel Niemcza Wino & SPA|h||||||1nm|12t|o
+Pod tujami|mh||||||1fo|zm|o
+Maison d'hôtes (nom non renseigné)|mh||||||1fk|114|mo

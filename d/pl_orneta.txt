@@ -1,0 +1,7 @@
+@pl_orneta|54.0|19.9|pl|Orneta
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Pruski|h|3|25|1 Maja 57|11-130||wr|1vm||1
+Hotel & Resturacja Cztery Pory Roku|h|3|13|Braniewska 12|11-130|||||1
+Agroturystyka Kaszuny - dom pełen pasji|mh||||||14h|37f|o
+Cztery Pory Roku|h|||Braniewska 12a|11-130||x8|1py|o
+Dom myśliwski Sagalasówka|mh||||||vx|1ee|o

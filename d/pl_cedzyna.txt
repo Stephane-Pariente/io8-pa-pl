@@ -1,0 +1,6 @@
+@pl_cedzyna|50.7|20.6|pl|Cedzyna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Uroczysko Spa&business|h|4|60|Cedzyna 44D|25-900|||||1
+Echo|h|3|49|Cedzyna 44B|25-900||1b5|11i||1
+Uroczysko|h|3|46|Cedzyna 44 D|25-900||1bd|11y||1
+Zacisze|mh||||||13o|162|o

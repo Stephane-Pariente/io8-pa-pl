@@ -1,0 +1,10 @@
+@pl_lidzbarkwarminski|54.0|20.4|pl|Lidzbark Warmiński
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Krasicki|h|4|122|Plac Zamkowy 1 7|11-100|||||1
+Hotel Górecki|h|3|36|Olsztyńska 4|11-100||vv|1bh||1
+Hotel Kopernik|h||15||||yb|1eq|o
+Agrotourystyka Jankesówka|h||4|43|11-100||1aa|16b|o
+Gościniec Myśliwski|h||||||zl|1ea|o
+Hotel przy Bramie|h||||||zb|1dh|o
+Auberge de jeunesse (nom non renseigné)|ah||||||z2|1d8|mo
+Chalet (nom non renseigné)|ch|||Rogóż 104|11-100||19n|1yj|mo

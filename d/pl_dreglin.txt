@@ -1,0 +1,5 @@
+@pl_dreglin|52.7|20.1|pl|Dreglin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Przy Rondzie|h|3|13|40|06-450||xp|18h||1
+Mamut Camp|ah||||||1h4|1fs|o
+Chalet (nom non renseigné)|ch||||||w1|24f|mo

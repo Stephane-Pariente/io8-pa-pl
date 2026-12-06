@@ -1,0 +1,23 @@
+@pl_elk|53.7|22.2|pl|Ełk
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Rydzewski|h|3|56|Armii Krajowej 32|19-300||y9|179||1
+Horeka|h|2|13|Kazimierza Pułaskiego 11|19-300||y8|143||1
+Loft Rooms - centrum|mh||4|Armii Krajowej 40/2|||yd|17p|o
+Dos Patos|ah|||Wojska Polskiego 73A|||yq|142|o
+Faust|h|||Generała Kazimierza Pułaskiego 26|||xs|14e|o
+Fregata|h|||Piękna 14|19-300||u8|186|o
+Grunwald|h||||||vq|10x|o
+Gryfia-Mazur|h||||||y6|1ok|o
+Hostel Open Tours|ah||||||yr|18y|o
+Jazz Club|mh||||||xr|14e|o
+Kuźnia Apartamenty|h|||Generała Kazimierza Pułaskiego 8|19-300||yc|144|o
+Leśny Dwór|h|||Malinowa 34|19-300||u8|1fh|o
+Ośrodek Letniego Wypoczynku "Szeligi"|h||||||xx|1p6|o
+Pensjonat Grażyna|h||||||x3|15c|o
+Selment Mazury|h||||||xp|1ol|o
+Smętek|h|||Generała Kazimierza Pułaskiego 19|||y0|149|o
+Stary Spichlerz|h|||Zamkowa 8A|19-300||wu|121|o
+Villa Eden|h|||Armii Krajowej 19A|||ya|16z|o
+Widokowo Apartamenty|ap||2|Generała Kazimierza Pułaskiego 24|19-300||xt|14d|mo
+Apartamenty na Skarpie|ap|||Generała Kazimierza Pułaskiego 23|||xu|14d|mo
+Hôtel (nom non renseigné)|h||||||u8|187|mo

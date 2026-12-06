@@ -1,0 +1,5 @@
+@pl_nowastudnica|53.1|15.8|pl|Nowa Studnica
+FIORD Nowa Studnica|mh||30|8|78-640||15k|1p0|o
+Agroturystyka Kalina|ah||||||1xh|2ef|o
+Lantaarn|mh||||||19w|184|o
+Pensjonat Landau|h||||||15q|1ph|o

@@ -1,0 +1,21 @@
+@pl_ostrowiecswietokrzyski|49.6|21.2|pl|Ostrowiec Świętokrzyski
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Accademia|h|3|137|Al. 3 Maja 13|27-400||1ef|c1b||1
+Red|h|3|35|Kuźnia 75|27-400||add|1al||1
+Panorama|h|3|32|Jędrzejów 84A|27-400|||||1
+Pod Parowozem|h|2|13|Kolejowa 3|27-400||a9t|1eo||1
+Pałac Tarnowskich|h|3|11|Kuźnia 54|27-400||ad9|1b3||1
+Venus Restauracja i Noclegi|h||9|Stanisława Saskiego 10|27-400||aaq|1kc|o
+Apartamenty Polna|mh||3|Polna 19|27-400||adh|1f7|o
+Apartamenty Centrum|h|2||Okólna 18|27-400||abv|1gj|o
+Bursa Szkolna|ah|||Osiedle Słoneczne 48|27-400||ady|1fx|o
+Internat|ah|||Stefana Żeromskiego 5|27-400||adk|1be|o
+Noclegi BMN|mh|||Bałtowska 254a|27-400||agd|1n0|o
+Noclegi u Honoraty|mh|||Dobra 2|27-400||aez|1ae|o
+Pokoje gościnne u Moniki|mh|||Jana Brzechwy 2|27-400||aih|1c5|o
+Willa Imperium|h|||Opatowska 126|27-400||a53|1gb|o
+Willa Victoria|h|1||Opatowska 41|27-400||a5o|1he|o
+hostel Hutnik|ah|||Antoniego Hedy Szarego 5|27-400||ae2|1sy|o
+Hôtel (nom non renseigné)|h||||||al9|250|mo
+Maison d'hôtes (nom non renseigné)|mh||||||aj2|1a5|mo
+Motel (nom non renseigné)|mo||||||ajb|1y8|mo

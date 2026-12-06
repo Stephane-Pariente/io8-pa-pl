@@ -1,0 +1,6 @@
+@pl_jachranka|52.3|20.8|pl|Jachranka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Warszawianka|h|4|299|77|05-140||1fc|1b3||1
+Hotel Windsor Jachranka|h|4|175|75|05-140||1fk|1ai|o
+Windsor Palace Hotel & Conference Center|h|4|175|75|05-140|||||1
+Ośrodek Wypoczynkowy ZETOM sp so.o.|h|||76a|05-140||1er|19n|o

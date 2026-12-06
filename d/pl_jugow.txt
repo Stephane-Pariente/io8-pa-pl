@@ -1,0 +1,5 @@
+@pl_jugow|50.5|16.4|pl|Jugów
+Bukowa Chata|mh|||Świętojańska 31|57-430||165|xm|o
+Chata Ale Lipa|mh|||Władysława Sikorskiego 36|57-430||138|u0|o
+Jaworowy Stok|mh|||Władysława Sikorskiego 31b|57-430||13r|u3|o
+Sowi Dwór|mh|||Władysława Sikorskiego 29|57-430||139|tc|o

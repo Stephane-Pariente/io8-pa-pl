@@ -1,0 +1,7 @@
+@pl_bialka|51.4|19.8|pl|Białka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Polesie|h|3|34|Słoneczna 36|21-211||10s|osb||1
+Ośrodek Wypoczynkowy "Dom Harcerza"|ah|||Słoneczna 31|21-211||116|orz|o
+Ośrodek wypoczynkowy Ruś|mh||||||iq6|17x|o
+Maison d'hôtes (nom non renseigné)|mh||||||10d|ot6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||ixn|1bb|mo

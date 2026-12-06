@@ -1,0 +1,4 @@
+@pl_karmanowice|51.2|22.0|pl|Karmanowice
+Cichy Zakątek u Adama|mh|||71a|24-160||127|ur|o
+Przy Wąwozie|mh|||4a|24-160||155|u1|o
+Róża|mh|||77a|24-160||11v|un|o

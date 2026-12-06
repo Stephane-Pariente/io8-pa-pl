@@ -1,0 +1,9 @@
+@pl_komorniki|52.2|16.6|pl|Komorniki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Green Hotel|h|3|44|Jeziorna 1a|62-052||zt|1ky||1
+Kwatera pracownicza u Artura|mh|||Żabikowska 100|62-052||13e|1v8|o
+Noclegi "Na Sowiej"|mh|||Żabikowska 78|62-052||132|1ui|o
+Pensjonat Komorniki|mh|||Poznańska 81|62-052||130|1o7|o
+Komorniki|x|3|10|Poznańska 81|62-062||||m|1
+Apartament Komorniki|ap|||Polna 49|62-052||12n|1j9|mo
+Noclegi Cyprys|ap|||Cyprysowa 32B|62-052||11q|1t8|mo

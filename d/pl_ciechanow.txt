@@ -1,0 +1,10 @@
+@pl_ciechanow|52.7|20.4|pl|Ciechanów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Olimpijski|h|2|55|17 Stycznia 60B|06-400|||||1
+Atena|h|3|43|Maksymiliana Marie Kolbe 76|06-400||1al|1gb||1
+Korona|h|3|13|Sienkiewicza 70A|06-400||1ev|1i3||1
+Qbatura Cafe&Hotel|h|3|11|Jana Kilińskiego 4A|06-400|||||1
+Dom Studenta PWSZ|ah|||Gabriela Narutowicza 4a|||1eo|1kg|o
+Hotel Qbatura|h||||||1eq|1oc|o
+Lofft Hotel|h||||||1df|1pe|o
+Hôtel (nom non renseigné)|h||||||1dg|1pe|mo

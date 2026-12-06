@@ -1,0 +1,16 @@
+@pl_bogaczewo|53.7|19.4|pl|Bogaczewo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Akademia Siedliska pod Lipami|mh||||||2v8|119|o
+Hotelik 51|h||||||2qs|1zz|o
+Ośrodek Wypoczynkowy "Krecik"|h||||||1kc|4vt|o
+Ośrodek Wypoczynkowy Wyspa Brzozowa|h|||300|14-300||1hk|4sd|o
+Remi|mo|||17c|82-310||32b|1bk|o
+Rybaczówka|h|||32c|11-500||21e|i2i|o
+Pensjonat "rybaczówka"|x|3|13|32c|11-500||||m|1
+Hôtel (nom non renseigné)|h||||||24s|iuh|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2wv|1pi|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2xb|1pk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||21c|i3z|mo
+Motel (nom non renseigné)|mo||||||329|1bo|mo
+Poduszka Apartamenty Kamienica|ap|||Jana Henryka Dąbrowskiego 5|||2tu|1za|mo
+Sterburta|ap||||11-513||21i|i8a|mo

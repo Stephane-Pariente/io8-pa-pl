@@ -1,0 +1,4 @@
+@pl_czarnkow|52.7|16.4|pl|Czarnków
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Lidia|h|1|19|Przemysłowa 2a|64-700||1hm|12j||1
+Gościniec Ponderosa|mh||||||1lz|16g|o

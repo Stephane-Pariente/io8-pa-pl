@@ -1,0 +1,27 @@
+@pl_cisna|49.1|22.2|pl|Cisna
+Nad Solinką|mh||40||||wz|117|o
+Dworek Cisna|mh||5|111|38-607||vf|z0|o
+Chata pod Ryczywołem|mh||4||||vp|11m|o
+Pokoje gościnne „Wilczy Jar”|mh||4||||uv|ye|o
+Wypoczywaj z Pocztą: Cisna 77|mh||3||||un|ze|o
+Agroturystyka|mh||||||vo|11b|o
+Cisna 57|mh|||57|38-607||u6|yo|o
+Dom gościnny „Bierwiono”|mh||||||v6|zf|o
+Janeczka|mh||||||va|10m|o
+Jeleni Skok|mh||||||v4|yr|o
+Magellan|mh||||||v6|10t|o
+Noclegi|mh||||||uh|z5|o
+Noclegi|mh||||||uy|zy|o
+Noclegi u Ewy|mh|||109|38-607||vi|yy|o
+Noclegi u Mirosławy|mh||||||uv|107|o
+Ośrodek Szkoleniowo-Wypoczynkowy „Wołosań”|h|||87|38-607||vz|xo|o
+Pensjonat Karnasów|mh|||48a|38-607||ul|zm|o
+Perełka|h|||105|38-607||ub|y7|o
+Pod Rożkami|mh||||||vk|zk|o
+Pokoje gościnne „Centrum”|mh||||||ud|zb|o
+Przystanek Cisna|mh||||||wb|wj|o
+Sielski Zakątek|mh||||||va|10y|o
+Szymkówka|mh|||54|38-607||ua|yv|o
+Troll|mh||||||ut|zl|o
+Willa Helena|mh|||107|38-607||vr|z9|o
+Zakątek Włóczykija|mh||||||v0|yk|o

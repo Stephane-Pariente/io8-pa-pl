@@ -1,0 +1,4 @@
+@pl_chromna|52.0|22.2|pl|Chromna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Gold|h|2|12|37|08-106||u2|1g6||1
+Chalet (nom non renseigné)|ch||||||1g0|2rm|mo

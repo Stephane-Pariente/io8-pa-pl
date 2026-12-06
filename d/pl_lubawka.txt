@@ -1,0 +1,8 @@
+@pl_lubawka|50.5|15.9|pl|Lubawka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Lubavia|h|1|22|Plac Wolności 14|58-420||1ll|rv||1
+Centrum Sportu Młodzieżowego „Lubczyk”|h|||Podlesie 12|58-420||1hk|y7|o
+Schronisko Młodzieżowe LUBAWIA|ah||||||1it|vi|o
+Zajazd MaGrani|mh||||||1mv|ss|o
+Iskierka|ch||3|Brzozowa 20|58-420||1ky|ti|mo
+Chalet (nom non renseigné)|ch||||||1hq|y8|mo

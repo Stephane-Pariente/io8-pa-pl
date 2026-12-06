@@ -1,0 +1,5 @@
+@pl_bartag|53.5|20.3|pl|Bartąg
+SAK Hotel Olsztyn|h||17|Nad Łyną 6|10-687||1rv|17h|o
+Dolina Wierzby|h||||||1j7|11z|o
+Motel Sak|mo||||||1rv|17h|o
+W Lesie|mh|||Łańska 63|10-687||1ir|16k|o

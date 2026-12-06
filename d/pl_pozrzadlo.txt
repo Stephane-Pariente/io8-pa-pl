@@ -1,0 +1,4 @@
+@pl_pozrzadlo|52.1|15.1|pl|Poźrzadło
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Nevada|h|3|107|Poźrzadło 5a/c|66-220||1ks|14b||1
+Frankówka - agroturytyka|mh|||22|66-233||1iu|14g|o

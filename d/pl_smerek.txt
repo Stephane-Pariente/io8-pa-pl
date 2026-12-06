@@ -1,0 +1,9 @@
+@pl_smerek|49.0|22.3|pl|Smerek
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Carpatia Bieszczadzki Gościniec|h|2|21|71|38-608||1ct|10o||1
+Zajazd Niedźwiadek|mh||8||||1cp|12q|o
+Bojkowa Chata|mh||4|85|38-607||1cn|11b|o
+Magiczne Bieszczady - Smerek 86|mh||2|86|38-607||1b6|yc|o
+Paweł nie całkiem święty|mh||||||1cm|12u|o
+Przystanek Smerek|mh||||||1cv|12d|o
+Ośrodek Wideta|ch|||91|38-607||1af|y6|mo

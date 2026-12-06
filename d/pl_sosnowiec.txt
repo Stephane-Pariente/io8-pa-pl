@@ -1,0 +1,19 @@
+@pl_sosnowiec|50.1|19.0|pl|Sosnowiec
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Euro Hotel|h|2|69|Władysława Broniewskiego 30|||1hu|1t6|o
+M Hotel Sosnowiec|h|3|55|199|41-208||18n|1c6||1
+Orion|h|2|54|Przyjaciół Żołnierza 5a|41-200||1ah|144||1
+Hotel Centrum|h||41|Modrzejowska 3|41-200||1d8|zg|o
+Hotel Centrum Sosnowiec|h|3|41|3|41-200|||||1
+Boutique Hotel's Sosnowiec|h|||Partyzantów 11|41-200||1b6|135|o
+Dom Górnika|h||||||161|19s|o
+Hostel Brooklyn|ah|||Plonów 5|41-214||1h6|uc|o
+Hostel Północna 61|ah|||Północna 61|41-219||1jj|184|o
+Kamienica 9|ah|||Stanisława Małachowskiego 9|41-200||1d2|10g|o
+Okrąglak Residence|mo|||Gabriela Narutowicza 59|41-200||1fq|15n|o
+Pensjonat Sielec|mh|||Gabriela Narutowicza 57|41-200||1fl|15m|o
+Tanie Noclegi|mh|||Czeladzka 14|41-205||1hq|10a|o
+Zajazd Irys|ah||||||1io|w3|o
+Apartament przy STONEHENGE|ap||||||1gj|10b|mo
+Apartamenty Europa Sosnowiec|ap||||||1cb|zc|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Księdza Piotra Ściegiennego 12|||1i1|11h|mo

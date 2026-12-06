@@ -1,0 +1,46 @@
+@pl_miedzybrodziezywieckie|49.6|19.1|pl|Międzybrodzie Żywieckie
+Apart Magnolia|mh||||||1bo|yw|o
+Bambuszek|mh||||||1c7|120|o
+Ciche Ranczo|mh||||||1c4|11a|o
+Dom Nad Isepnicą|mh||||||1cq|11x|o
+Dom pod Świerkiem|mh||||||1d4|yw|o
+Domek na Prostej|mh||||||1ar|up|o
+Gościniec Żar|mh|||Górska 60|34-312||1dr|10s|o
+Jagnię na Winie|mh|||Isepnicka 2|34-312||19y|va|o
+Karaibek|mh||||||1bd|v6|o
+Martyniak Krzysztof. Noclegi|mh||||||1bg|va|o
+Małgorzata|mh|||Energetyków 34|34-312||1bt|vj|o
+Nasza Owczarzówka|mh||||||1b0|us|o
+Niagara|h|||Isepnicka 27|34-312||1a4|wa|o
+Noclegi|mh||||||1aj|uh|o
+Noclegi Krysztof Martyniak|mh|||Kwiatowa 13|34-312||1bj|vr|o
+Noclegi z widokiem na Żar|mh||||||1ak|xj|o
+Noclegi „U Janka”|mh|||Energetyków 18|34-312||1b2|uk|o
+Pensjonat Bajka|mh||||||1c5|x0|o
+Pokoje Gościnne Lucyna Mieszczak|mh|||Beskidzka 85|34-312||1bc|yd|o
+Pokoje Gościnne Magdalena|mh|||Beskidzka 32|34-312||1ag|wk|o
+Pokoje Gościnne U Daniela|mh|||Isepnicka 7|34-312||1a0|vi|o
+Pokoje Gościnne u Beaty|mh|||Beskidzka 38|34-312||1an|wk|o
+Pokoje gościnne u Brody|mh||||||1ai|uo|o
+Radihaus & Treehaus Żar „Arkadia”|mh||||||1cv|ys|o
+Relaks|h|||Beskidzka 42|34-312||1aq|x0|o
+Słoneczny Stok|mh||||||1cs|y6|o
+U Francuza|mh||||||1bk|ym|o
+U Joli|mh|||Kwiatowa 5|34-312||1bf|vd|o
+U Marka|mh|||Szkolna 2|34-312||1ac|uh|o
+Villa U Ani|mh|||Strażacka 2|34-312||1a8|vj|o
+Willa Aleksandra|h|||Strażacka 22|34-312||1aa|wd|o
+Willa Żar|mh||||||1ff|12p|o
+Żaroowka|mh||||||1fc|132|o
+Konkelówka|ch||4||||1c7|wp|mo
+Apartament pod Leszczyną|ap||||||1br|za|mo
+Domek Jano|ch|||Beskidzka 12|34-312||1a9|vh|mo
+Domek Letniskowy w Górach|ch|||Isepnicka 1|34-312||1a2|vf|mo
+Domek Maja|ch|||Strażacka 20|34-312||1a9|w9|mo
+Domek Pod Latarnią|ch||||||1a4|vj|mo
+Domki Całoroczne Daglezja|ch||||||1by|yl|mo
+Domki Nad Potokiem|ap||||||1cb|10l|mo
+Domki Piecykowo|ch||||||1c1|w0|mo
+Góra Żar|ch|||Zielona 7|34-312||1bm|vo|mo
+Hôtel (nom non renseigné)|h||||||1ci|y9|mo
+Podwale 2|ap||||||1cy|yq|mo

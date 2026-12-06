@@ -1,0 +1,5 @@
+@pl_zatwarnica|49.1|22.4|pl|Zatwarnica
+Ośrodek wypoczynkowo-szkoleniowy|h|||15|||xz|15b|o
+Chalet (nom non renseigné)|ch||||||yz|1gi|mo
+Ośrodek Wczasowy Sękowiec|ch||||||12e|18q|mo
+W Dolinie Sanu|ap||||||10i|173|mo

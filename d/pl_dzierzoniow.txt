@@ -1,0 +1,11 @@
+@pl_dzierzoniow|50.6|16.5|pl|Dzierżoniów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+OSiR|h|1|30|Strumykowa 1|58-200|||||1
+Delta In|h|3|21|Bielawska 14|58-200||zy|17k||1
+Hotel Miodowy|h||14|Cicha 4|58-200||zv|18q|o
+Versant Dom Spa|h|4|12|Mickiewicza 16|58-200|||||1
+Argentia|h||||||va|159|o
+Villa Bergera|x|2|7|Sienkiewicza 15|58-200||||m|1
+Apartamenty Alicja|ap|||Bohaterów Getta 10|58-200||zq|16g|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||yp|130|mo
+Hôtel (nom non renseigné)|h|||Strumykowa 1|58-200||wz|13v|mo

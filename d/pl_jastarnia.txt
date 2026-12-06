@@ -1,0 +1,48 @@
+@pl_jastarnia|54.5|18.5|pl|Jastarnia
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Spa Dom Zdrojowy|h|4|58|Kościuszki 2|84-140||1jj|1es||1
+Jastarnia|h|3|42|Portowa 35|84-140||1j5|1cx||1
+Apartamenty i pokoje "Jan i Ruth"|mh||7|Sztormowa 38|84-140||1kj|18m|o
+Aga|h|||Księdza Bernarda Sychty 99|84-140||1jv|1cm|o
+Apartamenty Mistral|mh|||Polna 27|84-140||1js|1ae|o
+Apartamenty Na Plaży|mh||||||1ji|1au|o
+Apartamenty u Mariusza|mh|||Sztormowa 12|84-140||1kc|19o|o
+Dom Pod Dobrym Aniołem|mh|||Księdza Pawła Stefańskiego 31|84-140||1k3|1cl|o
+Dom wypoczynkowy Duna|h|||Wydmowa 16|84-140||1ig|1ga|o
+Drakkar|mh|||Księdza Bernarda Sychty 164|84-140||1kf|1ab|o
+Hortensja|mh|||Mariana Stelmaszczyka 13|84-140||1je|1ca|o
+Korsarz|mh||||||1j0|1bq|o
+Mario|mh|||Sztormowa 57|84-140||1kx|17v|o
+Mewa|mh|||Mariana Stelmaszczyka 6|84-140||1jl|1cb|o
+Morska Fala noclegi|mh|||Jeżynowa 23|84-140||1ks|17m|o
+Muszelka|mh||||||1kn|1ay|o
+Ośrodek Kamil|mh||||||1m4|160|o
+Pensjonat Orka|h|||Wydmowa 11|84-140||1ih|1fx|o
+Posejdon|h|||Adama Mickiewicza 5|84-140||1hi|1hn|o
+PrzystańTu|mh|||Adama Mickiewicza 69|84-140||1jl|1ba|o
+Stefania|mh|||Mariana Stelmaszczyka 12|84-140||1jh|1c4|o
+U Krysi|mh||||84-140||1ii|1fr|o
+Willa Art|mh|||Portowa 19|84-140||1j8|1cz|o
+Willa Augustyna|mh||||||1l5|18i|o
+Willa Cove|mh|||Tadeusza Kościuszki 17|84-140||1it|1e6|o
+Willa Emirad|mh||||||1k1|1bl|o
+Willa Marand|h|||Tadeusza Kościuszki 11|84-140||1iw|1ea|o
+Willa Przystań|h|||Tadeusza Kościuszki 31|84-140||1ii|1du|o
+Willa pod Sosnami|mh|||Wydmowa 19|84-140||1im|1gb|o
+willa Angela|mh|||Sztormowa 49|84-140||1ks|182|o
+Admirał|x|2|21|Ks. W. Kossak Główczewskiego 21|84-140||||m|1
+Apartamenty Busola|ap||6|Kaszubska 15|84-140||1kh|19w|mo
+BlueApart Zatoka Komfortu|ap|||Adama Mickiewicza 7|84-140||1hp|1h3|mo
+Chalet (nom non renseigné)|ch||||||1hq|1d8|mo
+Maison d'hôtes (nom non renseigné)|mh|||Plażowa 4|84-140||1kc|1cf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1j3|1cj|mo
+Maison d'hôtes (nom non renseigné)|mh|||Plac Augustyna Necla 1|84-140||1jb|1dr|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rybacka 10|84-140||1ij|1e5|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1hl|1ib|mo
+Maison d'hôtes (nom non renseigné)|mh|||Polna 25|84-140||1jt|1ab|mo
+Maison d'hôtes (nom non renseigné)|mh|||Adama Mickiewicza 4A|84-140||1hq|1hq|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1lf|17u|mo
+Molo Surf Sopot|x|1||Warecka 11|84-140||||m|1
+Pokoje Proserpina|ap|||Floriana Ceynowy 17|84-140||1j0|1dq|mo
+Willa Admirał|ap|||Księdza Wojciecha Kossak-Główczewskiego 21|84-140||1ih|1e0|mo
+Willa Dënëga|ap|||Księdza Bernarda Sychty 143|84-140||1k5|1bl|mo

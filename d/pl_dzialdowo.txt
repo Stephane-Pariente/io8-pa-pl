@@ -1,0 +1,7 @@
+@pl_dzialdowo|53.1|20.0|pl|Działdowo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel "przedzamcze"|h|3|24|Zamkowa 9|13-200||11e|1ea||1
+Hotel "wkra"|h|3|24|Zamkowa 2|13-200|||||1
+Hotel - Restauracja Varia|h|3|16|Hallera 30|13-200|||||1
+Magnolia|h||||||146|1se|o
+Varia|h|3|||||128|1dx|o

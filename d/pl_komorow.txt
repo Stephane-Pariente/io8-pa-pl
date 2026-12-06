@@ -1,0 +1,3 @@
+@pl_komorow|0|0|pl|Komorów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Przystanek Smaku|h|2|10|310|36-110|||||1

@@ -1,0 +1,12 @@
+@pl_barkocin|54.0|17.1|pl|Barkocin
+Domek 124|ch|||124|77-140||143|we|mo
+Domek 124A|ch|||124a|77-140||143|wg|mo
+Domek 124B|ch|||124b|77-140||143|wi|mo
+Domek 124C|ch|||124c|77-140||144|wk|mo
+Domek 124D|ch|||124d|77-140||144|wm|mo
+Domek 124E|ch|||124e|77-140||144|wo|mo
+Domek 124F|ch|||124f|77-140||144|wq|mo
+Domek 124G|ch|||124g|77-140||144|ws|mo
+Domek 124H|ch|||124h|77-140||144|wu|mo
+Domek 129/1|ch|||129/1|77-140||14b|vd|mo
+Maison d'hôtes (nom non renseigné)|mh||||||161|wz|mo

@@ -1,0 +1,28 @@
+@pl_muszyna|49.2|20.7|pl|Muszyna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Activa|h|3|95|Złockie 78|33-370||1cr|1dr||1
+Klimek Spa|h|4|50|Złockie 107|33-370||1a6|1fw||1
+Beata|h|3|31|Złockie 103|33-370|||||1
+Ada|mh||||||19c|1gq|o
+Baranówka|mh|||Nowa 52|33-370||18m|1gx|o
+Bieniek, Szczawnik55a|mh|||55a|33-370||1gq|19h|o
+Bukowianka|mh|||Nowa 2|33-370||17h|1gv|o
+Chata Muszyna|mh|||Grunwaldzka 74|33-370||183|1m6|o
+Domek nad Muszynką|mh||||||180|1i9|o
+Mimoza|h|||Nowa 4|33-370||17b|1gm|o
+Nowy PRL|mh|||Nowa 10|33-370||17f|1gy|o
+O W Ostrowianka|mh||||||1fp|19v|o
+Pensjonat Jaga|mh|||Jasna 4|33-370||186|1id|o
+Sklep gama Pokoje|mh||||||1es|1aa|o
+Villa Turris|mh||||||16q|1hz|o
+Willa Elka|mh|||Jasna 14|33-370||18g|1j7|o
+Willa Galicyjska|mh|||Aleja Zdrojowa 8|||160|1gj|o
+Willa Karo|mh||||||15s|1hr|o
+Willa Mera|mh|||Nowa 34|||183|1gy|o
+Willa Urocze|mh|||Nowa 12|33-370||17h|1h0|o
+Willa Vita|mh|||Zielona 16|33-370||182|1g0|o
+Irena|x|3|13|Łopata Polska 26|33-370||||m|1
+Jaga|x|3|12|Jasna 4|33-370||||m|1
+Bacówka Pttk Nad Wierchomlą|x||9|Muszyna|33-370||||m|1
+Klimek|x|4|7|Złockie 106|33-370||1a6|1fw|m|1
+Maison d'hôtes (nom non renseigné)|mh|||Zazamcze 36|33-370||186|1gp|mo

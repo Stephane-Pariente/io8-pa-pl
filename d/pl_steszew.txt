@@ -1,0 +1,5 @@
+@pl_steszew|52.1|16.5|pl|Stęszew
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Motel 2000|mo|3|32|Kościańska 89|62-060||1cc|1fv||1
+A&b|mo|2|24|Narutowicza 2|62-060|||||1
+Gościniec Taradejka|mh||||||1g0|1lq|o

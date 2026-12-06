@@ -1,0 +1,13 @@
+@pl_wegorzewo|54.0|21.6|pl|Węgorzewo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Apartamenty Żeglarskie Vęgoria|mh|||Mała 6|||1m6|12g|o
+Ośrodek Róża Wiatrów|h|||Wodociągowa 1|11-600||1hs|168|o
+Pensjonat Karczma|mh|||Ogrodowa 44|11-600||1kx|14e|o
+Piękny Brzeg|h||||||1gk|19q|o
+Slow Life Alpacas|mh|||Stręgiel 2|11-600||1m6|1o4|o
+Villa Sielanka|h|||Ruska Wieś|11-600||1lw|uv|o
+38|ch||2||||1ft|1c0|mo
+39|ch||2||||1fu|1bw|mo
+Chalet (nom non renseigné)|ch||2||||1fp|1c0|mo
+Camping Rusałka C-175|x|2||Leśna 2|11-600||||m|1
+Maison d'hôtes (nom non renseigné)|mh|||Ogrodowa 44|11-600||1kz|14d|mo

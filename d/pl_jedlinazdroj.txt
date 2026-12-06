@@ -1,0 +1,15 @@
+@pl_jedlinazdroj|50.6|16.2|pl|Jedlina-Zdrój
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Jedlinka|h|3|25|Zamkowa 2|58-330|||||1
+Kompleks Hotelarski Spa&wellness|h|3|12|Warszawska 2|58-330|||||1
+Biegun|mh|||Włościańska 11|58-330||12y|yb|o
+Charlotta|h|3|||||103|13s|o
+Kwiaty Polskie|mh|||Henryka Sienkiewicza 5|58-330||za|13k|o
+Magnolia|mh|||Kamienna 3|58-330||y2|10s|o
+Moniuszko|mh|||Stanisława Moniuszki 6|58-330||yg|10x|o
+Noclegi|mh|||Akacjowa 15|58-330||z1|14i|o
+Noclegi pod Akacjami|mh|||Akacjowa 13|||yz|14k|o
+Pensjonat Petite Charlotta|mh||||||108|13p|o
+Pensjonat Słowik|mh|||Akacjowa 19|58-330||z8|13y|o
+APARTAMENT Pod Lasem Jedlina Zdrój|ap||||||wn|140|mo
+Maison d'hôtes (nom non renseigné)|mh||||||z2|152|mo

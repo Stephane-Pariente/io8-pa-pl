@@ -1,0 +1,4 @@
+@pl_przejazdowo|54.2|18.6|pl|Przejazdowo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Gniecki|h|3|42|Kasztanowa 2|83-021||yc|14t||1
+Czarna Perła|h|3||Główna 18A|83-021||yz|143|o

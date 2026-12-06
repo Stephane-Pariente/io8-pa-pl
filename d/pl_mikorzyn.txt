@@ -1,0 +1,4 @@
+@pl_mikorzyn|52.2|18.2|pl|Mikorzyn
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Wityng Hotel|h|3|42|Mikorzyn|62-561||14b|s3||1
+Hôtel (nom non renseigné)|h|||1/26|62-561||14n|rx|mo

@@ -1,0 +1,2 @@
+@pl_prusice|51.2|16.8|pl|Prusice
+Hotel Riviera|h|2||Wrocławska 47|55-110||19w|1cm|o

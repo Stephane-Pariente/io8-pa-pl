@@ -1,0 +1,42 @@
+@pl_naleczow|49.4|18.1|pl|Nałęczów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Przepióreczka|h|3|16|1  Maja 6|24-140||ek3|vqx||1
+Poniatówka|mh||15||||el4|vt1|o
+Villa Aurelia Hotel&spa|h|3|11|Lipowa 17|24-140||15vj|sq||1
+Arche Nałęczów|h|||Spółdzielcza 4b|24-150||elk|vpv|o
+Dom Rekolekcyjny Kurii Metropolitalnej Lubelskiej|mh||||||eih|vst|o
+Dwór Nałęczowski Vitaligs SPA|h|||Słoneczna 22|24-150||em6|vqx|o
+Energetyk|h|||Bartosza Głowackiego 2|24-150||el5|vnn|o
+Gospodarstwo Agroturystyczne Atmosfera|mh||||||emv|vnx|o
+Mimoza|mh|||Grzegorza Wójcika 16|24-150||ejb|vtp|o
+Moszyńska Marianna|mh||||||el1|vqd|o
+Nemo|mh||||||15vg|sf|o
+Ormonde Resorts (Willa Gioia i Willa Różana)|h||||||eja|vrb|o
+Pod Zamczyskiem|mh||||||16v|szm|o
+Samoniówka|mh|||1 Maja 26|24-150||ej2|vr4|o
+Sanatorium "Fortunat"|h||||||ej7|vrz|o
+Sanatorium "Jesienna Rezydencja"|h||||||ej3|vrx|o
+Sanatorium Uzdrowiskowe "Ciche Wąwozy"|h||||||elx|vn1|o
+Sanatorium ZNP im. Władysława Petrykiewicza|h|||Bartosza Głowackiego 7|24-150||eli|vn3|o
+Stokrotka noclegi Nałęczów|mh|||Tadeusza Sołdka 6|24-150||emc|vof|o
+Termy Pałacowe Nałęczowianka|h|||Ignacego Paderewskiego 1|24-150||ekk|voa|o
+U Zosi|mh||||||en4|vog|o
+W Drzewach|h|||Klonowa 2|24-150||ely|vo5|o
+W krainie Alicji Wellnes & SPA (nieczynny)|h||||||emw|vrs|o
+Willa Anna Maria|mh|||Bochotnica 19a|||ejs|vux|o
+Willa Aurelia|h|||Lipowa 17|24-150||ejx|vrq|o
+Willa Faustynka|h|||Głębocznica 4C|24-150||ekx|vrw|o
+Willa Jana|h||||||ekk|vr9|o
+Willa Olimpia|h||||||ekl|vpw|o
+Willa Orle Gniazdo|h|||Kolejowa 17|24-150||elh|vqh|o
+Willa Raj|h|||Lipowa 15|24-150||ek0|vrk|o
+Willa Zofia|mh|||Bolesława Prusa 12|24-150||eji|vs9|o
+Willa Różana|x|2|7|Lipowa 8|24-140||17o|szd|m|1
+Chalet (nom non renseigné)|ch||||||erf|vr4|mo
+Domek na Wzgórzu|ap||||||196|sz0|mo
+Karpacka Chata|ap||||||18z|syz|mo
+Karpacki Dworek|ap||||||170|szf|mo
+Magnolia|ap||||||185|szb|mo
+Pokoje ze serduchem|ap||||||17h|sz2|mo
+Rymanowskie Zamczysko|ap||||||192|sz1|mo
+U Wójta|ap||||||17w|sz8|mo

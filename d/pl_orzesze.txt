@@ -1,0 +1,4 @@
+@pl_orzesze|49.9|18.6|pl|Orzesze
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Timberland|h|3|24|Rybnicka 163|43-180||1rk|13m||1
+Dwór Szczepańskich|h|||Centralna 20A|43-180||1e4|176|o

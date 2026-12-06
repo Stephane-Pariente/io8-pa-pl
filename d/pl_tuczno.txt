@@ -1,0 +1,5 @@
+@pl_tuczno|53.0|16.0|pl|Tuczno
+Pałac Wrzosy|mh||||||1t2|17x|o
+Zamek Tuczno|h||||||1gx|15v|o
+Dom Gościnny|ch|||Rzeczna 4|78-640||1g3|16m|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1h0|19p|mo

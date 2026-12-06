@@ -1,0 +1,8 @@
+@pl_kadyny|54.1|19.3|pl|Kadyny
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Kadyny Folwark Hotel & Spa|h|3|41|18|82-340||1is|1gw||1
+Hotel Srebrny Dzwon|h|3|29|31|82-340|||||1
+Apartament goscinny|mh|||59c|82-340||1jk|1fp|o
+Arkadia Kadyny|h|||33a|82-340||1iz|1fb|o
+Dom w Kadynach|mh|||45b|82-340||1j7|1fy|o
+Kadyny Apartments|mh|||37b|82-340||1j0|1fo|o

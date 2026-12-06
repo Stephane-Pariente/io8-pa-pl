@@ -1,0 +1,9 @@
+@pl_maniowy|49.3|20.1|pl|Maniowy
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zajazd Czorsztyński|mo|2|25|Ks. Antoniego Siudy 4|34-436||17m|19y||1
+Ośrodek wypoczynkowy "Centrum Pieniny"|h||||||18p|1a2|o
+U Sławka|mh|||Adama Mickiewicza 39|34-436||18y|18f|o
+Apartamenty Czorsztyn Prestige|ch||||||147|1fw|mo
+Chalet (nom non renseigné)|ch||||||14y|1ca|mo
+Chalet (nom non renseigné)|ch||||||152|1d2|mo
+Dom nad jeziorem|ch|||Księdza Antoniego Siudy 15|34-436||16i|190|mo

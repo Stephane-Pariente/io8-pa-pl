@@ -1,0 +1,5 @@
+@pl_bronislawow|51.3|19.8|pl|Bronisławów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Cks Magellan|h|3|121|Żeglarska 35/31|97-320|||||1
+Hotel Magellan|h|3|121|Żeglarska 35/31|97-320||133|s8|o
+Chalet (nom non renseigné)|ch||||||18b|sk|mo

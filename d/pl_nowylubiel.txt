@@ -1,0 +1,4 @@
+@pl_nowylubiel|52.6|21.2|pl|Nowy Lubiel
+Chalet (nom non renseigné)|ch|||Nadnarwiańska 40B|||1f1|1n4|mo
+Maison d'hôtes (nom non renseigné)|mh|||23|07-207||1co|1oi|mo
+VIP Norbiak Apartment|ch||||||1k9|1ei|mo

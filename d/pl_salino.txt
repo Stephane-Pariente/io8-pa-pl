@@ -1,0 +1,7 @@
+@pl_salino|54.5|17.8|pl|Salino
+Dworek w Salinie|mh|||Zabytkowa 9|84-250||1d9|zf|o
+Chalet (nom non renseigné)|ch||||||1e4|va|mo
+Chalet (nom non renseigné)|ch|||Jeżynowa 21|84-250||1cz|x4|mo
+Chalet (nom non renseigné)|ch|||Jeżynowa 9|84-250||1dh|xf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||13k|1ic|mo
+Motel (nom non renseigné)|mo|||20|84-250||1e0|v6|mo

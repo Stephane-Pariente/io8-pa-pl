@@ -1,0 +1,13 @@
+@pl_przeciszow|49.8|19.2|pl|Przeciszów
+Tramonto|mh||4|Przyrębska 8|32-641||1od|1j9|o
+House of Energy|mh|||Krakowska 53B|32-641||1kw|1f5|o
+Apartamenty Energylandia Zator|ch|||Podlesie 48|32-641||1nz|1cs|mo
+Chalet (nom non renseigné)|ch|||Krakowska 53B|32-641||1kx|1f3|mo
+Chalet (nom non renseigné)|ch|||Długa 8C|32-641||1mi|1ap|mo
+Chalet (nom non renseigné)|ch||||||1l6|1dt|mo
+Chalet (nom non renseigné)|ch||||||1fw|18i|mo
+Chalet (nom non renseigné)|ch||||||1kv|1eb|mo
+Chalet (nom non renseigné)|ch||||||1nx|1cr|mo
+Domki Harnaś|ch|||2a|32-641||1l5|1dv|mo
+Domki noclegowe Energylandia|ch|||Krakowska 40C|32-641||1kv|1ee|mo
+Zator House|ch|||Krakowska 71A|32-641||1ko|1jn|mo

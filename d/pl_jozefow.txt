@@ -1,0 +1,14 @@
+@pl_jozefow|50.3|15.8|pl|Józefów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Holiday Inn Warszawa Józefów|h|4|148|Telimeny 1|05-420|||||1
+BridgeHouse|mh||||||ch0|19q|o
+Chalkos Port|mh||||||cgo|1ha|o
+Józefów|h|||Leśna 1|67-100||chk|183|o
+Roztocze|mo|||Tadeusza Kościuszki 126|23-460||1ek|1jva|o
+Szkolne Schronisko Młodzieżowe w Józefowie|ah||||||1d8|1k0e|o
+Szkolne Schronisko Młodzieżowe w Józefowie|ah|||Władysława Broniewskiego 14|23-460||1dm|1k02|o
+Dom Jacka|ap||||||e6f|15ty|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ea|1jul|mo
+Maison d'hôtes (nom non renseigné)|mh||||||ciq|1av|mo
+Maison d'hôtes (nom non renseigné)|mh||||||e09|15v1|mo
+Słoneczna Kraina|ch|||Słoneczna 2a|23-460||1g6|1jwj|mo

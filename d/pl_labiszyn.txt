@@ -1,0 +1,3 @@
+@pl_labiszyn|52.8|17.8|pl|Łabiszyn
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Pod Jesiotrem|h|2|17|Zdziersk 1c|89-210||13f|xm||1

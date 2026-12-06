@@ -1,0 +1,14 @@
+@pl_zgorzelec|51.0|14.8|pl|Zgorzelec
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pawłowski|h|2|26|Reymonta 37|59-901|||||1
+Pensjonat eSENtia|mh||10||||17m|1ii|o
+Apartamenty Nyskie|ah||||||17l|1ie|o
+Dom Sportowca|h||||||14g|1ml|o
+Dom Turysty|ah||||||15d|1km|o
+Hotelik Złota Kaczka|h||||||175|1j2|o
+Nowotel Stop and Sleep|h|||Słowiańska 5|59-900||179|1rd|o
+Pensjonat Miejski|h|||Nowomiejska 1|59-900||17k|1in|o
+Villatoro Hotel|h|||Wolności 9|59-900||15c|1ka|o
+Zagroda Kołodzieja|x|3|8|Aleje Lipowe 1|59-900||||m|1
+Hôtel (nom non renseigné)|h||||||1b5|1uk|mo
+Modern|ap||||||16b|1pf|mo

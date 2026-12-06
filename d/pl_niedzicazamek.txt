@@ -1,0 +1,8 @@
+@pl_niedzicazamek|49.3|20.2|pl|Niedzica-Zamek
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Lokis|h|3|22|Cisowa 4|34-441|||||1
+Pensjonat Szczepaniakówka|mh||||||y4|vs|o
+Willa Rycerz|h|||Nad Zalewem 21|34-441||yg|ut|o
+Szczepaniakówka|x|2|19|Nad Zalewem 8|34-441||||m|1
+Chalet (nom non renseigné)|ch||||||yb|ve|mo
+Maison d'hôtes (nom non renseigné)|mh||||||xr|v3|mo

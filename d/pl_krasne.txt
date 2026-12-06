@@ -1,0 +1,7 @@
+@pl_krasne|51.2|22.8|pl|Krasne
+Resort Piaseczno|h||||||1em|1pn|o
+U Kasi|ah||||||1kf|1as|o
+Chalet (nom non renseigné)|ch||||||1j8|1b4|mo
+Chalet (nom non renseigné)|ch||||||1m8|1bp|mo
+Chalet (nom non renseigné)|ch|||3c|21-109||1mf|1ax|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1j4|1b9|mo

@@ -1,0 +1,13 @@
+@pl_tolkmicko|54.1|19.3|pl|Tolkmicko
+Pokoje Maria Małysko-Dudek|mh||8|Kościelna 1|82-340||1pa|1r2|o
+Konik Kadyny|mh||2|41|82-340||1iz|1g0|o
+Apartament Joanna|mh|||Rybacka 1|82-340||1pn|1r2|o
+Apartamenty Nadrzeczna24.pl|mh|||Nadrzeczna 24|82-340||1p6|1rz|o
+Bed & Breakfast|mh|||Morska 2A|82-340||1qu|1ts|o
+Domek Motyla Noga|mh|||Królewiecka 13|82-340||1om|1sp|o
+Kliwia|mh|||Przybytowska 1|82-340||1o3|1r3|o
+Kulik. Domki letniskowe|mh|||Morska 11|82-340||1p8|1pv|o
+Kwatery prywatne Janina & Andrzej Podgórscy|mh|||Jana Ignacego Działyńskiego 1|82-340||1nm|1rm|o
+Noclegi|mh|||Sportowa 10|82-340||1ny|1qo|o
+Sami swoi|mh||||||1pq|1qf|o
+Appartement touristique (nom non renseigné)|ap||||||1pr|1rz|mo

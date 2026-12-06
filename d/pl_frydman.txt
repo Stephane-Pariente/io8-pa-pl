@@ -1,0 +1,7 @@
+@pl_frydman|49.3|20.1|pl|Frydman
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pokoje U Haliny|mh||4|Długa 2|34-435||16t|ye|o
+Trzy Korony|h||||||14i|z2|o
+Tajemniczy Ogród|x|3|16|Jana Pawła II 31|34-435||14o|ys|m|1
+Chalet (nom non renseigné)|ch|||Jana III Sobieskiego 82|34-435||13t|111|mo
+Domki Dolina Dunajca|ch|||Jana III Sobieskiego 82|34-435||13q|111|mo

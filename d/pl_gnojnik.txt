@@ -1,0 +1,4 @@
+@pl_gnojnik|49.7|20.5|pl|Gnojnik
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel I Gospoda Tadeusz|h|3|24|Uszew 502|32-864||1m9|su||1
+Maison d'hôtes (nom non renseigné)|mh||||||1in|17f|mo

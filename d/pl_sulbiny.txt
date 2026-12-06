@@ -1,0 +1,4 @@
+@pl_sulbiny|51.7|21.5|pl|Sulbiny
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel & Restauracja "SULBIN"|h|3|18|Bitumiczna 2|08-400|||||1
+Sulbin|h|||Bitumiczna 2|08-400||1am|14a|o

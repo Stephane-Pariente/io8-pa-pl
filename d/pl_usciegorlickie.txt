@@ -1,0 +1,9 @@
+@pl_usciegorlickie|49.3|20.9|pl|Uście Gorlickie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Jaśmin|h|3|26|Regietów 28|38-315|||||1
+Agroturystyka Wikada|mh||||38-315||1ou|1uu|o
+Chata za wsią|mh||||||1s2|1zh|o
+Końska Dolina|h|||Izby k. Krynicy Zdrój|38-313||122|1b9|o
+Osada Turystyczna Dębowy Jar|mh||||||1mb|20m|o
+Polana Radwanówka|mh||||||1rv|1wa|o
+Hyża|x|1||Zdynia 80|38-315||||m|1

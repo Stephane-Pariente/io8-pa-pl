@@ -1,0 +1,5 @@
+@pl_wysokawies|53.4|19.8|pl|Wysoka Wieś
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Spa Dr Irena Eris Wzgórza Dylewskie|h|5|88|22|14-100|||||1
+Dr Irena Eris SPA|h|||22|14-100||13z|13c|o
+Dylewianka|mh|||9|14-100||15f|11h|o

@@ -1,0 +1,8 @@
+@pl_zory|49.8|18.5|pl|Żory
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Alto|h|2|54|Huloki 1|44-240|||||1
+Texas|h|3|41|katowicka 24|44-240|||||1
+Kameleon|h|3|26|Boryńska 7|44-240|||||1
+VIVI Residence Apart Hotel|h||12|Promienna 6/10|44-244||1rc|1g7|o
+Hotel "Cyprianówka"|h||||||1jg|1ix|o
+Willa 72|h||||||1w3|1h4|o

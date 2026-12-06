@@ -1,0 +1,161 @@
+@pl_wladyslawowo|53.7|18.2|pl|Władysławowo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Gwiazda Morza|h|4|88|Hryniewieckiego 12a|84-120|||||1
+Pekin|h|3|42|Niepodległosci 14|84-120||8f3|1l0||1
+Paleo|mh||36|Wyzwolenia 86|84-120||8fv|1ik|o
+Villa Dominik|mh||30|Brzozowa 20|84-120||8hk|1jp|o
+Rigga|h|3|26|Hercerska 7|84-120||8hl|1gz||1
+Rejs|h|3|22|Hryniewieckiego 4|84-120||8hl|1k3||1
+Dom Kuracyjny Messa|h|3|21|Niepodległości 10|84-120|||||1
+Wynajem pokoi LECH|mh||16|Augustyna Necla 34|84-120||8do|1lg|o
+Nadmorska Perła|mh||8|Wyzwolenia 60|84-120||8fq|1j0|o
+Sea Gull|mh||8|Antoniego Abrahama 7|84-120||8gs|1lm|o
+Apartamenty Pomorskie|mh||4|Antoniego Abrahama 8A|84-120||8gs|1li|o
+Agat|mh|||Brzozowa 13|84-120||8h6|1ke|o
+Agata|mh|||Brzozowa 23|84-120||8hf|1jr|o
+Akord Pokoje Gościnne|mo|||Janiny Porazińskiej 4|84-120||8cw|1kc|o
+Akwarium|mh|||Morska 32G|||8hg|1kk|o
+Albatros|mh|||Spokojna 26|||8he|1jd|o
+Alicja|mh|||Spokojna 18|||8hc|1jk|o
+Am Meer|mh|||Jachtowa 5|84-120||8gi|1fh|o
+Anastazja|mh||||||8e7|1kf|o
+Anna|mh|||Brzozowa 19|84-120||8hd|1jx|o
+Apartamenty Morze i Sztuka|mh|||Franciszka Fenikowskiego 6|84-120||8dp|1kt|o
+Apartamenty Wojnarowski|mh|||Droga Chłapowska 40|84-120||8fr|1fl|o
+Aster|mh|||Spokojna 13|84-120||8h5|1jo|o
+Bałtyk|mh|||Kolejowa 5|84-120||8gp|1k1|o
+Bell|mh|||Rybacka 16|||8gq|1lh|o
+Bibianna|mh|||Rybacka 18|84-120||8gt|1le|o
+Bogusz|mh|||Admirała Józefa Unruga 19|84-120||8fi|1hx|o
+Bonanza|mh||||||8fo|1l6|o
+Bursztyn|mh|||Spokojna 17|||8h7|1jj|o
+Cetniewo Oleńka|mh|||Cetniewska 15|84-120||8h4|1h4|o
+Cyprys|mh|||Pułkownika Stanisława Dąbka 3|84-120||8fu|1hz|o
+Dom Przy Lesie|mh|||Droga Chłapowska 34|84-120||8fs|1fp|o
+Domki Bałtyckie|mh||||||8do|1gj|o
+Domki Zatoka Mew|h||||||8eg|1gg|o
+Domki całoroczne DAWID - Urszula Kropa|mh||||||8dp|1gx|o
+Doris|mh|||Źródlana 26|84-120||8ex|1mv|o
+Eda|mh|||Kontradmirała Włodzimierza Steyera 18|84-120||8fl|1hx|o
+Ela|mh|||Profesora Michała Siedleckiego 2|84-120||8g2|1ks|o
+Elsta Vita|mh|||Cetniewska 21|84-120||8gx|1gn|o
+Ewelina|mh||||||8fm|1l6|o
+Family Inn|mh|||Brzozowa 21|84-120||8he|1ju|o
+Filip|mh|||Rybacka 14|||8gp|1lh|o
+Franek|mh|||Kolejowa 3|84-120||8gn|1jz|o
+Grandial|mh||||||8g7|1ig|o
+Grażyna|mh||||||8fk|1km|o
+Hallerowo|mh|||Spokojna 22|84-120||8hd|1ji|o
+Ibiza|mh||||||8hd|1hz|o
+Ika|mh|||Brzozowa 5|||8h3|1kn|o
+Impresja|mh||||||8h2|1ke|o
+Jantar|mh|||Obrońców Helu 14|||8h2|1jg|o
+Jantar|mh|||Generała Józefa Hallera 9|84-120||8fz|1l3|o
+Jasny Brzeg|mh|||Błękitnej Armii 13|84-120||8gc|1j0|o
+Jessica|mh|||Księdza Kazimierza Merkleina 16|||8gy|1iz|o
+Joanna|mh|||Nawigacyjna 3|84-120||8g6|1f7|o
+Jolanta|mh|||Brzozowa 35|||8hl|1jc|o
+Jolanta|mh|||Długa 18A|84-120||8hl|1gr|o
+Jollero|mh|||Morska 22|||8h4|1k6|o
+Kaju|mh|||Zawiszy 13|84-120||8hm|1er|o
+Katarzyna|mh|||Morska 24|||8h5|1k8|o
+Klif|mh|||Obrońców Helu 11|84-120||8h0|1jc|o
+Koja|mh|||Brzozowa 11|||8h5|1kk|o
+Korweta|mh||||||8g0|1li|o
+Kotwica Park|mh||||||8dp|1jo|o
+Krystyna|mh|||Długa 18A|84-120||8hm|1gr|o
+Latarnik|mh||||||8hb|1j8|o
+Lazur|mh|||Morska 10|84-120||8gq|1js|o
+Lewada|mh|||Błękitnej Armii 2|||8gg|1jr|o
+Lucyna i Mirek|mh|||Antoniego Abrahama 6|84-120||8gr|1ln|o
+Magdalena|mh|||Źródlana 24|84-120||8ev|1mq|o
+Marek Lieder|mh||||||8fm|1kl|o
+Maria|mh|||Brzozowa 19a|84-120||8hd|1jw|o
+Morska Fala|mh||||||8gz|1jp|o
+Neptun|mh|||Spokojna 1|84-120||8gx|1kc|o
+Oleńka|mh|||Księdza Kazimierza Merkleina 2|||8gn|1ju|o
+Otylia|mh|||Spokojna 10|84-120||8h7|1jx|o
+Pati|mh||||||8dv|1kt|o
+Pensjonat Daria|mh|||Kontradmirała Włodzimierza Steyera 11|84-120||8fo|1hy|o
+Perełka|mh||||||8fi|1km|o
+Perła|mh||||||8hb|1iq|o
+Pod Brzózką|mh|||Jachtowa 3|84-120||8gh|1ff|o
+Pokoje Gościnne "Julia"|mh|||Pułkownika Stanisława Dąbka 22|84-120||8fq|1ib|o
+Pokoje Gościnne AMBASADOR|mo||||||8ei|1md|o
+Pokoje Tatiana|mh|||Droga Swarzewska 1|84-120||8dp|1h4|o
+Pokoje gościnne "Spokojna Przystań u Liliany"|mo|||Geodetów 40|||8ct|1n3|o
+Pokoje gościnne Olena|mh|||Kontradmirała Włodzimierza Steyera 16|84-120||8fl|1hw|o
+Rades Dom Wczasowy|mh||||||8d8|1m6|o
+Relin|mh|||Brzozowa 25|84-120||8hg|1jp|o
+Rodzinna Przystań|mh|||Augustyna Dettlaffa 10|84-120||8ej|1la|o
+Samoschwał|mh|||Morska 32F|||8hf|1kj|o
+Sand Apartments|h|||Marii Konopnickiej 2|84-120||8d3|1j3|o
+Skałka|mh|||Gawędy 2|84-120||8ho|1fr|o
+Sonata|mh|||Spokojna 14|84-120||8h9|1js|o
+Stocki|mh|||Antoniego Abrahama 4A|84-120||8go|1lq|o
+Sun & Snow|mh|||Kuracyjna 5|84-104||8pj|x3|o
+Słoneczne|mh|||Kontradmirała Włodzimierza Steyera 13|84-120||8fo|1hz|o
+Słoneczne Kwatery|mh||||||8ez|1mu|o
+Tamara|mh||||||8ha|1j7|o
+Teresa|mh|||Księdza Kazimierza Merkleina 10|||8gv|1j6|o
+Titanic|h|||Niepodległości 16|||8f3|1kk|o
+Trapez|mh|||Spokojna 15|84-120||8h7|1jm|o
+U Anioła|mh|||Admirała Józefa Unruga 13|84-120||8fi|1hs|o
+U Bulisa|mh|||Droga Chłapowska 33A|84-120||8ea|1gl|o
+Velaves|mh||||||8ha|1kt|o
+Ventus|mh|||Kolejowa 11|||8gy|1kl|o
+Villa Luna|mh|||Stanisława Przybyszewskiego 25a|84-120||8e1|1iq|o
+Villa na Pokładzie|mh|||Pokładowa 6|84-120||8gi|1ex|o
+Wela|mh|||1000-lecia Państwa Polskiego 15|||8gc|1ky|o
+Weronika|mh|||Sportowa 10|||8hf|1in|o
+Willa Adek|mh|||Pokładowa 4|84-120||8gg|1ey|o
+Willa Alicja|mh|||Błękitnej Armii 11|84-120||8gd|1j4|o
+Willa Aura Mare|h|||Czwartaków 2|84-120||8hm|1ga|o
+Willa Dwie Mewy|mh|||Droga Swarzewska 30|84-120||8de|1gy|o
+Willa Kinga|mh|||Pokładowa 7|84-120||8gj|1es|o
+Willa Necel|mh|||Księdza Kazimierza Merkleina 14|||8gx|1j1|o
+Willa Oceania|mh|||Droga Chłapowska 24|84-120||8e6|1gx|o
+Willa Pomorzanka|mh||||||8f5|1lq|o
+Willa Prima|h|||Augustyna Rietza 3|84-120||8cx|1kt|o
+Willa Trawers|mh|||Pokładowa 9|84-120||8gm|1er|o
+Willa Wiktoria|mh|||Rybacka 10|||8gm|1ln|o
+Willa Wiola|mh|||Droga Chłapowska 32A|84-120||8fp|1fi|o
+Willa Woźniak|mh|||Władysława Reymonta 5;7|84-120||8ds|1is|o
+Willa Zofia|mh|||Brzozowa 16|||8hh|1jz|o
+Willa Łucja|mh||||||8h1|1ji|o
+Zawoja|mh|||Morska 12|84-120||8gs|1jt|o
+Ziemianka|mh|||Obrońców Helu 10|||8h0|1jl|o
+Zorza|mh|||Żytnia 27|84-120||8ea|1jo|o
+pokoje u Czecha|ah|||Żytnia 9a|84-120||8ep|1ju|o
+u Mietka|mh||||||8f0|1mg|o
+u Zofii|mh|||Obrońców Helu 8|||8gz|1jo|o
+willa Maria II|mh|||Gdyńska 5|84-120||8cu|1kz|o
+Luan|x|3|32|1000-lecia Państwa Polskiego 2B|84-120||8f3|1lf|m|1
+Wojciech|x|1|25|Łąkowa 5|84-120||19y|11m3|m|1
+Dwa Morza|ap||4|Generała Józefa Hallera 15/15|84-120||8g0|1ls|mo
+Alexa|x|4||Żeromskiego 44|84-120||||m|1
+Apartament Hugo|ap||||84-120||8g4|1md|mo
+Chalet (nom non renseigné)|ch||||||8if|1gf|mo
+Drewniany Domek|ch|||Marii Konopnickiej 6a|84-120||8cz|1j0|mo
+Kaper|x|3||Droga Helska|84-120||8bb|1z6|m|1
+Maison d'hôtes (nom non renseigné)|mh|||Geodetów 28|84-120||8cs|1mo|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rzemieślnicza 28|84-120||8e0|1jt|mo
+Maison d'hôtes (nom non renseigné)|mh||||84-120||8gu|1k2|mo
+Maison d'hôtes (nom non renseigné)|mh|||Hryniewieckiego 1|84-120||8ho|1jt|mo
+Maison d'hôtes (nom non renseigné)|mh|||Gawędy 14|84-120||8hk|1f9|mo
+Maison d'hôtes (nom non renseigné)|mh|||Cetniewska 12|84-120||8h5|1gw|mo
+Maison d'hôtes (nom non renseigné)|mh|||Drogowców 2|84-120||8ib|1gl|mo
+Maison d'hôtes (nom non renseigné)|mh|||Trałowa 28|84-120||8gm|1ed|mo
+Maison d'hôtes (nom non renseigné)|mh||||||8g0|1l2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||8h9|1jz|mo
+Maison d'hôtes (nom non renseigné)|mh||||||8aw|1zu|mo
+Maison d'hôtes (nom non renseigné)|mh||||||88t|267|mo
+Maison d'hôtes (nom non renseigné)|mh||||||8gc|1ib|mo
+Maison d'hôtes (nom non renseigné)|mh|||Obrońców Helu 29|84-120||8h9|1il|mo
+Maison d'hôtes (nom non renseigné)|mh|||Męczenników Wielkiej Wsi 15|84-120||8eh|1me|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ratowników Morskich 8|84-120||8fj|1m4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||8do|1fv|mo
+Maison d'hôtes (nom non renseigné)|mh||||||8gf|1kb|mo
+Pokoje Gościnne Justyna|ap|||Męczenników Wielkiej Wsi 22|84-120||8e5|1mr|mo
+Sun & Fun Pokoje|ap|||Stanisława Przybyszewskiego 48|84-120||8e6|1ig|mo
+Zatoka Fok|ch||||||8dv|1fx|mo

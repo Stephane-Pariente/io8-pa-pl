@@ -1,0 +1,28 @@
+@pl_plock|52.4|19.5|pl|Płock
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Best Western Hotel Petropol ***|h||83|Aleja Stanisława Jachowicza 49|09-400||15g|1h7|o
+Petrochemia|h|2|80|3 Maja 33|09-402||14l|1kw||1
+Hotel Starzyński|h|4|57|Piekarska 1|09-400||13o|1fl|o
+Czardasz|h|4|48|Dobrzyńska 62B|09-400||1aq|16b||1
+Płock|h|3|48|al. Jachowicza 48|09-400||15h|1i8||1
+Green Hotel Płock|h|3|33|Dworcowa 46|09-402|||||1
+Tumski|h|4|26|Piekarska 9|09-400||13x|1f9||1
+Hotel Otoliński|h|1|25|Otolińska 29B|09-407||167|1rv||1
+Hotel 1|h|3|18|Chopina 28|09-400|||||1
+Hotel Herman|h|4|18|Sienkiewicza 30|09-400||14a|1hm||1
+Willa Adriana|h|3|16|Kazimierza Wielkiego 13|09-400||14l|1en||1
+Hotel - 24|h|2|12|Graniczna sty-51|09-410|||||1
+Hotel Amore Płock|h||11||||190|13r|o
+Arkadia|h|2||Różana 46|09-402||11g|1py|o
+Duszka Hostel|ah|||Kalinowa 45|09-402||121|1qs|o
+Gosciniec|h||||||151|1kl|o
+Green Hotel|h|||Dworcowa 46|09-402||16c|1n1|o
+Hostel Kamienica|ah|||Tumska 16|09-402||14i|1hh|o
+Motelik Olimpia|mo|||Dworcowa 46|09-402||16m|1mg|o
+Motyl 60|mo|||Graniczna 53b|09-407||12w|1t5|o
+Villa 17|mo|||Fryderyka Chopina 17|||17k|1l3|o
+Zajazd Rybaki|h|||Mostowa 5/7|09-402||12d|1hl|o
+Dom biskupi|ap||||||13j|1gg|mo
+Motel (nom non renseigné)|mo||||||z6|2a2|mo
+Nowy Rynek 10|ap|||Nowy Rynek 10|||14z|1hu|mo
+W64|ap|||Wyszogrodzka 64|09-402||12l|1pl|mo

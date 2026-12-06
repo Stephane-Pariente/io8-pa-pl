@@ -1,0 +1,6 @@
+@pl_konskie|51.0|20.2|pl|Końskie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Łuczyński|h|1|25|Warszawska 24|26-200||1hr|1lt||1
+Hotel Arkadia|h|3|15|Warszawska 49A|26-200||1k4|1mb||1
+Hotel w Modliszewicach|h|||Piotrkowska 30|26-200||1kz|1bm|o
+Markiz|h||||||1i1|1ed|o

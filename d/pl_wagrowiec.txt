@@ -1,0 +1,7 @@
+@pl_wagrowiec|52.1|16.7|pl|Wągrowiec
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pietrak|h|4|42|Kościuszki 47|62-100||5ip|3vc||1
+Jamajka|h|3|27|Kcyńska 129|62-100||5lj|448||1
+Wielspin|h|3||Jeziorna 16|62-100||1h9|16e||1
+Łowisko Nad Rozlewiskiem|mh||||||5co|4bw|o
+Ośrodek Sportu I Rekreacji|x|2||Kościuszki 59|62-100||||m|1

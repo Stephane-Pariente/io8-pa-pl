@@ -1,0 +1,6 @@
+@pl_krapkowice|50.3|17.8|pl|Krapkowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zamkowy Młyn|h|3|25|Młyńska 3|47-300||1bz|1ar||1
+Dom Wypoczynkowy Sportowiec|ah|||Jana Kilińskiego 3|47-303||1h0|18e|o
+Apart Home Tel|ap||||||1cp|1al|mo
+Chalet (nom non renseigné)|ch||||||19u|165|mo

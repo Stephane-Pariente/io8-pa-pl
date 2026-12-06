@@ -1,0 +1,11 @@
+@pl_suchedniow|50.9|20.7|pl|Suchedniów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Paradiso|h|3|110|Harcerska 12|26-130||1af|13e||1
+Świętokrzyski|h|2|38|Słowackiego 1|26-130||144|11o||1
+Stary Młyn|h|3|15|Berezów 2|26-130|||||1
+Hotel Resident|h|||Bugaj 5A|26-130||15l|13f|o
+Park Hostel|ah|||Berezów 76D|26-130||z7|11u|o
+Apartamenty Pasternik 7|ap|||Pasternik 7|26-130||134|136|mo
+Hôtel (nom non renseigné)|h||||||1aj|13f|mo
+Nr 140|x|3||Ogrodowa 11|26-130||||m|1
+Złoty Kruk|ch||||||15h|wc|mo

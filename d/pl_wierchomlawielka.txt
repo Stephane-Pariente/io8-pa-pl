@@ -1,0 +1,4 @@
+@pl_wierchomlawielka|49.3|20.6|pl|Wierchomla Wielka
+Gospodarstwo agroturystyczne NA ZAKRĘCIE Wierchomla Wielka|mh||||||xu|1fc|o
+Nasza Gazdówka|mh|||54|33-350||10d|1f0|o
+Wiktorowa Chata|ah|||105|33-350||vh|1b2|o

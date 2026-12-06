@@ -1,0 +1,4 @@
+@pl_chlopkow|50.6|22.7|pl|Chłopków
+Agroturystyka "Pod lipą"|mh||5|47|23-440||u1|wl|o
+Gospodarstwo agroturystyczne "Siedlisko"|mh|||90|||vo|x9|o
+Niebieska Chatka|mh||||||13g|1h5|o

@@ -1,0 +1,19 @@
+@pl_mierzyn|52.5|14.2|pl|Mierzyn
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Nord|h|2|26|Lubieszyńkska 1|72-002|||||1
+Julian|h|3|24|Welecka 1|72-006||75u|24a||1
+Agroturystyka U Dyzia|mh||||||80d|125|o
+Internat przy Zespole Szkół Ogólnokształcących nr 4|ah||||||7cv|27z|o
+Jantar Resort|h|1|||||7cy|287|o
+Leśne Ranczo agroturystyka|mh||||||18m|c95|o
+Pałac Rajkowo|h||||||6x6|23w|o
+Pałac Wiejce|h||||||142|c0f|o
+Pokoje gościnne "Na Słonecznej"|ah||||||7hq|1x5|o
+Ranczo Lake Chill|mh||||||xz|cpw|o
+Restauracja – Hotel Nord|h|||Lubieszyńska 1|72-006||76r|1z3|o
+Chalet (nom non renseigné)|ch||||||zl|ct8|mo
+Chalet (nom non renseigné)|ch|||180d|64-400||zn|cu7|mo
+Chalet (nom non renseigné)|ch||||||zz|cts|mo
+Internat Garnizonowy nr 4|ap|||Waleriana Łukasińskiego|||79s|28c|mo
+Las Vegas|ch||||||138|cge|mo
+Paweł|ch||||72-006||784|210|mo

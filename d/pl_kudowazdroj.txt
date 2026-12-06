@@ -1,0 +1,64 @@
+@pl_kudowazdroj|50.3|16.1|pl|Kudowa-Zdrój
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Verde Montana|h|4|122|1 MAJA 25a|57-350|||||1
+Kudowa|h|4|63|Buczka 16|57-350||135|12k||1
+Gwarek|h|2|52|Słowackiego 10|57-350|||||1
+Adam & Spa|h|3|48|LUBELSKA 1a|57-350||13k|15x||1
+Villa Carmen|mh||36|Juliusza Słowackiego 8|||137|13p|o
+Ośrodek Wypoczynkowy "Góry Stołowe"|mh||32||||16q|1b4|o
+Willa Polka|mh|3|32|1 Maja 20|57-350||13p|15w|o
+Spa Scaliano Hotel & Restaurant|h|3|30|Generała Władysława Sikorskiego 6|57-350||13l|16a|o
+Amalia|h|3|24|Zdrojowa 35|58-350||13e|134||1
+Paria Spa|h|2|24|Warszawska 3|57-350||13b|15b||1
+Pensjonat Akacja|mh|3|23||||134|14p|o
+Pensjonat Nad Potokiem|mh|2|22|Nad Potokiem 26|57-350||125|126|o
+Willa Krokus|mh||20||||13z|16s|o
+Hotel Rydz|h|2|18|Generała Władysława Sikorskiego 12|57-350||13h|16j|o
+Amalia|h|3|17|Zdrojowa 35|57-350||13e|134||1
+Amalia|h|3|17|Zdrojowa 35|57-350||13e|134||1
+Willa Szwajcarka|mh||12||||12x|16w|o
+St.george|h|3|11|Kościuszki 180|57-350||1b2|1bm||1
+Zajazd Karłów|h||11|8b|57-350||1cs|1u6|o
+APARTAMENTY Kudowa Zdrój - Słone|mh|||Słone 33|57-350||11i|x8|o
+Agat|h||||||12w|148|o
+Apartament Aleksandra|h||||||129|11q|o
+Apartamenty Miranda|h||||||uk|y9|o
+Domek Pod Orzechem|mh||||||10n|12r|o
+Domki Cisza i Spokój|mh|||Bolesława Chrobrego 11A|57-350||15r|115|o
+Emilio|mh|||Leśna 40|57-350||142|181|o
+Hotel Spa & Wellness Verde Montana 4*|h|||1 Maja 25a|57-350||13w|15r|o
+Kwatery Prywatne|ah|||Leśna 17|57-350||13l|17l|o
+La Park|h||||||130|15t|o
+Lawendowa Kudowa|mh|||Bolesława Chrobrego 47B|57-350||16n|13d|o
+Monti|mh|||Turystyczna|57-350||148|178|o
+Noclegi u Kasi|mh||||||10m|12n|o
+Orion|h|||Aleja Jana Pawła II 2|57-350||13h|133|o
+Ośrodek Wypoczynkowy Wrzos|mh|||1 Maja 52|57-350||14p|19u|o
+Pod Makiem|mh|||Leśna 7|57-350||13e|17a|o
+Pokoje Gościnne Beata|mh||||||12c|11l|o
+Villa Elizabeth|mh|||Pogodna 14|57-350||139|12o|o
+Villa Kaprys|mh|||Generała Władysława Sikorskiego 2|57-350||13r|165|o
+Villa Marta|h|||Kombatantów 8|||12x|14u|o
+Villa Pigmalion|mh|||Spacerowa 4|57-350||13l|17c|o
+Villa Venus|mh|||Warszawska 5|57-350||139|15d|o
+Willa Antica|h||||||135|131|o
+Willa Brygida|mh||||||13f|16r|o
+Willa Diament|mo|||Pogodna 7|57-350||12y|12g|o
+Willa Dunajec|mh|||Słoneczna 14|57-350||12h|15i|o
+Willa Jagoda|mh|||Leśna 9|57-350||13e|17e|o
+Willa Lawenda|mh|||Słoneczna 12|57-350||12r|155|o
+Willa Marysieńka|mh||||||13m|14p|o
+Willa San Remo|mh||||||135|14w|o
+Willa Sanssouci|h|||Pogodna 3|57-350||139|12t|o
+Willa Sudety|mh|||Zdrojowa 32|57-350||134|137|o
+Willa Zuzanna|h|||Zdrojowa 33|57-350||13b|133|o
+Akacja|x|3|21|Kombatantów 5|57-350||||m|1
+Apartamenty u Harrego II|ap||6|Słone 112C|57-350||12b|tc|mo
+Apartamenty u Harrego|ap||2|Słone 112B|57-350||12e|th|mo
+Chalet (nom non renseigné)|ch||||||12n|119|mo
+Domki w Górach Stołowych|ch||||||182|1cy|mo
+Hôtel (nom non renseigné)|h|||1 Maja 25a|57-350||13z|15q|mo
+Jula apartamenty w Kudowie|ch|||Tadeusza Kościuszki 73B|57-350||17c|15l|mo
+Maison d'hôtes (nom non renseigné)|mh||||||10x|105|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16l|134|mo
+Pokoje Gościnne "Pod Lwami"|ap||||||12q|11m|mo

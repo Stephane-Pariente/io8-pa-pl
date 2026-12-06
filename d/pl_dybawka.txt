@@ -1,0 +1,6 @@
+@pl_dybawka|49.6|22.5|pl|Dybawka
+Agroturystyka Elżbieta Motyl|mh||24|Przemyska 10|37-741||1di|1ft|o
+Agroturystyka Robert Chrobak|mh||||37-741||1d9|1g6|o
+Dwór Wapowce|h||||||1l6|1at|o
+Lipscy|mh|||Parkowa 1|37-741||1cw|1gw|o
+Maison d'hôtes (nom non renseigné)|mh|||Przemyska 8|37-741||1df|1g0|mo

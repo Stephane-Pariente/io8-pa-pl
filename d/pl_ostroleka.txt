@@ -1,0 +1,16 @@
+@pl_ostroleka|52.9|21.4|pl|Ostrołęka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Elba|h|3|33|al. Wojska Polskiego 30|07-410|||||1
+Inter|h|3|30|Partyzantów 1|07-401|||||1
+Hotel "Nad Narwią" Grażyna Macierakowska|h|2|10|Wioślarska 2|07-410|||||1
+Agrotyrystyka Zacisze Ułańskie|mh||||||12p|16u|o
+Hotel MOSiR|h|2||Wincentego Witosa 1|||1fw|1g1|o
+Hotel Pielęgniarek|h|||Aleja Jana Pawła II 120|07-410||19z|1hj|o
+Hotelik Ostrołęka|h||||||1f0|1bk|o
+Korona|h||||||1fn|sw|o
+Nad Narwią|h|||Wioślarska 2|07-410||1gg|1ag|o
+Relax|h||||||1gh|1az|o
+Starówka pokoje hotelowe|h||||||1ex|1bj|o
+Wioletta. Pensjonat. Hotel, Restauracja|h|||Rolna 29|||18q|1ff|o
+Wioletta|x|4|11|Rolna 31|07-410||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1n1|1zq|mo

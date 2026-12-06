@@ -1,0 +1,6 @@
+@pl_nowerumunki|52.3|19.5|pl|Nowe Rumunki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Dębowa Góra Active & Spa|h|3|49|sty-40|09-520||1dl|16a||1
+Ośrodek rehabilitacyjny i wypoczynkowy "Leśny Zakątek"|h||||||19s|1fh|o
+Zajazd Biały Dom|mh||||||1ev|17b|o
+Maison d'hôtes (nom non renseigné)|mh||||||19t|1f6|mo

@@ -1,0 +1,6 @@
+@pl_bytow|54.0|17.3|pl|Bytów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dana|h|2|10|Derdowskiego 1|77-100||1a1|1g3||1
+Centrum UŁAN SPA|h|3||Tartaczna 10|77-100||1ba|1dr|o
+Hôtel (nom non renseigné)|h|||Sportowa 2|77-100||1d2|1f4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1in|1pt|mo

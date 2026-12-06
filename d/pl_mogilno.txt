@@ -1,0 +1,7 @@
+@pl_mogilno|52.5|17.7|pl|Mogilno
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Restauracja Heaven|h|2|15|Chabsko 32|88-300|||||1
+Hotel Mogilno|h|2|12|Adama Mickiewicza 42|88-300||19b|20v|o
+Ośrodek Sportu i Rekreacji Dworek Gozdawa|h||||||13t|1np|o
+Chalet (nom non renseigné)|ch||||||1dk|1dd|mo
+Chalet (nom non renseigné)|ch||||||1dh|1bw|mo

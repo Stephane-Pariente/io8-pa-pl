@@ -1,0 +1,4 @@
+@pl_kopiec|50.6|21.2|pl|Kopiec
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Agroturystyka "Pod Lipą"|mh||||||139|tc|o
+Cyrkon|x|3|18|Kopiec 1|27-570||uf|y4|m|1

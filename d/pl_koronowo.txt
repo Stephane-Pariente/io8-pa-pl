@@ -1,0 +1,28 @@
+@pl_koronowo|53.2|17.8|pl|Koronowo
+OW Exploris|mh||||||13m|1co|o
+OW Polonez|mh|||Okoniowa 3|86-010||13q|1b6|o
+OW Promenada|mh||||||13s|1cf|o
+OW Żagiel|mh||||||13u|1c3|o
+Chalet (nom non renseigné)|ch||||||1mr|151|mo
+Chalet (nom non renseigné)|ch||||||145|1c1|mo
+Chalet (nom non renseigné)|ch||||||13t|1bn|mo
+Chalet (nom non renseigné)|ch||||||13h|1b7|mo
+Chalet (nom non renseigné)|ch||||||13z|1d2|mo
+Chalet (nom non renseigné)|ch||||||129|1br|mo
+Chalet (nom non renseigné)|ch||||||132|1bp|mo
+Chalet (nom non renseigné)|ch||||||13n|1am|mo
+Chalet (nom non renseigné)|ch||||||13l|1cw|mo
+Chalet (nom non renseigné)|ch||||||13f|1bt|mo
+Chalet (nom non renseigné)|ch||||||140|1b3|mo
+Chalet (nom non renseigné)|ch||||||133|1ay|mo
+Chalet (nom non renseigné)|ch||||||12k|1bd|mo
+Chalet (nom non renseigné)|ch||||||12r|1cd|mo
+Chalet (nom non renseigné)|ch||||||136|1ch|mo
+Maison d'hôtes (nom non renseigné)|mh||||||13m|1cc|mo
+Maison d'hôtes (nom non renseigné)|mh||||||13r|1bk|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wypoczynkowa 20|86-010||142|1c5|mo
+Maison d'hôtes (nom non renseigné)|mh||||||138|1c9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||13v|1cy|mo
+Maison d'hôtes (nom non renseigné)|mh|||Aleja Jana Pawła II 39|86-010||12d|1c6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||149|1d2|mo
+OW Relaks|ch||||||13o|1bf|mo

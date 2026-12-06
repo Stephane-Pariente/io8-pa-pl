@@ -1,0 +1,5 @@
+@pl_rycerkagorna|49.3|18.9|pl|Rycerka Górna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Na Przegibku|x||8|Rycerka Górna 401|34-385||||m|1
+Wielka Racza|x||7||34-370||||m|1
+Maison d'hôtes (nom non renseigné)|mh|||274|34-370||189|wp|mo

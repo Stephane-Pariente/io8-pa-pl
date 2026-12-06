@@ -1,0 +1,15 @@
+@pl_sciegny|50.6|15.6|pl|Ściegny
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Palomino|x|3|19|154|58-530||||m|1
+Appartement touristique (nom non renseigné)|ap||6|128|58-534||1ga|1di|mo
+Apartamenty Every Sky|ch|||Kwiatowa 7|58-534||1iu|1cq|mo
+Camp 66|x|4||Widokowa 9|58-534||1hu|1b7|m|1
+Dziewiećsił|ch||||||1i1|1bh|mo
+Goryczka|ch||||||1i0|1bd|mo
+Hôtel (nom non renseigné)|h||||||1je|192|mo
+Lilia|ch||||||1i1|1bf|mo
+Maison d'hôtes (nom non renseigné)|mh|||137|58-534||1g1|1dk|mo
+Maison d'hôtes (nom non renseigné)|mh|||113|58-534||1gy|1dk|mo
+Maison d'hôtes (nom non renseigné)|mh|||150|58-534||1ff|1dn|mo
+Maison d'hôtes (nom non renseigné)|mh|||170|58-534||1es|1d7|mo
+Różeniec|ch||||||1i0|1bb|mo

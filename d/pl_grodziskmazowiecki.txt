@@ -1,0 +1,7 @@
+@pl_grodziskmazowiecki|52.0|20.5|pl|Grodzisk Mazowiecki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+U Czwarnów|h|2|13|Owocowa 2B|05-825||vk|17o||1
+Hotel Norbit|h||||||vr|y3|o
+Ravilla|mo|||Czeremchowa 2|05-825||vp|13g|o
+Stary Młyn|h||||||sn|z4|o
+Chalet (nom non renseigné)|ch||||||wq|17q|mo

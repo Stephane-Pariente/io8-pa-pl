@@ -1,0 +1,9 @@
+@pl_siewierz|50.3|19.0|pl|Siewierz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Natura Residence Business & Spa|h|4|37|Sucha 4|41-219||1a4|1k1||1
+Albatros|h|||Katowicka|||1o0|1i5|o
+Gościniec Paradise|h|||21 Stycznia 50A|42-470||12f|1c4|o
+Leśny|h|||Sucha 5|42-470||19c|1kj|o
+Chalet (nom non renseigné)|ch||||||1bg|1gx|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16z|1ca|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12g|1c3|mo

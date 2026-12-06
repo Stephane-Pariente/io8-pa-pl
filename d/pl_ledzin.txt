@@ -1,0 +1,5 @@
+@pl_ledzin|53.8|14.9|pl|Lędzin
+Domki "Anusia"|mh|||41|72-342||23e|1db|o
+Pałac Paprotno|mh||||||1hp|17w|o
+Pensjonat "Wiatrak"|mh||||||23j|1eg|o
+Auberge de jeunesse (nom non renseigné)|ah||2||||1t2|15l|mo

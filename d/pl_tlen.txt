@@ -1,0 +1,5 @@
+@pl_tlen|53.5|18.1|pl|Tleń
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Evita Hotel & Spa|h|4|58|Czerska 11|86-150|||||1
+Przystanek Tleń|x|3|18|Bydgoska 2|86-150||wl|1c2|m|1
+Budynek stacyjny - Tleń|ap||||||vs|1ac|mo

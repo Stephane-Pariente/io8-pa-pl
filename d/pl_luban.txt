@@ -1,0 +1,10 @@
+@pl_luban|51.0|15.1|pl|Lubań
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Łużycki|mo|2|19|Zgorzelecka 51|59-800|||||1
+Siedlisko Dworek Kopla|mh||10|Przygody 16|83-422||o4x|nkx|o
+Zaułek|h|2|10|Dworcowa 4|59-800|||||1
+Agroturystyka "W kurniku"|mh|||Wspólna 5|83-422||nyo|nmm|o
+Motel Łużycki|mo|||Zgorzelecka 51|59-800||yt|1gd|o
+Tęczowa|h||||||x0|1g9|o
+Agroturystyka Dom pod Sową|ap|||50|59-800||1cb|1ww|mo
+Appartement touristique (nom non renseigné)|ap||||||x0|1ge|mo

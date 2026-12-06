@@ -1,0 +1,4 @@
+@pl_janki|52.0|20.7|pl|Janki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel "Ajax" Restauracja "Ajax"|h|3|21|Krakowska 63|05-090|||||1
+Ajax|h|||Aleja Krakowska 63|05-090||yo|1i0|o

@@ -1,0 +1,4 @@
+@pl_niwna|51.6|20.1|pl|Niwna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Sevilla|h|3|33|48c|96-200||1fy|16g||1
+Arkada|h|3|14|Rawa Mazowiecka 48|69-200|||||1

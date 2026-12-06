@@ -1,0 +1,6 @@
+@pl_witnica|52.5|14.7|pl|Witnica
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Witnica|h|2|25|Andrzeja Zabłockiego 5|66-460||1c5|1is||1
+Chalet (nom non renseigné)|ch||||||1nb|1u7|mo
+Leśne Ustronie|ch||||||1h9|1bi|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1h6|1bw|mo

@@ -1,0 +1,12 @@
+@pl_grzymalyszczepankowskie|53.0|21.7|pl|Grzymały Szczepankowskie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Via Baltica Łomża|h|2|34|1a|18-400|||||1
+Agroturystyka|h||4||||1pa|1fs|o
+Agroturystyka Kurpianka|mh||||||1qe|1eh|o
+Agroturystyka Pod Bocianim Gniazdem|mh||||||1td|19d|o
+Agroturystyka U Agi|mh||||||1qd|1cn|o
+Aktywny Wypoczynek Nad Narwią|h||||||1rz|1dq|o
+Chata Kurpiowska|mh||||||1tp|1h6|o
+Dom z basenem nad Narwią|mh||||||1um|1ul|o
+Hotel Via Baltica|h|||1a|18-400||1a3|21z|o
+Ośrodek CARITAS BLIŹNIM|mh||||||1x4|1do|o

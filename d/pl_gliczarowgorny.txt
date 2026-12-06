@@ -1,0 +1,16 @@
+@pl_gliczarowgorny|49.2|19.9|pl|Gliczarów Górny
+Gliczarowska Panorama|mh||5|Wierchy 28|34-425||15b|17t|o
+Autoelektro|mh|||Jurzyste 52|34-425||170|13c|o
+Domki Marzenie|mh|||Tatrzańska 23|34-425||13w|1a6|o
+Dziadkówka|mh|||Tatrzańska 83|34-520||13k|1cf|o
+Nad Grapą|mh|||Jurzyste 38|34-425||16f|14c|o
+Pokoje Gościnne Janina i Ryszard Bocheńczak|mh|||Jurzyste 26|34-425||167|14n|o
+Pokoje Gościnne U Danusi|mh|||Jurzyste 50|34-425||16w|13h|o
+Pokoje Gościnne w Dziadkówce|mh|||160|34-425||13q|1br|o
+Trzy Korony|mh|||Jurzyste 65|34-425||16w|13b|o
+U Bafii|mh|||Wierchy 133|34-425||159|14q|o
+U Haliny|mh|||Jurzyste 39|34-425||16o|13l|o
+Villa Cisza|mh|||Jurzyste 61|34-425||16s|13f|o
+Willa Szarotka|h|||Wierchy 16|34-425||14t|18r|o
+u Tylki|h|||Skupniowa 34A|||13w|12n|o
+Apartamenty Kaniówka 25|ap||3|Kaniówka 25|34-425||16c|13z|mo

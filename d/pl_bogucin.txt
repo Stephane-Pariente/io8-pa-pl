@@ -1,0 +1,8 @@
+@pl_bogucin|51.2|18.8|pl|Bogucin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Dwór Bogucin|h||24||||13t|rj8|o
+Biesiada|h|3|18|Bogucin 175C|21-080||30w|189||1
+Dom Weselny KaPaMa|h|||185|21-080||xq|rol|o
+Dwór Leśce|h||||||16q|ro6|o
+Motel Express|mo|||196a|21-080||zo|rqf|o
+Pokoje noclegowe|mo||||||14b|rhv|o

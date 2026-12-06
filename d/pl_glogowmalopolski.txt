@@ -1,0 +1,10 @@
+@pl_glogowmalopolski|50.0|21.8|pl|Głogów Małopolski
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+IW Hotel|ah||28||||1f5|su|o
+Trzy Korony|h|3|25|Rzeszowska 50|36-060||10l|1a6||1
+Cztery Pory Roku|h|3|21|Rzeszowska 150|36-060|||||1
+Magnat|h|3|12|Długa 21|36-060|||||1
+Dom Pielgrzyma|h|||Kościelna 3|36-060||16f|19l|o
+Piast|h||||||wb|1c5|o
+Dom|ch||||||19a|vv|mo
+Maison d'hôtes (nom non renseigné)|mh||||||x1|1az|mo

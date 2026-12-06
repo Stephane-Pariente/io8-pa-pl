@@ -1,0 +1,4 @@
+@pl_rybie|52.0|20.8|pl|Rybie
+Bloom Hotel|h|2||Na Skraju 49|05-090||17v|148|o
+E-Wita|h|2|||||167|169|o
+Kwatery pracownicze|ah||||||178|10g|o

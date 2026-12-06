@@ -1,0 +1,8 @@
+@pl_kwidzyn|53.6|18.8|pl|Kwidzyn
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Centrum|h|3|33|Kopernika 32a|82-500||10n|zo||1
+Maxim|h|2|24|Słowiańska 10|82-500||11g|yu||1
+Centrum Hotelowe Balke|h|||Braterstwa Narodów 42|82-500||11r|z0|o
+Pensjonat Winiarnia|h||||||102|y8|o
+Willa Miłosna|ah|||Miłosna 2|82-500||ur|170|o
+Apartamenty Parkowe|ap|||Braterstwa Narodów 40D|82-500||11m|yj|mo

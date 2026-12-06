@@ -1,0 +1,4 @@
+@pl_jawczyce|52.1|20.7|pl|Jawczyce
+Villa Riccona Hotel & Restauracja|h|||Sadowa 2|05-850||vt|15f|o
+Hôtel (nom non renseigné)|h|||Piwna 1|||sd|11l|mo
+Motel (nom non renseigné)|mo||||||sb|11b|mo

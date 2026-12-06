@@ -1,0 +1,4 @@
+@pl_hutazabiowolska|51.9|20.5|pl|Huta Żabiowolska
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Palatium|h|3|46|Przy Trasie 6|96-321||zp|1cd||1
+nova bukovka|ap||||||y1|169|mo

@@ -1,0 +1,393 @@
+@pl_zakopane|49.1|15.6|pl|Zakopane
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Mercure Zakopane Kasprowy|h|3|288|Szymaszkowa|34-500|||||1
+Radisson Blu Hotel & Residences|h||226|Bulwary Słowackiego 1|34-500||1hi|xp1|o
+Radisson Blu Hotel & Residences Zakopane|h|4|158|Bulwary Słowackiego 1|34-500|||||1
+Belvedere|h|4|156|Droga do Białego 3|34-500||1fd|xm6||1
+Rezydencja Nosalowy Dwór|h|4|147|Balzera 21E|34-500|||||1
+Nosalowy Park Hotel & Spa|h|5|139|Kościuszki 18|34-500|||||1
+Aquarion|h|4|136|Jagiellońska 29|34-500||1ie|xoe||1
+Bachleda Residence Zakopane|h|5|128|Tetmajera 16|34-500|||||1
+Rezydencja Ii Nosalowy Dwór|h|4|99|Balzera 21F|34-500|||||1
+Tatra|h|3|99|Cyrhla 34|34-500|||||1
+Aries Hotel & Spa|h|5|98|Zaruskiego 5|34-500||1hz|xk9||1
+Grand Nosalowy Dwór|h|4|94|Balzera 21C|34-500||1fl|xuy||1
+Hotel Paryski Art & Business|h|4|62|Paryskich 15|34-500||1id|xtf||1
+Logos|h|3|55|Grunwaldzka 10|34-500||1gq|xll||1
+Grand Hotel Stamary|h|4|54|Kościuszki 19|34-500||1jb|xmq||1
+Prl|h|2|50|Makuszyńskiego 12|34-500|||||1
+Crocus|h|4|49|Chałubińskiego 40|34-500||1fp|xqb||1
+Wersal|h|3|45|Tetmajera 14A|34-500||1gs|xmi||1
+Hotel Górski Pttk Kalatówki|h|1|44|Polana Kalatówki skr. Poczt. 194|34-500||18d|xp0||1
+Helios|h|2|42|Słoneczna 2a|34-500||1jf|xlf||1
+Skalny|h|3|41|Pardałówka 3 b|34-500|||||1
+Gromada|h|2|38|Zaruskiego 2|34-500||1i3|xkr||1
+Czarny Potok|h|3|35|Tetmajera 20|34-500||1gl|xm9||1
+Hotel Zakopane Wellness & Spa|h|3|35|Zaryckiego 4|34-500||1fa|xcd||1
+Foluszowy Potok|h|3|34|ul. Zamoyskiego 42|34-500|||||1
+Murowanica|h|3|34|Przewodników Tatrzańskich 6|34-500||1e5|xsd||1
+Sabała|h|3|33|Krupówki 11|34-500||1ic|xkk||1
+Dwór Karolówka|h|3|32|Chłabówka 1|34-500||1fa|xzj||1
+Nosalowy Dwór|h|3|29|Balzera 21 D|34-500||1fe|xuo||1
+Gold|h|4|28|Oswalda Balzera 35|34-500||1f8|xvn||1
+Boruta|h|3|27|Chałubińskiego 28|34-500|||||1
+Nosal|h|3|26|Jaszczurówka - Bory 9c|34-500||1fc|xt7||1
+Patria|h|3|25|Żeromskiego 12|34-500||7aj|xke||1
+Nałęcz|h|2|24|Mariana Zająca 10|34-500|||||1
+Rysy|h|5|23|Goszczyńskiego 7|34-500|||||1
+Willa Pod Skocznią|h|3|20|Piłsudskiego 59a|34-500||cwa|13m||1
+Bambi Boutique|h|3|15|Droga do Rojów 9a|34-500|||||1
+Willa Rysy|mh||12|Henryka Sienkiewicza 24i|34-500||1hu|xni|o
+Dom Plenerowy|mh||11||||1on|xsj|o
+Willa Amicus|h||11||||1ev|xid|o
+U Polaniorza|mh||7|Harenda 10|||1oe|xsa|o
+Apartamenty Leluja|h||6|Ubocz 3d|34-500||1i3|xgs|o
+Na Uboczy - pokoje w centrum Zakopanego|mh||5|Ubocz 3a|34-500||1i2|xgk|o
+Willa Jaworzynka|mh||4|Bulwary Słowackiego 38|34-500||1ed|xsp|o
+Villa Nanu - Piękno w otoczeniu sztuki i designu|mh||3|Krupówki 35|34-500||1hw|xlf|o
+Apartament Sosna|mh||1|Stare Krzeptówki 24a|34-500||1e7|xbd|o
+AMI Zakopane|mh|||Kornela Makuszyńskiego 21|||1fs|xma|o
+Ania|mh|||Oswalda Balzera 17c|||1fd|xud|o
+Apartament Cichy Zakątek|h|||Władysława Orkana 5B/22|||1h5|xkx|o
+Apartament Kolorowy|h|||Władysława Orkana 5B/20|||1h5|xkx|o
+Apartament Koszysta|mh||||||1he|xrp|o
+Apartament Leśny|ah|||Chłabówka 21a|||1g7|xzi|o
+Apartament Pod Spadowcem|mh||||||1dr|xkp|o
+Apartamenty Bella Vista|mh|||Cyrhla 32B|34-500||1gy|y1r|o
+Apartamenty Frajda|mh|||Cyrhla 18c|34-500||1h8|y3d|o
+Apartamenty Jan|mh|||Ubocz 3b|||1i2|xgn|o
+Apartamenty Widokowe|mh||||||1hc|xrq|o
+Apartamenty Willa Przełęcz|mh|||Cyrhla 18d|34-500||1h9|y3k|o
+Apartamenty u Gąsieniców|mh|||Oberconiówka 14D|34-500||1jg|xv7|o
+Aparthotel Bellamonte|h|||Księdza Kazimierza Kaszelewskiego|||1i8|xie|o
+Aparthotel Delta|h|||Na Wilcznik 5a|||1h4|xko|o
+Aparthotel Renesans Zakopane|h|||Tytusa Chałubińskiego 26|34-500||1gl|xp7|o
+Api 1|mh|||Pardałówka 9|34-500||1h8|xsw|o
+Api 3|mh|||Pardałówka 11|34-500||1h8|xst|o
+Api 6|mh|||Podhalańska 31|34-500||1it|xu0|o
+Apolonia Willa|mh||||||1g6|xfm|o
+Art & SPA|h|4||Tadeusza Kościuszki 18|34-500||1j3|xmx|o
+Bachleda Hotel Kasprowy|h|||Szymaszkowa 20|34-500||1i2|xf6|o
+Bachleda Resort|h|||Kazimierza Przerwy-Tetmajera 16a|34-500||1gt|xmc|o
+Bambi Aparthotel|mh|||Droga do Rojów|34-500||1hd|xfx|o
+Boutique Bambi|mh|||Droga do Rojów|34-500||1h8|xgd|o
+Busola|mh|||Kazimierza Przerwy-Tetmajera 29|||1g8|xlf|o
+Cichy Potok|mh||||||1f6|xc3|o
+Cichy Potok|mh||||||1g6|xd1|o
+Cubryna|mh|||Zofii i Witolda Paryskich 22|34-500||1is|xtk|o
+Cubrynka|mh|||Zofii i Witolda Paryskich 8C|34-500||1it|xts|o
+Cyrlanka|mh||||||1go|y2w|o
+Dafne|h||||||1i7|xo7|o
+Danielka|mh|||Salwatoriańska 4|34-500||1i1|xth|o
+Diamentowy Wierch|mh|||Bulwary Słowackiego 38|34-500||1eb|xsq|o
+Dom Gościnny Gubałówka|mh|||Droga Stanisława Zubka 4|34-500||1lk|xg4|o
+Dom Muzealny Ornak|mh||||||1g7|xlv|o
+Dom Wczasowy GRAŃ|mh|||Władysława Zamoyskiego 23|34-500||1gf|xoq|o
+Dom Wczasowy Halina|mh|||Stachonie 28a|34-500||1nn|xwv|o
+Dom Wczasowy Ukuspra|mh|||Stachonie 7a|||1o8|xwo|o
+Dom Wczasowy u Jakuba|mh|||Stachonie 7b|||1o4|xws|o
+Dom pod Gubałówką|mh|||Walowa Góra 11d|||1jj|xix|o
+Dom rekolekcyjny Konferencji Episkopatu Polski „Księżówka”|h|||Przewodników Tatrzańskich 2|34-500||1e9|xrv|o
+Dom u Waki|mh|||Harenda 13|||1ot|xs4|o
+Dom wczasowy u Józefa|h||||||1oy|xwf|o
+Dom wypoczynkowy „U Heliosa”|mh|||Cyrhla 17e|34-500||1gv|y3h|o
+Domek Góralski przy studni|mh|||Harenda 15|||1ov|xsf|o
+Domek pod Antałówką|mh|||Salwatoriańska 11A|34-500||1hz|xsy|o
+Domek u Marysi|mh||||||1oh|xs2|o
+EnHotel|mh|||Kuźnice 16|34-500||1ak|xse|o
+Fian|h||||||1fq|xq5|o
+Gienio|mh|||Salwatoriańska 7|34-500||1hz|xt7|o
+Good Bye Lenin Hostel|ah|||Chłabówka 44|||1fq|xxr|o
+Gorące Źródła|h|||Jagiellońska 33|||1hp|xoq|o
+Gościniec Kuźnice|h|||Kuźnice 10|34-500||1b2|xsu|o
+Gościniec Regionalny|h|||Oswalda Balzera 27|34-500||1f9|xv5|o
+Gościniec u Obrochtów|mh|||Cyrhla 17f|34-500||1gs|y3i|o
+Granatt|mh||||||1go|y31|o
+Green Deer Premium|h|||Za Cieszynianką 5C|34-500||1fe|xmk|o
+Góralska Chata|mh|||Oswalda Balzera 25A|||1ff|xv1|o
+Hawrań pod Nosalem|mh|||Jaszczurówka-Bory 5B|||1fg|xvt|o
+Helan Family & SPA|mh|||Stara Pardałówka 6|34-500||1io|xup|o
+Hotel Diamond`s - Rzemieślnik|mh|||Kornela Makuszyńskiego 12|||1gb|xmx|o
+Hotel Kasprowy Wierch|h|||Krupówki 50b|34-500||1h9|xmu|o
+Jasny Pałac|h|||Kazimierza Przerwy-Tetmajera 24|||1ge|xll|o
+Józefinka|mh||||||1hz|xu6|o
+Kabel|mh||||||1eo|xrv|o
+Kajzer|ah||||||7ah|xkw|o
+Kazkowa Koliba|mh|||Pardałówka 58|34-500||1i4|xue|o
+Koci Zamek|mh||||||1fo|xsj|o
+Kolibecka|mh||||||1fp|xw6|o
+Kominiarski Wierch|mh||||||1hj|xi5|o
+Kora|mh||||||1fw|xsj|o
+Krupówki 17 resort &spa|h||||||1i8|xks|o
+Kurosowy Potok|mh|||Chyców Potok 32a|34-500||1m1|xoq|o
+Kurosówka Pokoje Gościnne|mh|||Droga do Walczaków 47A|34-500||1f2|xen|o
+Litwor|h|5||Krupówki 40|34-500||1hh|xlv|o
+Maria|mh||||||1ik|xtw|o
+Maria 1|mh|||Stara Pardałówka 1a|34-500||1ia|xuc|o
+Marzanna|mh|||Oswalda Balzera 17e|||1fg|xue|o
+Mazurkowy Gościniec|mh|||Bachledy 10a|34-500||1n1|xqr|o
+Monte House Apartments|mh|||Małe Żywczańskie 26|34-500||1fb|xl9|o
+Nabucco|mh|||Krzeptówki Potok 8a|||1eb|x9d|o
+Nauczycielskie Centrum Wypoczynkowo - Rehabilitacyjne ZNP|h||||||1n5|xnt|o
+Niespodzianka|mh|||Tytusa Chałubińskiego 3a|||1hc|xon|o
+Nosal Premium Resort|mh|||Jaszczurówka-Bory 9C|||1fj|xvs|o
+Nowa Grań Pokoje Gościnne|mh|||Pardałówka 60|||1i6|xuk|o
+Ośrodek Szkoleniowo-Wypoczynkowy Parzenica|h|||Ogrodowa 6|34-500||1ho|xko|o
+Ośrodek Szpulki|mh|||Małe Żywczańskie 9b|||1gg|xkl|o
+Ośrodek Wypoczynkowy Jaskółka|h|||Wenantego Piaseckiego 16|34-500||1iq|xn7|o
+Ośrodek Wypoczynkowy Jastrzębia Turnia|h|||Kościeliska 40a|||1hn|xhj|o
+Ośrodek Wypoczynkowy Kolejarz|h|||Tadeusza Kościuszki 23|||1jg|xn3|o
+Ośrodek Wypoczynkowy Start|mo|||Józefa Piłsudskiego 22|34-500||1g6|xn9|o
+Ośrodek Wypoczynkowy Świerk|h|||Wenantego Piaseckiego 14a|34-500||1iu|xn1|o
+Ośrodek konferencyjno-wypoczynkowy "Hyrny"|h|||Józefa Piłsudskiego 20|||1gj|xmv|o
+Paradis|mh||||||1g7|xou|o
+Pensjonat "U Zośki"|mh||||||1jb|xwa|o
+Pensjonat Adria|mh|||Grunwaldzka 5|||1gv|xlr|o
+Pensjonat Arkada|mh|||Przewodnika Józefa Krzeptowskiego 32|||1ew|xa4|o
+Pensjonat Arnika|mh||||||1g2|xof|o
+Pensjonat Emilia|mh||||||1fc|xwr|o
+Pensjonat Halny|h|||Henryka Sienkiewicza 6a|||1iu|xmh|o
+Pensjonat Helena Majerczyk|mh|||Cyrhla 52B|||1hl|y0p|o
+Pensjonat Marysieńka|mh|||Hrube Wyżne 12a|||1j0|y2k|o
+Pensjonat Pod Nosalem|h|||Oswalda Balzera 23b|34-500||1fa|xuw|o
+Pensjonat Sośnica|h|||Heleny Modrzejewskiej 7|34-500||1gh|xle|o
+Pensjonat Szarotka|h|||Małe Żywczańskie 16a|||1fr|xkw|o
+Pensjonat Tuberoza|mh|||Józefa Piłsudskiego 31|||1gk|xn6|o
+Pensjonat Wilga|mh||||||1g3|xoj|o
+Pod Brzyzkiem|mh|||Harenda 2|||1o5|xs2|o
+Pod Grapą|mh|||Harenda 11d|||1ot|xrv|o
+Pod Zielonym Upłazem|mh|||Mrowce 9A|34-500||1kr|xvt|o
+Pohulanka|mh|||Jagiellońska 12b|||1it|xnr|o
+Pokoje Goscinne Majerczyk|mh|||Karola Szymanowskiego 8|||1fk|xon|o
+Pokoje Gościnne|mh|||Zofii i Witolda Paryskich 52|34-500||1iv|xsx|o
+Pokoje Gościnne|mh|||Pardałówka 73|34-500||1i8|xuc|o
+Pokoje Gościnne|mh||||||1iz|xv5|o
+Pokoje Gościnne|mh|||Oberconiówka 21|34-500||1ik|xvo|o
+Pokoje Gościnne - API 5|mh|||Stara Pardałówka 19a|34-500||1j3|xuc|o
+Pokoje Gościnne - Borowianka|mh|||Pardałówka 75|34-500||1ib|xui|o
+Pokoje Gościnne - U Wacławików|mh|||Podhalańska 20|34-500||1it|xuf|o
+Pokoje Gościnne API 4|mh|||Podhalańska 22|34-500||1iw|xuf|o
+Pokoje Gościnne Ela|mh|||Stara Pardałówka 15|34-500||1ir|xuj|o
+Pokoje Gościnne u Małgorzaty|h|||Hrube Wyżne 15|||1j7|y2l|o
+Pokoje Helios|ah|||Chramcówki 1c|||1lb|xn8|o
+Pokoje Pod Kopieńcem Grzegorz Plata|mh|||Cyrhla 19i|||1h8|y33|o
+Pokoje gościnne Małgorzatka|mh|||Cyrhla 33|34-500||1h2|y20|o
+Pokoje gościnne RÓŻA|mh|||Chłabówka 37b|||1hf|xww|o
+Pokoje gościnne U Homera|mh|||Cyrhla 28b|||1gv|y1t|o
+Pokoje gościnne Żak|ah||||||1fp|xle|o
+Pokoje gościnne „Pod Dębem”|mh|||Cyrhla 19f|34-500||1hd|y3b|o
+Pokoje na Bystrym|mh|||Bulwary Słowackiego 28d|34-500||1f7|xs8|o
+Pokoje pod Smrekami|mh|||Harenda 9a|||1on|xrw|o
+Pokoje u Ani|mh|||Cyrhla 17a|||1gv|y3n|o
+Pokoje u Doroty|mh|||Oberconiówka 21A|34-500||1ii|xvs|o
+Rezydencja Bystre|mh||||||1fy|xst|o
+SSM Krzeptówki|ah|||Osiedle Krzeptówki 2|||1fv|xd2|o
+SSM Szarotka|ah||||||1ju|xlv|o
+Sarnia Skałka Apartamenty|mh||||||1f8|xe8|o
+Schronisko młodzieżowe "Murań"|ah|||Droga do Walczaków 46|||1ev|xej|o
+Sebahouse|mh|||Harenda 18|||1or|xso|o
+Siódemka|mh|||Oberconiówka 7|34-500||1iq|xvb|o
+Skupieniówka|mh|||Harenda 32b|34-500||1p3|xt8|o
+Slavita|mh|||Pardałówka 71|34-500||1i4|xu0|o
+Smreco House|mh|||Oberconiówka 27B|||1j5|xwd|o
+Stara Strzecha|mh|||Pardałówka 63|34-500||1hz|xto|o
+Stopex|mh|||Zofii i Witolda Paryskich 7|34-500||1i6|xte|o
+Szałas pod Szymoszkową|mh||||||1gc|xcl|o
+Szklane Domy|h||||||1mv|xnx|o
+Target Hostel|ah||||||1jg|xma|o
+Tater-chata|h||||||1e5|xgp|o
+Tatry Panorama|mh|||Oberconiówka 6C|34-500||1ih|xvf|o
+Top Hostel|ah||||||1hw|xl7|o
+Toporowie – pokoje w drewnie|mh|||Cyrhla 41a|||1h2|y1k|o
+U Anieli|mh|||Droga do Walczaków 45|||1ey|xei|o
+U Anusia|mh||||||1hu|xts|o
+U Babci|mh|||Harenda 15f|||1ov|xsa|o
+U Daniela|mh||||||1i1|xtd|o
+U Futra|mh|||Pardałówka 61|34-500||1hy|xtj|o
+U Gruszków|mh|||Sobczakówka 14|||1hr|xgw|o
+U Jambora|mh||||||1gq|y2q|o
+U Makowskich|mh|||Harenda 13g|||1p0|xrw|o
+U Melanii|mh|||Walowa Góra 11a|||1ji|xit|o
+U Migla|mh|||Stara Pardałówka 10|34-500||1iw|xul|o
+U Moniki|mh|||Janosówka 7|||1m7|xwi|o
+U Sabałów|mh||||||1hs|xrx|o
+U Stochów|mh|||Harenda 13d|||1or|xs7|o
+U Wilków|mh|||Gubałówka 209b|||1or|xim|o
+VILLA 11 Folk & Design Zakopane|h|||Władysława Broniewskiego 11|34-500||1gy|xre|o
+Villa Belweder|mh|||Regle 9c|34-500||1ev|xi9|o
+Villa Kowalówka|mh|||Cyrhla 19h|34-500||1h8|y35|o
+Villa Nova|h|||Stanisława Staszica 8A|34-500||1hr|xm9|o
+Villa T Apartments & SPA|h|||Henryka Sienkiewicza 7|||1ip|xmn|o
+Viva Maria|h||||||1f9|xa9|o
+W Hotels|h||||||7ah|xkj|o
+W Zakopanem Hej|h|||Bilinówka 15d|34-500||1kh|xjv|o
+WDW Przyjaźń|h|||Kazimierza Przerwy-Tetmajera 27|||1g8|xln|o
+Wielka Krokiew Residence|mh|||Bronisława Czecha 2a|||1en|xpp|o
+Wilcznik 10|mh||||||1gz|xkh|o
+Willa 14|mh||||||1i4|xsp|o
+Willa Agma|mh||||||1gx|y2v|o
+Willa Agma II|mh||||||1gu|y33|o
+Willa Alpha|ah||||||1kt|xn8|o
+Willa Anda|mh||||||1gu|xsh|o
+Willa Antałówka|mh|||Antałówka 45|34-500||1i4|xrp|o
+Willa Anulka|mh||||||1gd|xsc|o
+Willa Aplit|mh||||||1fc|xc2|o
+Willa Barbara|mh||||||1kx|xmt|o
+Willa Bartek|mh|3||Cyrhla 24a|||1gw|y2m|o
+Willa Bystra|mh||||||1gh|xpp|o
+Willa Bystre Zakopane|mh|||Mieczysława Karłowicza 7|||1f2|xst|o
+Willa Bór|h|||Jagiellońska 6a|||1j3|xnh|o
+Willa Cachro|mh|||Harenda 31b|34-500||1po|xtk|o
+Willa Cetynka|mh|||Gubałówka 215c|||1ma|xgu|o
+Willa Cicha Woda III|h|||Nowotarska 46|34-500||1kp|xmq|o
+Willa Czarniakówka|h|||Henryka Sienkiewicza 8|34-500||1iq|xmt|o
+Willa Daglezja|mh||||||1nv|xrm|o
+Willa Danuśka|mh||||||1oz|xwp|o
+Willa Dukat|mh|||Mieczysława Karłowicza 16|34-500||1ej|xsj|o
+Willa Dunaj|mh||||||1gr|xtc|o
+Willa Excelsior|h||||||1gq|xlu|o
+Willa Halinka|mh|||Zofii i Witolda Paryskich 24|34-500||1io|xtk|o
+Willa Halka|mh|||Strążyska 27 b|34-500||1en|xid|o
+Willa Halszka|mh|||Strążyska 27 b|34-500||1en|xii|o
+Willa Jan Dor|mh|||Pardałówka 2|34-500||1h1|xt3|o
+Willa Joanna|mh|||Salwatoriańska 11|34-500||1hz|xt2|o
+Willa Karpińskich|mh||||||1fz|xno|o
+Willa Koisówka|mh||||||1gh|y28|o
+Willa Kosista|mh|||Podhalańska 58|34-500||1jc|xug|o
+Willa Krzysztoforów|mh||||||1gm|y1w|o
+Willa Kubecek|mh|||Mrowce 19b|||1lg|xwl|o
+Willa Labelle|h|||Krupówki 40|34-500||1hj|xls|o
+Willa Magnolia|mh||||||1g1|xop|o
+Willa Malwa|mh|||Pardałówka 21|34-500||1hg|xt4|o
+Willa Marii Bużek|mh|||Cyrhla 17|34-500||1h0|y3g|o
+Willa Marti|mh|||Podhalańska 35|||1iw|xu0|o
+Willa Mały Dworek|h||||||1ly|xol|o
+Willa Mery|mh|||Cyrhla 19e|34-500||1hb|y2v|o
+Willa Michałówka|mh|||Smrekowa 9c|||1jq|xoi|o
+Willa Monia|mh|||Droga do Olczy 36a|34-500||1gw|xt9|o
+Willa Monte Rosa|h|||Nowotarska 8|||1iz|xk4|o
+Willa Mozaika|mh|||Kornela Makuszyńskiego 11C|||1g6|xmz|o
+Willa Na Wierchu|mh|||Kościeliska 67d|34-500||1gr|xge|o
+Willa Opoka|mh|||Antałówka 2|34-500||1h4|xrw|o
+Willa Ostoja|mh|||Henryka Sienkiewicza 16|||1i8|xni|o
+Willa Ostoja u Pyrca|mh||||||1hj|xt6|o
+Willa Park|h|||Stanisława Witkiewicza 11b|||1hg|xnl|o
+Willa Pod Kopieńcem|mh|||Cyrhla 11a|||1g5|y2d|o
+Willa Pod Laskiem|mh|||Kornela Makuszyńskiego 11d|34-500||1g3|xn2|o
+Willa Pod Piórem|mh|||Jaszczurówka 30|||1f4|xx8|o
+Willa Przy Skoczni|h|||Karola Szymanowskiego 21A|34-500||1en|xoo|o
+Willa Przytulna|mh|||Salwatoriańska 5|34-500||1hy|xta|o
+Willa Rajka|mh||||||1h7|xsc|o
+Willa Regina|mh|||Pardałówka 36|||1ht|xto|o
+Willa Roztoka|mh|||Kazimierza Przerwy-Tetmajera 26|||1gc|xlh|o
+Willa Ryś|mh||||||1gv|xrz|o
+Willa Sienkiewiczówka|mh|||Władysława Zamoyskiego 21|||1gh|xon|o
+Willa Skalny Potok|mh||||||1gt|y2v|o
+Willa Skorusa u Michalskich|mh|||Osiedle Krzeptówki 85|||1ef|xbb|o
+Willa Szymaszkowa|mh|||Szymaszkowa 1c|34-500||1hl|xfc|o
+Willa Trebunia|mh|||Harenda 17c|||1on|xsq|o
+Willa Widokowa Wojnar|mh|||Pardałówka 6|34-500||1h1|xtg|o
+Willa Wiktoria 2|mh|||Harenda 11e|||1oo|xs6|o
+Willa Wisia|mh||||||1ht|xog|o
+Willa Wojciechowo|mh|||Droga na Koziniec 5|||1g7|xqq|o
+Willa Wrzos|mh|||Zofii i Witolda Paryskich 28b|||1iq|xth|o
+Willa Wysoka|mh||||||1is|xie|o
+Willa Zielone Wzgórze|mh|||Droga do Walczaków 42E|34-500||1er|xe4|o
+Willa Złocień|mh|||Józefa Piłsudskiego 33|34-500||1gi|xn7|o
+Willa u Baranów|mh|||Osiedle Krzeptówki 111|||1e9|xas|o
+Willa Łojasówka|mh||||||1ic|xu1|o
+Willa Świdrówka Zakopane|h|||Wojdyły 22|||1pf|xut|o
+Wynajem pokoi U Prusa|mh|||Cyrhla 31d|||1gy|y23|o
+Wynajem pokoi u Kleryka|mh|||Droga do Olczy 22a|||1ga|xsz|o
+Wynajem pokoi u Krystyny|mh|||Cyrhla 42c|34-500||1h4|y23|o
+Xerion Hotel|h|4|||||7a9|xkj|o
+Zajazd FurmańsKi|mh|||Pardałówka 27|34-500||1hi|xt6|o
+Zajazd Górski Kuźnice|h||||||1b4|xss|o
+Zakopiańskie Pokoje|mh||||||1hh|xro|o
+Złota Residence|h|||Kornela Makuszyńskiego 16|34-500||1g2|xmk|o
+willa Redykołka|mh||||||1n3|xqm|o
+Światłomir|mh||||||1fl|xpa|o
+Żółta Przełęcz|mh||||||1hw|xtv|o
+Antałówka|x|3|90|Wierchowa 2|34-500||1hx|xov|m|1
+Halny|x|2|66|Siekiewicza 6a|34-500||||m|1
+Maria 5|x|3|45|Podhalańska 3a|34-501||||m|1
+Biały Potok|x|3|32|Droga do Białego 7|34-500||||m|1
+Jastrzębia Turnia|x|3|29|Kościeliska 40A|34-500||||m|1
+Pod Giewontem|x|2|29|Skibówki 35 A|34-500||||m|1
+Dawidek|x|3|28|Pardałówka 8|34-500||||m|1
+Adria|x|3|27|Grunwaldzka 5|34-500||||m|1
+Telimena|x|3|25|Droga do Białego 7 B|34-500||3l7|1btq|m|1
+Tatra House|x|2|21|Krzeptówki Boczna 6|34-500||||m|1
+Grand Podhale Resort & Spa ***|x|3|20|Mrowce 17j|34-500||||m|1
+Orla Perć|x|3|20|Pardałówka 14|34-500||||m|1
+Renesans|x|3|19|Chałubińskiego 26|34-500||||m|1
+Schronisko Pttk Murowaniec|x||19|Hala Gąsienicowa, skr. poczt. 193|34-500||||m|1
+Międzynarodowe Schronisko Młodzieżowe Ptsm "szarotka"|x||18|Nowotarska 45 A|34-500||||m|1
+Zakopiański Dwór|x|3|16|Droga do Białego 1|34-500||||m|1
+U Ani|x|3|15|Chłabówka 18 A|34-500||||m|1
+Arnika|x|2|14|Sabały 8|34-500||||m|1
+Janosik|x|3|13|Tetmajera 5|34-500||||m|1
+Schronisko Górskie Pttk W Dolinie Pięciu Stawów Polskich|x||13|skr. poczt. 196|34-500||||m|1
+Szarotka|x|3|12|Małe Żywczańskie 16A|34-500||||m|1
+Gong|x|3|10|Piłsudskiego 8C|34-500||||m|1
+Schronisko Pttk Morskie Oko W Tatrach|x||8|skr. poczt. 201|34-500||||m|1
+Wynajem Pokoi Tetmajera 8A|ap||5|Kazimierza Przerwy-Tetmajera 8A|34-500||1h2|xmu|mo
+Bed&Breakfast Zakopane|ap||4|Kamieniec 27|34-500||1kr|xl1|mo
+Schronisko Górskie Pttk Na Hali Kondratowej|x||3||34-500||||m|1
+Apartament13|ap||2|Kamieniec 10i/13|34-500||1km|xm7|mo
+Apartament Damian|ap|||Juliusza Zborowskiego|34-500||1ic|xku|mo
+Apartament Janosik|ap|||Cyrhla 30|34-500||1gu|y22|mo
+Apartamenty Skaldowie|ap|||Stroma 4B/3|34-500||1lw|xnd|mo
+Appartement touristique (nom non renseigné)|ap||||||1fb|xro|mo
+Appartement touristique (nom non renseigné)|ap|||Kornela Makuszyńskiego 10|34-500||1gj|xnb|mo
+Appartement touristique (nom non renseigné)|ap||||||1r4|xvz|mo
+Appartement touristique (nom non renseigné)|ap||||||1jj|xk6|mo
+Appartement touristique (nom non renseigné)|ap|||Do Samków 19a|||1ko|xo4|mo
+Betlejemka|ch||||||14c|xzx|mo
+Camping Pod Krokwią|x|3||Żeromskiego|34-500||||m|1
+Camping Sn Ptt - 1907|x|1||Za Strugiem 39|34-500||||m|1
+Chalet (nom non renseigné)|ch||||||1gq|xsi|mo
+Chalet (nom non renseigné)|ch||||||1fs|xii|mo
+Chalet (nom non renseigné)|ch||||||1g0|xju|mo
+Chalet (nom non renseigné)|ch|||Chyców Potok 8a|||1lq|xph|mo
+Chalet (nom non renseigné)|ch||||||1ez|xp7|mo
+Delecta|ap||||||7aj|xkx|mo
+Domapol|ap||||||1jl|xkb|mo
+Domek Polny Kwiat|ch|||Cyrhla 52g|34-500||1hj|y0o|mo
+Domek Regionalny Rozetka|ch|||Oberconiówka 8a|34-500||1ix|xv4|mo
+Domek Wierchowa|ch||||||1kp|y0m|mo
+Domki na Gubałówce|ch|||Gubałówka 196b|34-511||1pd|xku|mo
+Góralska Kryjówka|ch|||Kornela Makuszyńskiego 8|34-500||1gk|xne|mo
+Harenda|x|2||os. Harenda 51 b|34-500||1qa|xu2|m|1
+Hôtel (nom non renseigné)|h|||Cyrhla 34|34-500||1h8|y1q|mo
+Hôtel (nom non renseigné)|h||||||1jb|xmq|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1md|xpx|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ml|xqr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1gn|xt6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1gz|y2v|mo
+Maison d'hôtes (nom non renseigné)|mh|||Spyrkówka 3|34-500||1m6|xpe|mo
+Maison d'hôtes (nom non renseigné)|mh|||Partyzantów 9|||1gv|xku|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kornela Makuszyńskiego 15|||1g2|xmu|mo
+Maison d'hôtes (nom non renseigné)|mh|||Grunwaldzka 21|||1g5|xm7|mo
+Maison d'hôtes (nom non renseigné)|mh|||Małe Żywczańskie 5a|||1gf|xka|mo
+Maison d'hôtes (nom non renseigné)|mh|||Zwierzyniecka 19|||1ff|xpi|mo
+Maison d'hôtes (nom non renseigné)|mh|||Za Cieszynianką 5|||1fb|xmt|mo
+Maison d'hôtes (nom non renseigné)|mh|||Henryka Sienkiewicza 34a|||1hn|xo0|mo
+Maison d'hôtes (nom non renseigné)|mh|||Harenda 32d|34-500||1p2|xt9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1os|xs0|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1e3|x93|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1f9|xdb|mo
+Maison d'hôtes (nom non renseigné)|mh|||Harenda 17b|||1oo|xsn|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1g1|xqc|mo
+Misia Chata|ch|||Bilinówka|||1k2|xk3|mo
+Mozaika|ap|||Grunwaldzka 20H|34-500||1g2|xlh|mo
+Pokoje gościnne Skalnica|ap|||Józefa Piłsudskiego 35|34-500||1gg|xn9|mo
+Pokoje u Kasi|ap|||Nowotarska 21e|||1jk|xk9|mo
+Rozetka Resort|ch|||Zofii i Witolda Paryskich 8D|34-500||1ip|xtt|mo
+Srebrny Świerk|ch|||Cyrhla 30b|||1h0|y2c|mo
+Stylowa Chata|ch|||Zofii i Witolda Paryskich|34-500||1j0|xtm|mo
+U Gazdy|ap||||||3lb|1btn|mo
+Ustup|x|1||Ustup 5b|34-500||||m|1
+Willa Karolina|ap|||Nowotarska 23a|34-500||1ji|xki|mo
+Willa Margo|ap|||Nowotarska 55b|34-500||1kc|xm6|mo
+Willa Schodnica|ch|||Ubocz 1|||1hu|xgg|mo

@@ -1,0 +1,8 @@
+@pl_debina|54.5|16.9|pl|Dębina
+Aparamenty Dębina|mh|||Modrzewiowa 25|76-270||133|wc|o
+Dworek Dębina|mh|||Jesionowa 1|76-270||11m|vz|o
+Pensjonat Kamień Bałtyku|mh|||6a|76-270||11t|x3|o
+Chalet (nom non renseigné)|ch|||Lipowa 1|76-211||12j|w3|mo
+Domki Klif Dębina|ch|||Klifowa 16|76-270||116|tr|mo
+Domki Żuraw|ch|||4|76-270||11m|x1|mo
+Skalnik|ch||||||12h|xh|mo

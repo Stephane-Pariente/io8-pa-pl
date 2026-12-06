@@ -1,0 +1,8 @@
+@pl_krasnystaw|50.8|23.0|pl|Krasnystaw
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Rapa|h|2|16|Mostowa 39|22-300||1fo|1ec||1
+Staromiejski|h|3|10|Dr. Jana Matysiaka 6|22-300||1f2|1bd||1
+Hotel Maestro|h|||Józefa Ignacego Krasickiego 4C|22-300||1ag|175|o
+Markpol|mh||||||1mv|1i4|o
+Chalet (nom non renseigné)|ch||||||173|1hf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1qf|1no|mo

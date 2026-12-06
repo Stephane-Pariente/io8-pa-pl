@@ -1,0 +1,33 @@
+@pl_jantar|49.7|18.9|pl|Jantar
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Amber|mh||||||zr2|yc|o
+Avi|mh||||||zqr|zk|o
+Familia|mh||||||zrw|10y|o
+Farma Jantar|mh|||Gdańska 1|82-103||zqt|15j|o
+Hubertus|mh|||Gdańska 27|82-103||zqq|117|o
+Jantarnia|mh|||Młyńska 24|||zqs|13u|o
+Jantarowy Dworek|mh|||Rybacka 44c|82-103||zrr|z6|o
+Krystek|mh||||||zro|xv|o
+Laguna|mh||||||zqy|yj|o
+Magnolia|mh||||||zqw|yb|o
+Pensjonat Kalina|mh||||||ztg|11h|o
+Pensjonat Zacisze|mh||||||zqc|12o|o
+Pokoje Gościnne "Kameleon"|mh|||Słoneczna 11|82-103||zqy|109|o
+Pokoje i domki|mh|||Gdańska 3i|82-103||zqx|14p|o
+Słoneczny Szereg|mh||||||zq6|10j|o
+Kalina|x|2|28|Morska 9|82-103||1j0|4f9|m|1
+Camping Nr 178|x|2||Morska 9|82-103||||m|1
+Chalet (nom non renseigné)|ch||||||zrp|13d|mo
+Maison d'hôtes (nom non renseigné)|mh||||||zrv|13w|mo
+Maison d'hôtes (nom non renseigné)|mh||||||ztn|11o|mo
+Maison d'hôtes (nom non renseigné)|mh|||Piaskowa 5|82-103||zqs|14o|mo
+Maison d'hôtes (nom non renseigné)|mh|||Gdańska 53E|82-103||zq8|zk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||zqg|106|mo
+Maison d'hôtes (nom non renseigné)|mh||||||zql|12k|mo
+Maison d'hôtes (nom non renseigné)|mh||||||ztm|133|mo
+Maison d'hôtes (nom non renseigné)|mh||||||zqu|10r|mo
+Maison d'hôtes (nom non renseigné)|mh||||||zr7|160|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wczasowa 5|82-103||zqu|139|mo
+Maison d'hôtes (nom non renseigné)|mh||||||zq1|10e|mo
+Maison d'hôtes (nom non renseigné)|mh||||||zrj|x7|mo
+Willa Jantar|ap|||Gdańska 46|82-103||zqw|xo|mo

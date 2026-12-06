@@ -1,0 +1,14 @@
+@pl_drawskopomorskie|53.3|15.7|pl|Drawsko Pomorskie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Abrava|h|3|17|Piłsudskiego 15-19.|78-500||1ru|vm||1
+Club Hotel Lubie Resort|h||||||1gt|14s|o
+Gościniec|mh|||Jana Sobieskiego 1a|78-500||1qo|w3|o
+Hotelik Jola|mh|||Jagiellońska 4|||1s2|vg|o
+Izba pod Kasztanem|mh||||||1cx|23d|o
+Jędrkowa Przystań|mh||||||1qi|sf|o
+Lubie Młyn|mh||||||189|1vz|o
+Schronisko młodzieżowe CKU|ah||||||1qr|rz|o
+Maison d'hôtes (nom non renseigné)|mh||4||||17o|1p1|mo
+Chalet (nom non renseigné)|ch||||||17i|1oc|mo
+Hôtel (nom non renseigné)|h||||||1r9|un|mo
+Pod Dębem|ch||||||1gv|1aq|mo

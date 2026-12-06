@@ -1,0 +1,100 @@
+@pl_krynicamorska|49.3|15.2|pl|Krynica Morska
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Nat Krynica Morska|h|3|168|Gdańska 143|82-120|||||1
+Morski Widok|h|4|50|Korczaka 9|82-120||1390|wra||1
+Kahlberg|h|3|47|Bosmańska 1|82-120||136j|wpk||1
+Continental|h|3|43|Przyjaźni 30|82-120|||||1
+Krynica|h|3|25|Orzechowa 4|82-120||yr|18e1||1
+Hotel Four Winds ****|h|4|20|Słoneczna 37|82-120||13l6|xy8|o
+Port Pura Pool & Designe|h|3|20|Gdańska 69|82-120|||||1
+Pensjonat Promyczek|mh||10|Piaskowa 52|82-120||13m2|y0f|o
+Villa Piaski|mh|3|10|Joanny Chmielewskiej 5|82-120||13lq|xzp|o
+Pokoje Paweł Jakubik|mh||9|Rybacka 74|82-120||1364|wo8|o
+Apartamenty Piaskowa 19A|mh||8|Piaskowa 19a|82-120||13mh|y1o|o
+Kwatery U Beaty|mh||7|Słoneczna 29|82-120||13l0|xy1|o
+Pokoje u Danusi|mh||7|Piaskowa 19C|82-120||13mi|y1v|o
+Villa Port Apartamenty|mh||6|Słoneczna 17|82-120||13kp|xxl|o
+Julia Pensjonat|mh||5|Piaskowa 19b|82-120||13mi|y1q|o
+Pensjonat Smaki Morza|mh||5|Piaskowa 38|82-120||13ln|xz0|o
+Pokoje Panorama|mh||5|Piaskowa 62|82-120||13m3|y0r|o
+Pokoje Pod Kotwicą|mh||4|Piaskowa 23a|82-120||13mn|y28|o
+Domek Piaskowa 68|mh||3|Piaskowa 68|82-120||13m8|y0x|o
+Albatros|h|||Janusza Korczaka 2|82-120||138f|wqu|o
+Amelia|mh||||||135k|wn8|o
+Apollo|mh|||Marynarzy|82-120||1371|wlg|o
+Atrium|h||||||137h|ws3|o
+Bartek|mh|||Marynarzy 6|82-120||137q|wl6|o
+Bispol|h||||||11hn|1je|o
+Checz Kaszubska Rodzinny Camping|h|||Marynarzy 2|82-120||1375|wld|o
+Dalba|mh|||Marynarzy 5|82-120||137r|wky|o
+Dom Wypoczynkowy Caro|h|||Żołnierzy 12|82-120||1394|wsd|o
+Dom Wypoczynkowy Rondo|h|||Żołnierzy 6|82-120||138r|wt4|o
+Domki i Pokoje u Alicji i Piotra|mh|||Piaskowa 50|82-120||13ly|y0f|o
+Hotel White|h|4||Janusza Korczaka 5|82-120||138v|wqv|o
+Hotel*** NAT Krynica Morska (Neptun)|h|3||Gdańska 143|82-120||1391|wto|o
+Krynica Morska|mh|||Górników 1|81-130||137e|wqs|o
+Kwatery Pod Słonecznkiem|mh|||Piaskowa 32|82-120||13lk|xyp|o
+Morska Osada|mh||||||138n|wr6|o
+Morskie Oko|mh|||Rybacka 82|82-120||1367|wok|o
+NAT (Neptun)|h|3||Gdańska 143|82-120||138y|wu0|o
+Natura Mierzei 30|mh|||Marynarzy 4c|82-120||137k|wl5|o
+Neptun Alga|h||||||1394|wu7|o
+Neptun Bryza|h||||||1392|wtw|o
+Neptun Fala|h||||||138z|wto|o
+Neptun Fregata|h||||||138u|wtm|o
+Neptun Koral|h||||||1391|wtf|o
+OW Bursztyn|h||||||138f|wt6|o
+OW Rondo|h||||||138u|wt4|o
+OW Zefir|mh||||||138o|wtc|o
+Ośrodek Wczasowo-Rehabilitacyjny Bałtyk|mh|||Tkaczy 11|82-120||1375|wot|o
+Ośrodek Wczasowy Posejdon|mh|||Gdańska 119|82-120||137n|wrg|o
+Ośrodek Wypoczynkowy Jantar|mh|||Przyjaźni 26|82-120||138e|ws1|o
+Ośrodek Wypoczynkowy Luxus|h|||Żołnierzy 8|82-120||1393|wt2|o
+Pensjonat Helena|mh|||Piaskowa 7|82-120||13lp|xyv|o
+Pensjonat Kalimera|mh|||Rybacka 26|82-120||135j|wm5|o
+Pensjonat Nina|mh|||Aptekarzy 4|82-120||137p|wr1|o
+Pensjonat Riwiera|mh|||Rybacka 38|82-120||135o|wmq|o
+Pensjonata Olecki|mh||||||11hp|1iz|o
+Perla Mare|mh|||Żeglarzy 3|82-120||137k|wsc|o
+Piaski Nad Morzem|mh|||Słoneczna 57|82-120||13ll|xz6|o
+Piaskowy Dwór|mh|||Piaskowa 4|82-120||13kx|xxm|o
+Pinow|mh|||Rybacka 84|82-120||1367|won|o
+Pod Lwem|mh|||Wodna 10|82-120||138c|wub|o
+Pod Swierkami|mh|||Rybacka 33|82-120||135r|wmh|o
+Pokoje Gościnne Dom RAF|mh|||Piaskowa 66|82-120||13m5|y0x|o
+Pokoje Gościnne Pasja Piaski|mh|||Piaskowa 72|82-120||13m9|y15|o
+Pokoje Marta|mh||||||11hf|1j2|o
+Pokoje gościnne Aga|mh|||Urocza 3|82-120||135g|wm8|o
+Pokoje gościnne Alik|mh|||Piaskowa 5|82-120||13lo|xyt|o
+Pokoje gościnne Ster|mh|||Górników 37|82-120||1387|wsb|o
+Pokoje u Anetki|mh|||Piaskowa 46B|82-120||13lu|y01|o
+Sanatorium Zefir|h|||Żołnierzy 2|82-120||138n|wtc|o
+Wczasowe Pokoje Gościnne|mh|||Piaskowa 40|82-120||13lp|xz4|o
+Willa Irys|mh|||Aptekarzy 12|82-120||137r|wqt|o
+Willa Monika|mh|||Gdańska 72|82-120||135x|wmh|o
+Willa Słoneczna|mh|||Słoneczna 41|82-120||13l9|xye|o
+Złota Rybka|mh|||Gdańska 12|82-120||134r|wj8|o
+Polonia|x|2|16|Świerczewskiego 19|82-120||||m|1
+Riwiera|x|2|15|Rybacka 38|82-120||11hi|1iz|m|1
+Lotos|x|2|11|Aptekarzy 8|82-120||||m|1
+Maison d'hôtes (nom non renseigné)|mh||10|Słoneczna 45|82-120||13ld|xyp|mo
+Apartament LUBA|ap||1|Rybacka 84A|82-120||1366|woo|mo
+Blisko plaży|ap||||||1380|wq6|mo
+Chalet (nom non renseigné)|ch||||||13dd|xa5|mo
+Chalet (nom non renseigné)|ch||||||13mk|y23|mo
+Chalet (nom non renseigné)|ch||||||1362|wo9|mo
+Domek Superor|ch|||Piaskowa 23|82-120||13mp|y21|mo
+Gallus Camping Nr 71|x|2||Marynarzy 2|82-120||||m|1
+Maison d'hôtes (nom non renseigné)|mh|||Drogowców 1|82-120||1327|vx4|mo
+Maison d'hôtes (nom non renseigné)|mh|||Piaskowa 23|82-120||13mt|y23|mo
+Maison d'hôtes (nom non renseigné)|mh||||||139a|wud|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1354|wky|mo
+Maison d'hôtes (nom non renseigné)|mh||||||138q|wrw|mo
+Maison d'hôtes (nom non renseigné)|mh||||||138t|wtr|mo
+Maison d'hôtes (nom non renseigné)|mh|||Janusza Korczaka 3|82-120||138a|wqf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||135p|wn1|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1378|wlg|mo
+Maison d'hôtes (nom non renseigné)|mh||||||137s|wo9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||138c|wpi|mo
+Ośrodek wypoczynkowy Piaski Club (nieczynny)|ch|||Piaskowa 29|82-120||13ni|y31|mo
+Pod Dębem|ap||||||136c|wo3|mo

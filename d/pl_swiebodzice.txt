@@ -1,0 +1,9 @@
+@pl_swiebodzice|50.7|16.1|pl|Świebodzice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Księżyc|h|2|10|Jeleniogórska 52|58-160||1b7|1ii||1
+Jolend pokoje gościnne|mh|||Ciernie 18|58-160||1b3|1se|o
+Pensjonat Feniks|h|||Ciernie 161|58-160||1aq|1sz|o
+Pensjonat Sportowy|h|||Rekreacyjna 1|58-160||17m|1nu|o
+Przy Lawendowej|mh|||Ciernie 71A|58-160||1e8|22c|o
+RD Majka|mh|||Heleny Modrzejewskiej 12|58-160||16p|1ri|o
+Galery 2000|x|3|10|Środkowa 161c|58-160||||m|1

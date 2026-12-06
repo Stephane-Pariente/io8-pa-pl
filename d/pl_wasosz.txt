@@ -1,0 +1,3 @@
+@pl_wasosz|0|0|pl|Wąsosz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel "albatros"|h|2|24|Nadbrzeżna 10|89-200|||||1

@@ -1,0 +1,14 @@
+@pl_biskupice|50.5|17.0|pl|Biskupice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Na Półboru|h|3|63|p-ta Sieradz|98-200||8ig|e3w||1
+Zajazd Rzepicha|mo||7||||f7x|1no|o
+Agroturystyka Danielówka|mh||2||||f3r|1r5|o
+Agro Kozi Raj|h||||||f2f|1t2|o
+Agroturystyka|mh||||||f1d|18o|o
+Biały Borek|mh|||Zrębska 93|42-256||1lh|hqr|o
+Gościniec Dom Weselny|mh|||29|05-840||cvv|seu|o
+Gościniec Siedem Drzew|h|||Krótka 24|62-007||f3t|1e4|o
+Sokole Ranczo|mh|||Zrębska 39|42-256||1lo|hov|o
+Szkolne Schronisko Młodzieżowe w Siedlcu|mh||||||1j5|i99|o
+Chalet (nom non renseigné)|ch||||||8l8|eit|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1lo|hp2|mo

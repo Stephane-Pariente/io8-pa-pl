@@ -1,0 +1,6 @@
+@pl_nedza|50.0|18.2|pl|Nędza
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Ośrodek Rekreacji i Wypoczynku „Leśna Polana”|mh||||||14b|yz|o
+Apartamenty Akacjowa|ap|||Akacjowa 5|47-440||16j|td|mo
+Chalet (nom non renseigné)|ch||||||14a|z3|mo
+Szymocice|x|1||Gliwicka 37|47-440||||m|1

@@ -1,0 +1,23 @@
+@pl_lubin|51.2|14.2|pl|Lubin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Baron|h|3|76|Skłodowskiej Curie 88|59-301|||||1
+Europa|h|3|39|Miroszowicka 1|59-300||1h5|fle||1
+Astone|h|4|31|Kwiatowa 11|59-300||1eb|fem||1
+Skarbek|h|3|22|Budowniczych Lgom 20|59-300||1l6|f9d||1
+Hotel Przystań|h|2|10|Lubin 7|87-620|||||1
+D-25 Hotel, Restauracja BARON|h|||Marii Skłodowskiej-Curie 88|||1mp|fdn|o
+Dom Pod Kasztanem|mh|||Główna|72-500||km2|1rg|o
+Gospodarstwo Agroturystyczne Leśniczówka|mh|||15|66-235||8hc|5gf|o
+Hostel Kresy|ah||||||1hw|ffm|o
+Martiz|mo|||Marii Skłodowskiej-Curie 92|59-300||1mv|fdf|o
+Pod Jesionem|mh|||Geodezyjna 4|72-500||kl9|1sk|o
+Ptaszkarnia|mh||||||khb|xi|o
+Turkusowy Zakątek|mh|||Główna 16D|||km3|1qu|o
+Wyspa Skarbów|mh||||||kg3|11s|o
+Zacisze na wyspie|mh||||||ka9|z0|o
+Zakątek Żurawi|mh||||||kgt|z4|o
+Chalet (nom non renseigné)|ch||||||km3|1qv|mo
+Chalet (nom non renseigné)|ch||||||ko5|1yw|mo
+Chalet (nom non renseigné)|ch||||||ko5|1xx|mo
+Maison d'hôtes (nom non renseigné)|mh||||||ks7|17z|mo
+Maison d'hôtes (nom non renseigné)|mh|||Geodezyjna 6|72-500||klb|1sl|mo

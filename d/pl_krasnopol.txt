@@ -1,0 +1,5 @@
+@pl_krasnopol|53.9|23.0|pl|Krasnopol
+Agroturystyka Nad Wigrami|mh||||16-503||15t|v6|o
+Jurkun|mh|||Mikołajewo 37A|16-503||15d|10b|o
+Sidorówka nad Wigrami|ch||1|33h|16-503||13y|108|mo
+Dom nad Wigrami|ch|||33d|16-503||13p|10g|mo

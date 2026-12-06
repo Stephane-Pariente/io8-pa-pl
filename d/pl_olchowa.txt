@@ -1,0 +1,7 @@
+@pl_olchowa|49.3|21.6|pl|Olchowa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Senator Gran Via|h|3|26|211f|39-127|||||1
+Dom Rekolekcyjny Rodzin Diecezji Rzeszowskiej Kana|h||||||6cb|16c|o
+Hotel Senator|h|||211f|39-127||5yk|1ae|o
+Młodzieżowy Ośrodek Turystyczny Brama Bieszczad|ah|||63|38-516||13q|550|o
+Chalet (nom non renseigné)|ch||||||10g|5co|mo

@@ -1,0 +1,6 @@
+@pl_nekla|52.2|17.3|pl|Nekla
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Barczyzna|h|3|28|Barczyzna 12|62-330||1cj|19r||1
+Hotel Jola|h|2|24|Zapustowo ul.Kwiatowa 1|62-330|||||1
+Nekla|h|3|19|poznańska 10|62-330|||||1
+Hotel Restauracja Nekla|h|3||Poznańska 10A|62-330||1ai|vm|o

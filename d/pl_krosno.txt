@@ -1,0 +1,42 @@
+@pl_krosno|49.5|16.2|pl|Krosno
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Nafta Krosno|h|4|42|Lwowska 21|38-400||1f2|16zv||1
+Portius|h|3|36|Bursaki 29A|38-400||1hd|170e||1
+Twist|h|2|31|Kazimierza Pużaka 37|38-400||1gw|16vd||1
+Lord|h|3|22|Generała józefa Bema 68A|38-400|||||1
+Miły|h|2|14|Balkonowa 19|38-400||1fx|16vj||1
+Wodnik|h|1|13|Bieszczadzka 65|38-400|||||1
+Śnieżka|h|2|13|Lewakowskiego 22|38-400||6g6|1ga||1
+Pałac Polanka|h|4|11|ks. Jerzego Popiełuszki 103|38-400||1k9|16mq||1
+Apartamenty Kletówka|h|||Kletówki 14|||1ho|16v6|o
+Aparthostel|ah||||||1gi|16vi|o
+ArtRooms|mh||||||1hv|16xn|o
+Berryblossom Estate|mh|||Jędrzeja Krukierka 7|38-400||1g5|16vz|o
+Dom Sportowca MOSiR|h||||||1gj|16wi|o
+Dom Studenta PANS|mh||||||1f8|16se|o
+Dom na Winnicy|mh||||||198|16xa|o
+Dom studenta PANS|mh||||||1i3|16xw|o
+Hotel 66|mh|||Stefana Okrzei 66|38-400||1ji|16xq|o
+Karpackie Pokoje|mh|||Bursaki 45|38-400||1gy|172a|o
+Miły Hotelik|mh|||Kletówki 14|38-400||1hn|16vm|o
+Noclegi u Małgosi|mh||||||1eb|176z|o
+Pensjonat Buda|h|||Jagiellońska 4|||1g4|16wd|o
+U Agaty|h|||Podkarpacka 38|38-400||1lo|16nr|o
+Willa Snieżka|h|||Augusta Lewakowskiego 22|||1hy|16u3|o
+Winnica Dworska|mh||||||11f|171o|o
+Zajazd Wodnik|h|||Bieszczadzka 65|38-400||197|171r|o
+Apartament Blue|ap||||||1hj|16vj|mo
+Apartament City, Clock|ap||||||1hm|16xp|mo
+Apartament Violet|ap||||||1i3|16tt|mo
+Apartamenty Cud Miód|ap||||||1ic|16vy|mo
+Apartamenty Guzik|ap||||||1h7|16xs|mo
+Apartamenty Korona|ap||||||1gh|16wj|mo
+Apartamenty Retro de Lux|ap||||||1e1|171c|mo
+Green|ap||||||1gx|16w2|mo
+Happy4|ap||||||1a8|171k|mo
+Hôtel (nom non renseigné)|h||||||17y|171p|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1o6|16i8|mo
+The Old Townhouse|ap||||||1ho|16xv|mo
+The Old Townhouse II|ap||||||1hx|16xv|mo
+The Old Townhouse III|ap||||||1hr|16y2|mo
+Vintage EM|ap||||||1gz|16t6|mo

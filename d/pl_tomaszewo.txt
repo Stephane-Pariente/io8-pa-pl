@@ -1,0 +1,13 @@
+@pl_tomaszewo|52.2|17.9|pl|Tomaszewo
+Akacjowy Gaj Agroturystyka|mh|||18|62-402||1gd|111|o
+10|ch||||||15q|11a|mo
+11|ch||||||15p|11a|mo
+12|ch||||||15q|119|mo
+13|ch||||||15s|118|mo
+14|ch||||||15s|117|mo
+15|ch||||||15t|116|mo
+2|ch||||||15q|11h|mo
+5|ch||||||15t|11f|mo
+6|ch||||||15u|11e|mo
+8|ch||||||15p|11c|mo
+9|ch||||||15q|11b|mo

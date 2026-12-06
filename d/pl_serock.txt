@@ -1,0 +1,9 @@
+@pl_serock|52.3|20.9|pl|Serock
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Narvil Conference & Spa|h|4|333|Czesława Miłosza 14A|05-140||1ir|1ab||1
+Pan Tadeusz|h|3|50|Czesława Miłosza 20|05-140||1jc|1as||1
+Willa Żaba|mh||4|Wąska 7|05-140||1nm|1d1|o
+Klub Mila Zegrzynek|h||||||1e4|192|o
+Pod Jesionem|mh||||||1c4|1ba|o
+Chalet (nom non renseigné)|ch||||||1o1|1jw|mo
+Maison d'hôtes (nom non renseigné)|mh|||Retmańska 75|05-140||1py|1ca|mo

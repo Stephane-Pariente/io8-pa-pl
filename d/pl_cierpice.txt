@@ -1,0 +1,4 @@
+@pl_cierpice|52.8|18.3|pl|Cierpice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zakątek Leśny|h|2|10|Zakątek 7|87-165||1f2|1jq||1
+Akropolis|h|||Sosnowa 12|87-165||1fp|1c9|o

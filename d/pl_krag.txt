@@ -1,0 +1,7 @@
+@pl_krag|54.1|16.5|pl|Krąg
+Agrowodnik|h||||||1dp|1bm|o
+Rajska Cisza|mh||||||ul|1gg|o
+Saunowisko|mh|||38d|76-010||ux|1iv|o
+Zajazd Zamkowy|h|||26|76-010||w9|1k2|o
+Zamek Podewils|h|||16|||vl|1ji|o
+Romanówka|ch||||||uq|1iq|mo

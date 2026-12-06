@@ -1,0 +1,6 @@
+@pl_malogoszcz|50.7|20.1|pl|Małogoszcz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dom Weselny "Mikołajczyk"|mh||16|Kapitana Stanisława Jaszowskiego 28|28-366||vj|17f|o
+Stara Fabryka|h|2|15|Jędrzejowska 43|28-366||u8|19a||1
+Steffano|mh||||||vb|19m|o
+Domki Żabiniec|ch||||||1rn|x2|mo

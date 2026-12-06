@@ -1,0 +1,28 @@
+@pl_katyrybackie|54.2|19.1|pl|Kąty Rybackie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Tristan|h|4|56|Rybacka 17|82-110||129|y5||1
+Józefówka|mh|||Akacjowa 14|82-104||11c|vy|o
+Kwatery prywatne w Kątach Rybackih|mh|||Krótka 7|82-110||111|vh|o
+Ośrodek Wczasowy Amber|mh||||||13s|12k|o
+Ośrodek Wypoczynkowy Eden w Kątach Rybackich|mh|||Rybacka 159|82-110||14j|15z|o
+Pensjonat na zaciszu|mh|||Zaciszna 7|82-110||116|va|o
+Pod Siódemkami|mh|||Rybacka 77|||133|110|o
+Pokoje Gościnne u Iwony|mh|||Rybacka 179|82-110||14t|17j|o
+Pokoje pod Wydmą|mh||||||16k|y9|o
+U Betti|mh|||Leśna 3|82-110||11e|vj|o
+Wenecja|mh||||||11r|y0|o
+Wielorybek|mh|||Morska 11B|82-110||16i|ya|o
+Wielorybek Junior|mh|||Rybacka 23|82-110||12a|yl|o
+Willa u Gaby I Marka|mh|||Portowa 3|||13g|11x|o
+Apartament w Kątach Rybackich|ap|||Szyprów 4|82-110||10y|uz|mo
+Bumerang Ośrodek Wypoczynkowy|ch|||Wczasowa 8|82-110||13q|115|mo
+Bursztynowo|ch||||||16c|yc|mo
+Chalet (nom non renseigné)|ch||||||11g|vn|mo
+Domki letniskowe Sewolina|ch|||Piaskowa 19a|82-110||12y|z8|mo
+Hôtel (nom non renseigné)|h||||||11o|vo|mo
+Maison d'hôtes (nom non renseigné)|mh||||||11o|vl|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rybacka 185|82-110||154|190|mo
+Maison d'hôtes (nom non renseigné)|mh||||||14i|15r|mo
+Maison d'hôtes (nom non renseigné)|mh|||Piaskowa 41|82-110||13j|10y|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rybacka 131|82-110||141|146|mo
+Zespól Domków Turystycznych|ch||||||15y|yq|mo

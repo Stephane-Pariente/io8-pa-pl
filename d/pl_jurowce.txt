@@ -1,0 +1,4 @@
+@pl_jurowce|49.4|21.9|pl|Jurowce
+Basztogród|h||||||1bc|1hc|o
+Chalet (nom non renseigné)|ch||||||16c|1de|mo
+Maison d'hôtes (nom non renseigné)|mh|||125|38-507||1eb|1ts|mo

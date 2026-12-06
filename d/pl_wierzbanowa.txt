@@ -1,0 +1,4 @@
+@pl_wierzbanowa|49.6|20.0|pl|Wierzbanowa
+Chalet (nom non renseigné)|ch|||248|32-412||14k|10p|mo
+Domek na Przełęczy|ch|||247|32-412||14e|10o|mo
+Domek na Przełęczy 2.0|ch|||Wierzbanowa 249|32-412||14g|10l|mo

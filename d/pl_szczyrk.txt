@@ -1,0 +1,66 @@
+@pl_szczyrk|49.5|18.8|pl|Szczyrk
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Klimczok|h|4|134|Poziomkowa 20|43-370||1qu|1kh||1
+Meta Resort Vine Spa|h|4|90|Skośna 4|43-370||1lh|1nh||1
+Elbrus|h|3|50|8|43-370||1ot|1rk||1
+Skalite|h|3|36|Krokusów 4|43-374||1p9|1vk||1
+Alpin|h|2|33|Beskidzka 40|43-370||1o5|1rg||1
+Hotel Gronie Ski&Bike|h||29|Salmopolska 30|43-370||1i5|1ft|o
+Beskidek|h||20|Górska 7A|43-370||1oc|1o8|o
+Krupówka Mountain Resort Szczyrk|h||14|Poziomkowa 27A|43-370||1s2|1k4|o
+Pokoje Gościnne Zbójnik|mh||12|Myśliwska 53|43-370||1lf|1n6|o
+Willa Jerrego|h||7|Turystyczna 16A|43-370||1oi|1r0|o
+Apartamenty Parkowe|mh||||||1ng|1pu|o
+Apartamenty XYZ eXtreme You Zen|h||||||1io|1ha|o
+Apartamenty pod Golgotą|mh|||Salmopolska 103|43-370||1g1|1da|o
+Aries Hotel & Spa Szczyrk|h|5|||||1o1|1or|o
+Bella Monte|h|||Góralska 9|43-370||1hn|1j3|o
+Chata w Decche|mh|||Podmagura 1a|43-370||1qu|1pd|o
+Dom Narciarza|h|||Deptak nad Żylicą 33|43-370||1o4|1sg|o
+Dom gościnny parafii ewangelicko-augsburskiej|h|||Wiślańska 62|43-370||1dd|18v|o
+Gościniec Pod Skrzycznem|h||||||1ln|1nm|o
+Gościniec Salmopolski|h|||Wiślańska 56A|43-370||1dq|190|o
+Góral Spa & Wellness|h||||||1n1|1pa|o
+Halo Szczyrk|h|||Wrzosowa 21|43-370||1pj|1o6|o
+Highlander House Szczyrk|h|||Lipowa 10b|43-370||1n5|1os|o
+Holdimex|mh||||||1oy|1ml|o
+Hotel Belvedere|h|||Spacerowa 4|43-370||1ni|1qa|o
+Hotel Górski|h||||||1p4|1m1|o
+Hotel Panorama|h|||Słoneczna 8|43-370||1p3|1s5|o
+Janosik|mh|||Uzdrowiskowa 4|43-370||1m6|1o3|o
+Kwatera Beata i Piotr Grzesica|mh|||Salmopolska 103A|43-370||1fz|1da|o
+Maria|mh|||Beskidzka 19|43-370||1nz|1q8|o
+Maria 2|mh||||||1o2|1qo|o
+Marsjanka|h||||||1m5|1od|o
+Mercure Szczyrk Resort|h|||Wrzosowa 28a|43-370||1pl|1pu|o
+Michałówka|mh||||||1s7|1my|o
+Na Brzegu|mh||||||1o4|1qn|o
+Novy Szczyrk Apartamenty|h|||Zdrowia 5|43-370||1ob|1qe|o
+OWK Cis|mh|||Cisowa 3|||1l4|1ks|o
+Ośrodek Rehabilitacyjno - Wypoczynkowy ADAM|h|||Radosna 3|43-370||1nk|1qg|o
+Pod Skrzycznem|h||||||1m0|1nk|o
+Pokoje Gościnne|mh|||Grabowa 26|43-370||1a5|18k|o
+Pokoje Haratek przy gondoli|mh|||Zwalisko 27|43-370||1iv|1ih|o
+Pokoje goscinne|mh||||||1lz|1nf|o
+Sale Weselne Romeo i Julia|h|||Myśliwska 1|43-370||1nm|1q3|o
+Sasanka|mh|||Narciarska 22|43-370||1i0|1j7|o
+Start Skrzyczne|h|4||Skrzyczeńska 15|||1fe|1rw|o
+Szkolne Schronisko Młodzieżowe „Hondrasik”|ah||||||1on|1ti|o
+Willa Bieńkula|mh|||Narciarska 11|43-370||1ik|1j2|o
+Willa Kora|mh|||Wiślańska 2|43-370||1ek|1bh|o
+Willa Mała Czyrna|h|||Zwalisko 3|43-370||1j3|1ic|o
+Willa pod Aniołem|mh||||||1pv|1vk|o
+Hondrasik|x||7|Sportowa 2|43-370||||m|1
+Chata na Skarpie|ch||4|Kolorowa 22A|43-370||1q3|1rr|mo
+Beskid Apartament|ch||3|Stroma 27|43-370||1pv|1mn|mo
+Apartamenty pod Czyrną|ap|||Salmopolska 23|43-370||1jf|1ij|mo
+Chalet (nom non renseigné)|ch||||||1pm|1jy|mo
+Chalet (nom non renseigné)|ch||||||1od|23m|mo
+Chalet (nom non renseigné)|ch||||||1qj|1hm|mo
+Chalet (nom non renseigné)|ch||||||1nb|1qa|mo
+Gazdówka Biały Krzyż|ch||||||19v|18u|mo
+Hôtel (nom non renseigné)|h||||||1q8|1p5|mo
+Maison d'hôtes (nom non renseigné)|mh|||Leśna 5A|43-370||1n7|1q6|mo
+Maison d'hôtes (nom non renseigné)|mh|||Górska 13A|43-370||1ox|1md|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1pd|1wj|mo
+Pokoje Goscinne Orlik|ap|||Grabowa 7|43-370||1c0|19d|mo

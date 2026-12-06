@@ -1,0 +1,14 @@
+@pl_chelm|50.9|23.3|pl|Chełm
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Kamena|h|2|66|Armii Krajowej 50|22-100||1tf|1ae||1
+Duet|h|3|23|Hrubieszowska 54|22-100||1r4|1fv||1
+Edels|h|3|23|Aleja Przyjaźni 9|22-100||1w0|1co||1
+Kozak|h|3|14|Hrubieszowska 37|22-100||1rh|1ft||1
+Agroturystyka Stara Szkoła|mh|||6|||1f4|tg|o
+Dom Pielgrzyma|mo|||Lubelska 2|||1sb|1ee|o
+Hotel & Restauracja "Trzy Dęby" ***|h||||||1zj|ru|o
+Hotel Stadion|h|||1. Pułku Szwoleżerów 15a|||1tj|1ga|o
+Internat Garnizonowy|mo|||Lubelska 139a|||1v3|15f|o
+Pokoje gościnne|mo||||||1xh|17y|o
+Pokoje noclegowe|mh||||||1dz|tq|o
+Ptsm|ah|||Hetmana Stefana Czarnieckiego 8|22-100||1t3|1dq|o

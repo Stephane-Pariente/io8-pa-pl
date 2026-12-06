@@ -1,0 +1,5 @@
+@pl_miastko|53.8|16.8|pl|Miastko
+Apartamenty Gorgeus|h|||Armii Krajowej 39d|77-200||1k1|1e3|o
+Hotel Dom Pomorski|h|3||Kazimierza Wielkiego 1|77-200||1jk|1dg|o
+Hotel Monte Christo|h|||Długa 2;3|77-200||1kr|1f0|o
+Przepiórcza Farma|h|||20|77-200||27f|21h|o

@@ -1,0 +1,10 @@
+@pl_wronki|49.6|16.2|pl|Wronki
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Olympic|h|3|33|leśna 15a|64-512||xk|k76||1
+Hostal|ah|||Tadeusza Kościuszki 20|64-510||nzt|1d7|o
+Hostal|ah|||Bolesława Chrobrego 1|64-510||nzh|1dr|o
+Hostal|ah||||||nzj|1dm|o
+Hostel Popowo|ah||||||o1f|123|o
+Willa Remi|mh|||Sierakowska 48|64-510||nz5|1b0|o
+Ośrodek Rekreacyjny - Bosman|ch||||||ndp|1qs|mo
+Willa Mormin|ch||||||ne5|1rm|mo

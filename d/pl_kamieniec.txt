@@ -1,0 +1,4 @@
+@pl_kamieniec|50.3|16.4|pl|Kamieniec
+Kowalowe Wzgórze|mh||5|17|57-315||17q|15z|o
+Nad Ląkami|mh||||||19m|1bm|o
+Pałac Kamieniec|mh|||47|57-315||174|135|o

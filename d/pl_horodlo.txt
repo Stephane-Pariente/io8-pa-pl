@@ -1,0 +1,4 @@
+@pl_horodlo|50.7|23.7|pl|Horodło
+Dom weselny Sława|h|||Rynek 15|22-523||1ht|2of|o
+agroturystyka Kicun|mh||||||147|2z1|o
+Maison d'hôtes (nom non renseigné)|mh||||||2ne|1ad|mo

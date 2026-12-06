@@ -1,0 +1,5 @@
+@pl_nowykamien|50.2|22.0|pl|Nowy Kamień
+Hotel "Magnat"|h||||||1bh|16m|o
+Hotel Ralpol|h||||||1aw|z8|o
+Pokoje noclegowe|ah||||||s3|1e9|o
+SSM Nowy Kamień|ah||||36-053||za|13n|o

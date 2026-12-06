@@ -1,0 +1,7 @@
+@pl_ruda|52.6|16.8|pl|Ruda
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Car's bar|mo||||||1bf|187|o
+Cieszymir|h|2||Ruda 21|89-300||4ay|3ub||1
+Kaszubski Las Gościniec|h|||3|83-430||arr|9v6|o
+Zajazd Pod Fartuszkiem (nieczynny)|mo|||1a|64-610||18u|1a9|o
+Przystań Kajakowa|ch||||||18m|19r|mo

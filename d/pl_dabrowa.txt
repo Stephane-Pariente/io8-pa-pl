@@ -1,0 +1,7 @@
+@pl_dabrowa|50.8|19.4|pl|Dąbrowa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Odyssey Clubhotel Wellness & Spa|h|5|42|Dąbrowa 3|26-001|||||1
+Aviator|h|3|21|Szybowcowa 41|26-001||s6|9y2||1
+W Bańce|h||13|22|92-701||7u9|1at|o
+Hotel Odyssey|h|||3|26-001||v2|9zh|o
+U Leny|mh|||Diamentowa 11|26-001||x8|9xl|o

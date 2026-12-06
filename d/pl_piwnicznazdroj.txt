@@ -1,0 +1,20 @@
+@pl_piwnicznazdroj|49.3|14.7|pl|Piwniczna-Zdrój
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Wierchomla Ski & Spa Resort|h|3|105|Wierchomla Mała 42|33-350||10f|1b5q||1
+NAT Piwniczna Zdrój|h|3|50|Kosarzycka 1|33-350|||||1
+Ski Hotel|h|3|43|Sucha Dolina 33|33-350||wp|19u6||1
+Piwniczna Spa & Conference|h|4|36|Gąsiorowskiego 5|33-350||10o|1acx||1
+Hotel Restauracja Majerzanka|h|3|11|Zagrody 30|33-350|||||1
+D. W. Rusałka|mh||||||xq|1aid|o
+Dom wczasowy "Stefanka"|mh||||||ye|1agq|o
+Gospodarstwo Agroturystyczne Zacisze|mh||||||wq|19rk|o
+Gospodarstwo agroturystyczne „Gazdówka”|mh|||Sucha Dolina 19A|33-350||wc|19uf|o
+Helena|mh|||Szczawnicka 38b|33-350||11h|1ab0|o
+Pensjonat Lesniczowka|mh||||||zs|1a1h|o
+Smrek|h||||||10r|1a4l|o
+Willa Marylka|ah||||||137|1ag2|o
+Willa Miła|mh|||Krynicka 12|33-350||10v|1adu|o
+Willa Świetlana|ah||||||139|1afz|o
+Zielona Granica|mh|||Piwowary 8|33-350||xr|1a8j|o
+Leśniczówka|x|1|9|Kosarzyska 19|33-350||qqf|17t|m|1
+Domek Góralski Piwowarówka|ch||||||xo|1a8n|mo

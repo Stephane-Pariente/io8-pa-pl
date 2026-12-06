@@ -1,0 +1,18 @@
+@pl_czaszyn|49.3|22.0|pl|Czaszyn
+Gospodarstwo agroturystyczne "Nad Osławą"|mh|||Spacerowa 54|38-516||18d|1q2|o
+Agroturystyka "Pod Modrzewiami"|ch|||Spacerowa 48|38-516||18f|1qi|mo
+Apartament "Karolówka"|ch|||Sportowa 31|38-516||188|1pw|mo
+Chalet (nom non renseigné)|ch||||||19i|1rr|mo
+Chalet (nom non renseigné)|ch||||||1a6|1te|mo
+Chalet (nom non renseigné)|ch||||||1au|1uh|mo
+Chalet (nom non renseigné)|ch||||||19z|1wo|mo
+Chalet (nom non renseigné)|ch||||||zc|1hl|mo
+Chalet (nom non renseigné)|ch|||Spacerowa 48|38-516||18f|1qj|mo
+Chalet (nom non renseigné)|ch||||||1dl|1r2|mo
+Chalet (nom non renseigné)|ch||||||1de|1ru|mo
+Chalet (nom non renseigné)|ch||||||1d5|1ny|mo
+Chalet (nom non renseigné)|ch||||||1dj|1pf|mo
+Chata "Brzozowiec"|ch|||Brzozowa 16|38-516||z2|1iw|mo
+Chata "pod cześnią"|ch|||Brzozowa 18|38-516||z5|1j7|mo
+Chata "pod sosną"|ch|||Brzozowa 20|38-516||z3|1j8|mo
+Herko|ch|||Spacerowa 58|38-516||18b|1py|mo

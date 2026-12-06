@@ -1,0 +1,12 @@
+@pl_sienna|50.1|16.7|pl|Sienna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Górski Czarna Góra|h|2|20|6|57-550|||||1
+Chata Sudecka I|mh|||7g|57-550||17z|yu|o
+Chata Sudecka II|mh||||||181|yt|o
+Czarna Perła Aparthotel|h||||||18i|xa|o
+Hotel Górski|h|2||6|57-550||194|y9|o
+Pinas Urszula Agroturystyka|mh|||7|57-550||17r|yu|o
+Villa Bellevue|mh|||7c|57-550||17o|z6|o
+Puchaczówka|x|3|31|SIENNA 5d|57-550||||m|1
+Chata Sudecka|x|2|20|7h|57-550||||m|1
+Rudy|x|3|10|Janowa Góra 9|57-550||||m|1

@@ -1,0 +1,103 @@
+@pl_torun|52.8|18.4|pl|Toruń
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Copernicus Toruń Hotel|h|4|149|Bulwar Filadelfijski 11|87-100||1lp|1iv||1
+Filmar|h|4|148|39-43|87-100||1ow|1lx||1
+Hotel Mercure Toruń Centrum|h|4|110|44199|87-100||1n8|1im||1
+Hotel Bulwar|h|4|98|Bulwar Filadelfijski 18|87-100||1lr|1k6||1
+B & B Hotel Toruń|h|2|93|Szumana 8|87-100||1nh|1m1||1
+Ibis Budget Toruń|h|1|83|Księdza Jerzego Popiełuszki 2a|87-100||1ls|1i7|o
+Ibis Budget Toruń Centrum *|h|1|83|Ks. Jerzego Popiełuszki 2a|87-100|||||1
+Dom Pielgrzyma im. Jana Pawła II Ojców Redemptorystów|h||62||||1q3|1ex|o
+Hotel "kopernik" ***|h|3|57|Wola Zamkowa 16|87-100|||||1
+Hotel Refleks|h|2|44|Wojska Polskiego 24|87-100|||||1
+""gromada""|h|2|43|Żeglarska 44483|87-100|||||1
+Gromada Toruń|h|2|43|Żeglarska 10/14|87-100||1m0|1la|o
+""pod Orłem""|h|3|42|Mostowa 17|87-100||1mc|1lr||1
+Hotel ""gotyk""|h|3|42|20|87-100||1m7|1k8||1
+Polonia|h|3|36|5|87-100|||||1
+Hotel Meeting|h|3|30|Gen.J.Bema 73-89|87-100||1oh|1g1||1
+Hotel Uniwersytecki|h|2|30|Szosa Chełmińska 83A|87-100|||||1
+Retman|h|3|29|Rabiańska 15|87-100||1ly|1kr||1
+Hotel Nicolaus|h|4|26|14-16/28-30|87-100||1m7|1kk||1
+Przystanek Toruń|h|3|25|Chłopickiego 4|87-100||1n3|1p5||1
+""heban""|h|3|24|Małe Garbary 7|87-100||1mq|1m0||1
+Solaris|h|3|23|44450|87-100||1mk|1k9||1
+Hotel 1231|h|4|22|Przedzamcze 6-6A|87-100||1mb|1mn||1
+"hotelik W Centrum"|h|2|20|Szumana 2|87-100||1n7|1mw||1
+Hotel ""spichrz""|h|3|19|Mostowa 1|87-100|||||1
+Hotel Nad Rzeczką|h|2|19|44483|87-100|||||1
+Karczma Spichrz|h|3|19|Mostowa 1|87-100||1lz|1lx|o
+"Petite Fleur"|h|3|16|Piekary 25|87-100||1m7|1k5||1
+Hotel Tramp|h|1|16|14|87-100||1jg|1lh||1
+Hotel Czarna Róża|h|2|14|Rabiańska 11|87-100||1ly|1ku||1
+Hostel Barka Atena|ah||13||||1lm|1ky|o
+Freedom|ah||12||||1mb|1km|o
+Hotel & Restauracja Legenda|h|2|10|Rynek Nowomiejski 3|87-100|||||1
+Restauracja Pałac Widokowy Toruń|h||4|Majdany 1|87-100||1kx|1ms|o
+Angel|ah||||||1ma|1ko|o
+Apartamenty Europa|mh||||||1ms|1mv|o
+Cuma|ah|||Podmurna 1/3|87-100||1m1|1m6|o
+Fort IV|ah||||||1ut|1ss|o
+Gościniec Silver|mh|||Słowicza 49|87-100||1vs|19z|o
+Green Hostel|ah||||87-100||1mp|1l0|o
+Green Hostel|ah||||87-100||1ms|1m3|o
+Halo Toruń|h|3||Wola Zamkowa 16|87-100||1ms|1nk|o
+Happy Street Hotel 31|h||||||1me|1lx|o
+Hostel Orange Plus|ah||||87-100||1n7|1ml|o
+Hotel ETER|h|4|||||1my|1mz|o
+Hotel Toruń Refleks|h|||Wojska Polskiego 24|87-100||1pf|1or|o
+Nad Jeziorem Nagus w Toruniu|h|||Rypińska 130|87-100||1ip|22u|o
+Noclegi Przy Szpitalu|h||||||1qu|1g0|o
+Nova Apartamenty|mh|||Podmurna 63|87-100||1mm|1lg|o
+Ośrodek Rekreacyjno-Wypoczynkowy "Walter"|h|||Droga Starotoruńska 5a|87-100||1oq|v2|o
+Pensjonaty|h||||||1md|1lh|o
+Szkolne Schronisko Młodzieżowe|ah|||Świętego Józefa 26|87-100||1px|1f8|o
+Top Garden|h|||Polskiego Czerwonego Krzyża 7|||1oq|1kr|o
+Tower|mo|||Kujawska 8|87-100||1k3|1nk|o
+Trzy Korony|h||||||1mm|1kl|o
+Winnica|mh||||||1ni|1s9|o
+Pensjonat Winnica|x|3|9|Winnica 8|87-100||||m|1
+Apartament BAJ|ap||1|Wielkie Garbary 5|87-100||1mf|1mk|mo
+7 Komnat 7 Mistrzów|ap|||Szewska 17|87-100||1mo|1l0|mo
+Akademikus|ap||||||1nc|1ca|mo
+Apartament Pokojski|ap||||||1m0|1kr|mo
+Apartamenty|ap||||||1md|1kx|mo
+Apartamenty Ceglane|ap|||Żeglarska 3A|87-100||1lx|1l4|mo
+Apartamenty Luizjana|ap|||Mostowa 10|87-100||1m4|1m1|mo
+Apartamenty Mostowa|ap||||||1mg|1lp|mo
+Apartamenty Muzyczne|ap||||||1mx|1h2|mo
+Apartamenty Piernikowy kącik|ap||||||1my|1my|mo
+Apartamenty Szczytna 1|ap||||||1mi|1la|mo
+Apartamenty Szeroka 25|ap||||||1mg|1li|mo
+Apartamenty Szewska 25|ap||||||1mn|1kx|mo
+Apartamenty Toruń|ap||||||1mm|1km|mo
+Apartamenty świętego Jakuba|ap||||||1mp|1n4|mo
+Apartamenty Żeglarska|ap||||||1m8|1l1|mo
+Aparts|ap||||||1p4|1ky|mo
+Art Aparts Arthaus sp. z o. o.|ap||||||1n3|1mr|mo
+Camping-caravaning "tramp"|x|1||Kujawska 14|87-100||||m|1
+Compani|ap||||||1mv|1lz|mo
+Garbary 12|ap||||||1ml|1md|mo
+Glan Apartments|ap||||||1m4|1m0|mo
+Grelewicz|ap||||||1n2|1mg|mo
+J%J Apartments|ap||||||1mg|1li|mo
+Jęczmienna|ap||||||1n1|1md|mo
+Jęczmienna 22|ap||||||1mv|1ly|mo
+Jęczmienna 29|ap||||||1mt|1lz|mo
+Lord|ap||||||1ow|1n3|mo
+Manpro|ap||||||1mr|1lz|mo
+Manpro Apartments|ap||||||1lw|1ko|mo
+Małe Garbary 13|ap||||||1mr|1ly|mo
+Mieszczańskie u Gołębiewskich|ap||||||1n4|1lr|mo
+Monka|ap||||||1lx|1ke|mo
+Nordisher Hof.|ap||||||1ms|1kl|mo
+Nova22|ap||||||1ma|1l4|mo
+Office park apartments|ap||||||1q5|1mz|mo
+Old Town Apartments|ap||||||1mr|1lb|mo
+Pokoje Świętego Jakuba|ap||||||1mx|1my|mo
+Santo Bartolomeo|ap||||||1mx|1eb|mo
+Stary Rynek 25|ap||||||1mn|1kp|mo
+SunHouse Apartment|ap|||Bydgoska 37|87-100||1m9|1fy|mo
+Tajemniczy Ogród Apartamentu|ap||||||1mj|1m5|mo
+Verita|ap||||||1mv|1lu|mo
+Willa 1936|ap||||||1mz|1nv|mo

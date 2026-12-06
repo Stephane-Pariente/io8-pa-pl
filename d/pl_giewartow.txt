@@ -1,0 +1,7 @@
+@pl_giewartow|52.2|17.8|pl|Giewartów
+Pensjonat Akacjowy|mh||8||||1kr|166|o
+Pałacyk|mh|||Parkowa 1|62-402||1cr|155|o
+Pod Strzechą|mh|||Generała Stefana Grota-Roweckiego 155|62-402||1g9|156|o
+Pokoje Gościnne Dokuro|mh||||||1b1|15a|o
+Willa Ola|mh||||||1c6|15h|o
+Zacisze|mh||||||1es|1f7|o

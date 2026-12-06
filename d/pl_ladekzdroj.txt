@@ -1,0 +1,23 @@
+@pl_ladekzdroj|50.2|16.7|pl|Lądek-Zdrój
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Trojan|h|2|69|LEŚNA 4a|54-540|||||1
+Mir-jan|h|3|65|Kościuszki 78|57-540||115|1dv||1
+Willa Elysium|h||18|Tadeusza Kościuszki 23|57-540||12g|1fz|o
+Apartamenty na Nadbrzeżnej|mh||||||13x|1e9|o
+Carina|mh||||||14y|1gh|o
+D.W. Kabatek|mh|||Graniczna 8|57-540||148|1es|o
+Geovita|h||||||16d|1h8|o
+Pawilon I 23 WSzUR (Lotnik)|h|||Jadwigi 2|57-540||13n|1h5|o
+Pensjonat Melafir|h||||||14q|1ey|o
+Pokoje apartamenty "Maria"|mh||||||139|1fp|o
+Rezydencja Grawert|h|||Lipowa 4|57-540||13u|1f6|o
+Urszula|h||||||14u|1gl|o
+Willa Lądek|mh||||||135|1gj|o
+Willa Marianna|h|||Tadeusza Kościuszki 84|57-540||zn|1d1|o
+Willa Maxim|h|||Cienista 1|57-540||13k|1g2|o
+Willa PrzyLądek|mh|||Kłodzka 58|57-540||13j|17f|o
+Willa nad Potokiem|mh|||Klonowa 15|57-540||14c|1dl|o
+Złoty Łan|mh|||Żwirki i Wigury 14|57-540||13u|1ht|o
+Centrum Konferencyjne Kalina|x|4|27|Parkowa 25|57-540||||m|1
+Orzechówka|ch||||||14r|1ek|mo
+Sasanka LZ|ap||||||13w|1eu|mo

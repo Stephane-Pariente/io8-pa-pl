@@ -1,0 +1,7 @@
+@pl_jaworze|49.6|18.8|pl|Jaworze
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Jawor|h|4|102|Turystyczna 204|43-384||1eh|12k||1
+Apartament Wine House Jaworze|mh||||||1lh|179|o
+Czarna Topola|h|||Pałacowa 28|43-384||1ie|163|o
+Gościniec Szumny|h|||Zajęcza 51|||1er|13o|o
+WIlla Barbara|h|||Wczasowa 171|43-384||1hf|17x|o

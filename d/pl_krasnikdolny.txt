@@ -1,0 +1,6 @@
+@pl_krasnikdolny|51.2|15.4|pl|Kraśnik Dolny
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Picaro Kraśnik Dolny|h||48|30m|59-700||w9|1ik|o
+Picaro|h|3|47|Kraśnik Dolny 30m|59-700|||||1
+Noclegi u Anny|mh|||31|59-700||uk|1kx|o
+Pod Dębami|mh|||92|59-700||s5|1o6|o

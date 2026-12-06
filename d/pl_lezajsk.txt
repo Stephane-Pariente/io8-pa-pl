@@ -1,0 +1,12 @@
+@pl_lezajsk|50.1|22.2|pl|Leżajsk
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Centrum Bankietowo-hotelowe Perła|h|3|19|Hutnicza 2A|37-300|||||1
+U Braci Zygmuntów|h|2|15|Klasztorna 2E|37-300||1au|1mf||1
+Agroturystyka u Kaszuba|mh||||||1g1|2j3|o
+Dom Pielgrzyma|h|||11 Listopada 1|37-300||1be|1mt|o
+Gospodarstwo Agroturystyczne "POD LIPĄ"|mh||||||1kb|1ja|o
+Gospodarstwo Agroturystyczne "U KOWALA"|mh||||||1hi|1m5|o
+Hotel Restauracja Perła|h|3||Hutnicza 2A|37-300||1bl|1o8|o
+Pensjonat Hubert|h|||Leśników 8|||1ar|1j1|o
+Hôtel (nom non renseigné)|h|||Plac Targowy 6b|37-300||163|1pc|mo
+Hôtel (nom non renseigné)|h|||Hutnicza 2A|37-300||1bp|1o6|mo

@@ -1,0 +1,13 @@
+@pl_zakow|51.9|21.5|pl|Żaków
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pałac Żaków|h|3|18|53|05-332||1ab|18h||1
+Chalet (nom non renseigné)|ch||||||1av|183|mo
+Chalet (nom non renseigné)|ch||||||1gi|1i3|mo
+Chalet (nom non renseigné)|ch||||||1gc|1gh|mo
+Chalet (nom non renseigné)|ch||||||1gi|1iu|mo
+Chalet (nom non renseigné)|ch||||||1gs|1kn|mo
+Chalet (nom non renseigné)|ch||||||1cv|vt|mo
+Chalet (nom non renseigné)|ch||||||1cf|v3|mo
+Chalet (nom non renseigné)|ch||||||1bn|tp|mo
+Chalet (nom non renseigné)|ch||||||1as|sc|mo
+Chalet (nom non renseigné)|ch||||||1b0|t3|mo

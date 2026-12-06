@@ -1,0 +1,74 @@
+@pl_mrzezyno|54.0|15.1|pl|Mrzeżyno
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zalewski|h|4|194|Nadmorska 13|72-330||14t|1jo||1
+Fama-Sta|mh||114|Kołobrzeska 32|72-330||13u|1la|o
+Nad Bałtykiem|mh||26||||14a|1k2|o
+Geovita|mh||2||72-330||148|1i2|o
+Alka|mh|||Czesława Miłosza 7|72-330||148|1hi|o
+Apartamenty na Fali|mh|||Bursztynowa 8|72-330||14v|1l0|o
+Bałtyk Dom Wczasowy|mh||||||149|1j5|o
+Bryza - ośrodek kolonijny|h||||||123|1g0|o
+Cukrownik|mh||||||141|1ja|o
+Dom Wczasowy|mh||||||147|1j9|o
+Dom Wczasowy Bałtyk|mh|||Śliska 2|72-330||14e|1j6|o
+Familia|mh|||Bałtycka 16|72-330||14b|1go|o
+Faro Resort|mh|||Topolowa|72-330||13b|1h4|o
+Grot|mh||||||140|1ib|o
+Izabela|mh|||Czesława Miłosza 3|72-330||147|1hb|o
+Kasia|mh|||Śliska 1|72-330||149|1jc|o
+Koral|mh|||Bałtycka 15|72-330||14c|1ga|o
+Kotwica|mh|||Topolowa 1|72-330||13d|1k0|o
+Krab|mh|||Nadmorska 16|72-330||14g|1k0|o
+Kryształowa Przystań|mh|||Letniskowa 15|72-330||13e|1kv|o
+Laguna|mh||||||149|1lq|o
+Malinowe Miejsce|mh||||||13y|1iu|o
+Marina|mh||||||152|1lw|o
+Meduza|mh|||Portowa 2|72-330||13y|1gf|o
+Merkury|mh|||Spokojna 2|72-330||14i|1ky|o
+Mewa|mh|||Letniskowa 28|72-330||12w|1l3|o
+Na Wiejskiej|mh|||Wiejska 2C|72-330||133|1jx|o
+Nadmorski|mh||||||14c|1jp|o
+Nestor II|mh||||||144|1hb|o
+Oaza|mh|||Wiejska 1|72-330||132|1jo|o
+Pelikan|mh|||Czesława Miłosza 1|72-330||147|1h8|o
+Perła|mh||||||14c|1iu|o
+Piramida Lux|mh|||Kołobrzeska 30A|72-330||142|1ki|o
+Pod Kasztanem|mh|||Marynarska 5|72-330||14i|1gh|o
+Pod Wroną|mh|||Brzozowa 22|72-330||135|1k4|o
+Pod srebrnymi świerkami|mh|||Wiejska 7|72-330||13c|1jk|o
+Pokoje Gościnne|mh||||||13z|1hf|o
+Pokoje Wioletta|mh|||Mikołaja Kopernika 8|||13w|1hf|o
+Pokoje Wśród Kwiatów|mh|||Wypoczynkowa 6A|72-330||14s|1ld|o
+Rubin|mh|||Czesława Miłosza 5|72-330||148|1hf|o
+Rutex|mh|||Letniskowa 11|72-330||13t|1kp|o
+Stay Adventure|mh||||||148|1jn|o
+Sus|mh|||Nadmorska 12|72-330||14b|1if|o
+Szare Domki|mh||||||134|1kp|o
+U Doroty|mh|||Wypoczynkowa 4F|72-330||14r|1lf|o
+Venus|mh||||||14v|1km|o
+Villa Dolce Vita|mh||||||14n|1j0|o
+Villa Nautica|h|||Trzebiatowska 14|72-330||13e|1g5|o
+Willa 3D|mh||||||144|1hc|o
+Willa Turkus|mh||||||144|1hg|o
+Wrzosowa Polana|mh|||Kołobrzeska 32|72-330||13t|1lg|o
+Wydma Resort & Spa|mh|||Marynarska 2|72-330||14g|1gv|o
+pokoje Kubacki|mh|||Wypoczynkowa 6|||14t|1lb|o
+Łodzianka|mh|||Wiejska 5|72-330||139|1jl|o
+Laba|ap||1|Brzozowa 9|72-330||13a|1ke|mo
+Balticus|ap||||||140|1kd|mo
+Bursztyn|ch|||Letniskowa 32|72-330||135|1l2|mo
+Chalet (nom non renseigné)|ch||||||12s|1ij|mo
+Domki Nad Starą Regą|ch|||Boczna 2|72-330||11j|1fi|mo
+Domki Przy Wydmie Nestor II|ch|||Nadmorska 3|72-330||14e|1gy|mo
+Domki w Zaciszu|ch|||Wiejska 2b|72-330||137|1jv|mo
+Folga Resort|ch|||Letniskowa 34|72-330||134|1lk|mo
+Gabi|ch||||||13b|1jt|mo
+Kaja|ch|||Kołobrzeska 14|72-330||12p|1iq|mo
+Las|ch|||Letniskowa 30|72-330||134|1kw|mo
+Lidia|ap||||||13h|1h2|mo
+MZBM Świętochłowice|ch|||Kołobrzeska 9|72-330||13t|1ii|mo
+Nestor|ch|||Kołobrzeska 8|72-330||12p|1i7|mo
+Pokoje gościnne|ap|||Boczna 6|||11u|1g8|mo
+Promyk|ch|||Śliska 4A|72-330||14e|1jj|mo
+Relaks|ch|||Boczna 9A|72-330||12a|1gt|mo
+U Leszka|ch|||Aleja Tysiąclecia 48|72-330||13q|1ib|mo

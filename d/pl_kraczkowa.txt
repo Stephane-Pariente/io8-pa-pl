@@ -1,0 +1,5 @@
+@pl_kraczkowa|49.9|22.0|pl|Kraczkowa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Sezam|h|2|25|1629|37-124||152|1cq||1
+Paola|h|2|10|1625|37-124||15b|1cc||1
+Pod Strzechą|mo|||1397|37-124||140|y8|o

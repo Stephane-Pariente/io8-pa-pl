@@ -1,0 +1,3 @@
+@pl_bednary|52.4|17.0|pl|Bednary
+Bednary Driving City|h||49|17|62-010||10p|1nh|o
+Maison d'hôtes (nom non renseigné)|mh||||||xy|1ek|mo

@@ -1,0 +1,5 @@
+@pl_modlnica|0|0|pl|Modlnica
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Jurajski|h|3|54|Jurajska 2a|32-085|||||1
+Granica Park Hotel|h|3|36|Szyce 33|32-085|||||1
+Margerita|h|3|14|Częstochowska 53|32-085|||||1

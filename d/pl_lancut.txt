@@ -1,0 +1,11 @@
+@pl_lancut|49.9|22.1|pl|Łańcut
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Sokół Wellness & Spa|h|4|34|Sokoła 11|37-100||19n|10d||1
+Łańcut|h|3|32|Armii Krajowej 55A|37-100||1a6|134||1
+Vis A Vis Łańcut|h|3|17|Plac Sobieskiego 14|37-100|||||1
+Bogdanka|mo|1|10|Armii Krajowej 82|37-100|||||1
+Hotelik Pod Zamkiem|ah||||||1bl|12u|o
+Pttk|ah|||Dominikańska 1|37-100||1b1|zp|o
+Sezam|mo|||Armii Krajowej 55|37-100||1a1|137|o
+Szwadron|h||||||19p|zv|o
+Zajazd Gościniec|mo|||Armii Krajowej 76|37-100||1ba|151|o

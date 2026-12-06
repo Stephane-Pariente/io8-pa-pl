@@ -1,0 +1,7 @@
+@pl_rogpierkunowski|53.9|21.5|pl|Róg Pierkunowski
+Pensjonat Sztynort|mh||||||1s8|1f8|o
+Chalet (nom non renseigné)|ch||||||1sa|15p|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1bl|1qq|mo
+Roganty|ap|||1|11-500||1im|1rd|mo
+SzuSzuwary|ap|||2|11-500||1ip|1rf|mo
+ostoja mazur|ap||||||1c5|1rv|mo

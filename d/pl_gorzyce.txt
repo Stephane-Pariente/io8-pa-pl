@@ -1,0 +1,4 @@
+@pl_gorzyce|50.0|22.3|pl|Gorzyce
+Siedlisko cztery drogi|mh||||||12n|1hr|o
+Zajazd pod Lipami|mo|||325b|37-204||xi|26g|o
+Zielona Przystań|ch||||||x6|2sw|mo

@@ -1,0 +1,45 @@
+@pl_wetlina|49.0|22.3|pl|Wetlina
+Michałówka|mh||11|148|38-608||16x|1aj|o
+Siedlisko Moczarne|mh||11|114|38-608||13y|1ev|o
+Chata nad Rzeką|mh||5|102|38-608||16u|1at|o
+Noclegi u Boguszów|mh||3|136|38-608||16v|1ax|o
+Alkowa|mh||||||173|1ae|o
+Bieszczadzkie Marzenie|mh|||142a|38-608||19a|1bp|o
+Bukowe Tarasy|mh||||||19y|1c1|o
+Chata Kruka|mh|||144|38-608||175|16o|o
+Chata Trześnia|mh|||126|38-608||19m|1bl|o
+Cień PRL-u|mh|||27|38-608||16n|1bn|o
+Czartoryja|mh|||120|38-608||15x|1cg|o
+Czernina|mh|||108|38-608||19r|1bn|o
+Derkacz|mh|||134|38-608||19j|1bj|o
+Dom górski PTTK|mh||||||13w|1g0|o
+Gościeniec Stodoła|mh|||38|38-608||15b|1d9|o
+Grzechowisko|mh|||130|38-608||16q|16z|o
+Górołazek|mh|||154|38-608||18w|1c0|o
+Hnatowe Berdo|h|2||104|38-608||142|1em|o
+Jaworyna|mh||||||17p|1at|o
+Leśny Dwór|mh|||73|38-608||19t|18i|o
+Maria|mh|||66|38-608||18u|18d|o
+Na Złotym Szlaku|mh|||96|38-608||18z|1at|o
+Noclegi Bieszczadzka Aura|mh|||38/2|38-608||15a|1da|o
+Pod Wielką Zalesioną Górą|mh|||163|38-608||173|170|o
+SSM Wetlina|ah|||16|38-608||17t|1a8|o
+Spanie na Manhattanie|mh|||125|38-608||194|1b2|o
+U Rumcajsa|mh|||32|38-608||15r|1cr|o
+Werchowyna|mh|||111|38-608||187|1bs|o
+Wetlina|mh|||118a|38-608||14i|1dw|o
+Wetlinowo|mh|||122|38-608||199|1b5|o
+Wetlinowy Jar|mh|||173|38-608||19d|1bk|o
+Wetłyna|mh|||174|38-608||18n|1bh|o
+WidziMiSie|mh||||||1a1|1bw|o
+Wiklinowa Zatoka|mh|||118|38-608||14k|1dv|o
+Zacisze Hnatowego Berda|mh||||||18i|1c6|o
+Zajazd pod połoniną|mh|||69|38-608||15p|1ce|o
+Zielone Wzgórze|mh|||61|38-608||18h|19f|o
+Łomiankowa Dolina|mh|||98|38-608||18v|1bf|o
+Chalet (nom non renseigné)|ch||||||19d|1bk|mo
+Chata Wędrowca No. 13|ch||||||18i|1a2|mo
+Górna Wetlinka|ch||||||14x|1pb|mo
+Jakubówka|ap|||30|38-608||168|1bu|mo
+Leśna Chatka|ch|||152|38-608||17v|16w|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15f|1d3|mo

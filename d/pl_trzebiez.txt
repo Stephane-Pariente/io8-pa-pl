@@ -1,0 +1,7 @@
+@pl_trzebiez|53.5|14.3|pl|Trzebież
+Hotel Restauracja Portowa|h||25|Portowa 28|72-020||18d|1oa|o
+Latarnik|mh||||||1j2|1vu|o
+Przy Alei|mh|||Spacerowa 1a|72-020||19u|1l5|o
+Zajazd Leśny|mh||||||140|1kp|o
+Domki letniskowe PASAT|ch||||||1aa|1jb|mo
+Gminne Centrum Edukacji i Rekreacji w Trzebieży|ch||||||1a3|1hl|mo

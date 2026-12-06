@@ -1,0 +1,8 @@
+@pl_jedrychowo|53.6|21.0|pl|Jędrychowo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Im Park|h|2|11|15|11-731||1pz|1b7||1
+Królewska Sosna|h||||||1gz|1bo|o
+Chalet (nom non renseigné)|ch||||||1us|13x|mo
+Hôtel (nom non renseigné)|h||||||1vp|1ps|mo
+Hôtel (nom non renseigné)|h||||||1w1|13v|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1zm|12r|mo

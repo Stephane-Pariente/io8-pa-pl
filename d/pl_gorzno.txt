@@ -1,0 +1,13 @@
+@pl_gorzno|51.6|17.7|pl|Górzno
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Podjadek|h|3|17|górzno 20|63-410||144|10f||1
+Hotel Dworek Wapionka|h|3|16|Wczasowa 1|87-320||cbh|f3r||1
+Hajduczek|mh||6|3 Maja 1|87-320||cc6|ez7|o
+Agroturystyka E. i S. Komoszyńscy|mh||3|Mirabelkowa 5|87-320||cbs|f4n|o
+Hajduczek GeoTurystyka|mh|||3 Maja 1|87-320||cc6|ez7|o
+OW Zielone Wzgórze|mh|||Bożogrobców 5|87-320||cbe|f18|o
+Pensjonat Jagódka|h||||||cb6|f4t|o
+Pod Lipami|mh|||Nowe Osiedle 6A|87-320||cas|f05|o
+Pod Orzechem|mh||||||cbn|f09|o
+Wilga|h|||Leśna 12|87-320||cb4|f16|o
+Żabka|mh|||Nowe Osiedle|||caf|ezx|o

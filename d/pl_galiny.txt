@@ -1,0 +1,4 @@
+@pl_galiny|54.0|20.7|pl|Galiny
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pałac i Folwark Galiny|mh|||110|11-200||199|xx|o
+Pensjonat Galiny|x|3|21|110|11-200||||m|1

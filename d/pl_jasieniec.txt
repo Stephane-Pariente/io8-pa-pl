@@ -1,0 +1,9 @@
+@pl_jasieniec|52.2|15.7|pl|Jasieniec
+Agroturystyka Serbinówka|mh|||72|66-320||16g|1e3|o
+Gościniec "Pod Dębem"|mh|||50|66-320||13g|10p|o
+Gościniec Złoty Kasztan|mh|||4|66-320||1dm|x2|o
+Omtel|mo||||||1ae|19r|o
+Rancho Colorado|mh||||||195|1hr|o
+Żabie Oko|h|||9|11-612||es4|1cfq|o
+Maison d'hôtes (nom non renseigné)|mh||||||ewk|1cbp|mo
+Willa Zgoda|ap||||||1ag|1b7|mo

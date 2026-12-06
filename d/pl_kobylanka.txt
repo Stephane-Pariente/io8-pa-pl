@@ -1,0 +1,6 @@
+@pl_kobylanka|52.9|14.7|pl|Kobylanka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Wenus|h|1|26|Szczecińska 21|73-108||3g1|19a||1
+Gościnna Kobylanka|mh||4|13|16-050||111|1wtz|o
+Pod Arkadami|mo|||Szczecińska 25|73-108||3g0|16y|o
+Hôtel (nom non renseigné)|h|||Szczecińska 21a|73-108||3g1|194|mo

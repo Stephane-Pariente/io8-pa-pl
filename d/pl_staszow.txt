@@ -1,0 +1,11 @@
+@pl_staszow|50.4|20.9|pl|Staszów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Lord|h|3|16|Nasienna 8|28-200||17w|1zp||1
+Gwarek|h|2|14|Rynek 13|28-200||19f|228||1
+Oaza Spokoju|h|||33|28-200||14f|1ih|o
+Ośrodek Wypoczynkowy LOTNIK|h||||||16t|2g8|o
+Ośrodek Wypoczynkowy WILGA|mh||||||16m|2fz|o
+u Stępnia|h||||||15f|1xd|o
+Chalet (nom non renseigné)|ch||||||16s|2fd|mo
+Chalet (nom non renseigné)|ch||||||172|2ft|mo
+Chalet (nom non renseigné)|ch||||||16i|2fu|mo

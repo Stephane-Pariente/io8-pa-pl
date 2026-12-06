@@ -1,0 +1,73 @@
+@pl_katowice|50.0|16.9|pl|Katowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Novotel  Katowice Centrum|h|4|300|Al. Rozdzieńskiego 16|40-202||20i|ggm||1
+Vienna House Easy Angelo Katowice|h|4|203|Sokolska 24|40-086|||||1
+Park  Hotel Diament Katowice|h|4|186|Wita Stwosza 37|40-042||1we|gbi||1
+Park Inn By Radisson Katowice|h|4|168|Bytkowska 1A|40-147|||||1
+Courtyard By Marriott Katowice City Center|h|4|151|Uniwersytecka 13|40-004|||||1
+Ibis Budget Katowice Centrum|h|1|124|Al.. Roździeńskiego 18|40-202||20j|ggw||1
+Quality Silesian|h|3|124|Szybowcowa 1A|40-502||1vv|gfj||1
+Q Hotel Plus Katowice|h|4|120|Wojewódzka 12|40-026|||||1
+Monopol|h|5|108|Dworcowa 5|40-012||8ja|10a||1
+B&b Hotel Katowice Centrum|h|2|105|Sokolska 4|40-086||1z9|gbk||1
+Katowice Economy|h|2|96|Korfantego 9|40-951|||||1
+Economy Silesian|h|2|88|Szybowcowa 1A|40-502||1vv|gff||1
+Campanile|h|3|77|Sowińskiego 48|40-018||1w7|ghe||1
+Katowice|h|3|65|Al. Korfantego 9|40-951|||||1
+Marysin  Dwór|h|2|62|Pukowca 17a|40-816||213|g4l||1
+Best Western Hotel Mariacki|h|3|46|Mariacka 15|40-014||1zh|gep||1
+Diament Plaza Katowice|h|4|45|Dworcowa 9|40-012||1zm|gdh||1
+Diament Spodek Katowice|h|3|30|Aleja Wojciecha Korfantego 35|40-005||225|geg|o
+Hotel Diament Spodek|h|3|30|Korfantego 35|40-005|||||1
+Eurohotel|h|2|25|Z. Nałkowskiej 10|40-425||fn3|wji||1
+Kinga|h|3|19|Zimowa 37|40-318||24s|gss||1
+Bażantowo|h|3|18|Pijarska 3|40-750|||||1
+Hotel Nowa Bukowa|h|3|17||||1xz|g00|o
+ABI Noclegi|ah|||Stanisława Żółkiewskiego 3|40-242||1zn|glp|o
+Apartamenty Next to Galeria Katowice|h|||Juliusza Słowackiego 24|40-093||200|gbq|o
+Aparthotel Krzywa|h|||Krzywa 5|40-061||1yz|gbv|o
+Bażantowo Sport Hotel|h|3|||||1ir|g22|o
+Calvados|mh|||Panewnicka 403|40-774||1rb|fms|o
+Courtyard Katowice City Center|h|4||Uniwersytecka 13|40-007||20o|geb|o
+Dom Studenta WSZMiJO|ah|||Ondraszka 12|40-857||21e|g61|o
+Helio Hostel|mo|||Feliksa Bocheńskiego 94|40-816||1zf|g4g|o
+Hornigold w Zielonej Kamienicy|mh||||||1yq|gbu|o
+Hostel Gwarek|ah|||Aleja Wojciecha Korfantego 71|40-161||23g|geg|o
+Hostel Kamienna Centrum|ah|||Kamienna 4|40-067||1zd|gap|o
+Hostel Nina|ah|||1 Maja 41|||1zw|gjo|o
+Hotel AWF|h||||||1xe|g95|o
+Hotel Jantor|h||||||1w7|gu3|o
+Hotel Monopol Katowice|h|5||Dworcowa 5|||1zl|gdn|o
+Hotel Rehabilis|h||||||1e0|g8b|o
+Hotel Senator|h|3||1 Maja 3|40-224||1zp|ghh|o
+Hotel Załęże|h|2||Gliwicka 106|40-856||21q|g6b|o
+Hotel voco Katowice|h|4||Aleja Wojciecha Korfantego 9|40-951||20t|gdy|o
+Jopi Hostel|ah|||Plebiscytowa 23|||1yj|gd0|o
+Leśne Patio|h|||Tadeusza Kościuszki 352|40-690||1ir|fp5|o
+Mercure Katowice City Center|h|||Młyńska 6|40-098||1zr|gcr|o
+Metropol Hotel Katowice|h|4||Bytkowska 1a|||28l|g8v|o
+Mia Mia House|mo||||||1u9|gaj|o
+Q Hotel Plus|h|4||Wojewódzka 12|40-026||1z8|gdl|o
+Qubus Hotel|h|||Stanisława Moniuszki 9|40-005||20c|ge6|o
+Rynek 7|ah|||Rynek 7|40-003||209|gdn|o
+SAVOY Mariacka Apartments|h||||||1zl|gec|o
+Szkolne Schronisko Młodzieżowe Ślązaczek|ah|||Sokolska 26|40-086||21n|gbg|o
+Vienna House Easy by Wyndham Katowice|h|4||Sokolska 24|40-086||219|gbv|o
+Willa Aurum|h|||Mikołowska 124|40-592||1wd|g6v|o
+Ślązaczek|x||17|Sokolska 26|40-086||2b2|dum|m|1
+Sentral|ap||7||||20h|gci|mo
+Apartamenty Madera|ap|||Bielska 20|40-749||1jl|gjt|mo
+Apartamenty Tespis|ap||||||1uy|gf3|mo
+Appartement touristique (nom non renseigné)|ap||||||20e|gds|mo
+Appartement touristique (nom non renseigné)|ap||||||20l|gc6|mo
+Biały Dom|ap|||Bytomska 3|40-149||27g|ga8|mo
+Camping 215|x|4||Trzech Stawów 23|40-266||||m|1
+Harbor Coffee&Stay|ap||||||1zg|gg2|mo
+Kato Apartamenty|ap||||||20f|ge4|mo
+LivingRoom|ap||||||201|gd5|mo
+Madera House|ap||||||27f|g9w|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1h5|gx3|mo
+Mariacka 13 Wygodne Spanie|ap|||Mariacka 13|||1zh|gen|mo
+Przystanek Katowice|ap||||||1zi|gf9|mo
+Residence 1905|ap|||Wita Stwosza 5|||1yg|gch|mo
+Willa na Dębowej|ap||||||23s|g6o|mo

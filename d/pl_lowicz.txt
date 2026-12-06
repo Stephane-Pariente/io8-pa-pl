@@ -1,0 +1,7 @@
+@pl_lowicz|52.0|19.8|pl|Łowicz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Eco|h|3|26|Podrzeczna 22|99-400|||||1
+Zajazd przy Starej 2|h||14|Poznańska 26/30|99-400||wu|1an|o
+Cafe-Bar|mh||||||t8|18g|o
+Lovicz|h||||||u9|17i|o
+Polonia|h|||Plac Stary Rynek 4|99-400||u2|14i|o

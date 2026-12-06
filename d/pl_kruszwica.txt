@@ -1,0 +1,9 @@
+@pl_kruszwica|52.5|18.2|pl|Kruszwica
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Gościniec ""nad Gopłem""|h|3|16|Włocławska|88-150|||||1
+Hotel Gopło|h|||Poznańska 17;29|88-150||1av|xl|o
+Hotel Magdalenka|h|||Ziemowita 9|88-150||1du|yi|o
+Hotel u Piasta Kołodzieja|h||||||1c5|z0|o
+Zajazd u Piasta Kołodzieja|h|||Zamkowa 10|88-150||1c4|z0|o
+Chalet (nom non renseigné)|ch||||||1ay|yv|mo
+Zacisze nad Gopłem|ap||||||1d8|yo|mo

@@ -1,0 +1,57 @@
+@pl_zielonagora|51.7|15.3|pl|Zielona Góra
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Grape Town Hotel|h|4|62|Wojska polskiego 79|65-762||1vg|16v||1
+Ruben  Hotel|h|4|62|Al. Konstytucji 3 Maja 1A|65-805||1tk|1kc||1
+Qubus Hotel|h|3|56|Ceglana 14a|65-211|||||1
+Qubus Hotel Zielona Góra|h|3|56|Ceglana 14a|65-211||1u5|1ny|o
+Forrest|h|3|36|Racula - Głogowska 4a|66-004|||||1
+118|mo|2|26|Aleja Zjednoczenia 118|65-120|||||1
+Amadeus Hotel|h|3|23|JEDNOŚCI 87a|65-018||1tu|1i9||1
+City Boutique Hotel|h|3|23|Żeromskiego 23|65-066||1uk|1li||1
+Hotel Retro B.a. Zientarski|h|3|20|Dworcowa 41|65-001|||||1
+Pod Dębem|h||20||||1ry|1m5|o
+Aura|h|3|17|Leśna 15B|65-794||1ur|1ai||1
+Hotel Pod Lwem|h||15|Dworcowa 14|65-024||1wm|1mp|o
+Aeroplan|h|1|13|Przylep-Skokowa 18 a,b|66-015||24q|1ah||1
+Zajazd Pocztowy|h|3|10|Jedności 78|65-018||1tv|1iz||1
+Noclegi Zielona Gora u Moni|h||5|Wandy Komarnickiej 5|66-008||1pg|11p|o
+Apartament Studio|h||||||1ta|1l6|o
+Apartamenty Betti|h|||Drzewna 1|65-060||1tw|1lh|o
+Apartamenty Centrum|h||||||1v2|1js|o
+B&B Pokoje Gościnne|h|||Plac Pocztowy 10|65-305||1tz|1lg|o
+Biznes Park|h||||||25a|13v|o
+Blu Hotelik|h|||Stary Kisielin-Pocztowa 10|66-002||1r3|24p|o
+ForRest Hotel & Restaurant|h|3||Racula-Głogowska 4A|65-001||1pt|1wg|o
+Gospodarstwo Agroturystyczne AS|mh|||Ochla-Strumykowa 3|65-001||1fo|1es|o
+GreenB&B|mo|||Zjednoczenia 118|||1yq|1dq|o
+Hostel|ah||||||1tz|1ip|o
+Hostel Grono|ah|||Ogrodowa 50|||1s2|1ja|o
+Hostel pod Topolami|ah||||||1v0|1la|o
+Hotel Leśny|h|||Sulechowska 39|||1yh|1rp|o
+Hotel Luna|h|||Plac Słowiański 16|65-069||1tm|1kx|o
+Kameralny|h|||Aleja Wojska Polskiego 108A|||1ud|1cp|o
+Krzywe Okna Apartamenty|h|||Aleja Konstytucji 3 Maja 2|||1tg|1lg|o
+Mini Hotel Zajazd|h|||Truskawkowa 1a|||217|1rs|o
+NOVY Hotel|h|||Gorzowska 16|||1zk|1vf|o
+Olimpijczyk Miejsca noclegowe|h||||||1j9|223|o
+Pensjonat Fitness & SPA Gregor|mh|||Chmielna 16a|65-261||1sq|1rg|o
+Pensjonat na Placu Słowiańskim|ah||||||1tl|1ky|o
+Pod Lipami|ah|||Stanisława Staszica 9|||1wl|1p2|o
+Retro|h|||Dworcowa 41|65-019||1wk|1nd|o
+SPA Love apartamenty|mo||||||1tv|1nn|o
+Senator|h|||Fryderyka Chopina 23|65-033||1vz|1m6|o
+Sportowiec - miejsca noclegowe|h||||||1iv|22s|o
+Sportowiec WOSiR, Cenrtum Obsługi Klijentek i Klijentów|h|2|||||1iw|22s|o
+Szkolne Schronisko Młodzieżowe|ah|||Stanisława Wyspiańskiego 25|65-036||1wl|1r2|o
+U Pawlaka|mh|||Krępa-Odrzańska 46|65-001||2bz|1un|o
+Villa Jaśmin|mh|||Racula-Jaśminowa 9|66-004||1lf|246|o
+Villa Minerva|h|||Niecała 2e|65-245||1u9|1tj|o
+Żabi Dwór|h||||||v3|1h6|o
+Gregor|x|4|7|Chmielna 16a|65-261||||m|1
+Apartamenty Jabłonowa|ap|||Racula-Jabłonowa 11|65-001||1m5|24m|mo
+Apartamenty Przy Starówce|ap|||Generała Józefa Sowińskiego 4A|65-419||1tx|1lv|mo
+Drzewna Apartments|ap|||Drzewna 20|65-060||1u4|1lw|mo
+Drzonków|x|2||Drzonków, Olimpijska 20|66-004||||m|1
+Krawiecka Apartamenty|ap|||Krawiecka 7|65-055||1u1|1l9|mo
+Maison d'hôtes (nom non renseigné)|mh|||Aleja Juliusza Słowackiego 17|||1s5|1pf|mo
+OldTown Apartments|ap|||Stefana Żeromskiego 2|65-066||1ue|1l1|mo

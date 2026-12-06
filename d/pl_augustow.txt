@@ -1,0 +1,37 @@
+@pl_augustow|53.7|22.8|pl|Augustów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Warszawa|h|4|72|Zdrojowa 1|16-300||17y|1j5||1
+Nad Nettą|h|2|30|Portowa 3|16-300||14a|1hd||1
+Wojciech|h|3|25|Wojciech 8|16-300||19y|24b||1
+VITA Augustów|mh||19|Rajgrodzka 140|16-300||17q|126|o
+Siedlisko Zatoka|mh||8|Studzieniczna 8|16-300||18o|294|o
+Abro|h||||||1k0|1do|o
+Agroturystyka|mh||||||1gq|1ws|o
+Amber Bay|h|||Turystyczna 81|16-300||182|1tf|o
+Augustowia|h|||Przewięź 23|16-300||1aj|29p|o
+Chomiczówka - Dom wczasowy|mh|||Nadrzeczna 98|16-300||16i|1ce|o
+Gościniec Rospuda|h||||||1cg|1ge|o
+Hetman|h||||||18z|1je|o
+Hotel "Krechowiak"|h|||Aleja Kardynała Stefana Wyszyńskiego 2|16-300||17v|1ky|o
+Kaktusik|h|||29 Listopada 2|16-300||13a|1hp|o
+Logos|h|||29 Listopada 9|16-300||149|1ih|o
+MB Pensjonat|h|||Spacerowa 4|16-300||16t|1bn|o
+Oficerski Yacht Klub|h||||||193|1mc|o
+Ośrodek Wypoczynkowy August|mh|||Piwna 17|16-300||13r|1j6|o
+Pokoje u Ani|mh|||Turystyczna 5F|16-300||17z|1oh|o
+Sanatorium Augustów Medical SPA|h||||||18c|1jm|o
+Stary Dom|mh|||Partyzantów 36|16-300||14q|1ig|o
+Szuflada|h|||Księdza Ignacego Skorupki 2C|16-300||13n|1ds|o
+U Pani Ani, kwatery|mh|||Żeglarska 18|16-300||16t|1bg|o
+Zakątek pod brzozami|mh||||||1h9|1z9|o
+U Marianny Bis|x|2|26|Rajgrodzka 98|16-300||||m|1
+U Marianny|x|2|11|Rajgrodzka 98|16-300||||m|1
+Żagielek|x|1|8|29 Listopada 7|16-300||146|1if|m|1
+Hôtel (nom non renseigné)|h||||||13f|1fi|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15g|1hj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||195|z6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ak|20v|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1a8|28l|mo
+Marina Borki|x|2||Nadrzeczna 147|16-300||||m|1
+Ośrodek Wypoczynkowy Skowronek|ch|||Obrońców Westerplatte 42|16-300||10p|1vd|mo
+Pokoje u Krzyśka|ap|||Turystyczna 5|16-300||17p|1oa|mo

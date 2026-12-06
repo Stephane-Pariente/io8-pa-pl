@@ -1,0 +1,15 @@
+@pl_ostroda|53.5|19.8|pl|Ostróda
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Willa Port Conference Resort & Spa|h|4|86|Mickiewicza 17|14-100|||||1
+Dom Polonii W Ostródzie|h|2|47|Pieniężnego 6|14-100|||||1
+Hotel Promenada - W Trakcie Kategoryzacji Postępowanie Zawieszone Od Roku|h|2|25|Mickiewicza 3|14-100|||||1
+Happy 7|mh|||8b|14-100||1de|1nk|o
+Hotel Dom Polonii Ostróda|h|2||Seweryna Pieniężnego 6|14-100||1j0|179|o
+Hotel Promenada|h|2||Adama Mickiewicza 3|14-100||1jx|18m|o
+Lake Hill Mazury Resort&SPA|h|5|||||1lm|140|o
+Platinum|h|4||Kardynała Stefana Wyszyńskiego 11A|14-100||1j0|18i|o
+Willa Port Hotel|h|4||Adama Mickiewicza 17|14-100||1lb|17q|o
+Chalet (nom non renseigné)|ch||||||1m6|144|mo
+Maison d'hôtes (nom non renseigné)|mh|||Plebiscytowa 46|14-100||1nr|1ej|mo
+Willa Perla|ap|||Georga Jacoba Steenke 3|14-100||1lm|17h|mo
+Willa Port Resort|ap||||||1lj|175|mo

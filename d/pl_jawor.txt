@@ -1,0 +1,13 @@
+@pl_jawor|50.6|16.0|pl|Jawor
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Magnolia Hotel & Restauracja|h|3|24|Kuziennicza 14b|59-400||195|1oj2||1
+Jawor|h|3|10|Staszica 10|59-400||3gp|1i6||1
+Agroturystyka Biały Dom|mh||||||3it|296|o
+Hotel "Sportowy"|h|||Parkowa 7|59-400||3ej|1hu|o
+Pokoje na Górce|mh||||||13p|1ozq|o
+Schronisko Młodzieżowe w Jaworze|ah||||||3ij|1fp|o
+Willa Nova|h|3|||||3iz|1gf|o
+Schronisko Młodzieżowe-centrum Turystyczne|x||36|Starojaworska 7|59-400||||m|1
+Auberge de jeunesse (nom non renseigné)|ah||||||3im|1fo|mo
+Calvi|ap|||Stefana Czarnieckiego 8a|59-400||3gp|1i5|mo
+Motel (nom non renseigné)|mo||||||3nk|1nm|mo

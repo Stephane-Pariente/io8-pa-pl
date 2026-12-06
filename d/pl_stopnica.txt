@@ -1,0 +1,8 @@
+@pl_stopnica|50.2|20.8|pl|Stopnica
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Rywa Verci|h|2|21|Partyzantów 4|28-130||1v9|129||1
+Mateo|h|2|18|Piotrowskiego 41|28-130|||||1
+Mateo 2|h|1|16|dr Piotrowskiego 43|28-130|||||1
+Hotel & Restauracja Mateo|h||||||1u0|121|o
+Zajazd Mateo|h|||Doktora Jana Piotrowskiego 41|28-130||1u0|120|o
+Maison d'hôtes (nom non renseigné)|mh||||||1i0|2b3|mo

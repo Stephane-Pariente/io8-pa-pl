@@ -1,0 +1,5 @@
+@pl_murowanagoslina|52.4|16.9|pl|Murowana Goślina
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Relax|h|3|15|Poznańska 47|62-095||1at|tp||1
+Gościniec Kasztel u Gostla|h|||Podgórna 4|62-095||1d3|ud|o
+Rezydencja Kamińsko|h|||4|62-095||11d|167|o

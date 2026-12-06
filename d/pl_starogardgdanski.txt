@@ -1,0 +1,9 @@
+@pl_starogardgdanski|53.8|18.3|pl|Starogard Gdański
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Ren|h|3|67|Skarszewska 5|83-200||1cu|1p9||1
+Bachus|h|3|27|Mickiewicza 21|83-200|||||1
+CBC Pokoje Hotelowe|h||12|Generała Józefa Hallera 19F|83-200||1b8|1r0|o
+Biały Kruk|h|||Zachodnia 3|83-200||187|1iu|o
+Hostel Famil|ah||||||19u|1u5|o
+Karczma Kociewska|h||||||1js|29p|o
+Chalet (nom non renseigné)|ch||||||170|1qh|mo

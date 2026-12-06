@@ -1,0 +1,6 @@
+@pl_gajnik|50.0|16.5|pl|Gajnik
+Dwór Piotra i Pawła|mh||||||1h3|1ps|o
+Ośrodek Turystyki Aktywnej "Gajnik"|mh|||1a|57-530||1hh|1ix|o
+Ośrodek Wypoczynkowy Towarzystwa Przyjaciół Dzieci|ah||||||1fc|10f|o
+Regle|h||||||1f3|10k|o
+Willa Wiktoria|h||||||1ff|10a|o

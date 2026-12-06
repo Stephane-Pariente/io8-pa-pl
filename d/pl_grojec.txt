@@ -1,0 +1,8 @@
+@pl_grojec|51.7|20.6|pl|Grójec
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Wiktoriański|h|3|30|Ks. Piotra Skargi 39|05-600||1bl|22f||1
+La Terrazza|h|2|16|Graniczna 1|05-600||17c|23a|o
+Dom ogrodnika|h||||||yn|1gj|o
+Hotel Centrum|h||||||19t|227|o
+Hôtel (nom non renseigné)|h||||||110|24q|mo
+Motel (nom non renseigné)|mo||||||194|26g|mo

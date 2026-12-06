@@ -1,0 +1,3 @@
+@pl_plowce|52.5|18.4|pl|Płowce
+Łokietek Hotel|h||50|38a|88-200||xl|1t5|o
+Hotel Restauracja ZAZ|h||||||wi|zg|o

@@ -1,0 +1,3 @@
+@pl_jaworznia|50.7|20.4|pl|Jaworznia
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Chelosiowy Dworek|h|2|13|Jaworznia 208A|26-065||17z|s0||1

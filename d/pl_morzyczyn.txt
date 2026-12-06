@@ -1,0 +1,6 @@
+@pl_morzyczyn|53.2|14.8|pl|Morzyczyn
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Polonus|mo|1|40|Szczecińska 4|73-110|||||1
+Fenix|h|2|26|Szczecińska 12|73-108|||||1
+Motel Polonus|mo|||Szczecińska 4|73-108||160|v2|o
+Camping Hania|ch||||||15y|y6|mo

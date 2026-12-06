@@ -1,0 +1,8 @@
+@pl_znin|52.7|17.5|pl|Żnin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Cukrownia Żnin|h|4|318|Klemensa Janickiego 1|88-400||15i|1u6|o
+"martina"|h|3|21|Mickiewicza 37|88-400||18d|1na||1
+Gospodarstwo Agroturystyczne|mh||3||||129|1lw|o
+Gościniec Krys|mh||||||11x|1zj|o
+Skarbienice|mh||||||wx|1n6|o
+Stacja Union Pacific|mh||||||yr|1g4|o

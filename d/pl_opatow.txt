@@ -1,0 +1,9 @@
+@pl_opatow|50.6|21.3|pl|Opatów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Miodowy Młyn|h|3|26|Legionów 3|27-500||1kc|wz||1
+Internat przy Zespole Szkół nr 1 w Opatowie|ah|||Juliusza Słowackiego 56a|27-500||1iq|x2|o
+Kamienica przy Bramie Pensjonat|mh|3||Tadeusza Kościuszki 14|27-500||1kc|xv|o
+Noclegi u Ani|mh|||1 Maja 44|27-500||1l3|zo|o
+Szkolne Schronisko Młodzieżowe w Opatowie|ah|||Juliusza Słowackiego 56|27-500||1ip|x5|o
+Zajazd Okalina|h||||||1bz|11a|o
+Kamienica Przy Bramie|x|3|8|Kościuszki 14|27-500||||m|1

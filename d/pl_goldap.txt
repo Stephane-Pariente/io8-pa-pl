@@ -1,0 +1,17 @@
+@pl_goldap|54.2|22.1|pl|Gołdap
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotelik OHP|h||40||||xt|1t4|o
+Ventus Natural Spa|h|4|25|Promenada Zdrojowa 12|19-500|||||1
+Domek letniskowy|h||2||||ww|1tj|o
+Andromeda|h|||Nad Jarem 2|19-500||tx|1o4|o
+Atena|mh||||||wv|1ta|o
+Cukiernia "Biała"|mh|||Plac Zwycięstwa 22|19-500||tt|1k4|o
+Ego u Chrystowskich|mh|||Stadionowa 4|||ve|1s3|o
+Gołdap|h|||Plac Zwycięstwa 21|19-500||tu|1km|o
+Hotelik Gołdap|h|||Plac Zwycięstwa 19|19-500||tw|1kl|o
+Janczes|h|||Plac Zwycięstwa 22|19-500||tt|1k4|o
+Leśny Zakątek|h|||Wczasowa 9|19-500||119|1rw|o
+Ventus|h||||||xi|1tb|o
+Zajazd Jurand|h|||Stadionowa 3|||vo|1s1|o
+Pokoje w Gołdapi|ap||4|Tadeusza Kościuszki 1/2|19-500||s3|1ii|mo
+Chalet (nom non renseigné)|ch||||||10e|1sl|mo

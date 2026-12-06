@@ -1,0 +1,4 @@
+@pl_kozlowka|51.3|22.3|pl|Kozłówka
+Gościniec Kozłowiecki|h||8|6|21-132||17o|1gv|o
+Rządcówka|mh|||8|21-132||180|1he|o
+Apartamenty|ap||||||18i|1ga|mo

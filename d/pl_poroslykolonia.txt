@@ -1,0 +1,4 @@
+@pl_poroslykolonia|53.0|22.9|pl|Porosły-Kolonia
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dwór Czarneckiego|h|3|50|54a|16-070|||||1
+Hotel Belweder|h|||1h|16-070||15a|19h|o

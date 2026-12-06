@@ -1,0 +1,6 @@
+@pl_smardzewice|51.3|19.9|pl|Smardzewice
+Centrum Molo|h||100|Klonowa 16|97-213||1ae|uu|o
+Inwest Smardzewice|h||50|Klonowa 14|97-213||1ao|v2|o
+Dworek Biały Domek|h||13|Zacisze 24|97-213||1ck|xv|o
+Atmosfera|mh|||Leśna 18|97-213||19y|xj|o
+Chalet (nom non renseigné)|ch||||||1au|ua|mo

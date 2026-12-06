@@ -1,0 +1,14 @@
+@pl_strzebowiska|49.0|22.2|pl|Strzebowiska
+Chata Misia|mh|||27b|38-608||1f0|1iz|o
+Chata Rysia|mh|||27a|38-608||1f0|1j1|o
+Dom Gościnny Borsuczyna|mh|||27|38-607||1f1|1j8|o
+Kulbaka|mh|||1|38-607||1fe|1jb|o
+Białe Chyże|ch||||||1dq|1id|mo
+Chalet (nom non renseigné)|ch||||||1ck|1j4|mo
+Chyża las|ch||||||1dr|1ib|mo
+Chyża strumień|ch||||||1dq|1ie|mo
+Chyża zachód|ch||||||1dt|1i9|mo
+Domki Obertyny|ch||||||1dc|1ja|mo
+Dzika Łąka|ch||||||1fr|1jo|mo
+Osada Magury|ch||||||1c5|1iz|mo
+Tajemnicza Kraina|ch||||||1dh|1hl|mo

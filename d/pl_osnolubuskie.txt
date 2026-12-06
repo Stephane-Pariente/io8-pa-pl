@@ -1,0 +1,10 @@
+@pl_osnolubuskie|52.3|14.1|pl|Ośno Lubuskie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Afrodyta SPA & Wellness Resort|h|||Grunwaldzka 46|||19f|5w6|o
+Dolina Lesna|h||||||19h|61s|o
+Ośrodek Wczasowy Zefir|h||||||ci8|13z|o
+Wisus|h||||||ci7|146|o
+Zajazd Modrzew|h||||||16w|5wk|o
+Afrodyta|x|3|50|Grunwaldzka 46|69-220||ci8|142|m|1
+Villa Plena|x|3|17|Konwaliowa 5|69-220||199|5y7|m|1
+Bałtycki. Apartamenty na sprzedaż/wynajem.|ap||||||cim|13u|mo

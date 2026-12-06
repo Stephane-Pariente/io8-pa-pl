@@ -1,0 +1,10 @@
+@pl_stargard|53.1|14.9|pl|Stargard
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Kyriad Stargard|h|3|60||||1uu|14q|o
+Grodzki Bussines & Spa|h|3|30|Grodzka 3|73-110|||||1
+Hotel "104"|h|2|24|Pierwszej Brygady 1|73-110||1v1|xq||1
+Lord|h|1|23|Łąkowa 6|73-110|||||1
+Mały Młyn|h|3|20|Gdańska 5|73-110||1vu|170||1
+Hotel Pttk|h|1|12|Kuśnierzy 5|73-110||1ue|14w||1
+Hotel Granitex|h|||Lotników 51a|||1jj|tc|o
+Hotel Huzar|h|||11|||1tf|vo|o

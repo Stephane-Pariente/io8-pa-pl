@@ -1,0 +1,4 @@
+@pl_skorochow|50.3|17.1|pl|Skorochów
+Hotel Europejski|h|3||21k|48-300||1dl|1gv|o
+Sosnowa Korona|ch||15||||1dc|1em|mo
+Apartamenty Lago|ap||||||1c9|1f1|mo

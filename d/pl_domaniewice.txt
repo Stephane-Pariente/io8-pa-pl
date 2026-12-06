@@ -1,0 +1,3 @@
+@pl_domaniewice|50.2|19.5|pl|Domaniewice
+Hostel Jurajski|ah|||54|32-310||1im|1d7|o
+Dworek Jurajski|ap||||||1k4|1c1|mo

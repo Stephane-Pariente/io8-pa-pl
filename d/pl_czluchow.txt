@@ -1,0 +1,9 @@
+@pl_czluchow|53.5|17.2|pl|Człuchów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Nad Jeziorem|h|2|15|Szczecińska 13|77-300||18x|17b||1
+Biały Dworek|mh||9|Aleja Wojska Polskiego 34|77-300||1bn|1ai|o
+Noclegi Przylesie|mh||||||1ek|1he|o
+Pensjonat Przy Zamku|mh|||Kościelna 4|77-300||19q|18u|o
+Przy Zamku|x|2|11|Kościelna 4|77-300||||m|1
+Camping Nr 80|x|1||Wojska Polskiego 62|77-300||||m|1
+Hôtel (nom non renseigné)|h||||||1as|17u|mo

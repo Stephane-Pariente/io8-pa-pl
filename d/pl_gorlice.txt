@@ -1,0 +1,16 @@
+@pl_gorlice|49.5|20.9|pl|Gorlice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Margot|h|3|29|Sportowa 11|38-300|||||1
+Dom na Wzgórzu - Noclegi w Beskidzie Niskim|h||4|Janusza Korczaka 17|38-300||1ah|1yk|o
+Chata Leona|mh|||Węgierska 88|38-300||12e|24h|o
+Dom Nauczyciela|h||||||180|1zt|o
+Hotel Lord|h||||||17g|217|o
+Hotelik|h||||||17j|1z9|o
+Leśny Dworek|mh|||Węgierska 41|38-300||14x|226|o
+Szkolne Schronisko Młodzieżowe|ah|||Stefana Wyszyńskiego 16|38-300||1d6|22g|o
+Wiktorówka|mh|||Tadeusza Kościuszki 126a|38-300||148|1wi|o
+Willa Ludwinów|mh|||Tadeusza Kościuszki 122|38-300||14d|1wh|o
+Willa Perełka|mh||||||ya|1hw|o
+Dom Nad Strumykiem|ch||||||tw|205|mo
+Jurty na Polanie|ch||||||tx|22m|mo
+Ogrodowa 21|ap||||||17p|20c|mo

@@ -1,0 +1,3 @@
+@pl_keszycalesna|52.3|15.3|pl|Kęszyca Leśna
+Hotel Kęszyca Leśna|h|3|||||u0|1ch|o
+Lubuski Nazaret Diecezjalny Dom Rekolekcyjny|h|||21|66-305||uq|1cs|o

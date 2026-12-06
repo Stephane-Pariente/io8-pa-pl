@@ -1,0 +1,26 @@
+@pl_ludwikowiceklodzkie|50.5|16.3|pl|Ludwikowice Kłodzkie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel IBIZA|mo||20|Główna 100|57-450||yv|17t|o
+Willa Sowina|h||9|Jana Kasprowicza 34|57-450||13b|1bu|o
+Agroturystyka Smrek|mh||5|Jana Kasprowicza 38|57-450||135|1bt|o
+Sadyba|mh||5|Jana Kasprowicza 12|57-450||104|197|o
+Sowia Enklawa|mh||5|Kopalniana 9B|57-450||15l|19c|o
+Dach Pod Sową|mh||4|Kolonia Jana Kasprowicza 54a|57-450||14g|1d3|o
+Willa Ten Dom|mh||4|Kopalniana 10|57-450||15o|19n|o
+Agroturystyka Sokolec-Zacisze|mh||3|Jana Kasprowicza 55|57-450||150|1cf|o
+Zielona Sowa|mh||1|Kolonia Jana Kasprowicza 30a|57-450||13u|1eq|o
+Agroturystyka Chata Borek|mh|||Stefana Batorego 15|57-450||ve|18e|o
+Agroturystyka Leśny Zakątek|mh|||Piastowska 3|57-450||z3|1cl|o
+Agroturystyka Saga|mh|||Jana Kasprowicza 38a|57-450||139|1c1|o
+Agroturystyka Słoneczne Rytmy|mh|||Kazimierza Jacukowicza 1|57-450||y6|18r|o
+Dwór Myśliwski|h|||Jana Kasprowicza 34|57-450||12x|1bb|o
+Europejski Dom Spotkań Młodzieży|mh|||Jana Kasprowicza 47|57-450||140|1cd|o
+Gościniec nad Potokiem|h|||Jana Kasprowicza 34|57-450||12w|1b5|o
+Sala biesiadna|h|||Jana Kasprowicza 34|57-450||12v|1bd|o
+Orzeł|x||21|Sokolec 52|57-450||||m|1
+Dach Pod Sową - Apartament GS|ch||2|Jana Kasprowicza 35b|57-450||139|1br|mo
+Go Sowie|ch||2|Główna 82b|57-450||xy|19q|mo
+Mr. Sowa Sokolec|ap||1|Kolonia Jana Kasprowicza 54|57-450||14j|1cy|mo
+Apartamenty Sowianka|ap|||Jana Kasprowicza 49|57-450||14l|1ck|mo
+Chalet (nom non renseigné)|ch||||||tg|16t|mo
+Sowie Klimaty|ch|||Kopalniana 1a|57-450||14p|1al|mo

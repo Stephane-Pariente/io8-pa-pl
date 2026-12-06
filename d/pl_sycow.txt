@@ -1,0 +1,5 @@
+@pl_sycow|51.1|17.6|pl|Syców
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Aroma Stone|h|3|13|Szosa Kępińska 81|56-500||1km|179||1
+Milton Trustee|mo|1|10|STRADOMIA WIERZCHNIA 21d|56-500|||||1
+Gościniec Pod Lasem|mo||||||1hn|1pc|o

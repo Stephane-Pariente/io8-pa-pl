@@ -1,0 +1,3 @@
+@pl_ostrowmazowiecka|52.6|21.7|pl|Ostrów Mazowiecka
+Zajazd "Skalny"|h|||Warszawska 85|07-300||1gn|1bp|o
+Zajazd Mazowiecki|h||||||1gg|1al|o

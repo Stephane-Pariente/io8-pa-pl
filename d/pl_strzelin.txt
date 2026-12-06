@@ -1,0 +1,3 @@
+@pl_strzelin|0|0|pl|Strzelin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Maria|h|2|18|Wzgórze Parkowe 1|57-100|||||1

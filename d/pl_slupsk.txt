@@ -1,0 +1,29 @@
+@pl_slupsk|54.3|16.9|pl|Słupsk
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Staromiejski|h|3|41|Jedności Narodowej 4 5|76-200|||||1
+Zamkowy|h|2|32|Dominikańskiej 4|76-200||19j|118||1
+Piast|h|1|25|Jedności Narodowej 3|76-200|||||1
+Pod Kluką|h|3|23|Kaszybska 22|76-200||1cw|12x||1
+Atena|h|2|21|Kilińskiego 7|76-200||1b9|10z||1
+Portus|h|2|10|Towarowa 2|76-200||19m|w2||1
+"Arkady" Apartamenty i pokoje|h|||Księdza Jana Ziei 6|76-200||17c|1ab|o
+Hostel Miś|ah|||Fryderyka Chopina 3|76-200||180|10r|o
+Hotel "Vesta"|h|||Na Wzgórzu 8|76-200||1aa|142|o
+Hotel Jasminum|h|2||Portowa 22|76-200||1hi|vt|o
+Hotel Slupsk|h||||||16r|wo|o
+Konarskiego Apartments|h||||||1dp|sz|o
+Mikołajek|h||||||1b7|10q|o
+PSD Apartments|h||||||1ab|zn|o
+Pttk|ah||||||1b7|10o|o
+Tanie Spanie|mh||||||1c0|z5|o
+Villa Intryga|h||||||18u|15n|o
+Villa Rubikon|h||||||1cx|12r|o
+Willa Agrafka|h|||Mahoniowa 28|76-200||15p|15s|o
+Zajazd Biały Dom|h|3|||||1af|16j|o
+et Cetera|h|||Kaszubska 18|76-200||1cm|12x|o
+Pensione Antonio|x|2|15|Wileńska 8|76-200||1ar|xi|m|1
+Szkolne Schronisko Młodzieżowe|x||9|Hubalczyków 7|76-200||||m|1
+Auberge de jeunesse (nom non renseigné)|ah||||||18k|118|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Jagiellońska 20|76-200||19h|sy|mo
+Hôtel (nom non renseigné)|h|||Partyzantów 14|76-200||1a5|122|mo
+Hôtel (nom non renseigné)|h|||Szczecińska 10|76-200||199|ur|mo

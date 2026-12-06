@@ -1,0 +1,4 @@
+@pl_baranow|51.1|17.9|pl|Baranów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Es|mo|1|24|Cło 2|63-604|||||1
+Hotel ADLER|h|||Rynek 16|63-604||1ad|sk|o

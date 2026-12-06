@@ -1,0 +1,107 @@
+@pl_sandomierz|50.5|21.4|pl|Sandomierz
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+"mały Rzym"|h|3|51|Okrzei 9|26-700||1gl|2o7||1
+Zespół Dworski Hotel Sarmata|h|3|50|Zawichojska 2|27-600||1em|2pk||1
+Basztowy|h|3|32|Plac Józefa Poniatowskiego 2|27-600||1dp|2on||1
+Dom Wycieczkowy PTTK Turysta|ah||23|Zawichojska 22|27-600||1f3|2q3|o
+Noclegi Camelot|mh||17||||1az|2s5|o
+Grodzki|h|2|16|Mickiewicza 38|27-600|||||1
+Imperial Residence|h|3|15|Różana 21|27-600||1ip|2lj||1
+Królowej Jadwigi|mo|1|14|Krakowska 24|27-600|||||1
+Zamkowe Apartamenty|mh||13|Krakowska 8|27-600||1cp|2nu|o
+Korona|h|3|12|Słowackiego 6|27-600||1f8|2mn||1
+Aparthotel|ah||9||||1dw|2pb|o
+Pod Ciżemką|h|3|9|Rynek 27|27-600||1do|2p8||1
+Willa Halina|mh||8|Reformacka 10|27-600||1e8|2nm|o
+Willa Pod Bramą|mh||7|Adama Mickiewicza 5|27-600||1el|2oy|o
+Motel Stacja Paliw Bp|mo|2|5|Kwiatkowskiego 140|27-600|||||1
+Słoneczne Ustronie|mh||5|Podgórze 6|27-600||1d8|2lc|o
+Wojtasówka|mh||5||||1hm|1we|o
+Biały Domek|mh||4|Ostrówek 74a|27-600||1be|2wy|o
+Domek Gościnny "Maria"|mh||3||||1jv|2f9|o
+Domek "Pod Orzechem"|mh||2||||1b3|2tv|o
+Małe Domki|mh||2||||1gm|2ks|o
+Pensjonat Sielanka|mh||2|Andrzeja Struga 10|27-600||1ey|2px|o
+Apartament "Przy Długosza"|mh||1||||1do|2pg|o
+Agro|h|||Mokoszyńska 3|27-600||1jv|2sd|o
+Agroturystyka Agnieszki Murszewskiej|mh||||||1l8|2sx|o
+Anna|mh||||||1ht|2lk|o
+Anna  - Pokoje Gościnne|mh|||Wojska Polskiego 54|27-600||1hg|2m8|o
+Apartament "Noc w Sandomierzu"|mh||||||1f4|2ny|o
+Apartament "Parkowy"|mh||||||1f3|2o7|o
+Apartament "Sandomierskie Wzgórze"|mh||||||1do|2pg|o
+Apartament Forteczna|mh|||Forteczna 4/2|27-600||1e3|2pi|o
+Apartament Nad Piszczelami|mh||||||1ek|2nl|o
+Apartament Pod Dziewiątką|mh||||||1hs|2pk|o
+Apartament przy Parku|mh||||||1ex|2ob|o
+Apartamenty Furta Dominikańska|mh||||||1di|2ok|o
+Bursa Szkolna|ah|||Wojska Polskiego|27-600||1gq|2n9|o
+Dobrocka Dolina|mh||||||1yr|1h0|o
+Dom Pracy Twórczej „ALICJA"|mh|||Tkacka 2|27-600||1dz|2pl|o
+Dworek Ojca Mateusza|h|||Staromiejska 2|27-600||1d9|2o6|o
+Dworek na Katedralnej|mh||||||1cu|2oz|o
+Dwór Karpińskich|mh||||||1dz|2qk|o
+Flisak|h||||||1e2|2pa|o
+Gospodarstwo agroturystyczne|mh||||||1au|2j5|o
+Gospodarstwo agroturystyczne|mh||||||1hd|1yj|o
+Gościniec Husarski|mh||||||1nb|2rh|o
+Gościniec Rokitek|mh||||||1e1|2jr|o
+Grill Solo|mh|||Krakowska 36e|27-600||1c1|2lr|o
+Górka Literacka|mh||||||1e0|2pd|o
+Hotel ( w budowie)|h||||||1eg|2pr|o
+Jaśminowe Wzgórze|ah|||Krucza ,Sandomierz 35A|||1h0|2ot|o
+Jutrzenka|mh||||||1dk|2ok|o
+Karolinka|mo|||Krakowska 34|27-600||1ch|2mh|o
+Kołodziejówka|mh|||Zawichojska 6|||1eu|2pl|o
+Krukowska noclegi|mh||||||1ic|2p2|o
+Krępianka|mh||||||1dy|2ot|o
+Kwatera Prywatna|mh||||||1e4|2m3|o
+Kwatera Prywatna|mh||||||1f5|2ls|o
+Kwatera Prywatna|mh|||Sadownicza 26|27-600||1jf|2do|o
+Miejsca noclegowe przy szpitalu|mh||||27-609||1j4|2p6|o
+Noclegi AKSAMITKA|mh||||||1g2|2me|o
+Noclegi Pod Klonem|mh||||||1g0|2mk|o
+Noclegi na Leszka Czarnego|mh||||||1dm|2m3|o
+Noclegi u Zuzi|mh||||||1hz|2mc|o
+Noglegi "Przy Winnicy"|mh||||||1mb|2ed|o
+Obiekt Noclegowy|mh||||||19h|2t5|o
+Orlik|mh||||||1tr|2cj|o
+Oscar|mh||||||1fg|2mj|o
+Pensjonat pod Pieprzówkami|h||||||1d1|33a|o
+Pod siódemką|mh|||Tatarska 7|27-600||1e7|2od|o
+Pokoje Gościnne Sandomingo|mh||||||1gv|2q3|o
+Pokoje Gościnne Zbigniew Lipiec|mh|||Haliny Krępianki 11|27-600||1dy|2ni|o
+Pokoje gościnne "Kalina"|mh|||Chwałecka 30|27-600||1l7|2kj|o
+Pokoje gościnne u Ewy|mh|||Haliny Krępianki 1|27-600||1ed|2n9|o
+Przy Starówce|mh|||Tatarska 8|27-600||1ed|2oe|o
+Przyczepy Kampingowe|mh||||||1fr|2nw|o
+Rezydencja Bakamus|mh||||||1a3|2sv|o
+Rezydencja Sandomierska|h||||||1ke|1zg|o
+Rezydencja Staromiejska|mh||||||1de|2n7|o
+Salus|mh|||Portowa 24B|27-600||19n|2q2|o
+Sandomiria|mh|||Podwale Górne 10|27-600||1eg|2oo|o
+Słoneczny Gościniec|mh||||||1ec|2ln|o
+U Alicji|mh||||||1g5|2jn|o
+U Dorotki|mh||||||1ga|2mm|o
+U Małgosi|mh||||||1dr|2ix|o
+U Pawła|mh||||||1at|2so|o
+U Świstaka|mh||||||1h9|2sk|o
+Willa "Na Skarpie"|mh|||Forteczna 8|27-600||1e6|2pj|o
+Willa Dzika Róża|mh||||||1fs|2zj|o
+Willa Milonga|mh||||||1ez|2po|o
+Willa w Ogrodzie|mh|||Zawichojska 24|27-600||1f9|2pw|o
+Winnica Płochockich|mh||||||20z|1hp|o
+Za Murem Noclegi|mh||||||1fq|2ps|o
+Zielona Górka|mh||||||1ge|2eh|o
+Zielone Wzgórze|mh|||Forteczna 6|27-600||1e5|2pj|o
+Turysta|x||23|Zawichojska 22|27-600||||m|1
+Maison d'hôtes (nom non renseigné)|mh||4||||1g4|2n7|mo
+Browarny|x|4||Żwirki i Wigury 1|27-600||||m|1
+Chalet (nom non renseigné)|ch||||||1jr|1zh|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1dk|2p7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1f0|2oi|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1h4|2pf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ec|2l0|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1l2|2t1|mo
+Motel (nom non renseigné)|mo||||||129|2qu|mo
+Motel (nom non renseigné)|mo||||||19b|3gf|mo

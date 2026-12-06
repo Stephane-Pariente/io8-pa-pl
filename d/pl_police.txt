@@ -1,0 +1,7 @@
+@pl_police|53.3|14.2|pl|Police
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dobosz|h|3|121|Wróblewskiego 1|72-010||1wi|2rv||1
+Dworek przy Świdwiu|mh||||||1xp|1jc|o
+Folwark Podkowa|h||||||1jz|2vc|o
+Hostel - Viola|ah||||||1y7|2sk|o
+Pensjonat Pelikan|mh||||||1jd|28w|o

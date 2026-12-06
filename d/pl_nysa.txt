@@ -1,0 +1,21 @@
+@pl_nysa|50.3|17.2|pl|Nysa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Floryda|h|2|21|Krawiecka 24|48-303||17k|14r|o
+Nuove Frontiere|ah||16|Ignacego Krasickiego 1|48-300||1ek|z8|o
+Hotel Fryderyk|h|3|15|Fryderyka Szopena 12|48-300||1c6|109||1
+Redos|h|2|14|Wyspiańskiego 1a|48-300||1cp|z8||1
+Villa Navigator|h||8|Stanisława Wyspiańskiego 11|48-300||1cg|yn|o
+U Rudka|mh||5|Wileńska 52a|48-304||16j|wi|o
+Agroturystyka Czarkowice Młyn|mh||||||vc|1c4|o
+Confero|h|||Marszałka Józefa Piłsudskiego 40|48-303||18n|151|o
+Court Park|h|||aleja Józefa Lompy 3|48-300||1c7|12j|o
+Diecezjalny Dom Formacyjny|h|||Emilii Gierczak 2|48-300||1bu|10h|o
+Fire Brigade|ah||||||1bt|zu|o
+Lux|mo|||Grodkowska 13a|48-300||1fk|136|o
+Mazowiecka|mh||||||1e7|127|o
+Noclegi u Emilii|mh||||||17w|ts|o
+Nuove|ah||||||1eh|zb|o
+Piast|h|3||Bolesława Krzywoustego 14|48-300||1ci|10g|o
+Residence Nysa|h|||Ignacego Krasickiego 1|48-300||1eg|ze|o
+Szkolne Schronisko Młodzieżowe „Pod Ziębickim Lwem”|ah||||||18n|107|o
+U Piekarza|mh||||||187|tv|o

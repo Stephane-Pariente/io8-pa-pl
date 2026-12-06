@@ -1,0 +1,3 @@
+@pl_glubczyce|0|0|pl|Głubczyce
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Domino|h|3|35|Słowackiego 3|48-100|||||1

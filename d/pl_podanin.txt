@@ -1,0 +1,3 @@
+@pl_podanin|0|0|pl|Podanin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Nestor|h|3|24|Podanin|64-800|||||1

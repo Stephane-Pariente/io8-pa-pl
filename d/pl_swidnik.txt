@@ -1,0 +1,14 @@
+@pl_swidnik|49.4|20.4|pl|Świdnik
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Avion|h|2|27|Niepodległości 13|21-040|||||1
+Notabene|h|3|25|Wyszyńskiego 40|21-040||dz6|hq5||1
+Lachówka|h|1|18|Budowlana 1|21-045||e33|hs1||1
+Kaprys|h|2|17|Elizy  Orzeszkowej 1|21-040||e2j|hop||1
+Dwór Choiny|h|3|13|Kazimierzówka 11A|21-040||duo|hnj||1
+Finezja|h|2|10|Wyszyńskiego 12|21-040|||||1
+BP Motel|mo||||||dd1|j38|o
+Huba Dom Weselny|mh||||||diq|jnl|o
+U Haliny Gospodarstwo agroturystyczne|mh|||25|34-606||1h0|11b|o
+Zajazd Regionalny|mo||||||dkw|jt3|o
+Złota Podkowa|mo|||Piasecka 132|21-040||dw7|hko|o
+Motel (nom non renseigné)|mo||||||dle|jtt|mo

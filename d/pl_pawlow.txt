@@ -1,0 +1,5 @@
+@pl_pawlow|50.0|18.0|pl|Pawłów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Regent|h|3|18|Lubelska 72|22-170|||||1
+Dworek Szonowice|h||||||17n|17b|o
+Villa 106|mh|||Powstańców Śląskich 106A|47-491||uk|zz|o

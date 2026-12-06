@@ -1,0 +1,5 @@
+@pl_podrzewie|52.3|16.2|pl|Podrzewie
+Hotel Żółta Walizka|h|2|17|Poznańska 2|64-541||1ib|1if|o
+Dwór Komorowo|h||||||1nc|2d1|o
+Hotel Pałac Podrzewie|h|||Poznańska 3|64-541||1i2|1hs|o
+Motel Hajduczek|mo||||||1ja|11b|o

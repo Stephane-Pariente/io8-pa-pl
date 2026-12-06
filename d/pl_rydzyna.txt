@@ -1,0 +1,5 @@
+@pl_rydzyna|0|0|pl|Rydzyna
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Zamek SIMP w Rydzynie|h|2|47|Plac Zamkowy 1|64-130|||||1
+Bajzert|mo|1|10|Rojęczyn 19a|64-130|||||1
+Eden|h|3|10|Dąbcze 136|64-130|||||1

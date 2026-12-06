@@ -1,0 +1,7 @@
+@pl_szprotawa|51.4|15.4|pl|Szprotawa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Chrobry|h|2|22|Jesionowa 3|67-300|||||1
+Dworek Zajazd & Restauracja|h|||Kożuchowska 2|67-300||1as|15h|o
+Hostel|ah||||||1ap|z1|o
+Regina|h|||Przejazdowa 6|67-300||1bz|zi|o
+Chalet (nom non renseigné)|ch||||||19x|15p|mo

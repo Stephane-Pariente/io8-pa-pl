@@ -1,0 +1,6 @@
+@pl_mierzecice|50.3|18.9|pl|Mierzęcice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Wilga|h|3|49|Osiedle 39|42-463|||||1
+Iskra  By Katowice  Airport|h|3|38|Osiedle 60|42-460|||||1
+GTL-Service|h|||Osiedle 26|42-460||19c|1h4|o
+Iskra|x|2|9|Osiedle 94|42-463||||m|1

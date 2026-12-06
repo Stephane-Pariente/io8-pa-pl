@@ -1,0 +1,12 @@
+@pl_szczawa|49.4|20.1|pl|Szczawa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Agroturystyka SKALNE|mh||4|503|34-607||1qn|15d|o
+Dom wczasowy Krokus|mh|||431|34-607||1ly|1jh|o
+Gospodarstwo agroturystyczne|mh||||||1k3|1ip|o
+Pensjonat Gawra|mh|||345|34-607||1ly|1jb|o
+Pensjonat Gorc|mh|||475|34-607||1i7|1ek|o
+Zajazd Turystyczny Głębieniec|mh|||380|34-607||1io|1gi|o
+Gorc|x|2|11|Szczawa 475|34-607||||m|1
+Chalet (nom non renseigné)|ch||||||1fd|1ch|mo
+Domki letniskowe|ch||||||1kh|1i4|mo
+Maison d'hôtes (nom non renseigné)|mh|||373|34-607||1k0|1j7|mo

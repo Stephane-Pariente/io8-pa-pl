@@ -1,0 +1,13 @@
+@pl_lomza|53.0|21.9|pl|Łomża
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Gromada|h|3|72|Rządowa 1A|18-400|||||1
+Agroturystyka u Zdzisia|mh||||||15c|1m4|o
+Gospodarstwo agroturystyczne w Dolinie Narwi|mh||||||13k|1rd|o
+Hostel MOSiR|ah|||Zjazd 18|18-400||1fo|1fq|o
+Hotel Labirynt|h||||||1cb|1fr|o
+M&A Guest Rooms|mo|||Nowogrodzka 41|18-400||1es|19g|o
+Pokoje Lomza|ah||||||1de|1gj|o
+Retro|h|||Nowogrodzka 157J|18-400||1fp|13r|o
+Sleepin|h|||Generała Władysława Sikorskiego 8|18-400||1ff|16p|o
+Apartament Bukowa|ap||||||1e7|127|mo
+Hôtel (nom non renseigné)|h||||||151|14n|mo

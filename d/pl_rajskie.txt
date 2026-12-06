@@ -1,0 +1,15 @@
+@pl_rajskie|49.1|22.3|pl|Rajskie
+Bieszczadzki Raj - Olchowiec|mh||||||1p4|1k4|o
+Domki Letniskowe Olchowiec|mh||||||1pb|1jz|o
+Eden Rajskie Spa|h||||||1h5|1bf|o
+Bieszczadzka Chata|ch||||||1j3|1d0|mo
+Chalet (nom non renseigné)|ch||||||1mv|1pq|mo
+Chalet (nom non renseigné)|ch|||9a|38-610||1lx|1ca|mo
+Chalet (nom non renseigné)|ch||||||1ip|1d6|mo
+Chalet (nom non renseigné)|ch|||23|38-610||1hf|1bp|mo
+Chalet (nom non renseigné)|ch||||||1ov|1k1|mo
+Chalet (nom non renseigné)|ch||||||1nx|1lj|mo
+Chalet (nom non renseigné)|ch||||||1os|1lc|mo
+Chalet (nom non renseigné)|ch||||||1pg|1l3|mo
+Opary solińskie|ap||||||1o0|1lo|mo
+Rajska Dolina|ch||||||1ic|1cq|mo

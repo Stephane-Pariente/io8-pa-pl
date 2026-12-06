@@ -1,0 +1,4 @@
+@pl_sukow|50.7|20.5|pl|Suków
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Korbowa Koliba|h|2|13|Suków 196|26-021|||||1
+Sosnowy Dworek|mh||||||w0|1hj|o

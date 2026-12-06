@@ -1,0 +1,15 @@
+@pl_trzebiatow|53.1|15.0|pl|Trzebiatów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Akacjowy Dwór|h|3|20|Trzebiatów 14|73-131||1ou|1e5||1
+Agroturystyka Bobik|mh||||||7it|1zb|o
+Agroturystyka Chlebowy dom|mh||||||26g|222|o
+Dom Weselny Impresja|mh||||||7i6|1zm|o
+Dwie Podkowy|mh||||||7j3|1zb|o
+Dworek Wiktoria|h||||||sa|1ld|o
+Dworek nad Regą|mh||||||7ib|1yx|o
+Magnolia|mh||||||7ic|1zq|o
+Nad Stawem|mh||||||7il|1zj|o
+Pod wozem|mh|||II Pułku Ułanów 8|72-320||7e5|20c|o
+Willa Rosa|mh||||||7hz|1zm|o
+Appartement touristique (nom non renseigné)|ap||||||7gl|256|mo
+MNE Apartament|ap|||Rynek 11|72-320||7fj|21y|mo

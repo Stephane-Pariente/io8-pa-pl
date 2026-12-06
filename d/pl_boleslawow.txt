@@ -1,0 +1,5 @@
+@pl_boleslawow|50.1|16.7|pl|Bolesławów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pensjonat Monte Neve|mh|||12a|57-550||16i|1fz|o
+Zielone Wzgórze|x|2|14|52-53|57-550||||m|1
+Apartamenty pod Śnieżnikiem|ap|||11l|57-550||17m|1g9|mo

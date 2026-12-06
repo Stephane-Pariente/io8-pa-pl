@@ -1,0 +1,4 @@
+@pl_wymyslowo|53.4|17.7|pl|Wymysłowo
+Dworek Wymysłowo|mh|||1|89-500||1lc|1nu|o
+Pod Jeleniem|h|2|||||19u|1in|o
+Hôtel (nom non renseigné)|h||||||19l|1in|mo

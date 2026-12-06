@@ -1,0 +1,6 @@
+@pl_broszkowice|49.9|19.1|pl|Broszkowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Artur|h|3|13|Zgodna 1G|32-600|||||1
+Villa Old Tree|mh||13|Zgodna 1|32-600||17b|zm|o
+Home Traveller|ah||||||17c|z3|o
+Chalet (nom non renseigné)|ch||||||17f|zq|mo

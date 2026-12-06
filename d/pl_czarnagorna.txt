@@ -1,0 +1,11 @@
+@pl_czarnagorna|49.2|22.5|pl|Czarna Górna
+Makowa Chata|mh||5|Czarna Górna 215|38-710||131|1bc|o
+Domek pod Świerkami|mh||||||198|1aq|o
+Hotel Perła Bieszczadów Centrum Konferencyjno - Rekreacyjne|h|3|||||u5|19c|o
+Momo|mh||||||17m|1cx|o
+Perła Bieszczadów|h|3||64|38-710||uh|1bs|o
+Raj Helmuła|mh||||||188|1bw|o
+Szkolne Schronisko Młodzieżowe|ah|||126|38-710||zm|18g|o
+U Gazdy|mh||||||vg|1bz|o
+Zajazd Przy Kominku|mh||||||14d|1e8|o
+Maison d'hôtes (nom non renseigné)|mh|||75b|38-710||yj|1b7|mo

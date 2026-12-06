@@ -1,0 +1,23 @@
+@pl_sokolec|50.5|16.3|pl|Sokolec
+Szyprówka|mh||9|32|57-450||193|1al|o
+Agroturystyka Dolina Widoków|mh||5|31|57-450||18n|1aa|o
+Agroturystyka Dom Pod Sokołem|mh||4|25b|57-450||17b|1bn|o
+Agroturystyka Podgórska Odskocznia|mh||4|29|57-450||188|1b6|o
+Agroturystyka Sokolec|mh||4|54c|57-450||15s|1cl|o
+Agroturystyka Sokolec Górski|mh||4|12|57-450||175|1c8|o
+Agroturystyka Sokolec-Falco|mh||4|54|57-450||161|1cf|o
+Pałac Słoneczny|mh||4|54f|57-450||15s|1ct|o
+Sowi Gościniec|mh||3|55|57-450||15o|1d7|o
+Agroturystyka Maślana Chata|mh||1|29a|57-450||18j|1az|o
+Agroturystyka Domek na Stoku|mh|||27b|57-450||180|1bo|o
+Agroturystyka Pajda|mh|||29d|57-450||184|1b2|o
+Agroturystyka Puszczyk|mh|||41a|57-450||196|1e5|o
+Agroturystyka Wudarsówka|mh|||8g|57-450||16u|1cf|o
+Ośrodek Wypoczynkowy "WISŁA"|h||||||17c|1c5|o
+Pensjonat Sokolec|h|||35|57-450||17m|1ck|o
+Pensjonat Zachęta|h|||18|57-450||17s|1cv|o
+Sowi Potok|mh|||5|57-450||16n|1bv|o
+Wioska w Sowich|mh|||8c|57-450||16x|1c9|o
+Maison d'hôtes (nom non renseigné)|mh|||35|57-450||17m|1ck|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17a|1c4|mo
+Sowie Chatki|ch|||60|57-450||14l|1fw|mo

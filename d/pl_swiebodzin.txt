@@ -1,0 +1,10 @@
+@pl_swiebodzin|52.1|15.4|pl|Świebodzin
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Sen|h|3|50|Zachodnia 1|66-200||174|10a||1
+Pan Tadeusz|h|2|18|Rzeczyca 1A|66-200|||||1
+Siesta|h|2|11|Górna 4|68-200|||||1
+Graffit|h|2|10|Os. Południowe 34|66-200|||||1
+Hotel Lubuski|h|||Józefa Piłsudskiego 20|66-200||14y|125|o
+Motel Europa|mo||||||18x|1ha|o
+Siesta Boutique Hotel|h|||Górna 4|66-200||15v|11c|o
+Szkolne Schronisko Młodzieżowe|ah||||||17i|y4|o

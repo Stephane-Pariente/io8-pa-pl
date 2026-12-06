@@ -1,0 +1,12 @@
+@pl_tokarnia|49.5|19.7|pl|Tokarnia
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Cynamon|h|2|25|Tokarnia 186|26-060|||||1
+Śmietanówka|mh||||||21l|1ci|o
+Chalet (nom non renseigné)|ch|||717|32-436||1vm|162|mo
+Chalet (nom non renseigné)|ch|||777|32-436||1vk|150|mo
+Chalet (nom non renseigné)|ch|||127|32-436||1uw|16f|mo
+Chalet (nom non renseigné)|ch|||45|32-436||1s6|1c7|mo
+Chalet (nom non renseigné)|ch|||826|32-436||1yd|1c0|mo
+Chalet (nom non renseigné)|ch||||||1jk|1mm|mo
+Maison d'hôtes (nom non renseigné)|mh|||789|32-436||1p8|1bn|mo
+Maison d'hôtes (nom non renseigné)|mh|||764|32-436||1tl|1ep|mo

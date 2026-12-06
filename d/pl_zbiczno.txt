@@ -1,0 +1,8 @@
+@pl_zbiczno|53.2|19.2|pl|Zbiczno
+Leśne Siedlisko|mh||||||169|yk|o
+Ośrodek Caritas|mh|||Źródlana|||122|16n|o
+Pokoje gościnne|mh|||Okrężna 1|87-305||11b|1ak|o
+Pokoje gościnne u Joli|mh|||Przyleśna|||14v|1c8|o
+Sosnowy Zakątek|mh|||Okrężna 33|87-305||13e|17z|o
+Zacisze Zbiczno|mh||||||y1|1bf|o
+D&Z Kozikowscy domki Zbiczno|ch|||Szosa Brodnicka 85A|87-305||132|1cp|mo

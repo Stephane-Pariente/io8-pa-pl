@@ -1,0 +1,13 @@
+@pl_bardo|50.3|16.6|pl|Bardo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Bardo|h|3|22|Lipowa 5|57-256|||||1
+Agroturystyka "Pod Lasem"|mh||||||1tb|vb|o
+Agroturystyka Pod Cisową Górą|mh||||||1u9|yt|o
+Apartmenty Ziwioly|mh||||||1l6|11t|o
+Bardo Camp|mh|||Lipowa 15|57-256||1ni|12v|o
+Dom Nad Srebrną Rzeką|mh||||||1jj|vb|o
+Dom wczasowy Brido|mo||||||1mj|107|o
+Hyttee|mh||||||1jg|1d4|o
+Pod Złotym Gryfem|mh||||||1l8|12u|o
+Siedlisko Natury|mh||||||1jy|ty|o
+Zajazd Pod Złotym Lwem|mh|||Główna 19|57-256||1l5|12q|o

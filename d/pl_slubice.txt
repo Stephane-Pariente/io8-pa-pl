@@ -1,0 +1,16 @@
+@pl_slubice|52.2|14.4|pl|Słubice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel "cargo"|h|3|95|Transportowa 8|69-100|||||1
+Baranowski|h|3|70|Transportowa 4c|69-100||11c|1i1||1
+Relax|h|3|33|Asnyka 16|69-100||15g|1a6||1
+Kaliski|h|3|32|Jedności Robotniczej 13|69-100||15y|18h||1
+"olimpik-park"|h|2|28|Sportowa 1|69-100|||||1
+Horda|h|3|26|Obozowa 15|69-100|||||1
+Anka|h|2|20|Pl. Przyjaźni 7|69-100||165|191||1
+Korona|h|2|18|Powstańców Wlkp. 8|69-100||12a|1ff||1
+Hotel Villa Casino|h|||Adama Mickiewicza 11|69-100||15k|18d|o
+Hotelik Marion|h||||||15h|1c5|o
+Oaza|h||||||1a5|1ai|o
+Pensjonat Leśniczówka|mh|||1|69-100||1id|1td|o
+Sportowy|h|||Sportowa 1|||14d|1h9|o
+Hôtel (nom non renseigné)|h||||||11b|1i3|mo

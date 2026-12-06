@@ -1,0 +1,8 @@
+@pl_kruszyn|51.1|15.5|pl|Kruszyn
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Motel Chata Skrzata|mo|2|15|Bydgoska 33|86-014||fvs|i0s||1
+Gospoda Kruszyna|h||||||190|11g|o
+Nasza Chata|h||||||fvu|i2c|o
+Restauracja Europa|mh|||Lipowa 28|59-700||180|wg|o
+Hôtel (nom non renseigné)|h||||||fuh|i88|mo
+Hôtel (nom non renseigné)|h||||||184|we|mo

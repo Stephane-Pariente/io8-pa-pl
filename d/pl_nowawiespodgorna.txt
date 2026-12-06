@@ -1,0 +1,3 @@
+@pl_nowawiespodgorna|52.0|17.4|pl|Nowa Wieś Podgórna
+Dolina Warty|h|||9|62-320||146|1gb|o
+Hotel Ukazia|h|||Leśna 71|||159|y5|o

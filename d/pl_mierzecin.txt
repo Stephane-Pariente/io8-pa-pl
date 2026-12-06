@@ -1,0 +1,7 @@
+@pl_mierzecin|52.8|15.5|pl|Mierzęcin
+Pałac Mierzęcin|h|||1|66-520||17o|2kz|o
+Pałac Mierzęcin - Folwark|h||||||177|2l6|o
+Pałac Mierzęcin - Oficyna|h||||||17l|2l5|o
+Pensjonat La Mirage|mh||||||1b5|1yg|o
+Maison d'hôtes (nom non renseigné)|mh||||||16r|29o|mo
+Maison d'hôtes (nom non renseigné)|mh||||||21s|180|mo

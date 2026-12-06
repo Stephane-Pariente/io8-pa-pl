@@ -1,0 +1,2 @@
+@pl_szczepowice|52.0|16.4|pl|Szczepowice
+Pałac Szczepowice|h|||14|64-060||1cp|1ex|o

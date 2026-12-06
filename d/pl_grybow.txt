@@ -1,0 +1,5 @@
+@pl_grybow|49.5|20.8|pl|Grybów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Słoneczne Tarasy|h|1|11|Biała Niżna|33-330||zh|1ar||1
+Markiza|h|||Szkolna 4|||zf|13p|o
+Schronisko Młodzieżowe|ah|||Tadeusza Kościuszki 18|||y5|15f|o

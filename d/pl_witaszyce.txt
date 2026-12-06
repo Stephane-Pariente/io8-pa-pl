@@ -1,0 +1,7 @@
+@pl_witaszyce|51.7|17.4|pl|Witaszyce
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pałac Witaszyce|h|3|26|Al. Wolności 35|63-230||1vd|18z||1
+Maxam|mo||17||||1vg|1db|o
+Bryllandia|h|2||Piaskowa 28|63–230||1s6|1e0||1
+Hotelik "Pod Akacją"|h||||||19l|1ks|o
+Hôtel (nom non renseigné)|h||||||19l|1ks|mo

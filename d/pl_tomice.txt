@@ -1,0 +1,4 @@
+@pl_tomice|49.7|19.3|pl|Tomice
+Surprise|mo||15|Starowiejska 52a|34-100||1j3|1ei|o
+Gospodarstwo Agroturystyczne Willa Zacisze|ah||14|Kwiatowa 3a|34-100||1ii|1e7|o
+Restauracja "Surprise"|mo|||Starowiejska 52a|34-100||1j4|1ei|o

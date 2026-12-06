@@ -1,0 +1,8 @@
+@pl_buk|49.1|16.4|pl|Buk
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Melodia|h|3|12|lipowa 28|64-320|||||1
+Ośrodek Szkoleniowo-Wypoczynkowy|h||||||p0l|1ld|o
+Villa Marcelina|h|||Mury 8a|64-320||p55|wj|o
+Bieszczadzka Samotnia|ch||||||14r|1a9h|mo
+Chalet (nom non renseigné)|ch|||10|38-607||14p|1a9a|mo
+Hôtel (nom non renseigné)|h||||||pqw|zl|mo

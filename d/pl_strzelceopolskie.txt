@@ -1,0 +1,3 @@
+@pl_strzelceopolskie|0|0|pl|Strzelce Opolskie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Leśny|h|1|17|Opolska 40|47-100|||||1

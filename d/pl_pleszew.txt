@@ -1,0 +1,5 @@
+@pl_pleszew|51.7|17.6|pl|Pleszew
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Acwador|h|2|17|Prokopów 25|63-300||1ox|1lv||1
+Apartamenty Zamkowa|h|||Zamkowa 4|63-300||1ia|1fc|o
+Hotel Pod Plantami|h||||||1f0|1gr|o

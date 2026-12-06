@@ -1,0 +1,12 @@
+@pl_bialapodlaska|51.9|22.9|pl|Biała Podlaska
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dukat|h|2|30|Warszawska 129|21-500|||||1
+Skala|h|3|22|Artyleryjska 1|21-500|||||1
+Hotel Rota|h|3|19|Dokudowska 6/8|21-500||x4|1s4|o
+Terra Bella|h|3|15|Terebelska 57-65|21-500|||||1
+Capitol|h|3|14|Reymonta 3|21-500||111|1ns||1
+Osjann|h|3|10|Plac Wolności 15|21-500|||||1
+Dworek Helena|h||||||xr|15j|o
+Osjan|h||||||11b|1p7|o
+Pensjonat pokoje do wynajęcia|h||||||13w|1tg|o
+Pub i browar Osjan|h|||Przechodnia 1|21-500||11q|1oq|o

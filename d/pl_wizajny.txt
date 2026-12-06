@@ -1,0 +1,14 @@
+@pl_wizajny|54.2|22.7|pl|Wiżajny
+Agroturystyka u Basi|mh||4||||1d7|14d|o
+Domki Wiżajny|mh||4|Sejneńska 26|16-407||18u|1ap|o
+Agroturystyka Na Skarpie|mh|||67|16-407||19t|16x|o
+Agroturystyka Państwa Faleckich|mh|||Wierzbołowska 35|||1cl|18f|o
+Agroturystyka Radzewicz|mh||||||1i4|12a|o
+Agrowczasy u Mirusi|mh||||||18y|1aw|o
+Kalinka|mh||||||1ak|197|o
+Kalinka|h||||||1io|168|o
+Ranczo nad stawami|mh||||||1c4|14b|o
+Siedlisko Wiłkupie|mh||||||1h0|1fo|o
+U Krysi|mh||||||1cm|14e|o
+Maison d'hôtes (nom non renseigné)|mh||||||19k|181|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ai|198|mo

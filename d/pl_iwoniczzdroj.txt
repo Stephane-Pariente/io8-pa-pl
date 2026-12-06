@@ -1,0 +1,34 @@
+@pl_iwoniczzdroj|49.4|21.6|pl|Iwonicz-Zdrój
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Elita|h|3|17|Feliksa Piwarskiego 26|38-440|||||1
+Agroturystyka za lasem|mh||||||15n|1dl|o
+Amelia Zdrój|mh|||Stanisława Kulczyńskiego 2|38-440||19x|1gu|o
+Bristol|mh||||||19b|1gy|o
+Dalia|mh||||||1a3|1i9|o
+Gardenia|mh||||||1au|1hb|o
+Glorietta|h||||||19s|1hc|o
+Leonia|mh||||||19f|1h4|o
+Ośrodek Natura Zdrój|h||||||19t|1hc|o
+Pokoje Gościnne "Mada"|mh||||||19l|1h6|o
+Promyk|mh||||||1a8|1hr|o
+Sanato|mh|||Stanisława Kulczyńskiego 1|38-440||19e|1ge|o
+Sanatorium „Biały Orzeł”|h|||Aleja Teodora Torosiewicza 4|38-440||18h|1g3|o
+Sanatorium „Pod Jodłą”|h|||Aleja Teodora Torosiewicza 1|38-440||18l|1gf|o
+Trzy Lilie|mh|||Aleja Słoneczna 11|38-440||1a0|1hg|o
+Willa Krakowianka|mh||||||1ah|1hq|o
+Willa Kwiatowa|mh||||||1ap|1i6|o
+Willa „Rubinia”|h|||Braci Józefa i Władysława Kazurów 10|38-440||19y|1jf|o
+Zofiówka|mh|||Stanisława Kulczyńskiego 4|38-440||19t|1gs|o
+„Azalia”|mh|||Braci Józefa i Władysława Kazurów 5|38-440||1aa|1j6|o
+„Bartek”|mh|||Feliksa Piwarskiego 45|38-440||19x|1j8|o
+„Konstancja”|mh|||Feliksa Piwarskiego 51|38-440||19s|1je|o
+„Maxim”|mh|||Braci Józefa i Władysława Kazurów 14|38-440||19v|1ji|o
+„Natalia”|mh|||Braci Kazurów 2|38-440||1a0|1j8|o
+Amelia|x|2|22|Kulczyńskiego 2|38-440||||m|1
+Apartament Panorama|ap||||||1a7|1ik|mo
+Apartamenty na Szlaku|ap||||||19j|1ji|mo
+Appartement touristique (nom non renseigné)|ap||||||1a9|1jr|mo
+Hôtel (nom non renseigné)|h|||Aleja Partyzantów 2|38-440||18n|1fe|mo
+Paula|ap||||||1ai|1hg|mo
+Podkarpacka Chata|ch||||||1ae|1j4|mo
+Stanley|ap||||||1an|1hc|mo

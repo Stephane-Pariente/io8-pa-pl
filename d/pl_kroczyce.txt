@@ -1,0 +1,5 @@
+@pl_kroczyce|50.4|19.4|pl|Kroczyce
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Fajkier Wellness&spa|h|3|46|lgota Murowana 37a|42-425||10c|1am||1
+Resort Jura|h|||Batalionów Chłopskich 8|42-425||194|1ba|o
+Zajazd Magda|h||||||16e|1e9|o

@@ -1,0 +1,3 @@
+@pl_sieroczyn|53.5|17.2|pl|Sieroczyn
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Canpol|h|1|13|Sieroczyn 4a|77-300||17f|xs||1

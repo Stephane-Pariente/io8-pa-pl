@@ -1,0 +1,4 @@
+@pl_kosakowo|54.4|18.3|pl|Kosakowo
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Skipper|h|4|47|Sztormowa 2|81-198||1sv|1n5||1
+Biancas|h|2|23|Żeromskiego 9|81-198||1dn|1h2||1

@@ -1,0 +1,5 @@
+@pl_pasterka|50.3|16.2|pl|Pasterka
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Szczelinka|mh||||||1h6|zh|o
+Pasterka|x||9|18|57-350||||m|1
+Maison d'hôtes (nom non renseigné)|mh|||4|57-350||1gt|zk|mo

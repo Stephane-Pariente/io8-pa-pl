@@ -1,0 +1,9 @@
+@pl_lysomice|52.9|18.5|pl|Łysomice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Rubbens&monet|h|3|110|Toruńska 10a|87-148|||||1
+Hotel Monet|h||57|Toruńska 10a|87-148||1bc|wb|o
+Hotel Rubbens|h||54|Toruńska 10b|87-148||1bk|wa|o
+Hotel "kuźnia"|h|1|10|Wiejska 1|87-148|||||1
+Noclegi dla Pracowników Firm|h||||||1fv|z2|o
+Appartement touristique (nom non renseigné)|ap||||||15z|sl|mo
+Pokoje na wynajem|ap||||||1fr|wx|mo

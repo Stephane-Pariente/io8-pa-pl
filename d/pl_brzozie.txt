@@ -1,0 +1,6 @@
+@pl_brzozie|50.7|15.4|pl|Brzozie
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Kalchem|h|3|20|brzozie 157|87-313||k8d|wbu||1
+Cykada|h|3|10|Jajkowo 51|87-313||ya|10x||1
+Gospodarstwo Agroturystyczne Magdalena Miąskowska|mh||||87-313||jwo|x9k|o
+Chalet (nom non renseigné)|ch||||||jwr|xb2|mo

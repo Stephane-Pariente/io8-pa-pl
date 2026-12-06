@@ -1,0 +1,12 @@
+@pl_wiartelmaly|53.4|21.6|pl|Wiartel Mały
+Gościniec Pogobie|mh||8||||166|1cs|o
+Jabłoń|h||||||1na|165|o
+Ośrodek Wypoczynkowy Wiartel|mh|||33|12-200||1jn|v5|o
+Ryś|mh||||||1mm|14q|o
+Chalet (nom non renseigné)|ch||||||1k9|w7|mo
+Chalet (nom non renseigné)|ch||||||1je|vq|mo
+Chalet (nom non renseigné)|ch||||||1j0|vm|mo
+Chalet (nom non renseigné)|ch||||||1k0|vq|mo
+Chalet (nom non renseigné)|ch||||||1io|v9|mo
+Chalet (nom non renseigné)|ch||||||1n8|169|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1iz|vj|mo

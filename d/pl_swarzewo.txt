@@ -1,0 +1,7 @@
+@pl_swarzewo|54.6|18.2|pl|Swarzewo
+Pensjonat FALTOM|h|3|25|Szkolna 49|84-100||16e|1j1|o
+Pensjonat Boja|h|||Polna 26|84-100||172|1i7|o
+Maison d'hôtes (nom non renseigné)|mh|||Szkolna 45|84-100||16j|1j4|mo
+Maison d'hôtes (nom non renseigné)|mh|||Andrzeja Pomieczyńskiego 11|84-100||18z|1hr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15a|1dl|mo
+Maison d'hôtes (nom non renseigné)|mh||||||153|1eb|mo

@@ -1,0 +1,25 @@
+@pl_wloclawek|52.4|18.9|pl|Włocławek
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+"kujawy"|h|1|94|Kościuszki 20|87-800||1yj|193||1
+"młyn"|h|4|71|Okrzei 77|87-800|||||1
+Hotel Pałac Bursztynowy|h|3|35|Okrężna 21|87-800|||||1
+"ratuszowy"|h|2|27|J. Bojańczyka 7|87-800||1ya|1bi||1
+Hotel "victoria"|h|3|23|Przechodnia 1B|87-800|||||1
+Riverside Hotel|h|3|15|Piwna 3|87-800||210|19w||1
+Portofino|h|3|14|Kazimierza Wielkiego 4E|87-800||1w5|1oa||1
+Garage Hotel|h|3|13|Toruńska 113|87-800||23w|10h||1
+Aleksander|h|||Szpitalna 23|87-800||20e|17a|o
+Arsenał Kwatery|ah|||Barska 44|87-800||1w7|1fj|o
+Dom gościnny "Zawiśle"|mh||||||22v|1dc|o
+Grandmet|ah|||Żwirowa 21|87-800||23s|zw|o
+Hostel Fabryka|ah|||Polskiej Organizacji Wojskowej 32|87-800||1xx|18w|o
+Hostel Phoenix|ah|||Aleja Fryderyka Chopina 6|87-800||1uf|1dq|o
+Hotel Rozbicki|h|||Plac Wolności 5|87-800||1z4|1ae|o
+Hotelik Gościniec|h|||Toruńska 104b|87-800||24d|10h|o
+Ogniowa7|ah||||||1ze|1eb|o
+Pod Rumianym Jabłkiem|mh||||||1z5|2gu|o
+Pensjonat Michelin|x|3|25|Lipowa 12B-14|87-800||1ip|uc|m|1
+Apartament|ap|||Michelińska 16|87-800||1k6|wb|mo
+Appartement touristique (nom non renseigné)|ap||||||1k4|w9|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wiejska 90|87-800||1va|12i|mo
+Pensjonat Viver|ap|||Weselna 20|87-800||1w1|1dg|mo

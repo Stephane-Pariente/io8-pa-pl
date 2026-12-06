@@ -1,0 +1,8 @@
+@pl_marcinowice|50.7|14.8|pl|Marcinowice
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Pałac Gruszów|h||12||||1ff|dkm|o
+Preemier|h|3|12|Wrocławska 12|58-124|||||1
+Hotel u Marcina|h|||Spółdzielcza 14|58-124||1d7|dpk|o
+Jurewiczowka|h|||Zacisze 3|66-600||aj3|23r|o
+Noclegi Walczak|mh||||||ahm|278|o
+Villa Kolus|h||||||az1|18m|o

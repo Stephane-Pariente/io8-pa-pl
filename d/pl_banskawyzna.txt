@@ -1,0 +1,4 @@
+@pl_banskawyzna|49.2|19.8|pl|Bańska Wyżna
+U Staszla|mh|||Szlak Papieski 36|34-424||1hm|1g0|o
+Chalet (nom non renseigné)|ch||||||1f0|19n|mo
+Domek Kornelia|ch|||Szlak Papieski 160a|34-424||1f1|19k|mo

@@ -1,0 +1,5 @@
+@pl_morag|49.9|19.8|pl|Morąg
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Tailor Hotel Sport And Conference|h|3|48|Żeromskiego 38|14-300|||||1
+Irena|h|2|22|Wróblewskiego 4|14-300|||||1
+Hotel "elektor"|h|2|10|Jagiełły 12|14-300||19c|138||1

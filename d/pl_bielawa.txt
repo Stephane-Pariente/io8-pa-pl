@@ -1,0 +1,11 @@
+@pl_bielawa|50.5|16.4|pl|Bielawa
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Dębowy|h|3|19|Korczaka 4|58-260|||||1
+Rezydencja Dębowa|h|4|12|Korczaka 1|58-260|||||1
+Gościniec Sudecki|h||6||||1dp|1gj|o
+Hotel Dębowy Wellnesa &  Spa|h|||Janusza Korczaka 1|58-260||1cj|1g2|o
+Hotel Villam|h||||||1cz|1ek|o
+Manhattan|h||||||1dl|1go|o
+Pałac Bielawa|h|||Piastowska 23|58-260||1e9|1ln|o
+Pałac Dębowy|h|||Janusza Korczaka 4|58-260||1d0|1fn|o
+Pod Wielką Sową|h||||||1fu|1o1|o

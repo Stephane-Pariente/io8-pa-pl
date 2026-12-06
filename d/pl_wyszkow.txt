@@ -1,0 +1,6 @@
+@pl_wyszkow|52.4|21.3|pl|Wyszków
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Baśniowa (nowa część)|h|3|13|Wołoskiego 9|07-200|||||1
+Baśniowa|h|3|12|Wołowskiego 9|07-200||1ei|164||1
+Bias|h||||||1ff|19t|o
+Zdz|h|||3 Maja 24|07-200||1g4|14s|o

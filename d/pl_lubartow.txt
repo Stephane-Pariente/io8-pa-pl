@@ -1,0 +1,4 @@
+@pl_lubartow|51.3|22.4|pl|Lubartów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Zajazd Wincentów|h|3|10|Wincentów 28A|21-100|||||1
+Zajazd Relax|h|||Generała Franciszka Kleeberga 14|21-100||1d4|1j7|o

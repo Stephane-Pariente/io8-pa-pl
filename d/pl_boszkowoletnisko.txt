@@ -1,0 +1,24 @@
+@pl_boszkowoletnisko|51.8|16.1|pl|Boszkowo-Letnisko
+Pod Sosnami|mh||20|Dominicka 66A|64-140||14d|1oi|o
+Antonińska Resort SPA|h|||Dworcowa 15|64-140||189|1t1|o
+Dom Wypoczynkowy HERTMAN|mh||||||18k|1tq|o
+Ośrodek Wypoczynkowy Debiut|h|||Dominicka 29|64-140||166|1sm|o
+Ośrodek wypoczynkowy "Jarzębina"|h||||||164|1si|o
+Ośrodek wypoczynkowy "Oliwia"|h|||Dominicka 32a|64-140||15z|1rx|o
+Ośrodek wypoczynkowy "Relaks"|h|||Dominicka 37|64-140||160|1s9|o
+Sadyba|h|||Starkowska 8|64-140||18i|1sf|o
+Vitalia ***|h||||||166|1sb|o
+Chalet (nom non renseigné)|ch||||||1h5|1ar|mo
+Chalet (nom non renseigné)|ch||||||1jn|1do|mo
+Chalet (nom non renseigné)|ch||||||1gy|1bj|mo
+Chalet (nom non renseigné)|ch||||||16l|1sf|mo
+Chalet (nom non renseigné)|ch||||||17y|1os|mo
+Hacjenda Boszkowo|ch|||Dominicka 43i|64-140||15p|1s3|mo
+Kotwica Dominice|ch||||||12r|1jk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||181|1qf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||199|1ju|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16g|1se|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15x|1su|mo
+Ośrodek wypoczynkowy "Pod Akacjami"|ch|||Dominicka 48|64-140||150|1pu|mo
+Ośrodek wypoczynkowy Leśny Raj|ch|||600871304|||172|1kg|mo
+Sami Swoi|ch|||Dominicka|||14i|1ol|mo

@@ -1,0 +1,7 @@
+@pl_wolanow|51.2|20.8|pl|Wolanów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Maxima|h|2|15|Opoczyńska 34|26-625||1e3|1b1||1
+Agroturystyka Sabat|h||||||197|x9|o
+Dom Weselny "Ambasador"|mh||||||1f4|1ph|o
+Dom Weselny Astoria|mh||||||1cu|17a|o
+Zajazd Bajka|mo||||||1fd|1hv|o

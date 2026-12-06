@@ -1,0 +1,10 @@
+@pl_glogow|51.5|15.8|pl|Głogów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Qubus|h|3|80|Pl. Konstytucji 3 Maja 1|67-200||19o|278||1
+Cztery Kąty|mo||||||17u|29o|o
+Gems|ah|||Słodowa 2B|67-200||19r|28g|o
+Grodzka Hostel|ah||||||19f|28z|o
+Pod Kasztanami|mh|||Generała Władysława Sikorskiego 50|67-200||19p|20t|o
+Rodos|h|2|||||11c|23l|o
+Maison d'hôtes (nom non renseigné)|mh||||||1ca|1gd|mo
+Pokoje Gościnne SLK|ap||||||19j|28i|mo

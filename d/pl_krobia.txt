@@ -1,0 +1,4 @@
+@pl_krobia|52.9|18.6|pl|Krobia
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Ambasada|h|3|20|Dolina Drwęcy 62|87-162||131|1g8||1
+Hôtel (nom non renseigné)|h||||||wc|1pc|mo

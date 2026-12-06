@@ -1,0 +1,62 @@
+@pl_rzeszow|49.8|14.7|pl|Rzeszów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Rzeszów|h|4|147|Józefa Piłsudskiego 44|35-001||1v7|1kbg||1
+Hilton Garden Inn Rzeszów|h|4|101|mjr. Wacława Kopisto 1|35-315||1rb|1kfr||1
+Grand Hotel Boutique|h|4|82|Kościuszki 9|35-030||jmu|12n||1
+Metropolitan|h|4|75|Słowackiego 16|35-060|||||1
+B&b Hotel Rzeszów Centrum|h|4|60|Artura Grottgera 28|35-005|||||1
+Prezydencki|h|3|60|Podwisłocze 48|35-309||1rf|1kes||1
+Best Western Plus Hotel Rzeszów City Center|h|3|58|Generała Mariana Langiewicza 29b|35-021||1rw|1k8l|o
+Hetman|h|3|58|Langiewicza 28B|35-085|||||1
+Hotel Ambasadorski Rzeszów|h|4|56|Rynek 13-14|35-064|||||1
+Zimowit|h|3|54|Al. Armii Krajowej 4B|35-307||1o6|1kid||1
+Grein Hotel|h|3|50|Al.T.Rejtana 1|35-326|||||1
+Classic|h|3|49|Armii Krajowej 32|35-327||1p0|1kjj||1
+Bristol Tradition & Luxury|h|5|43|Rynek 20-23|35-064||1u4|1kd4||1
+Prezydencki|h|4|38|Podwisłocze 48|35-309||1rf|1kes||1
+Hostel Albatros|ah||36|Budziwojska 62|35-317||1a9|1kf4|o
+Polonia|h|2|36|Grottgera 16|35-005||1v9|1kdf||1
+Forum|h|3|35|Leopolda Lisa-Kuli 19|35-025||1tg|1kax||1
+Iskra|h|2|33|J. Dąbrowskiego 75|35-040||1q8|1k8b||1
+Bristol Tradition & Luxury|h|4|27|Rynek 20-23|35-064||1u4|1kd4||1
+Villa Riviera|h|3|25|Al. gen. Władysława Sikorskiego 118|35-304||1jk|1kgj||1
+Park Hotel|h|3|24|Paderewskiego 124A|35-328||1qn|1knh||1
+Andersen|h|2|21|Krakowska 443|35-213|||||1
+Falcon|h|3|21|Jastrzębia 29|35-207||1z1|1k7c||1
+U Kroczka|h|1|21|Krakowska 316|35-213|||||1
+Eden|h|1|20|ul.Krakowska 150|35-506||203|1jz7||1
+Apart Hotel 12|h|3|16|Podpromie 12|35-051||1ri|1kc8||1
+Korona|h|3|16|Litewska 33B|35-302|||||1
+Hubertus Rzeszów|h|3|13|Mickiewicza 5|35-064|||||1
+Mieszko|h|2|13|Lubelska 24|35-233|||||1
+Horyzont|h|3|11|Podkarpacka 54|35-083||1ln|1k16||1
+Fryderyk|h|2|10|Fryderyka Szopena 33|35-055|||||1
+Hotel Restauracja "twierdza"|h|2|10|Podkarpacka 10B|35-082|||||1
+Alabaster|h|4||Księdza Józefa Stafieja|35-234||1zh|1kfi|o
+Alko|ah|||Rynek 25|||1u4|1kcz|o
+Ambasadorski|h|4||Rynek 13|||1tw|1kdd|o
+B&b|h|||Artura Grottgera 28|||1v5|1kdv|o
+BMH Apartments|mh|||Różana 10|||1wl|1kb9|o
+Dom Gościnny Ela|mh|||Generała Jarosława Dąbrowskiego 12|||1s9|1kak|o
+Dwa Bratanki|h||||||1i8|1k8h|o
+Grand Hotel Boutique Rzeszów|h|||Tadeusza Kościuszki 9|||1tw|1kci|o
+Grein Hotel Rzeszów|h|3||Aleja Tadeusza Rejtana 1|||1ty|1kgl|o
+Hotel Park|h||||||jnj|zc|o
+Janiowe Wzgórze|h|||Janiowe Wzgórze 33|35-213||1us|1jsa|o
+Metalowiec|h|||Generała Jarosława Dąbrowskiego 87|||1pv|1k7n|o
+Motel Drink Bar|h||||||1u4|1k7q|o
+Omega|ah|||Adama Asnyka 10|||1v1|1kd8|o
+Park Apartament|h|||Aleja Generała Władysława Sikorskiego 7|||1ns|1kgr|o
+Promenada|ah|||3 Maja 24|||1td|1kc0|o
+The Center Apartments|mh|||Jana III Sobieskiego 14|35-002||1uf|1kdq|o
+Twierdza|h|||Podkarpacka 10b|||1of|1k4t|o
+U Jagody|mh||||||1jx|1kgl|o
+Va Bank|ah|||Rynek 5|||1tv|1kd1|o
+Appartement touristique (nom non renseigné)|ap||||||1kn|1ke0|mo
+Chalet (nom non renseigné)|ch|||Góra 16|||197|1kaa|mo
+Chalet (nom non renseigné)|ch|||Lubenia 946|36-042||yx|1k5y|mo
+Dom|ch||||||1sk|1kkf|mo
+Hetmanska 75|ap|||Hetmańska 75|35-078||1ox|1kao|mo
+Hetmańska 73|ap|||Hetmańska 73|35-078||1p1|1kai|mo
+Hôtel (nom non renseigné)|h|||Budziwojska 225|||19t|1kbd|mo
+Stay In Rzeszów Olszynki|ap|||Fryderyka Szopena 35c|35-055||1sg|1kd9|mo

@@ -1,0 +1,7 @@
+@pl_wabrzezno|53.1|18.8|pl|Wąbrzeźno
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Hotel Rondo|h|3|52|Mikołaja z Ryńska 11a|87-200|||||1
+Dom Sportowca|h||||||1fm|14k|o
+Hotel OAZA|h|||1 Maja 37|87-200||1eg|169|o
+MKS Unia|h|||Tysiąclecia 3|||1fm|14i|o
+Rybakowka|h|||Chełmińska 26|87-200||1e2|133|o

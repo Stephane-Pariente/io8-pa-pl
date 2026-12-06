@@ -1,0 +1,27 @@
+@pl_miedzybrodziebialskie|49.6|19.0|pl|Międzybrodzie Bialskie
+Agroturystyka Nad Zatoką|mh|||Słowiaków 8|34-312||1jk|1fv|o
+Chata na końcu świata|mh||||||19g|14x|o
+Dom Pod Skrzydłami|mh||||||1dh|1nr|o
+Dom wczasowy Góralówka|mh|||Kotelnica 9|34-312||1e2|1i7|o
+Kompleks Wypoczynkowy RELAKS|h|||Sportowa 20|34-312||1fk|1jn|o
+Lawendowa Leśniczówka|mh||||||1di|1o2|o
+Nad Wodospadem - Restauracja , Pizzeria, Hotel|h|||Medyków 19|34-312||1fa|1en|o
+Nad Wodospadem - SAUNA, DOMKI LETNISKOWE|mh|||Medyków 19|34-312||1fb|1er|o
+Nature Aparthouse|h|||Bielska 196|34-312||1j4|12z|o
+Noclegi Marta|mh||||||1fx|1gd|o
+OWR Przystań|mh|||Żywiecka 52|34-312||1ez|1jd|o
+Pokoje Gościnne Barbara|ah|||Wczasowa 6|34-312||1dc|1jh|o
+Pokoje Maria|mh|||Sportowa 12|34-312||1fk|1j3|o
+Villa Chamonix|mh|||Skośna 2|||1fg|1ii|o
+Willa Ada|mh|||Kręta 5|34-312||1fv|1hl|o
+Willa Ponikiewka|mh||||||1fs|1hs|o
+Chalet (nom non renseigné)|ch||||||1g2|1jn|mo
+Chalet (nom non renseigné)|ch||||||1fi|1jb|mo
+Chalet (nom non renseigné)|ch||||||1fn|1gr|mo
+Chalet (nom non renseigné)|ch||||||1k2|1j2|mo
+Domki Cicha Dolina|ch||||||1fp|1gj|mo
+Glampspace|ch|||Energetyków 5|34-312||1dd|1n8|mo
+Letniok|ch|||Wierzbowa 15|34-312||1g0|1br|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ii|1hn|mo
+Miami Tropic|ch|||Księdza Prałata Jana Banasia 22|34-312||1g1|1jf|mo
+Ośrodek Wypoczynkowy „Beskid”|ch|||Kublinów 14|||1fq|1gy|mo

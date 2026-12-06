@@ -1,0 +1,5 @@
+@pl_zabkowiceslaskie|50.4|16.7|pl|Ząbkowice Śląskie
+Dolnosląski - Dolnośląska|h||12||||1ha|va|o
+Dom Rekolekcyjny|mh||||||1hb|t3|o
+Hotel Na Skarpie|h|||1 Maja 15c|57-200||1hr|ur|o
+Willa Podzamcze|h|||Armii Krajowej 46|57-200||1ft|u9|o

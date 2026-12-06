@@ -1,0 +1,4 @@
+@pl_kostomloty|50.9|16.5|pl|Kostomłoty
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Karczyce|h|3|21|Karczyce 31a|55-311||1k9|1vo||1
+Stary Ratusz|h|2|10|Rynek 22|55-311||14c|vf||1

@@ -1,0 +1,7 @@
+@pl_goleniow|53.4|14.7|pl|Goleniów
+#1|Centralny Wykaz Obiektów Hotelarskich (ministère polonais du Sport et du Tourisme), dane.gov.pl jeu 1083, état au 02/09/2021 (02/09/2021)
+Jf Duet|h|2|41|Maszewska 19|72-100|||||1
+Atria|h|3|20|żółwia 1i|72-100|||||1
+Villa Park|h|3|16|Wojska Polskiego 101|72-100||1a9|z0||1
+Fala|h|||Niepodległości 1|||1bc|xo|o
+Kamba - Pokoje noclegowe|mh||||||19z|11y|o

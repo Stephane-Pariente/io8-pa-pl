@@ -1,0 +1,4 @@
+@pl_belczna|53.5|15.3|pl|Bełczna
+Dworek Tradycja|mh|||27|73-153||1np|29e|o
+Stary Folwark|mh||||||19x|15b|o
+Żurawi Krzyk|mh||||||1cr|1b0|o
